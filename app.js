@@ -1,5 +1,5 @@
 'use strict';
-/* Pictorary MVP — ピクトグラムで覚える英検3級の単語帳（静的サイト）。
+/* Pictorary MVP — ピクトグラムで覚える英検3級・準2級の単語帳（静的サイト）。
  * 画面は4つ（ホーム／接頭辞／単語／クイズ）＋設定。
  * 学習が第一。ガチャなし。二つ名なし（MVP）。
  * 進捗は localStorage のみ。クイズの正解も「覚えた」に反映する。
@@ -42,6 +42,7 @@ function shuffle(arr) {
   return a;
 }
 function prefixById(id) { return DATA.prefixes.find(p => p.id === id); }
+function isPre2(prefix) { return prefix.id.startsWith('pre2-'); }
 function learnedCount(prefix) {
   return prefix.words.filter(w => learned[w.word]).length;
 }
@@ -84,7 +85,8 @@ function renderHome() {
       rec = p; recKey = key;
     }
   }
-  const cards = DATA.prefixes.map(p => {
+  // ホームのカードは級ごとに分ける（3級→準2級の順）。
+  const cardFor = (p) => {
     const n = learnedCount(p);
     const best = quizBest[p.id];
     // サムネイルは装飾（alt=""）。画像がない場合はテキストのみの表示。
@@ -98,7 +100,12 @@ function renderHome() {
         <span class="p-progress">覚えた ${n}/${p.words.length}${best !== undefined ? `<br>クイズ最高 ${best}/6` : ''}</span>
       </span>
     </button>`;
-  }).join('');
+  };
+  const cards = [['英検3級', DATA.prefixes.filter(p => !isPre2(p))],
+                 ['英検準2級', DATA.prefixes.filter(isPre2)]]
+    .filter(([, list]) => list.length > 0)
+    .map(([grade, list]) =>
+      `<h2 class="grade-heading">${grade}</h2>${list.map(cardFor).join('')}`).join('');
   screen.innerHTML = `
     <div class="card">
       <h2>${esc(DATA.meta.gradeLabel)}・接頭辞</h2>
@@ -107,7 +114,7 @@ function renderHome() {
       <button type="button" class="btn btn-blue" data-act="quiz" data-arg="${rec.id}">今日の3分をはじめる：${esc(rec.label)}</button>
     </div>
     ${cards}
-    <p class="muted">出典：公開ソースで検証済みの3級 v3 台本。新しい単語・意味は作っていません。</p>`;
+    <p class="muted">出典：公開ソースで検証済み（3級・準2級）。新しい単語・意味は作っていません。</p>`;
 }
 
 /* ---------- prefix page (tree card; NO prefix picto card) ---------- */
@@ -135,9 +142,12 @@ function renderPrefix() {
     </div>
     <div class="card">
       <h3>動画で見る</h3>
+      ${isPre2(p) ? `
+      <p><a href="${esc(DATA.playlists.vocab)}" target="_blank" rel="noopener">英単語リスト（語源と接頭辞で覚える）</a></p>
+      <p class="muted">準2級のショート動画はこちらのリストにまとめています。</p>` : `
       <p><a href="${esc(DATA.playlists.grade3)}" target="_blank" rel="noopener">3級編プレイリスト（まとめ長編）</a></p>
       <p><a href="${esc(DATA.playlists.vocab)}" target="_blank" rel="noopener">英単語リスト（語源と接頭辞で覚える）</a></p>
-      <p class="muted">各ショートの公開後に、ここから直接その動画へ行けるようにします。</p>
+      <p class="muted">各ショートの公開後に、ここから直接その動画へ行けるようにします。</p>`}
     </div>`;
 }
 

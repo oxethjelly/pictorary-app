@@ -1,0 +1,1373 @@
+                                    あなたは英単語リストを作るアシスタントです。
+                                    ピクトグラム単語帳アプリ「Pictorary」のために、英検準
+                                    2級の接頭辞6つについて、各接頭辞の単語リストを
+                                    作ります。                                                                             e
+
+
+出力が長くなるため、1回につき2接頭辞ずつお出しします。まず今回は semi- と sub- の
+2つをプレーンテキストのJSONで出力します。
+
+{
+"prefix": "semi",
+"video": [
+{
+"word": "semicircle",
+"meaning": "半円",
+"parts": [{"t": "semi-", "g": "半分"}, {"t": "circle", "g": "円"}],
+"how": "「半分の円」→「半円」",
+"example": {"en": "The students sat in a semicircle.", "ja": "生徒たちは半円形に座った。"},
+"note": "条件付き（基本語だが準2級配当の確証がないため、実際の採録レベルを辞書で
+確認推奨）"
+},
+{
+"word": "semifinal",
+"meaning": "準決勝",
+"parts": [{"t": "semi-", "g": "半分"}, {"t": "final", "g": "決勝"}],
+"how": "「決勝の半分（手前）」→「準決勝」",
+"example": {"en": "Our team reached the semifinal.", "ja": "私たちのチームは準決勝に
+進出した。"},
+"note": "条件付き（準2級レベルの語彙として一般的だが、辞書でのレベル確認推奨）"
+},
+{
+"word": "semicolon",
+"meaning": "セミコロン（;）",
+"parts": [{"t": "semi-", "g": "半分"}, {"t": "colon", "g": "コロン（:）"}],
+
+"how": "「半分のコロン」→「セミコロン」",
+"example": {"en": "Use a semicolon to join two sentences.", "ja": "2つの文をつなぐために
+セミコロンを使いなさい。"},
+"note": "条件付き（準2級レベルかどうかの確認推奨）"
+}
+],
+"added": [
+{
+"word": "semiannual",
+"meaning": "年2回の、半年ごとの",
+"parts": [{"t": "semi-", "g": "半分"}, {"t": "annual", "g": "年間の"}],
+"how": "「半年の周期の」→「年2回の」",
+"example": {"en": "We hold a semiannual meeting.", "ja": "私たちは年2回の会議を開く。"},
+"note": "絵にしにくい（時間間隔という抽象概念のため）"
+},
+{
+"word": "semi-automatic",
+"meaning": "半自動の",
+"parts": [{"t": "semi-", "g": "半分・部分的に"}, {"t": "automatic", "g": "自動の"}],
+"how": "「部分的に自動の」→「半自動の」",
+"example": {"en": "This is a semi-automatic coffee machine.", "ja": "これは半自動の
+コーヒーマシンです。"},
+"note": "絵にしにくい（機械の動作方式であり、静止画のピクトグラムでは
+表現しづらい）"
+},
+{
+"word": "semiconductor",
+"meaning": "半導体",
+"parts": [{"t": "semi-", "g": "半分"}, {"t": "conductor", "g": "導体"}],
+"how": "「半分の導体（電気を半分通すもの）」→「半導体」",
+"example": {"en": "Japan is known for semiconductor technology.", "ja": "日本は半導体技術で
+知られている。"},
+"note": ""
+},
+{
+"word": "semiconscious",
+"meaning": "半ば意識のある",
+
+"parts": [{"t": "semi-", "g": "半分"}, {"t": "conscious", "g": "意識のある"}],
+"how": "「半分意識がある」→「半ば意識のある」",
+"example": {"en": "He was semiconscious after the fall.", "ja": "彼は転倒の後、意識が
+もうろうとしていた。"},
+"note": "絵にしにくい（意識の状態という抽象概念のため）"
+},
+{
+"word": "semi-detached",
+"meaning": "（英国などで）2軒長屋の、片側が隣家とつながった",
+"parts": [{"t": "semi-", "g": "半分"}, {"t": "detached", "g": "切り離された"}],
+"how": "「半分だけ切り離された」→「2軒長屋の」",
+"example": {"en": "They live in a semi-detached house.", "ja": "彼らは2軒長屋の家に
+住んでいる。"},
+"note": ""
+},
+{
+"word": "semidarkness",
+"meaning": "薄暗がり",
+"parts": [{"t": "semi-", "g": "半分"}, {"t": "darkness", "g": "暗闇"}],
+"how": "「半分の暗闇」→「薄暗がり」",
+"example": {"en": "We waited in semidarkness.", "ja": "私たちは薄暗がりの中で待った。"},
+"note": ""
+},
+{
+"word": "semidesert",
+"meaning": "半砂漠",
+"parts": [{"t": "semi-", "g": "半分"}, {"t": "desert", "g": "砂漠"}],
+"how": "「半分の砂漠」→「半砂漠」",
+"example": {"en": "The region is mostly semidesert.", "ja": "その地域は大半が
+半砂漠である。"},
+"note": ""
+},
+{
+"word": "semi-dry",
+"meaning": "半乾燥の、（ワインなどが）やや辛口の",
+"parts": [{"t": "semi-", "g": "半分"}, {"t": "dry", "g": "乾いた・辛口の"}],
+"how": "「部分的に乾いた」→「半乾燥の」",
+
+"example": {"en": "I prefer semi-dry white wine.", "ja": "私はやや辛口の白ワインを好む。"},
+"note": "絵にしにくい（味や乾燥度合いという感覚的な表現のため）"
+},
+{
+"word": "semifluid",
+"meaning": "半流動性の",
+"parts": [{"t": "semi-", "g": "半分"}, {"t": "fluid", "g": "流動性の"}],
+"how": "「半分の流動性を持つ」→「半流動性の」",
+"example": {"en": "The lava was semifluid.", "ja": "その溶岩は半流動性だった。"},
+"note": "絵にしにくい（物質の性質を静止画で示すのが難しいため）"
+},
+{
+"word": "semi-formal",
+"meaning": "準正装の、略式の礼服の",
+"parts": [{"t": "semi-", "g": "半分"}, {"t": "formal", "g": "正式な"}],
+"how": "「半分正式な」→「準正装の」",
+"example": {"en": "The dress code is semi-formal.", "ja": "服装規定は準正装です。"},
+"note": ""
+},
+{
+"word": "semi-gloss",
+"meaning": "半光沢の",
+"parts": [{"t": "semi-", "g": "半分"}, {"t": "gloss", "g": "光沢"}],
+"how": "「半分の光沢」→「半光沢の」",
+"example": {"en": "We painted the door with semi-gloss paint.", "ja": "私たちはドアを
+半光沢のペンキで塗った。"},
+"note": "絵にしにくい（光の反射の度合いのため）"
+},
+{
+"word": "semiliquid",
+"meaning": "半液体の",
+"parts": [{"t": "semi-", "g": "半分"}, {"t": "liquid", "g": "液体"}],
+"how": "「半分の液体」→「半液体の」",
+"example": {"en": "The mixture became semiliquid.", "ja": "その混合物は半液体になった。"},
+"note": ""
+},
+{
+
+"word": "semimonthly",
+"meaning": "月2回の",
+"parts": [{"t": "semi-", "g": "半分"}, {"t": "monthly", "g": "毎月の"}],
+"how": "「半月ごとの」→「月2回の」",
+"example": {"en": "She writes a semimonthly newsletter.", "ja": "彼女は月2回の
+ニュースレターを書いている。"},
+"note": "絵にしにくい（時間間隔という抽象概念のため）"
+},
+{
+"word": "semiofficial",
+"meaning": "半公式の",
+"parts": [{"t": "semi-", "g": "半分"}, {"t": "official", "g": "公式の"}],
+"how": "「半分公式の」→「半公式の」",
+"example": {"en": "It was a semiofficial announcement.", "ja": "それは半公式の
+発表だった。"},
+"note": "絵にしにくい（抽象概念のため）"
+},
+{
+"word": "semipermanent",
+"meaning": "半永久的な",
+"parts": [{"t": "semi-", "g": "半分"}, {"t": "permanent", "g": "永久的な"}],
+"how": "「半分永久的な」→「半永久的な」",
+"example": {"en": "They set up a semipermanent camp.", "ja": "彼らは半永久的なキャンプを
+設営した。"},
+"note": "絵にしにくい（時間の長さという抽象概念のため）"
+},
+{
+"word": "semi-precious",
+"meaning": "半貴石の",
+"parts": [{"t": "semi-", "g": "半分"}, {"t": "precious", "g": "貴重な・宝石の"}],
+"how": "「半分貴重な」→「半貴石の」",
+"example": {"en": "She bought a ring with a semi-precious stone.", "ja": "彼女は半貴石の
+指輪を買った。"},
+"note": ""
+},
+{
+"word": "semiprivate",
+
+"meaning": "半個室の（相部屋だが少人数の）",
+"parts": [{"t": "semi-", "g": "半分"}, {"t": "private", "g": "私的な・個室の"}],
+"how": "「半分個室の」→「半個室の」",
+"example": {"en": "He stayed in a semiprivate hospital room.", "ja": "彼は病院の半個室に
+入院した。"},
+"note": ""
+},
+{
+"word": "semiprofessional",
+"meaning": "セミプロの",
+"parts": [{"t": "semi-", "g": "半分"}, {"t": "professional", "g": "プロの"}],
+"how": "「半分のプロ」→「セミプロの」",
+"example": {"en": "He plays for a semiprofessional soccer team.", "ja": "彼はセミプロの
+サッカーチームでプレーしている。"},
+"note": "絵にしにくい（契約形態や報酬の有無のため）"
+},
+{
+"word": "semi-retired",
+"meaning": "半ば退職した",
+"parts": [{"t": "semi-", "g": "半分"}, {"t": "retired", "g": "退職した"}],
+"how": "「半分退職した」→「半ば退職した」",
+"example": {"en": "My uncle is semi-retired now.", "ja": "私の叔父は今、半ば
+退職している。"},
+"note": "絵にしにくい（就労状態という抽象概念のため）"
+},
+{
+"word": "semisweet",
+"meaning": "セミスイートの（やや甘い）",
+"parts": [{"t": "semi-", "g": "半分"}, {"t": "sweet", "g": "甘い"}],
+"how": "「半分甘い」→「やや甘い」",
+"example": {"en": "Add semisweet chocolate chips to the dough.", "ja": "生地に
+セミスイートのチョコチップを加えなさい。"},
+"note": "絵にしにくい（味覚のため）"
+}
+]
+}
+
+{
+"prefix": "sub",
+"video": [
+{
+"word": "subway",
+"meaning": "地下鉄",
+"parts": [{"t": "sub-", "g": "下に"}, {"t": "way", "g": "道"}],
+"how": "「下の道」→「地下鉄」",
+"example": {"en": "I take the subway to school.", "ja": "私は地下鉄で学校に通っている。"},
+"note": ""
+},
+{
+"word": "submarine",
+"meaning": "潜水艦",
+"parts": [{"t": "sub-", "g": "下に"}, {"t": "marine", "g": "海の"}],
+"how": "「海の下（のもの）」→「潜水艦」",
+"example": {"en": "A submarine dived under the water.", "ja": "潜水艦が水中に潜った。"},
+"note": "条件付き（準2級レベルの語彙として一般的だが、辞書でのレベル確認推奨）"
+},
+{
+"word": "subtitle",
+"meaning": "字幕、副題",
+"parts": [{"t": "sub-", "g": "下に・下位の"}, {"t": "title", "g": "題名"}],
+"how": "「下の題名」→「字幕・副題」",
+"example": {"en": "I watched the movie with Japanese subtitles.", "ja": "私はその映画を
+日本語字幕で観た。"},
+"note": "条件付き（準2級レベルの語彙として一般的だが、辞書でのレベル確認推奨）"
+}
+],
+"added": [
+{
+"word": "subcommittee",
+"meaning": "小委員会",
+"parts": [{"t": "sub-", "g": "下位の"}, {"t": "committee", "g": "委員会"}],
+"how": "「下位の委員会」→「小委員会」",
+"example": {"en": "The subcommittee will report tomorrow.", "ja": "小委員会は明日報告する
+予定だ。"},
+
+"note": "絵にしにくい（組織の階層構造のため）"
+},
+{
+"word": "subcontinent",
+"meaning": "亜大陸",
+"parts": [{"t": "sub-", "g": "下位の・準ずる"}, {"t": "continent", "g": "大陸"}],
+"how": "「大陸に次ぐもの」→「亜大陸」",
+"example": {"en": "India is part of the Indian subcontinent.", "ja": "インドはインド亜大陸の
+一部である。"},
+"note": ""
+},
+{
+"word": "subculture",
+"meaning": "サブカルチャー（下位文化）",
+"parts": [{"t": "sub-", "g": "下位の"}, {"t": "culture", "g": "文化"}],
+"how": "「主流の下にある文化」→「サブカルチャー」",
+"example": {"en": "Punk rock began as a subculture.", "ja": "パンクロックはサブカルチャーと
+して始まった。"},
+"note": "絵にしにくい（抽象概念のため）"
+},
+{
+"word": "subdivide",
+"meaning": "細分する",
+"parts": [{"t": "sub-", "g": "さらに下に"}, {"t": "divide", "g": "分ける"}],
+"how": "「分けたものをさらに分ける」→「細分する」",
+"example": {"en": "They decided to subdivide the land.", "ja": "彼らはその土地を細分する
+ことに決めた。"},
+"note": ""
+},
+{
+"word": "subdue",
+"meaning": "鎮圧する、抑えつける",
+"parts": [{"t": "sub-", "g": "下に"}, {"t": "due", "g": "導く（ラテン語 ducere 由来）"}],
+"how": "「下に導き伏せる」→「鎮圧する」",
+"example": {"en": "Police tried to subdue the crowd.", "ja": "警察は群衆を
+鎮圧しようとした。"},
+"note": "分解の語根 ducere は不規則に変化している"
+
+},
+{
+"word": "subfloor",
+"meaning": "下地床、床下",
+"parts": [{"t": "sub-", "g": "下に"}, {"t": "floor", "g": "床"}],
+"how": "「床の下」→「下地床」",
+"example": {"en": "We inspected the wooden subfloor.", "ja": "私たちは木製の下地床を
+点検した。"},
+"note": ""
+},
+{
+"word": "subheading",
+"meaning": "小見出し",
+"parts": [{"t": "sub-", "g": "下位の"}, {"t": "heading", "g": "見出し"}],
+"how": "「下位の見出し」→「小見出し」",
+"example": {"en": "Add a subheading to each section.", "ja": "各セクションに小見出しを
+追加しなさい。"},
+"note": ""
+},
+{
+"word": "subject",
+"meaning": "科目、主題",
+"parts": [{"t": "sub-", "g": "下に"}, {"t": "ject", "g": "投げる"}],
+"how": "「（議論や支配の）下に置かれたもの」→「主題・科目」",
+"example": {"en": "English is my favorite subject.", "ja": "英語は私の一番好きな科目だ。"},
+"note": ""
+},
+{
+"word": "submerge",
+"meaning": "水中に沈める、潜る",
+"parts": [{"t": "sub-", "g": "下に"}, {"t": "merge", "g": "沈める・浸す"}],
+"how": "「下に沈める」→「水中に沈める」",
+"example": {"en": "The town was submerged by the flood.", "ja": "その町は洪水で
+水没した。"},
+"note": ""
+},
+{
+
+"word": "submission",
+"meaning": "提出、服従",
+"parts": [{"t": "sub-", "g": "下に"}, {"t": "miss", "g": "送る"}],
+"how": null,
+"example": {"en": "The deadline for submission is Friday.", "ja": "提出期限は金曜日だ。"},
+"note": "絵にしにくい（抽象概念のため）"
+},
+{
+"word": "submit",
+"meaning": "提出する",
+"parts": [{"t": "sub-", "g": "下に"}, {"t": "mit", "g": "送る"}],
+"how": "「（相手の権限の）下に送る」→「提出する」",
+"example": {"en": "Please submit your report by Monday.", "ja": "月曜日までにレポートを
+提出してください。"},
+"note": ""
+},
+{
+"word": "subordinate",
+"meaning": "部下、下位の",
+"parts": [{"t": "sub-", "g": "下に"}, {"t": "ordinate", "g": "順序・階級（ラテン語 ordo 由来）"}],
+"how": "「下の階級にある」→「下位の・部下」",
+"example": {"en": "He treats his subordinates with respect.", "ja": "彼は部下を敬意を持って
+扱っている。"},
+"note": ""
+},
+{
+"word": "subscribe",
+"meaning": "定期購読する、登録する",
+"parts": [{"t": "sub-", "g": "下に"}, {"t": "scribe", "g": "書く"}],
+"how": "「（契約書の）下に名前を書く」→「購読する」",
+"example": {"en": "I subscribe to this magazine.", "ja": "私はこの雑誌を定期購読している。"},
+"note": ""
+},
+{
+"word": "subscript",
+"meaning": "下付き文字",
+"parts": [{"t": "sub-", "g": "下に"}, {"t": "script", "g": "書かれたもの"}],
+
+"how": "「下に書かれたもの」→「下付き文字」",
+"example": {"en": "In H2O, the 2 is a subscript.", "ja": "H2Oでは、2は下付き文字である。"},
+"note": ""
+},
+{
+"word": "subsoil",
+"meaning": "下層土",
+"parts": [{"t": "sub-", "g": "下に"}, {"t": "soil", "g": "土"}],
+"how": "「下の土」→「下層土」",
+"example": {"en": "The subsoil here is mostly clay.", "ja": "ここの下層土はほとんど粘土だ。"},
+"note": ""
+},
+{
+"word": "subspecies",
+"meaning": "亜種",
+"parts": [{"t": "sub-", "g": "下位の"}, {"t": "species", "g": "種"}],
+"how": "「種の下位分類」→「亜種」",
+"example": {"en": "The Siberian tiger is a subspecies of tiger.", "ja": "シベリアトラはトラの
+亜種である。"},
+"note": "絵にしにくい（生物学上の分類概念のため）"
+},
+{
+"word": "subtract",
+"meaning": "引き算する、差し引く",
+"parts": [{"t": "sub-", "g": "下から"}, {"t": "tract", "g": "引く"}],
+"how": "「下から引き抜く」→「差し引く」",
+"example": {"en": "Subtract 5 from 10.", "ja": "10から5を引きなさい。"},
+"note": ""
+},
+{
+"word": "suburb",
+"meaning": "郊外",
+"parts": [{"t": "sub-", "g": "下に・近くに"}, {"t": "urb", "g": "都市"}],
+"how": "「都市の下（外側・近く）」→「郊外」",
+"example": {"en": "They moved to a quiet suburb.", "ja": "彼らは静かな郊外に引っ越した。"},
+"note": ""
+},
+
+{
+"word": "subzero",
+"meaning": "零下の",
+"parts": [{"t": "sub-", "g": "下に"}, {"t": "zero", "g": "ゼロ"}],
+"how": "「ゼロの下」→「零下の」",
+"example": {"en": "We faced subzero temperatures last night.", "ja": "昨夜は零下の気温に
+直面した。"},
+"note": ""
+},
+{
+"word": "substandard",
+"meaning": "基準以下の",
+"parts": [{"t": "sub-", "g": "下に"}, {"t": "standard", "g": "基準"}],
+"how": "「基準の下」→「基準以下の」",
+"example": {"en": "The building was made with substandard materials.", "ja": "その建物は基準以下の材料で作られていた。"},
+"note": ""
+}
+]
+}
+
+
+
+                                    続きをお願いします。次に tele- と trans- の2つを、同じ
+                                    形式のプレーンテキストのJSONで出力してください。
+
+
+{
+"prefix": "tele",
+"video": [
+{
+"word": "telescope",
+"meaning": "望遠鏡",
+"parts": [{"t": "tele-", "g": "遠く"}, {"t": "scope", "g": "見るもの"}],
+"how": "「遠くを見るもの」→「望遠鏡」",
+"example": {"en": "We looked at the stars through a telescope.", "ja": "私たちは望遠鏡で星を
+見た。"},
+"note": "条件付き（準2級レベルの語彙として一般的だが、辞書でのレベル確認推奨）"
+},
+{
+
+"word": "telegram",
+"meaning": "電報",
+"parts": [{"t": "tele-", "g": "遠く"}, {"t": "gram", "g": "書かれたもの・記録"}],
+"how": "「遠くから送られた記録」→「電報」",
+"example": {"en": "She sent a telegram to her family.", "ja": "彼女は家族に電報を送った。"},
+"note": "条件付き（準2級レベルの語彙として一般的だが、辞書でのレベル確認推奨）"
+},
+{
+"word": "telegraph",
+"meaning": "電信、電信機",
+"parts": [{"t": "tele-", "g": "遠く"}, {"t": "graph", "g": "書くもの・記録"}],
+"how": "「遠くへ文字を送る装置」→「電信」",
+"example": {"en": "The telegraph was used before the telephone.", "ja": "電信は電話より前に
+使われていた。"},
+"note": "条件付き（準2級レベルの語彙として一般的だが、辞書でのレベル確認推奨）"
+}
+],
+"added": [
+{
+"word": "telecast",
+"meaning": "テレビ放送",
+"parts": [{"t": "tele-", "g": "遠く"}, {"t": "cast", "g": "投げる・放送する"}],
+"how": "「遠くへ電波を投げること」→「テレビ放送」",
+"example": {"en": "The match was shown on a live telecast.", "ja": "その試合は生中継の
+テレビ放送で流れた。"},
+"note": ""
+},
+{
+"word": "telecommute",
+"meaning": "在宅勤務する、テレワークする",
+"parts": [{"t": "tele-", "g": "遠く"}, {"t": "commute", "g": "通勤する"}],
+"how": "「遠くから（自宅などから）通勤する」→「テレワークする」",
+"example": {"en": "He telecommutes three days a week.", "ja": "彼は週に3日在宅勤務を
+している。"},
+"note": ""
+},
+{
+
+"word": "teleconference",
+"meaning": "電話会議、テレビ会議",
+"parts": [{"t": "tele-", "g": "遠く"}, {"t": "conference", "g": "会議"}],
+"how": "「離れた場所をつなぐ会議」→「テレビ会議」",
+"example": {"en": "We joined the teleconference from Tokyo.", "ja": "私たちは東京から
+テレビ会議に参加した。"},
+"note": "絵にしにくい（複数拠点の通信という状況のため）"
+},
+{
+"word": "telepathy",
+"meaning": "テレパシー、精神感応",
+"parts": [{"t": "tele-", "g": "遠く"}, {"t": "pathy", "g": "感情・感覚"}],
+"how": "「遠くへ感情や思考を伝えること」→「テレパシー」",
+"example": {"en": "They seemed to communicate by telepathy.", "ja": "彼らはテレパシーで
+通じ合っているようだった。"},
+"note": "絵にしにくい（目に見えない思考の伝達のため）"
+},
+{
+"word": "telephoto",
+"meaning": "望遠の、望遠レンズの",
+"parts": [{"t": "tele-", "g": "遠く"}, {"t": "photo", "g": "光・写真"}],
+"how": "「遠くを撮る写真（レンズ）」→「望遠の」",
+"example": {"en": "She took the bird photo with a telephoto lens.", "ja": "彼女は望遠レンズで
+その鳥の写真を撮った。"},
+"note": ""
+},
+{
+"word": "teleplay",
+"meaning": "テレビドラマ、テレビ劇",
+"parts": [{"t": "tele-", "g": "遠く"}, {"t": "play", "g": "劇"}],
+"how": "「テレビ用の劇」→「テレビドラマ」",
+"example": {"en": "He wrote a short teleplay for winter.", "ja": "彼は冬向けの短い
+テレビドラマを書いた。"},
+"note": "絵にしにくい（舞台劇との違いを静止画で示しづらいため）"
+},
+{
+"word": "teleprompter",
+
+"meaning": "テレプロンプター（原稿表示装置）",
+"parts": [{"t": "tele-", "g": "遠く"}, {"t": "prompter", "g": "促すもの"}],
+"how": "「離れた位置から話すのを促す装置」→「テレプロンプター」",
+"example": {"en": "The news anchor read from a teleprompter.", "ja": "ニュースキャスターは
+テレプロンプターを読んで話した。"},
+"note": ""
+},
+{
+"word": "telesales",
+"meaning": "電話販売",
+"parts": [{"t": "tele-", "g": "遠く"}, {"t": "sales", "g": "販売"}],
+"how": "「電話を使った販売」→「電話販売」",
+"example": {"en": "She works in telesales during the afternoon.", "ja": "彼女は午後は
+電話販売の仕事をしている。"},
+"note": "絵にしにくい（営業形態という抽象概念のため）"
+},
+{
+"word": "teletext",
+"meaning": "文字多重放送",
+"parts": [{"t": "tele-", "g": "遠く"}, {"t": "text", "g": "文字・文章"}],
+"how": "「遠くへ送る文字情報」→「文字多重放送」",
+"example": {"en": "You can check the weather on teletext.", "ja": "文字多重放送で天気を
+確認できる。"},
+"note": "絵にしにくい（画面上の文字情報だけでは他媒体と区別しづらいため）"
+},
+{
+"word": "telework",
+"meaning": "テレワーク、遠隔勤務",
+"parts": [{"t": "tele-", "g": "遠く"}, {"t": "work", "g": "仕事"}],
+"how": "「離れた場所での仕事」→「テレワーク」",
+"example": {"en": "Telework became common in our company.", "ja": "私たちの会社では
+テレワークが一般的になった。"},
+"note": ""
+},
+{
+"word": "telemedicine",
+"meaning": "遠隔医療",
+
+"parts": [{"t": "tele-", "g": "遠く"}, {"t": "medicine", "g": "医学・薬"}],
+"how": "「離れた場所で行う医療」→「遠隔医療」",
+"example": {"en": "Rural patients can use telemedicine.", "ja": "農村部の患者も遠隔医療を
+利用できる。"},
+"note": ""
+},
+{
+"word": "telemarketing",
+"meaning": "テレマーケティング、電話勧誘販売",
+"parts": [{"t": "tele-", "g": "遠く"}, {"t": "marketing", "g": "販売活動"}],
+"how": "「電話で行うマーケティング」→「テレマーケティング」",
+"example": {"en": "He declined the telemarketing call.", "ja": "彼は電話勧誘の電話を
+断った。"},
+"note": "絵にしにくい（通話行為の背景にある意図が静止画で伝わりづらいため）"
+},
+{
+"word": "teleprinter",
+"meaning": "テレプリンター（印刷電信機）",
+"parts": [{"t": "tele-", "g": "遠く"}, {"t": "printer", "g": "印刷機"}],
+"how": "「遠くから送られた信号を印字する機械」→「印刷電信機」",
+"example": {"en": "An old teleprinter sat in the corner.", "ja": "隅に古い印刷電信機が置いて
+あった。"},
+"note": ""
+},
+{
+"word": "telethon",
+"meaning": "長時間テレビ募金番組",
+"parts": [{"t": "tele-", "g": "遠く"}, {"t": "thon", "g": "マラソン由来の接尾辞"}],
+"how": "「テレビで行うマラソン的な募金番組」→「長時間テレビ募金番組」",
+"example": {"en": "The charity telethon raised millions.", "ja": "そのチャリティー募金番組は
+何百万円も集めた。"},
+"note": "分解が不確か（-thon は marathon からの切り出しであり、厳密な語根ではない）"
+},
+{
+"word": "telegenic",
+"meaning": "テレビ映えする",
+"parts": [{"t": "tele-", "g": "遠く"}, {"t": "genic", "g": "生み出す・適した"}],
+
+"how": "「テレビ画面に適した」→「テレビ映えする」",
+"example": {"en": "She is very telegenic on camera.", "ja": "彼女はカメラの前でとても
+テレビ映えする。"},
+"note": "絵にしにくい（印象・相性という抽象的な性質のため）"
+},
+{
+"word": "telekinesis",
+"meaning": "念力、念動力",
+"parts": [{"t": "tele-", "g": "遠く"}, {"t": "kinesis", "g": "動き"}],
+"how": "「遠くのものを動かすこと」→「念力」",
+"example": {"en": "The character in the novel uses telekinesis.", "ja": "その小説の登場人物は
+念力を使う。"},
+"note": ""
+},
+{
+"word": "telemetry",
+"meaning": "遠隔測定、テレメトリー",
+"parts": [{"t": "tele-", "g": "遠く"}, {"t": "metry", "g": "測定"}],
+"how": "「離れた場所から測定すること」→「遠隔測定」",
+"example": {"en": "Engineers checked the rocket telemetry.", "ja": "技術者たちはロケットの
+遠隔測定データを確認した。"},
+"note": "絵にしにくい（通信データや計測過程の抽象度が高いため）"
+},
+{
+"word": "telephoto-lens",
+"meaning": "望遠レンズ",
+"parts": [{"t": "tele-", "g": "遠く"}, {"t": "photo-lens", "g": "写真用レンズ"}],
+"how": "「遠くを撮るレンズ」→「望遠レンズ」",
+"example": {"en": "Attach a telephoto-lens for distant wildlife.", "ja": "遠くの野生動物には
+望遠レンズをつけなさい。"},
+"note": "条件付き（一般的な複合語だが、辞書によっては見出し語として tele- 独立項目に
+載らない場合あり）"
+},
+{
+"word": "telecourse",
+"meaning": "テレビ講座",
+"parts": [{"t": "tele-", "g": "遠く"}, {"t": "course", "g": "講座"}],
+
+"how": "「テレビで学ぶ講座」→「テレビ講座」",
+"example": {"en": "I earned credits through a telecourse.", "ja": "私はテレビ講座で単位を
+取った。"},
+"note": "絵にしにくい（学習形態のため）"
+},
+{
+"word": "televiewer",
+"meaning": "テレビ視聴者",
+"parts": [{"t": "tele-", "g": "遠く"}, {"t": "viewer", "g": "見る人"}],
+"how": "「テレビを見る人」→「テレビ視聴者」",
+"example": {"en": "Millions of televiewers watched the finale.", "ja": "何百万人もの
+テレビ視聴者が最終回を見た。"},
+"note": ""
+}
+]
+}
+
+{
+"prefix": "trans",
+"video": [
+{
+"word": "train",
+"meaning": "列車",
+"parts": [{"t": "trans-", "g": "横切って（関連語源説あり）"}, {"t": "train", "g": "引く・連なる
+もの"}],
+"how": null,
+"example": {"en": "The train arrives at platform 2.", "ja": "電車は2番線に到着します。"},
+"note": "条件付き（準2級レベルの語彙として確実だが、共時的な trans- 接頭辞語としては
+扱いづらく要再選定）"
+},
+{
+"word": "translate",
+"meaning": "翻訳する",
+"parts": [{"t": "trans-", "g": "横切って"}, {"t": "late", "g": "運ぶ（ラテン語 ferre / latus 由来）"}],
+"how": "「別の言語へ運び越す」→「翻訳する」",
+"example": {"en": "Please translate this sentence into Japanese.", "ja": "この文を日本語に
+翻訳してください。"},
+"note": "条件付き（準2級レベルの語彙として一般的だが、辞書でのレベル確認推奨）"
+
+},
+{
+"word": "transport",
+"meaning": "輸送する、運ぶ",
+"parts": [{"t": "trans-", "g": "横切って"}, {"t": "port", "g": "運ぶ"}],
+"how": "「向こう側へ運び越す」→「輸送する」",
+"example": {"en": "Trucks transport fresh food to the city.", "ja": "トラックが新鮮な食料を
+都市へ輸送する。"},
+"note": "条件付き（準2級レベルの語彙として一般的だが、辞書でのレベル確認推奨）"
+}
+],
+"added": [
+{
+"word": "transatlantic",
+"meaning": "大西洋横断の",
+"parts": [{"t": "trans-", "g": "横切って"}, {"t": "atlantic", "g": "大西洋の"}],
+"how": "「大西洋を横切る」→「大西洋横断の」",
+"example": {"en": "They took a transatlantic flight.", "ja": "彼らは大西洋横断フライトに
+乗った。"},
+"note": ""
+},
+{
+"word": "transcontinental",
+"meaning": "大陸横断の",
+"parts": [{"t": "trans-", "g": "横切って"}, {"t": "continental", "g": "大陸の"}],
+"how": "「大陸を横切る」→「大陸横断の」",
+"example": {"en": "A transcontinental railway crosses the country.", "ja": "大陸横断鉄道が
+その国を横切っている。"},
+"note": ""
+},
+{
+"word": "transfer",
+"meaning": "移す、乗り換える",
+"parts": [{"t": "trans-", "g": "横切って"}, {"t": "fer", "g": "運ぶ"}],
+"how": "「別の場所へ運び移す」→「移す・乗り換える」",
+"example": {"en": "I have to transfer at Nagoya Station.", "ja": "私は名古屋駅で
+乗り換えなければならない。"},
+
+"note": ""
+},
+{
+"word": "transform",
+"meaning": "変える、変形させる",
+"parts": [{"t": "trans-", "g": "越えて"}, {"t": "form", "g": "形"}],
+"how": "「形を越えて別の形にする」→「変形させる」",
+"example": {"en": "Solar power can transform the area.", "ja": "太陽光発電はその地域を
+一変させ得る。"},
+"note": ""
+},
+{
+"word": "transfusion",
+"meaning": "輸血",
+"parts": [{"t": "trans-", "g": "横切って・移して"}, {"t": "fusion", "g": "注ぐこと"}],
+"how": "「体内へ移し注ぐこと」→「輸血」",
+"example": {"en": "The patient needed a blood transfusion.", "ja": "その患者は輸血を
+必要とした。"},
+"note": ""
+},
+{
+"word": "transit",
+"meaning": "通過、乗り継ぎ",
+"parts": [{"t": "trans-", "g": "横切って"}, {"t": "it", "g": "行く"}],
+"how": "「通り過ぎて行くこと」→「通過・乗り継ぎ」",
+"example": {"en": "The package is in transit now.", "ja": "その荷物は今輸送中だ。"},
+"note": "絵にしにくい（移動中の状態を表すため）"
+},
+{
+"word": "transition",
+"meaning": "移行、移り変わり",
+"parts": [{"t": "trans-", "g": "越えて"}, {"t": "ition", "g": "行くこと"}],
+"how": "「ある状態から別の状態へ移ること」→「移行」",
+"example": {"en": "The transition to spring was slow.", "ja": "春への移行はゆっくりだった。"},
+"note": "絵にしにくい（変化の過程という抽象概念のため）"
+},
+{
+
+"word": "transmit",
+"meaning": "送信する、伝える",
+"parts": [{"t": "trans-", "g": "横切って"}, {"t": "mit", "g": "送る"}],
+"how": "「向こうへ送る」→「送信する」",
+"example": {"en": "Satellites transmit signals to Earth.", "ja": "人工衛星は地球へ信号を
+送る。"},
+"note": ""
+},
+{
+"word": "transparent",
+"meaning": "透明な",
+"parts": [{"t": "trans-", "g": "通して・横切って"}, {"t": "parent", "g": "現れる"}],
+"how": "「向こう側が透けて見える」→「透明な」",
+"example": {"en": "The glass is completely transparent.", "ja": "そのガラスは完全に
+透明だ。"},
+"note": ""
+},
+{
+"word": "transplant",
+"meaning": "移植する、植え替える",
+"parts": [{"t": "trans-", "g": "移して"}, {"t": "plant", "g": "植える"}],
+"how": "「別の場所へ植え替える」→「移植する」",
+"example": {"en": "We transplanted the seedlings in May.", "ja": "私たちは5月に苗を
+植え替えた。"},
+"note": ""
+},
+{
+"word": "transcribe",
+"meaning": "書き写す、文字起こしする",
+"parts": [{"t": "trans-", "g": "横切って・移して"}, {"t": "scribe", "g": "書く"}],
+"how": "「別の形式へ書き移す」→「書き写す」",
+"example": {"en": "She transcribed the interview notes.", "ja": "彼女はインタビューのメモを
+文字起こしした。"},
+"note": ""
+},
+{
+"word": "transfuse",
+
+"meaning": "輸血する、注入する",
+"parts": [{"t": "trans-", "g": "移して"}, {"t": "fuse", "g": "注ぐ"}],
+"how": "「移し注ぐ」→「輸血する」",
+"example": {"en": "Doctors transfused fluids immediately.", "ja": "医師たちは直ちに輸液を
+行った。"},
+"note": ""
+},
+{
+"word": "transgress",
+"meaning": "違反する、越える",
+"parts": [{"t": "trans-", "g": "越えて"}, {"t": "gress", "g": "歩く・進む"}],
+"how": "「境界を越えて進む」→「違反する」",
+"example": {"en": "Nobody should transgress the law.", "ja": "誰も法律に
+違反してはならない。"},
+"note": "絵にしにくい（規範を越えるという抽象行為のため）"
+},
+{
+"word": "transient",
+"meaning": "一時的な、つかの間の",
+"parts": [{"t": "trans-", "g": "横切って"}, {"t": "ient", "g": "行く（現在分詞語尾）"}],
+"how": "「通り過ぎていく」→「一時的な」",
+"example": {"en": "The feeling of anger was transient.", "ja": "怒りの感情は一時的な
+ものだった。"},
+"note": "絵にしにくい（持続時間の短さという抽象概念のため）"
+},
+{
+"word": "transmute",
+"meaning": "変質させる、変化させる",
+"parts": [{"t": "trans-", "g": "越えて"}, {"t": "mute", "g": "変える"}],
+"how": "「別の性質へ変える」→「変質させる」",
+"example": {"en": "Legends spoke of transmuting lead into gold.", "ja": "伝説は鉛を金に
+変えることを語った。"},
+"note": ""
+},
+{
+"word": "transnational",
+"meaning": "多国籍の、国境を越えた",
+
+"parts": [{"t": "trans-", "g": "越えて"}, {"t": "national", "g": "国家の"}],
+"how": "「国境を越える」→「多国籍の」",
+"example": {"en": "They joined a transnational research team.", "ja": "彼らは国境を越えた
+研究チームに加わった。"},
+"note": "絵にしにくい（組織や活動の枠組みのため）"
+},
+{
+"word": "transoceanic",
+"meaning": "大洋横断の",
+"parts": [{"t": "trans-", "g": "越えて"}, {"t": "oceanic", "g": "大洋の"}],
+"how": "「大洋を越える」→「大洋横断の」",
+"example": {"en": "Transoceanic cables connect continents.", "ja": "大洋横断ケーブルが
+大陸をつないでいる。"},
+"note": ""
+},
+{
+"word": "transship",
+"meaning": "積み替える",
+"parts": [{"t": "trans-", "g": "移して"}, {"t": "ship", "g": "船積みする"}],
+"how": "「別の船へ積み替える」→「積み替える」",
+"example": {"en": "Cargo was transshipped at the port.", "ja": "貨物は港で
+積み替えられた。"},
+"note": ""
+},
+{
+"word": "transverse",
+"meaning": "横切る、横断する",
+"parts": [{"t": "trans-", "g": "横切って"}, {"t": "verse", "g": "向ける・回す"}],
+"how": "「横向きに通り抜ける」→「横断する」",
+"example": {"en": "A transverse beam supports the roof.", "ja": "横梁が屋根を支えている。"},
+"note": ""
+},
+{
+"word": "transcend",
+"meaning": "超越する、超える",
+"parts": [{"t": "trans-", "g": "越えて"}, {"t": "scend", "g": "登る"}],
+"how": "「登り越える」→「超越する」",
+
+"example": {"en": "Great music can transcend language.", "ja": "素晴らしい音楽は言語を
+超越できる。"},
+"note": "絵にしにくい（限界や枠を超えるという抽象概念のため）"
+}
+]
+}
+
+確認表（tele- / trans-）
+
+接頭          videoの3語                          追        絵にしにくい追加語（理由）                              分解が不確かな追
+辞                                             加                                                   加語（理由）
+                                              語
+                                              数
+
+tele-
+            telescope, telegram,              20       teleconference, telepathy,                 telethon（-thon は
+            telegraph（いずれも                             teleplay, telesales, teletext,             marathon からの切
+            準2級レベルは辞書確                                 telemarketing, telegenic,                  り出しで厳密な語
+            認推奨の条件付き）                                  telemetry, telecourse（通信                   根ではない）
+                                                       形態・印象・抽象概念のた
+
+
+
+                                  続きをお願いします。最後に tri- と uni- の2つを、同じ
+                                  形式のプレーンテキストのJSONで出力してください。その
+                                  後、6つの接頭辞すべてについての最後の確認表も
+                                  つけてください。
+
+
+{
+"prefix": "tri",
+"video": [
+{
+"word": "triangle",
+"meaning": "三角形",
+
+"parts": [{"t": "tri-", "g": "3つの"}, {"t": "angle", "g": "角"}],
+"how": "「3つの角を持つ図形」→「三角形」",
+"example": {"en": "Draw a triangle in your notebook.", "ja": "ノートに三角形を描きなさい。"},
+"note": "条件付き（基本語だが準2級配当の確証がないため、辞書で確認推奨）"
+},
+{
+"word": "tricycle",
+"meaning": "三輪車",
+"parts": [{"t": "tri-", "g": "3つの"}, {"t": "cycle", "g": "輪・車輪"}],
+"how": "「3つの車輪の乗り物」→「三輪車」",
+"example": {"en": "The little boy rode his tricycle.", "ja": "その小さな男の子は三輪車に
+乗った。"},
+"note": "条件付き（準2級レベルの語彙として一般的だが、辞書でのレベル確認推奨）"
+},
+{
+"word": "trio",
+"meaning": "3人組、三重奏",
+"parts": [{"t": "tri-", "g": "3つの"}, {"t": "o", "g": "名詞語尾（イタリア語由来）"}],
+"how": "「3つからなる組」→「3人組」",
+"example": {"en": "They performed as a jazz trio.", "ja": "彼らはジャズトリオとして
+演奏した。"},
+"note": "条件付き（準2級レベルの語彙として一般的だが、辞書でのレベル確認推奨）"
+}
+],
+"added": [
+{
+"word": "triathlon",
+"meaning": "トライアスロン（水泳・自転車・ランニングの3種目競技）",
+"parts": [{"t": "tri-", "g": "3つの"}, {"t": "athlon", "g": "競技"}],
+"how": "「3種目の競技」→「トライアスロン」",
+"example": {"en": "She trained hard for the triathlon.", "ja": "彼女はトライアスロンのために
+懸命に練習した。"},
+"note": ""
+},
+{
+"word": "triceratops",
+"meaning": "トリケラトプス（3本角の恐竜）",
+
+"parts": [{"t": "tri-", "g": "3つの"}, {"t": "ceratops", "g": "角のある顔"}],
+"how": "「3本の角の顔を持つもの」→「トリケラトプス」",
+"example": {"en": "Triceratops was a plant-eating dinosaur.", "ja": "トリケラトプスは
+草食恐竜だった。"},
+"note": ""
+},
+{
+"word": "tricolor",
+"meaning": "3色の、三色旗",
+"parts": [{"t": "tri-", "g": "3つの"}, {"t": "color", "g": "色"}],
+"how": "「3つの色」→「3色の」",
+"example": {"en": "The flag has a tricolor design.", "ja": "その旗は3色のデザインだ。"},
+"note": ""
+},
+{
+"word": "trident",
+"meaning": "三叉槍（みつまたのやり）",
+"parts": [{"t": "tri-", "g": "3つの"}, {"t": "dent", "g": "歯・先端"}],
+"how": "「3つの歯（先端）を持つもの」→「三叉槍」",
+"example": {"en": "Poseidon is often shown holding a trident.", "ja": "ポセイドンは三叉槍を
+持った姿でよく描かれる。"},
+"note": ""
+},
+{
+"word": "trilateral",
+"meaning": "三者間の、三辺の",
+"parts": [{"t": "tri-", "g": "3つの"}, {"t": "lateral", "g": "側面・辺の"}],
+"how": "「3つの辺・側面の」→「三者間の」",
+"example": {"en": "They signed a trilateral agreement.", "ja": "彼らは三者間協定に
+署名した。"},
+"note": "絵にしにくい（外交・契約の枠組みのため）"
+},
+{
+"word": "trilingual",
+"meaning": "3か国語を話す、3か国語の",
+"parts": [{"t": "tri-", "g": "3つの"}, {"t": "lingual", "g": "言語の"}],
+"how": "「3つの言語の」→「3か国語を話す」",
+
+"example": {"en": "She is trilingual in Japanese, English, and French.", "ja": "彼女は日本語・
+英語・フランス語の3か国語を話す。"},
+"note": "絵にしにくい（言語能力という抽象的な属性のため）"
+},
+{
+"word": "trillion",
+"meaning": "1兆",
+"parts": [{"t": "tri-", "g": "3つの"}, {"t": "llion", "g": "百万の累乗を示す数詞接尾辞"}],
+"how": null,
+"example": {"en": "The budget exceeded one trillion yen.", "ja": "その予算は1兆円を
+超えた。"},
+"note": "絵にしにくい（巨大な数量は静止画で区別しづらいため）"
+},
+{
+"word": "trilogy",
+"meaning": "三部作",
+"parts": [{"t": "tri-", "g": "3つの"}, {"t": "logy", "g": "物語・学問"}],
+"how": "「3つで一組の物語」→「三部作」",
+"example": {"en": "He wrote a famous sci-fi trilogy.", "ja": "彼は有名なSF三部作を書いた。"},
+"note": ""
+},
+{
+"word": "trimaran",
+"meaning": "三胴船",
+"parts": [{"t": "tri-", "g": "3つの"}, {"t": "maran", "g": "いかだ・船体（catamaran 由来）"}],
+"how": "「3つの船体を持つ船」→「三胴船」",
+"example": {"en": "The trimaran sailed smoothly across the bay.", "ja": "その三胴船は湾を
+滑らかに航行した。"},
+"note": "分解が不確か（-maran は catamaran からの類推造語であり、独立した
+語根ではない）"
+},
+{
+"word": "trimester",
+"meaning": "3か月期、学期（3学期制の1期）",
+"parts": [{"t": "tri-", "g": "3つの"}, {"t": "mester", "g": "月（ラテン語 mensis 由来）"}],
+"how": "「3か月の期間」→「3か月期」",
+"example": {"en": "The first trimester went by quickly.", "ja": "第1期はあっという間に
+
+過ぎた。"},
+"note": "絵にしにくい（期間・時期という抽象概念のため）"
+},
+{
+"word": "trio-sonata",
+"meaning": "トリオ・ソナタ",
+"parts": [{"t": "tri-", "g": "3つの"}, {"t": "o-sonata", "g": "ソナタ"}],
+"how": null,
+"example": {"en": "The ensemble played a Baroque trio-sonata.", "ja": "そのアンサンブルは
+バロックのトリオ・ソナタを演奏した。"},
+"note": "条件付き（音楽用語であり、一般的な見出し語としてはやや専門的）"
+},
+{
+"word": "tripartite",
+"meaning": "三者からなる、三部分からなる",
+"parts": [{"t": "tri-", "g": "3つの"}, {"t": "partite", "g": "分かれた"}],
+"how": "「3つに分かれた」→「三者からなる」",
+"example": {"en": "The talks were held in a tripartite format.", "ja": "会談は三者形式で
+行われた。"},
+"note": "絵にしにくい（制度・会議形式のため）"
+},
+{
+"word": "triplane",
+"meaning": "三葉機（主翼が3枚の飛行機）",
+"parts": [{"t": "tri-", "g": "3つの"}, {"t": "plane", "g": "翼・飛行機"}],
+"how": "「3枚の翼を持つ飛行機」→「三葉機」",
+"example": {"en": "A vintage triplane flew over the airshow.", "ja": "クラシックな三葉機が航
+空ショーの上空を飛んだ。"},
+"note": ""
+},
+{
+"word": "triplet",
+"meaning": "三つ子、3つぞろい",
+"parts": [{"t": "tri-", "g": "3つの"}, {"t": "plet", "g": "組・群"}],
+"how": "「3つで一組のもの」→「三つ子」",
+"example": {"en": "She gave birth to triplets last year.", "ja": "彼女は昨年三つ子を
+出産した。"},
+
+"note": ""
+},
+{
+"word": "triplex",
+"meaning": "3重の、3戸建て住宅",
+"parts": [{"t": "tri-", "g": "3つの"}, {"t": "plex", "g": "折り重なった"}],
+"how": "「3重に折り重なった」→「3重の」",
+"example": {"en": "They rented a triplex apartment.", "ja": "彼らは3層構造のアパートを
+借りた。"},
+"note": ""
+},
+{
+"word": "tripod",
+"meaning": "三脚",
+"parts": [{"t": "tri-", "g": "3つの"}, {"t": "pod", "g": "足"}],
+"how": "「3本の足を持つもの」→「三脚」",
+"example": {"en": "Set the camera on a tripod.", "ja": "カメラを三脚に固定しなさい。"},
+"note": ""
+},
+{
+"word": "trisect",
+"meaning": "三等分する",
+"parts": [{"t": "tri-", "g": "3つの"}, {"t": "sect", "g": "切る"}],
+"how": "「3つに切る」→「三等分する」",
+"example": {"en": "A line trisected the angle.", "ja": "1本の線がその角を三等分した。"},
+"note": ""
+},
+{
+"word": "trivial",
+"meaning": "些細な、つまらない",
+"parts": [{"t": "tri-", "g": "3つの"}, {"t": "vial", "g": "道（ラテン語 via 由来）"}],
+"how": "「三叉路にあるようなありふれた」→「些細な」",
+"example": {"en": "Don't worry about trivial details.", "ja": "些細な細かいことを
+心配しないで。"},
+"note": "絵にしにくい（重要度の低さという抽象概念のため）"
+},
+{
+
+"word": "triathlon-suit",
+"meaning": "トライアスロン用スーツ",
+"parts": [{"t": "tri-", "g": "3つの"}, {"t": "athlon-suit", "g": "競技用スーツ"}],
+"how": null,
+"example": {"en": "He put on a quick-drying triathlon-suit.", "ja": "彼は速乾性の
+トライアスロン用スーツを着た。"},
+"note": "条件付き（複合語として一般的だが、辞書での独立見出し確認推奨）"
+},
+{
+"word": "tricolor-flag",
+"meaning": "三色旗",
+"parts": [{"t": "tri-", "g": "3つの"}, {"t": "color-flag", "g": "色の旗"}],
+"how": "「3色の旗」→「三色旗」",
+"example": {"en": "The tricolor-flag waved in the wind.", "ja": "三色旗が風になびいた。"},
+"note": "条件付き（tricolor と意味が重なるためクイズ選択肢では除外推奨）"
+}
+]
+}
+
+{
+"prefix": "uni",
+"video": [
+{
+"word": "uniform",
+"meaning": "制服、一様な",
+"parts": [{"t": "uni-", "g": "1つの・統一の"}, {"t": "form", "g": "形"}],
+"how": "「1つの同じ形」→「制服・一様な」",
+"example": {"en": "Students wear a uniform to school.", "ja": "生徒たちは制服を着て学校に
+行く。"},
+"note": "条件付き（準2級レベルの語彙として一般的だが、辞書でのレベル確認推奨）"
+},
+{
+"word": "unicorn",
+"meaning": "ユニコーン（一角獣）",
+"parts": [{"t": "uni-", "g": "1つの"}, {"t": "corn", "g": "角"}],
+"how": "「1本の角を持つもの」→「ユニコーン」",
+"example": {"en": "A unicorn appeared in the fairy tale.", "ja": "おとぎ話にユニコーンが
+登場した。"},
+
+"note": "条件付き（準2級レベルの語彙として一般的だが、辞書でのレベル確認推奨）"
+},
+{
+"word": "unite",
+"meaning": "団結する、結合する",
+"parts": [{"t": "uni-", "g": "1つの"}, {"t": "te", "g": "動詞語尾（ラテン語 unus 由来）"}],
+"how": "「1つにする」→「団結する」",
+"example": {"en": "The two countries united peacefully.", "ja": "その2国は平和的に
+統合した。"},
+"note": "条件付き（準2級レベルの語彙として一般的だが、辞書でのレベル確認推奨）"
+}
+],
+"added": [
+{
+"word": "unicycle",
+"meaning": "一輪車",
+"parts": [{"t": "uni-", "g": "1つの"}, {"t": "cycle", "g": "輪・車輪"}],
+"how": "「1つの車輪の乗り物」→「一輪車」",
+"example": {"en": "She can ride a unicycle.", "ja": "彼女は一輪車に乗れる。"},
+"note": ""
+},
+{
+"word": "unify",
+"meaning": "統一する、統合する",
+"parts": [{"t": "uni-", "g": "1つの・統一の"}, {"t": "fy", "g": "〜にする"}],
+"how": "「1つにする」→「統一する」",
+"example": {"en": "They worked to unify the rules.", "ja": "彼らは規則を統一するために
+取り組んだ。"},
+"note": "絵にしにくい（制度や基準の統合という抽象行為のため）"
+},
+{
+"word": "union",
+"meaning": "組合、結合",
+"parts": [{"t": "uni-", "g": "1つの"}, {"t": "on", "g": "こと・状態"}],
+"how": "「1つになること」→「組合・結合」",
+"example": {"en": "The workers formed a union.", "ja": "労働者たちは組合を結成した。"},
+"note": "絵にしにくい（組織や結びつきという抽象概念のため）"
+
+},
+{
+"word": "unique",
+"meaning": "独特の、唯一の",
+"parts": [{"t": "uni-", "g": "1つの"}, {"t": "que", "g": "形容詞語尾"}],
+"how": "「ただ1つの」→「独特の・唯一の」",
+"example": {"en": "Every snowflake has a unique shape.", "ja": "すべての雪の結晶は固有の
+形をしている。"},
+"note": "絵にしにくい（独自性という抽象的な性質のため）"
+},
+{
+"word": "unit",
+"meaning": "単位、装置",
+"parts": [{"t": "uni-", "g": "1つの"}, {"t": "t", "g": "名詞語尾"}],
+"how": "「1つのまとまり」→「単位」",
+"example": {"en": "Meter is a unit of length.", "ja": "メートルは長さの単位だ。"},
+"note": ""
+},
+{
+"word": "universe",
+"meaning": "宇宙",
+"parts": [{"t": "uni-", "g": "1つの"}, {"t": "verse", "g": "向ける・回す"}],
+"how": "「すべてを1つにまとめたもの」→「宇宙」",
+"example": {"en": "Scientists study the origin of the universe.", "ja": "科学者たちは宇宙の
+起源を研究している。"},
+"note": ""
+},
+{
+"word": "university",
+"meaning": "大学",
+"parts": [{"t": "uni-", "g": "1つの・全体の"}, {"t": "versity", "g": "全体・集合"}],
+"how": "「学問の全体を1つに集めた場」→「大学」",
+"example": {"en": "She entered university in April.", "ja": "彼女は4月に大学に入学した。"},
+"note": ""
+},
+{
+"word": "unilateral",
+
+"meaning": "一方的な",
+"parts": [{"t": "uni-", "g": "1つの"}, {"t": "lateral", "g": "側面・辺の"}],
+"how": "「片側だけの」→「一方的な」",
+"example": {"en": "They opposed the unilateral decision.", "ja": "彼らは一方的な決定に
+反対した。"},
+"note": "絵にしにくい（判断や行動の偏りという抽象概念のため）"
+},
+{
+"word": "unisex",
+"meaning": "男女共用の",
+"parts": [{"t": "uni-", "g": "1つの・統一の"}, {"t": "sex", "g": "性別"}],
+"how": "「両性で統一された」→「男女共用の」",
+"example": {"en": "This T-shirt is unisex.", "ja": "このTシャツは男女兼用だ。"},
+"note": ""
+},
+{
+"word": "unison",
+"meaning": "斉唱、一致",
+"parts": [{"t": "uni-", "g": "1つの"}, {"t": "son", "g": "音・響き"}],
+"how": "「1つの音に揃うこと」→「斉唱・一致」",
+"example": {"en": "The choir sang in unison.", "ja": "合唱団は斉唱した。"},
+"note": "絵にしにくい（音の重なりや調和は静止画で伝わりづらいため）"
+},
+{
+"word": "unidirectional",
+"meaning": "一方向の",
+"parts": [{"t": "uni-", "g": "1つの"}, {"t": "directional", "g": "方向の"}],
+"how": "「1つの方向だけの」→「一方向の」",
+"example": {"en": "Light travels in a unidirectional beam.", "ja": "光は一方向のビームで
+進む。"},
+"note": ""
+},
+{
+"word": "unidimensional",
+"meaning": "一次元の、一面的な",
+"parts": [{"t": "uni-", "g": "1つの"}, {"t": "dimensional", "g": "次元の"}],
+"how": "「1つの次元だけの」→「一次元の」",
+
+"example": {"en": "Avoid unidimensional character descriptions.", "ja": "一面的な
+登場人物描写を避けなさい。"},
+"note": "絵にしにくい（性格や視点の狭さという抽象概念のため）"
+},
+{
+"word": "unipolar",
+"meaning": "単極の",
+"parts": [{"t": "uni-", "g": "1つの"}, {"t": "polar", "g": "極の"}],
+"how": "「1つの極を持つ」→「単極の」",
+"example": {"en": "The world shifted from bipolar to unipolar.", "ja": "世界は二極から単極へ
+移行した。"},
+"note": "絵にしにくい（国際秩序や磁極の概念のため）"
+},
+{
+"word": "univalve",
+"meaning": "単殻の、巻貝",
+"parts": [{"t": "uni-", "g": "1つの"}, {"t": "valve", "g": "殻・弁"}],
+"how": "「1枚の殻を持つもの」→「巻貝」",
+"example": {"en": "A snail is a univalve mollusk.", "ja": "カタツムリは単殻の軟体動物だ。"},
+"note": ""
+},
+{
+"word": "universal",
+"meaning": "普遍的な、全宇宙の",
+"parts": [{"t": "uni-", "g": "1つの・全体の"}, {"t": "versal", "g": "向ける・回す"}],
+"how": "「すべてに共通する」→「普遍的な」",
+"example": {"en": "Music is a universal language.", "ja": "音楽は普遍的な言語だ。"},
+"note": "絵にしにくい（普遍性という抽象概念のため）"
+},
+{
+"word": "unanimous",
+"meaning": "満場一致の",
+"parts": [{"t": "uni-", "g": "1つの"}, {"t": "animous", "g": "心・精神の"}],
+"how": "「心が1つになった」→「満場一致の」",
+"example": {"en": "The vote was unanimous.", "ja": "投票は満場一致だった。"},
+"note": "絵にしにくい（合意形成という抽象概念のため）"
+},
+
+{
+"word": "unibody",
+"meaning": "一体成型ボディの",
+"parts": [{"t": "uni-", "g": "1つの"}, {"t": "body", "g": "車体・筐体"}],
+"how": "「1つの一体化した本体」→「一体成型の」",
+"example": {"en": "The laptop features a unibody frame.", "ja": "そのノートPCは一体
+成型フレームを採用している。"},
+"note": ""
+},
+{
+"word": "unicolor",
+"meaning": "単色の",
+"parts": [{"t": "uni-", "g": "1つの"}, {"t": "color", "g": "色"}],
+"how": "「1色の」→「単色の」",
+"example": {"en": "She prefers unicolor curtains.", "ja": "彼女は単色のカーテンを好む。"},
+"note": ""
+},
+{
+"word": "unilinear",
+"meaning": "単系の、一直線の",
+"parts": [{"t": "uni-", "g": "1つの"}, {"t": "linear", "g": "線の"}],
+"how": "「1本の線に沿う」→「単系の」",
+"example": {"en": "History is not always unilinear.", "ja": "歴史は常に一直線ではない。"},
+"note": "絵にしにくい（発展経路の概念のため）"
+},
+{
+"word": "unilateralism",
+"meaning": "単独行動主義、一方主義",
+"parts": [{"t": "uni-", "g": "1つの"}, {"t": "lateralism", "g": "側面主義"}],
+"how": "「一方的な立場をとる主義」→「一方主義」",
+"example": {"en": "Critics warned against unilateralism.", "ja": "批評家たちは一方主義に
+警鐘を鳴らした。"},
+"note": "絵にしにくい（政治思想・外交方針のため）"
+}
+]
+}
+
+全6接頭辞 最終確認表
+
+接頭       videoの3語                  追     絵にしにくい追加語（理由）                   分解が不確かな追
+辞                                  加                                     加語（理由）
+                                   語
+                                   数
+
+semi-                                                                    なし
+         semicircle, semifinal,    20    semiannual, semi-automatic,
+         semicolon（いずれも準                 semiconscious, semi-dry,
+         2級配当は辞書確認推奨                     semifluid, semi-gloss,
+         の条件付き）                          semimonthly, semiofficial,
+                                         semipermanent,
+                                         semiprofessional, semi-
+                                         retired, semisweet（時間間
+                                         隔・動作・意識・味覚・抽
+                                         象概念のため）
+
+sub-     subway, submarine,        20    subcommittee, subculture,       subdue（ducere 由
+         subtitle（submarine,             submission, subspecies,         来の語根が形態変
+         subtitle は辞書確認推奨                substandard（階層・文化・              化しており要確認）
+         の条件付き）                          抽象概念・評価基準のため）
+
+tele-    telescope, telegram,      20    teleconference, telepathy,      telethon（-thon は
+         telegraph（いずれも準                 teleplay, telesales, teletext,  marathon からの切
+         2級レベルは辞書確認推                     telemarketing, telegenic,       り出しで厳密な語
+         奨の条件付き）                         telemetry, telecourse（通信        根ではない）
+                                         形態・印象・抽象概念のた
+                                         め）
+
+trans-   train（要再選定・条件             20    transit, transition,            なし（train は
+         付き）, translate,                 transgress, transient,          video 側で要再選
+         transport（2語は辞書                 transnational, transcend（状      定）
+         確認推奨の条件付き）                      態・変化・規範・抽象概念
+                                         のため）
+
+接頭         videoの3語                         追       絵にしにくい追加語（理由）                         分解が不確かな追
+辞                                           加                                             加語（理由）
+                                            語
+                                            数
+
+tri-       triangle, tricycle, trio         20      trilateral, trilingual, trillion,     trimaran（-maran
+           （いずれも準2級配当は                              trimester, tripartite, trivial        は catamaran 由来
+           辞書確認推奨の条件付                               （外交枠組み・言語能力・                          で独立した語根で
+           き）                                       巨大量・期間・抽象概念の                          はない）
+

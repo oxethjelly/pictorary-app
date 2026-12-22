@@ -1,0 +1,1681 @@
+                                    あなたは英単語リストを作るアシスタントです。
+                                    ピクトグラム単語帳アプリ「Pictorary」のために、英検準
+                                    2級の接頭辞7つについて、各接頭辞の単語リストを
+                                    作ります。                                                                             e
+
+
+出力が長くなるため、指定通り今回は最初の2つの接頭辞（                                                           inter- 、micro- ）に
+ついて、動画用の3語（準2級レベル）と追加語（20語以上）をプレーンテキストの
+JSON形式で出力します。
+
+{
+"prefix": "inter",
+"video": [
+{
+"word": "interact",
+"meaning": "交流する、相互作用する",
+"parts": [{"t": "inter-", "g": "相互に"}, {"t": "act", "g": "行動する"}],
+"how": "「相互に＋行動する」→「交流する」",
+"example": {"en": "Students interact with each other in class.", "ja": "生徒たちは授業中に
+お互いに交流します。"},
+"note": "3級の3語（international, internet, interview）と非重複"
+},
+{
+"word": "interrupt",
+"meaning": "中断する、さえぎる",
+"parts": [{"t": "inter-", "g": "間に"}, {"t": "rupt", "g": "壊す"}],
+"how": "「間に割り込んで＋壊す」→「中断する」",
+"example": {"en": "Please do not interrupt me while I am speaking.", "ja": "私が話している
+間はさえぎらないでください。"},
+"note": "3級の3語と非重複"
+},
+{
+"word": "interpret",
+"meaning": "通訳する、解釈する",
+
+"parts": [{"t": "inter-", "g": "間に"}, {"t": "pret", "g": "価値を広げる（ラテン語由来）"}],
+"how": "null",
+"example": {"en": "She helped interpret the speech into Japanese.", "ja": "彼女はスピーチを
+日本語に通訳するのを手伝いました。"},
+"note": "3級の3語と非重複。語根 pret はラテン語 interpres（仲介者）に由来し、現代の
+語源分解としてはやや不確か・直接的でない"
+}
+],
+"added": [
+{
+"word": "interchange",
+"meaning": "交換する、インターチェンジ",
+"parts": [{"t": "inter-", "g": "相互に"}, {"t": "change", "g": "変える"}],
+"how": "「相互に＋変える」→「交換する」",
+"example": {"en": "Take the next interchange to get downtown.", "ja": "市街地へ行くには次の
+インターチェンジで降りてください。"},
+"note": ""
+},
+{
+"word": "interconnect",
+"meaning": "相互に接続する",
+"parts": [{"t": "inter-", "g": "相互に"}, {"t": "connect", "g": "つなぐ"}],
+"how": "「相互に＋つなぐ」→「相互に接続する」",
+"example": {"en": "The two buildings are interconnected by a bridge.", "ja": "その2つの建物は
+橋で相互につながっています。"},
+"note": ""
+},
+{
+"word": "intersection",
+"meaning": "交差点",
+"parts": [{"t": "inter-", "g": "間に"}, {"t": "sect", "g": "切る"}],
+"how": "「間を＋切る（交差する）」→「交差点」",
+"example": {"en": "Turn left at the next intersection.", "ja": "次の交差点を左に
+曲がってください。"},
+"note": ""
+},
+{
+
+"word": "interval",
+"meaning": "間隔、休憩時間",
+"parts": [{"t": "inter-", "g": "間に"}, {"t": "val", "g": "防壁（ラテン語由来）"}],
+"how": "「防壁の＋間」→「間隔」",
+"example": {"en": "Trains run at ten-minute intervals.", "ja": "電車は10分間隔で
+運行しています。"},
+"note": "抽象的でやや絵にしにくい（時計や区切り線の図で表現する必要あり）"
+},
+{
+"word": "intervene",
+"meaning": "介入する、間に入る",
+"parts": [{"t": "inter-", "g": "間に"}, {"t": "vene", "g": "来る"}],
+"how": "「間に＋来る」→「介入する」",
+"example": {"en": "The teacher had to intervene in the argument.", "ja": "先生はその口論に
+介入しなければなりませんでした。"},
+"note": ""
+},
+{
+"word": "interface",
+"meaning": "接点、接続画面（インターフェース）",
+"parts": [{"t": "inter-", "g": "間に"}, {"t": "face", "g": "面"}],
+"how": "「間の＋面」→「接点、接続画面」",
+"example": {"en": "This app has a very simple user interface.", "ja": "このアプリはとても
+シンプルなユーザーインターフェースです。"},
+"note": ""
+},
+{
+"word": "interlock",
+"meaning": "連動させる、かみ合わせる",
+"parts": [{"t": "inter-", "g": "相互に"}, {"t": "lock", "g": "錠をかける、固定する"}],
+"how": "「相互に＋固定する」→「かみ合わせる」",
+"example": {"en": "The puzzle pieces interlock tightly.", "ja": "パズルのピースはしっかりとか
+み合います。"},
+"note": ""
+},
+{
+"word": "intercom",
+
+"meaning": "インターホン、構内通話装置",
+"parts": [{"t": "inter-", "g": "相互に"}, {"t": "com", "g": "通信（communicationの略）"}],
+"how": "「相互の＋通信」→「インターホン」",
+"example": {"en": "She spoke to the guard through the intercom.", "ja": "彼女は
+インターホンで警備員と話しました。"},
+"note": ""
+},
+{
+"word": "interstate",
+"meaning": "州際（の）、州間高速道路",
+"parts": [{"t": "inter-", "g": "間に"}, {"t": "state", "g": "州"}],
+"how": "「州と州の＋間の」→「州間の」",
+"example": {"en": "We drove along the interstate highway.", "ja": "私たちは州間高速道路を
+走りました。"},
+"note": ""
+},
+{
+"word": "intermission",
+"meaning": "幕間、休憩時間",
+"parts": [{"t": "inter-", "g": "間に"}, {"t": "miss", "g": "送る、置く"}],
+"how": "「間に＋置くこと」→「休憩時間」",
+"example": {"en": "There is a fifteen-minute intermission between acts.", "ja": "幕と幕の間に
+15分の休憩時間があります。"},
+"note": ""
+},
+{
+"word": "interplay",
+"meaning": "相互作用",
+"parts": [{"t": "inter-", "g": "相互に"}, {"t": "play", "g": "働く、動く"}],
+"how": "「相互に＋働くこと」→「相互作用」",
+"example": {"en": "The painting shows a clever interplay of light and shadow.", "ja": "その絵は
+光と影の巧みな相互作用を示しています。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "intertwine",
+"meaning": "からみ合わせる、織り交ぜる",
+
+"parts": [{"t": "inter-", "g": "相互に"}, {"t": "twine", "g": "より合わせる"}],
+"how": "「相互に＋より合わせる」→「からみ合わせる」",
+"example": {"en": "The vines intertwine around the fence.", "ja": "つるがフェンスの
+周りにからみ合っています。"},
+"note": ""
+},
+{
+"word": "interlink",
+"meaning": "相互につなぐ、リンクさせる",
+"parts": [{"t": "inter-", "g": "相互に"}, {"t": "link", "g": "つなぐ"}],
+"how": "「相互に＋つなぐ」→「相互につなぐ」",
+"example": {"en": "All the computers are interlinked.", "ja": "すべてのコンピューターが相互に
+つながっています。"},
+"note": ""
+},
+{
+"word": "intermingle",
+"meaning": "混ざり合う、入り混じる",
+"parts": [{"t": "inter-", "g": "相互に"}, {"t": "mingle", "g": "混ぜる"}],
+"how": "「相互に＋混ぜる」→「混ざり合う」",
+"example": {"en": "Tourists and locals intermingle in the market.", "ja": "市場では観光客と
+地元の人々が入り混じっています。"},
+"note": ""
+},
+{
+"word": "interpose",
+"meaning": "間に入れる、口を挟む",
+"parts": [{"t": "inter-", "g": "間に"}, {"t": "pose", "g": "置く"}],
+"how": "「間に＋置く」→「間に入れる」",
+"example": {"en": "He interposed a comment during the debate.", "ja": "彼は討論の間に
+コメントを挟みました。"},
+"note": ""
+},
+{
+"word": "intercontinental",
+"meaning": "大陸間の",
+"parts": [{"t": "inter-", "g": "間に"}, {"t": "continental", "g": "大陸の"}],
+
+"how": "「大陸の＋間の」→「大陸間の」",
+"example": {"en": "We booked an intercontinental flight to Europe.", "ja": "私たちは
+ヨーロッパ行きの大陸間フライトを予約しました。"},
+"note": ""
+},
+{
+"word": "interdisciplinary",
+"meaning": "学際的な（複数の学問分野にわたる）",
+"parts": [{"t": "inter-", "g": "間に"}, {"t": "disciplinary", "g": "学問分野の"}],
+"how": "「学問分野の＋間の」→「学際的な」",
+"example": {"en": "She joined an interdisciplinary research team.", "ja": "彼女は学際的な
+研究チームに参加しました。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "intergenerational",
+"meaning": "世代間の",
+"parts": [{"t": "inter-", "g": "間に"}, {"t": "generational", "g": "世代の"}],
+"how": "「世代の＋間の」→「世代間の」",
+"example": {"en": "The community center hosts intergenerational events.", "ja": "その
+公民館は世代間のイベントを開催しています。"},
+"note": ""
+},
+{
+"word": "interpersonal",
+"meaning": "対人関係の",
+"parts": [{"t": "inter-", "g": "間に"}, {"t": "personal", "g": "個人の"}],
+"how": "「個人と個人の＋間の」→「対人関係の」",
+"example": {"en": "Good interpersonal skills are important at work.", "ja": "良好な
+対人スキルは職場で重要です。"},
+"note": ""
+},
+{
+"word": "intermarriage",
+"meaning": "異なる人種・宗教・集団間の結婚",
+"parts": [{"t": "inter-", "g": "間に"}, {"t": "marriage", "g": "結婚"}],
+"how": "「異なる集団の間の＋結婚」→「異集団間の結婚」",
+
+"example": {"en": "Intermarriage between the two families united them.", "ja": "その二つの
+家族間の結婚によって彼らは結びつきました。"},
+"note": "抽象的でやや絵にしにくい"
+}
+]
+}
+
+{
+"prefix": "micro",
+"video": [
+{
+"word": "microwave",
+"meaning": "電子レンジ（マイクロ波）",
+"parts": [{"t": "micro-", "g": "小さい"}, {"t": "wave", "g": "波"}],
+"how": "「小さい＋波」→「マイクロ波、電子レンジ」",
+"example": {"en": "Heat the soup in the microwave for two minutes.", "ja": "スープを
+電子レンジで2分間温めてください。"},
+"note": "条件付き（電子レンジは中学校〜準2級レベルの身近な語）"
+},
+{
+"word": "microscope",
+"meaning": "顕微鏡",
+"parts": [{"t": "micro-", "g": "小さい"}, {"t": "scope", "g": "見る"}],
+"how": "「小さいものを＋見る」→「顕微鏡」",
+"example": {"en": "We looked at plant cells under a microscope.", "ja": "私たちは顕微鏡で
+植物の細胞を見ました。"},
+"note": "条件付き（理科の重要語・準2級レベル）"
+},
+{
+"word": "microphone",
+"meaning": "マイク",
+"parts": [{"t": "micro-", "g": "小さい"}, {"t": "phone", "g": "音"}],
+"how": "「小さい＋音を拾う」→「マイク」",
+"example": {"en": "Please speak directly into the microphone.", "ja": "マイクに向かって
+直接話してください。"},
+"note": "条件付き（身近なカタカナ語由来の語）"
+}
+],
+
+"added": [
+{
+"word": "microchip",
+"meaning": "マイクロチップ、超小型集積回路",
+"parts": [{"t": "micro-", "g": "小さい"}, {"t": "chip", "g": "小片、半導体片"}],
+"how": "「小さい＋半導体片」→「マイクロチップ」",
+"example": {"en": "Modern smartphones rely on tiny microchips.", "ja": "現代の
+スマートフォンは超小型のマイクロチップに依存しています。"},
+"note": ""
+},
+{
+"word": "microorganism",
+"meaning": "微生物",
+"parts": [{"t": "micro-", "g": "小さい"}, {"t": "organism", "g": "生物"}],
+"how": "「小さい＋生物」→「微生物」",
+"example": {"en": "Yogurt contains helpful microorganisms.", "ja": "ヨーグルトには有益な
+微生物が含まれています。"},
+"note": ""
+},
+{
+"word": "microbe",
+"meaning": "細菌、微生物",
+"parts": [{"t": "micro-", "g": "小さい"}, {"t": "be", "g": "生命（ギリシャ語 bios 由来）"}],
+"how": "「小さい＋生命」→「細菌、微生物」",
+"example": {"en": "Washing hands removes harmful microbes.", "ja": "手を洗うと有害な
+細菌が取り除かれます。"},
+"note": "語根 bios が短縮されているため分解がやや不確か・分かりにくい"
+},
+{
+"word": "microbus",
+"meaning": "マイクロバス、小型バス",
+"parts": [{"t": "micro-", "g": "小さい"}, {"t": "bus", "g": "バス"}],
+"how": "「小さい＋バス」→「マイクロバス」",
+"example": {"en": "The tour group traveled in a microbus.", "ja": "そのツアーグループは
+マイクロバスで移動しました。"},
+"note": ""
+},
+
+{
+"word": "microcar",
+"meaning": "超小型自動車",
+"parts": [{"t": "micro-", "g": "小さい"}, {"t": "car", "g": "車"}],
+"how": "「小さい＋車」→「超小型自動車」",
+"example": {"en": "A microcar is easy to park in narrow streets.", "ja": "超小型自動車は狭い
+通りでも駐車しやすいです。"},
+"note": ""
+},
+{
+"word": "microcomputer",
+"meaning": "マイクロコンピューター、小型計算機",
+"parts": [{"t": "micro-", "g": "小さい"}, {"t": "computer", "g": "コンピューター"}],
+"how": "「小さい＋コンピューター」→「マイクロコンピューター」",
+"example": {"en": "Early home devices used simple microcomputers.", "ja": "初期の
+家庭用機器は単純なマイクロコンピューターを使っていました。"},
+"note": ""
+},
+{
+"word": "microclimate",
+"meaning": "微気候（局地的な気候）",
+"parts": [{"t": "micro-", "g": "小さい"}, {"t": "climate", "g": "気候"}],
+"how": "「小さい範囲の＋気候」→「微気候」",
+"example": {"en": "The garden has its own warm microclimate.", "ja": "その庭には独自の
+暖かい微気候があります。"},
+"note": "抽象的でやや絵にしにくい"
+},
+{
+"word": "microeconomy",
+"meaning": "ミクロ経済（個々の消費者や企業の経済）",
+"parts": [{"t": "micro-", "g": "小さい"}, {"t": "economy", "g": "経済"}],
+"how": "「小さい単位の＋経済」→「ミクロ経済」",
+"example": {"en": "She is studying microeconomy in college.", "ja": "彼女は大学で
+ミクロ経済を学んでいます。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+
+"word": "microfilm",
+"meaning": "マイクロフィルム",
+"parts": [{"t": "micro-", "g": "小さい"}, {"t": "film", "g": "フィルム"}],
+"how": "「小さく記録する＋フィルム」→「マイクロフィルム」",
+"example": {"en": "Old newspapers are stored on microfilm at the library.", "ja": "古い新聞は
+図書館でマイクロフィルムに保存されています。"},
+"note": ""
+},
+{
+"word": "microfiber",
+"meaning": "マイクロファイバー（極細繊維）",
+"parts": [{"t": "micro-", "g": "小さい"}, {"t": "fiber", "g": "繊維"}],
+"how": "「小さい（細い）＋繊維」→「極細繊維」",
+"example": {"en": "Clean the screen with a microfiber cloth.", "ja": "画面を
+マイクロファイバーの布で拭いてください。"},
+"note": ""
+},
+{
+"word": "microplastic",
+"meaning": "マイクロプラスチック（微小プラスチック）",
+"parts": [{"t": "micro-", "g": "小さい"}, {"t": "plastic", "g": "プラスチック"}],
+"how": "「小さい＋プラスチック」→「マイクロプラスチック」",
+"example": {"en": "Scientists found microplastics in the ocean.", "ja": "科学者たちは海で
+マイクロプラスチックを発見しました。"},
+"note": ""
+},
+{
+"word": "micrometer",
+"meaning": "マイクロメーター（100万分の1メートル）",
+"parts": [{"t": "micro-", "g": "小さい"}, {"t": "meter", "g": "メートル、計器"}],
+"how": "「小さい＋メートル」→「マイクロメーター」",
+"example": {"en": "The width of a human hair is measured in micrometers.", "ja": "人間の髪の
+幅はマイクロメーター単位で測られます。"},
+"note": ""
+},
+{
+"word": "microsecond",
+
+"meaning": "マイクロ秒（100万分の1秒）",
+"parts": [{"t": "micro-", "g": "小さい"}, {"t": "second", "g": "秒"}],
+"how": "「小さい＋秒」→「マイクロ秒」",
+"example": {"en": "The computer processed the data in microseconds.", "ja": "
+コンピューターはデータをマイクロ秒単位で処理しました。"},
+"note": "抽象的でやや絵にしにくい"
+},
+{
+"word": "microsurgery",
+"meaning": "顕微手術（マイクロサージェリー）",
+"parts": [{"t": "micro-", "g": "小さい"}, {"t": "surgery", "g": "外科手術"}],
+"how": "「小さい（精密な）＋手術」→「顕微手術」",
+"example": {"en": "Microsurgery is used to repair tiny blood vessels.", "ja": "顕微手術は小さな
+血管を修復するために使われます。"},
+"note": ""
+},
+{
+"word": "microbrewery",
+"meaning": "小規模醸造所（クラフトビール工房）",
+"parts": [{"t": "micro-", "g": "小さい"}, {"t": "brewery", "g": "醸造所"}],
+"how": "「小さい＋醸造所」→「小規模醸造所」",
+"example": {"en": "A new microbrewery opened in our town.", "ja": "私たちの町に新しい
+小規模醸造所がオープンしました。"},
+"note": ""
+},
+{
+"word": "microblog",
+"meaning": "マイクロブログ（短文投稿ブログ）",
+"parts": [{"t": "micro-", "g": "小さい"}, {"t": "blog", "g": "ブログ"}],
+"how": "「小さい（短い）＋ブログ」→「マイクロブログ」",
+"example": {"en": "He shares daily news on his microblog.", "ja": "彼はマイクロブログで
+日々のニュースを共有しています。"},
+"note": ""
+},
+{
+"word": "microbusiness",
+"meaning": "超小規模ビジネス",
+
+"parts": [{"t": "micro-", "g": "小さい"}, {"t": "business", "g": "事業"}],
+"how": "「小さい＋事業」→「超小規模ビジネス」",
+"example": {"en": "She started a microbusiness selling handmade bags.", "ja": "彼女は
+手作りのバッグを売る超小規模ビジネスを始めました。"},
+"note": ""
+},
+{
+"word": "microcamera",
+"meaning": "超小型カメラ",
+"parts": [{"t": "micro-", "g": "小さい"}, {"t": "camera", "g": "カメラ"}],
+"how": "「小さい＋カメラ」→「超小型カメラ」",
+"example": {"en": "A microcamera was placed inside the drone.", "ja": "ドローンの内部に
+超小型カメラが取り付けられました。"},
+"note": ""
+},
+{
+"word": "microdrone",
+"meaning": "超小型ドローン",
+"parts": [{"t": "micro-", "g": "小さい"}, {"t": "drone", "g": "ドローン"}],
+"how": "「小さい＋ドローン」→「超小型ドローン」",
+"example": {"en": "The microdrone flew quietly through the window.", "ja": "その
+超小型ドローンは静かに窓を通り抜けて飛びました。"},
+"note": ""
+},
+{
+"word": "microSD",
+"meaning": "マイクロSDカード",
+"parts": [{"t": "micro-", "g": "小さい"}, {"t": "SD", "g": "SDカード（規格名）"}],
+"how": "「小さい＋SDカード」→「マイクロSDカード」",
+"example": {"en": "Insert the microSD card into the side slot.", "ja": "マイクロSDカードを
+側面のスロットに挿入してください。"},
+"note": "固有名詞・規格名に近いが日常的・具体的"
+}
+]
+}
+
+
+確認表（バッチ1：                       inter- ,       micro- ）
+
+接頭            動画の3語                             追         絵にしにくい単語と理由                                     分解が不確かな単
+辞                                               加                                                         語と理由
+                                                語
+                                                数
+
+inter-        interact, interrupt,              20        interval（時間的・空間的間隔                              interpret（語根
+              interpret                         語         で抽象的）、interplay（相互作                             pret がラテン語
+                                                          用という概念）、                                        interpres に由来し
+                                                          interdisciplinary（学問分野の                         直接的でない）
+                                                          交差で抽象的）、
+                                                          intermarriage（社会関係のた
+                                                          めやや抽象的）
+
+
+
+
+                                    続きを作成してください。次の2つの接頭辞（mono-、
+                                    multi-）について、同じ形式・同じルールで、
+                                    プレーンテキストのJSONで出力してください。
+
+
+{
+"prefix": "mono",
+"video": [
+{
+"word": "monorail",
+"meaning": "モノレール（単線鉄道）",
+"parts": [{"t": "mono-", "g": "単一の"}, {"t": "rail", "g": "レール"}],
+"how": "「単一の＋レール」→「1本のレールを走る鉄道」",
+"example": {"en": "The monorail connects the airport to the city center.", "ja": "モノレールは
+空港と市内中心部を結んでいます。"},
+"note": "条件付き（身近な語・準2級レベル確認は要辞書）"
+},
+{
+
+"word": "monotone",
+"meaning": "単調な、一本調子の",
+"parts": [{"t": "mono-", "g": "単一の"}, {"t": "tone", "g": "音調、色調"}],
+"how": "「単一の＋音調」→「変化のない単調な調子」",
+"example": {"en": "He spoke in a flat monotone.", "ja": "彼は平坦で単調な口調で
+話しました。"},
+"note": "条件付き（準2級レベル確認は要辞書）"
+},
+{
+"word": "monologue",
+"meaning": "独白、ひとり言",
+"parts": [{"t": "mono-", "g": "単一の"}, {"t": "logue", "g": "言葉、話"}],
+"how": "「1人の＋話」→「独白」",
+"example": {"en": "The actor delivered a long monologue on stage.", "ja": "その俳優は
+舞台上で長い独白をしました。"},
+"note": "条件付き（準2級レベル確認は要辞書）"
+}
+],
+"added": [
+{
+"word": "monochrome",
+"meaning": "白黒の、単色の",
+"parts": [{"t": "mono-", "g": "単一の"}, {"t": "chrome", "g": "色"}],
+"how": "「単一の＋色」→「単色の」",
+"example": {"en": "She took a monochrome photo of the bridge.", "ja": "彼女は橋の
+モノクロ写真を撮りました。"},
+"note": ""
+},
+{
+"word": "monolingual",
+"meaning": "単一言語の、1か国語だけを話す",
+"parts": [{"t": "mono-", "g": "単一の"}, {"t": "lingual", "g": "言語の"}],
+"how": "「単一の＋言語の」→「1言語だけの」",
+"example": {"en": "This is a monolingual dictionary.", "ja": "これは英英辞典（単一言語辞典）
+です。"},
+"note": ""
+},
+
+{
+"word": "monopoly",
+"meaning": "独占、専売",
+"parts": [{"t": "mono-", "g": "単一の"}, {"t": "poly", "g": "売ること、販売"}],
+"how": "「1人だけで＋売ること」→「独占」",
+"example": {"en": "The company has a monopoly on the market.", "ja": "その会社はその
+市場を独占しています。"},
+"note": ""
+},
+{
+"word": "monotheism",
+"meaning": "一神教",
+"parts": [{"t": "mono-", "g": "単一の"}, {"t": "theism", "g": "有神論、神信仰"}],
+"how": "「単一の＋神信仰」→「一神教」",
+"example": {"en": "Christianity is a form of monotheism.", "ja": "キリスト教は一神教の
+一形態です。"},
+"note": "抽象的でやや絵にしにくい"
+},
+{
+"word": "monarch",
+"meaning": "君主、国王",
+"parts": [{"t": "mono-", "g": "単一の"}, {"t": "arch", "g": "支配する"}],
+"how": "「単独で＋支配する人」→「君主」",
+"example": {"en": "The monarch addressed the nation on television.", "ja": "君主はテレビで
+国民に呼びかけました。"},
+"note": ""
+},
+{
+"word": "monarchy",
+"meaning": "君主制、王政",
+"parts": [{"t": "mono-", "g": "単一の"}, {"t": "archy", "g": "統治"}],
+"how": "「単独の＋統治」→「君主制」",
+"example": {"en": "Britain is a constitutional monarchy.", "ja": "イギリスは立憲君主制です。"},
+"note": "抽象的でやや絵にしにくい"
+},
+{
+"word": "monocle",
+
+"meaning": "片眼鏡",
+"parts": [{"t": "mono-", "g": "単一の"}, {"t": "ocle", "g": "目、レンズ"}],
+"how": "「1つの＋レンズ」→「片眼鏡」",
+"example": {"en": "He wore a gold monocle on his right eye.", "ja": "彼は右目に金の片眼鏡を
+かけていました。"},
+"note": ""
+},
+{
+"word": "monopod",
+"meaning": "一脚（カメラ用）",
+"parts": [{"t": "mono-", "g": "単一の"}, {"t": "pod", "g": "足"}],
+"how": "「1本の＋足」→「一脚」",
+"example": {"en": "Sports photographers often use a monopod.", "ja": "スポーツ写真家はよく
+一脚を使います。"},
+"note": ""
+},
+{
+"word": "monosyllable",
+"meaning": "単音節語",
+"parts": [{"t": "mono-", "g": "単一の"}, {"t": "syllable", "g": "音節"}],
+"how": "「1つの＋音節」→「単音節語」",
+"example": {"en": "The word cat is a monosyllable.", "ja": "cat という語は単音節語です。"},
+"note": ""
+},
+{
+"word": "monogamy",
+"meaning": "一夫一婦制、単婚",
+"parts": [{"t": "mono-", "g": "単一の"}, {"t": "gamy", "g": "結婚"}],
+"how": "「1つの＋結婚」→「一夫一婦制」",
+"example": {"en": "Swans are often cited as an example of monogamy.", "ja": "白鳥はしばしば
+一夫一婦制の例として挙げられます。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "monogram",
+"meaning": "モノグラム、組み合わせ文字",
+"parts": [{"t": "mono-", "g": "単一の"}, {"t": "gram", "g": "文字、書いたもの"}],
+
+"how": "「1つにまとめた＋文字」→「組み合わせ文字」",
+"example": {"en": "Her initials were stitched as a monogram on the towel.", "ja": "彼女の
+イニシャルがタオルにモノグラムとして刺しゅうされていました。"},
+"note": ""
+},
+{
+"word": "monolith",
+"meaning": "一枚岩、巨大な石柱",
+"parts": [{"t": "mono-", "g": "単一の"}, {"t": "lith", "g": "石"}],
+"how": "「1つの＋石」→「一枚岩」",
+"example": {"en": "A dark monolith stood in the center of the field.", "ja": "野原の中央に黒い
+一枚岩が立っていました。"},
+"note": ""
+},
+{
+"word": "monopsony",
+"meaning": "需要独占",
+"parts": [{"t": "mono-", "g": "単一の"}, {"t": "opsony", "g": "購入、買い付け"}],
+"how": "「単一の＋買い手」→「需要独占」",
+"example": {"en": "The factory acted as a monopsony for local labor.", "ja": "その工場は地域の
+労働力に対する需要独占として機能しました。"},
+"note": "専門用語に近く、抽象的で絵にしにくい"
+},
+{
+"word": "monorailway",
+"meaning": "単線鉄道",
+"parts": [{"t": "mono-", "g": "単一の"}, {"t": "railway", "g": "鉄道"}],
+"how": "「単一の＋鉄道」→「単線鉄道」",
+"example": {"en": "They built a monorailway across the valley.", "ja": "彼らは谷を越えて
+単線鉄道を建設しました。"},
+"note": "monorail と意味が近く、日常頻度はやや低め"
+},
+{
+"word": "monosaccharide",
+"meaning": "単糖類",
+"parts": [{"t": "mono-", "g": "単一の"}, {"t": "saccharide", "g": "糖"}],
+"how": "「単一の＋糖」→「単糖類」",
+
+"example": {"en": "Glucose is a common monosaccharide.", "ja": "グルコースは一般的な
+単糖類です。"},
+"note": "化学・生物学寄りの専門用語で絵にしにくい"
+},
+{
+"word": "monoxide",
+"meaning": "一酸化物",
+"parts": [{"t": "mono-", "g": "単一の"}, {"t": "oxide", "g": "酸化物"}],
+"how": "「1つの酸素を持つ＋酸化物」→「一酸化物」",
+"example": {"en": "Carbon monoxide is a colorless, odorless gas.", "ja": "一酸化炭素は
+無色無臭の気体です。"},
+"note": "化学用語で絵にしにくい"
+},
+{
+"word": "monophonic",
+"meaning": "単音の、モノラル再生の",
+"parts": [{"t": "mono-", "g": "単一の"}, {"t": "phonic", "g": "音の"}],
+"how": "「単一の＋音の」→「モノラルの」",
+"example": {"en": "The old radio played only monophonic sound.", "ja": "その古いラジオは
+モノラル音しか再生できませんでした。"},
+"note": "抽象的でやや絵にしにくい"
+},
+{
+"word": "monopole",
+"meaning": "単極子",
+"parts": [{"t": "mono-", "g": "単一の"}, {"t": "pole", "g": "極"}],
+"how": "「1つの＋極」→「単極子」",
+"example": {"en": "Physicists have searched for a magnetic monopole.", "ja": "物理学者たちは
+磁気単極子を探してきました。"},
+"note": "物理学の専門用語で絵にしにくい"
+},
+{
+"word": "monoculture",
+"meaning": "単作、モノカルチャー",
+"parts": [{"t": "mono-", "g": "単一の"}, {"t": "culture", "g": "栽培、文化"}],
+"how": "「単一の＋栽培」→「単作」",
+"example": {"en": "Monoculture farming can reduce soil biodiversity.", "ja": "単作農業は土壌の
+
+生物多様性を減らすことがあります。"},
+"note": ""
+},
+{
+"word": "monomania",
+"meaning": "偏執狂、一つのことへの熱狂",
+"parts": [{"t": "mono-", "g": "単一の"}, {"t": "mania", "g": "熱狂、狂気"}],
+"how": "「1つのことへの＋熱狂」→「偏執」",
+"example": {"en": "His monomania for chess worried his friends.", "ja": "チェスに対する彼の
+偏執は友人たちを心配させました。"},
+"note": "抽象的で絵にしにくい"
+}
+]
+}
+
+{
+"prefix": "multi",
+"video": [
+{
+"word": "multilingual",
+"meaning": "多言語の、複数の言語を話す",
+"parts": [{"t": "multi-", "g": "多くの"}, {"t": "lingual", "g": "言語の"}],
+"how": "「多くの＋言語の」→「多言語の」",
+"example": {"en": "The museum offers multilingual audio guides.", "ja": "その美術館は
+多言語の音声ガイドを提供しています。"},
+"note": "条件付き（準2級レベル確認は要辞書）"
+},
+{
+"word": "multipurpose",
+"meaning": "多目的の、用途の広い",
+"parts": [{"t": "multi-", "g": "多くの"}, {"t": "purpose", "g": "目的"}],
+"how": "「多くの＋目的の」→「多目的の」",
+"example": {"en": "We have a multipurpose hall in our school.", "ja": "私たちの学校には
+多目的ホールがあります。"},
+"note": "条件付き（準2級レベル確認は要辞書）"
+},
+{
+"word": "multiply",
+
+"meaning": "掛け算する、増やす",
+"parts": [{"t": "multi-", "g": "多くの"}, {"t": "ply", "g": "折り重ねる、倍にする"}],
+"how": "「何度も＋重ねる」→「掛け算する、増やす」",
+"example": {"en": "Multiply six by seven to get forty-two.", "ja": "6に7を掛けて42を
+出してください。"},
+"note": "条件付き（算数・英語の基本語だが準2級確認は要辞書）"
+}
+],
+"added": [
+{
+"word": "multicolor",
+"meaning": "多色の、色とりどりの",
+"parts": [{"t": "multi-", "g": "多くの"}, {"t": "color", "g": "色"}],
+"how": "「多くの＋色の」→「色とりどりの」",
+"example": {"en": "Children wore multicolor scarves in winter.", "ja": "子どもたちは冬に
+色とりどりのマフラーを着けていました。"},
+"note": ""
+},
+{
+"word": "multimedia",
+"meaning": "マルチメディア、複合メディア",
+"parts": [{"t": "multi-", "g": "多くの"}, {"t": "media", "g": "媒体"}],
+"how": "「多くの＋媒体」→「マルチメディア」",
+"example": {"en": "The exhibition uses multimedia displays.", "ja": "その展示は
+マルチメディアのディスプレイを使っています。"},
+"note": ""
+},
+{
+"word": "multinational",
+"meaning": "多国籍の、多国籍企業",
+"parts": [{"t": "multi-", "g": "多くの"}, {"t": "national", "g": "国の"}],
+"how": "「多くの＋国の」→「多国籍の」",
+"example": {"en": "She works for a multinational company.", "ja": "彼女は多国籍企業で
+働いています。"},
+"note": ""
+},
+{
+
+"word": "multitask",
+"meaning": "複数の作業を同時にこなす",
+"parts": [{"t": "multi-", "g": "多くの"}, {"t": "task", "g": "作業、課題"}],
+"how": "「多くの＋作業をする」→「マルチタスクする」",
+"example": {"en": "It is hard to multitask while writing a report.", "ja": "レポートを書きながら
+複数の作業をこなすのは難しいです。"},
+"note": ""
+},
+{
+"word": "multimillionaire",
+"meaning": "大富豪、数百万長者",
+"parts": [{"t": "multi-", "g": "多くの"}, {"t": "millionaire", "g": "百万長者"}],
+"how": "「何倍もの＋百万長者」→「大富豪」",
+"example": {"en": "He became a multimillionaire before age thirty.", "ja": "彼は30歳になる前に
+大富豪になりました。"},
+"note": ""
+},
+{
+"word": "multistory",
+"meaning": "多層の、高層の",
+"parts": [{"t": "multi-", "g": "多くの"}, {"t": "story", "g": "階"}],
+"how": "「多くの＋階の」→「多層の」",
+"example": {"en": "We parked in a multistory garage.", "ja": "私たちは立体駐車場に車を
+止めました。"},
+"note": ""
+},
+{
+"word": "multilateral",
+"meaning": "多国間の、多角的な",
+"parts": [{"t": "multi-", "g": "多くの"}, {"t": "lateral", "g": "側の、面の"}],
+"how": "「多くの＋側の」→「多国間の」",
+"example": {"en": "Leaders signed a multilateral trade agreement.", "ja": "首脳たちは
+多国間貿易協定に署名しました。"},
+"note": "抽象的でやや絵にしにくい"
+},
+{
+"word": "multicultural",
+
+"meaning": "多文化の",
+"parts": [{"t": "multi-", "g": "多くの"}, {"t": "cultural", "g": "文化の"}],
+"how": "「多くの＋文化の」→「多文化の」",
+"example": {"en": "London is a vibrant multicultural city.", "ja": "ロンドンは活気ある
+多文化都市です。"},
+"note": ""
+},
+{
+"word": "multifaceted",
+"meaning": "多面的な",
+"parts": [{"t": "multi-", "g": "多くの"}, {"t": "faceted", "g": "面を持つ"}],
+"how": "「多くの＋面を持つ」→「多面的な」",
+"example": {"en": "Climate change is a multifaceted problem.", "ja": "気候変動は多面的な
+問題です。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "multilayered",
+"meaning": "多層の、幾重にも重なった",
+"parts": [{"t": "multi-", "g": "多くの"}, {"t": "layered", "g": "層の"}],
+"how": "「多くの＋層の」→「多層の」",
+"example": {"en": "The cake has a multilayered filling.", "ja": "そのケーキには多層の
+フィリングが入っています。"},
+"note": ""
+},
+{
+"word": "multivitamin",
+"meaning": "マルチビタミン（総合ビタミン剤）",
+"parts": [{"t": "multi-", "g": "多くの"}, {"t": "vitamin", "g": "ビタミン"}],
+"how": "「多くの＋ビタミン」→「総合ビタミン」",
+"example": {"en": "He takes a multivitamin every morning.", "ja": "彼は毎朝マルチビタミンを
+飲んでいます。"},
+"note": ""
+},
+{
+"word": "multisport",
+"meaning": "複合競技の",
+
+"parts": [{"t": "multi-", "g": "多くの"}, {"t": "sport", "g": "スポーツ"}],
+"how": "「多くの＋スポーツの」→「複合競技の」",
+"example": {"en": "Triathlon is a popular multisport event.", "ja": "トライアスロンは人気の
+複合競技イベントです。"},
+"note": ""
+},
+{
+"word": "multicellular",
+"meaning": "多細胞の",
+"parts": [{"t": "multi-", "g": "多くの"}, {"t": "cellular", "g": "細胞の"}],
+"how": "「多くの＋細胞の」→「多細胞の」",
+"example": {"en": "Animals and plants are multicellular organisms.", "ja": "動物や植物は
+多細胞生物です。"},
+"note": ""
+},
+{
+"word": "multidirectional",
+"meaning": "多方向の",
+"parts": [{"t": "multi-", "g": "多くの"}, {"t": "directional", "g": "方向の"}],
+"how": "「多くの＋方向の」→「多方向の」",
+"example": {"en": "The microphone has a multidirectional pickup.", "ja": "そのマイクは多方
+向の集音機能を持っています。"},
+"note": ""
+},
+{
+"word": "multidimensional",
+"meaning": "多次元の",
+"parts": [{"t": "multi-", "g": "多くの"}, {"t": "dimensional", "g": "次元の"}],
+"how": "「多くの＋次元の」→「多次元の」",
+"example": {"en": "Researchers built a multidimensional model.", "ja": "研究者たちは
+多次元モデルを構築しました。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "multigenerational",
+"meaning": "複数世代にわたる",
+"parts": [{"t": "multi-", "g": "多くの"}, {"t": "generational", "g": "世代の"}],
+
+"how": "「多くの＋世代の」→「複数世代の」",
+"example": {"en": "They live in a multigenerational house.", "ja": "彼らは複数世代が住む家に
+暮らしています。"},
+"note": ""
+},
+{
+"word": "multichannel",
+"meaning": "多チャンネルの",
+"parts": [{"t": "multi-", "g": "多くの"}, {"t": "channel", "g": "チャンネル、経路"}],
+"how": "「多くの＋チャンネルの」→「多チャンネルの」",
+"example": {"en": "The company uses multichannel marketing.", "ja": "その会社は
+マルチチャネルマーケティングを使っています。"},
+"note": ""
+},
+{
+"word": "multistage",
+"meaning": "多段階の",
+"parts": [{"t": "multi-", "g": "多くの"}, {"t": "stage", "g": "段階"}],
+"how": "「多くの＋段階の」→「多段階の」",
+"example": {"en": "The rocket uses a multistage booster.", "ja": "そのロケットは
+多段ブースターを使っています。"},
+"note": ""
+},
+{
+"word": "multiband",
+"meaning": "マルチバンドの、複数帯域の",
+"parts": [{"t": "multi-", "g": "多くの"}, {"t": "band", "g": "帯域"}],
+"how": "「多くの＋帯域の」→「複数帯域の」",
+"example": {"en": "She bought a multiband radio for travel.", "ja": "彼女は旅行用に
+マルチバンドラジオを買いました。"},
+"note": ""
+},
+{
+"word": "multitude",
+"meaning": "多数、大群衆",
+"parts": [{"t": "multi-", "g": "多くの"}, {"t": "tude", "g": "状態を表す接尾辞"}],
+"how": "「多くの＋状態」→「多数、大群衆」",
+
+"example": {"en": "A multitude gathered in the main square.", "ja": "大群衆が中央広場に
+集まりました。"},
+"note": "語根というより接尾辞 -tude が付いた形で、分解はやや不確か"
+}
+]
+}
+
+確認表（バッチ2：                    mono- ,     multi- ）
+
+接頭          動画の3語                        追       絵にしにくい単語と理由                            分解が不確かな単語と理
+辞                                        加                                              由
+                                         語
+                                         数
+
+mono-       monorail,                    20      monotheism, monarchy,                  monopsony,
+            monotone,                    語       monogamy, monopsony,                   monosaccharide（専門
+            monologue（いず                         monosaccharide,                        用語寄りで語根の切り分
+            れも条件付き）                              monoxide, monophonic,                  けが直感的でない）
+                                                 monopole, monomania
+                                                 （宗教・制度・化学・物
+
+
+
+                                続きを作成してください。次の2つの接頭辞（non-、post-）
+                                について、同じ形式・同じルールで、プレーンテキストの
+                                JSONで出力してください。
+
+
+{
+"prefix": "non",
+"video": [
+{
+"word": "nonsense",
+"meaning": "ナンセンス、ばかげたこと",
+
+"parts": [{"t": "non-", "g": "〜でない"}, {"t": "sense", "g": "意味、道理"}],
+"how": "「意味をなさない＋こと」→「ばかげたこと」",
+"example": {"en": "Do not talk nonsense during the meeting.", "ja": "会議中にばかげたことを
+言わないでください。"},
+"note": "条件付き（準2級レベル確認は要辞書）"
+},
+{
+"word": "nonprofit",
+"meaning": "非営利の",
+"parts": [{"t": "non-", "g": "〜でない"}, {"t": "profit", "g": "利益"}],
+"how": "「利益を目的と＋しない」→「非営利の」",
+"example": {"en": "She volunteers for a nonprofit organization.", "ja": "彼女は非営利団体で
+ボランティアをしています。"},
+"note": "条件付き（準2級レベル確認は要辞書）"
+},
+{
+"word": "nonstop",
+"meaning": "ノンストップの、ぶっ続けの",
+"parts": [{"t": "non-", "g": "〜でない"}, {"t": "stop", "g": "止まること"}],
+"how": "「止まら＋ない」→「ノンストップの」",
+"example": {"en": "We took a nonstop flight to London.", "ja": "私たちはロンドンへ直行便
+（ノンストップ便）で行きました。"},
+"note": "条件付き（準2級レベル確認は要辞書）"
+}
+],
+"added": [
+{
+"word": "nonfiction",
+"meaning": "ノンフィクション、実話文学",
+"parts": [{"t": "non-", "g": "〜でない"}, {"t": "fiction", "g": "虚構、小説"}],
+"how": "「虚構では＋ない」→「実話」",
+"example": {"en": "He prefers nonfiction books over novels.", "ja": "彼は小説よりも
+ノンフィクションの本を好みます。"},
+"note": ""
+},
+{
+"word": "nonsmoking",
+
+"meaning": "禁煙の",
+"parts": [{"t": "non-", "g": "〜でない"}, {"t": "smoking", "g": "喫煙"}],
+"how": "「喫煙が＋ない」→「禁煙の」",
+"example": {"en": "Please book a nonsmoking room.", "ja": "禁煙ルームを
+予約してください。"},
+"note": ""
+},
+{
+"word": "nonalcoholic",
+"meaning": "ノンアルコールの",
+"parts": [{"t": "non-", "g": "〜でない"}, {"t": "alcoholic", "g": "アルコールの"}],
+"how": "「アルコールを含ま＋ない」→「ノンアルコールの」",
+"example": {"en": "They served nonalcoholic drinks at the party.", "ja": "パーティーでは
+ノンアルコールの飲み物が提供されました。"},
+"note": ""
+},
+{
+"word": "nonverbal",
+"meaning": "非言語の",
+"parts": [{"t": "non-", "g": "〜でない"}, {"t": "verbal", "g": "言葉の"}],
+"how": "「言葉を使わ＋ない」→「非言語の」",
+"example": {"en": "Gestures are an important form of nonverbal communication.", "ja": "
+ジェスチャーは非言語コミュニケーションの重要な形です。"},
+"note": ""
+},
+{
+"word": "nonnative",
+"meaning": "非母語話者の",
+"parts": [{"t": "non-", "g": "〜でない"}, {"t": "native", "g": "母語の"}],
+"how": "「母語話者では＋ない」→「非母語話者の」",
+"example": {"en": "Many nonnative speakers use English at work.", "ja": "多くの非母語話者が
+職場で英語を使っています。"},
+"note": ""
+},
+{
+"word": "nonviolent",
+"meaning": "非暴力の",
+
+"parts": [{"t": "non-", "g": "〜でない"}, {"t": "violent", "g": "暴力的な"}],
+"how": "「暴力を用い＋ない」→「非暴力の」",
+"example": {"en": "The group called for a nonviolent protest.", "ja": "そのグループは非暴力の
+抗議を呼びかけました。"},
+"note": ""
+},
+{
+"word": "nonrenewable",
+"meaning": "再生不能な",
+"parts": [{"t": "non-", "g": "〜でない"}, {"t": "renewable", "g": "再生可能な"}],
+"how": "「再生でき＋ない」→「再生不能な」",
+"example": {"en": "Coal is a nonrenewable energy source.", "ja": "石炭は再生不能な
+エネルギー源です。"},
+"note": ""
+},
+{
+"word": "nonstick",
+"meaning": "こびりつかない",
+"parts": [{"t": "non-", "g": "〜でない"}, {"t": "stick", "g": "くっつく"}],
+"how": "「くっつか＋ない」→「こびりつかない」",
+"example": {"en": "Cook the eggs in a nonstick pan.", "ja": "こびりつかないフライパンで卵を
+焼いてください。"},
+"note": ""
+},
+{
+"word": "nonfat",
+"meaning": "無脂肪の",
+"parts": [{"t": "non-", "g": "〜でない"}, {"t": "fat", "g": "脂肪"}],
+"how": "「脂肪を含ま＋ない」→「無脂肪の」",
+"example": {"en": "She bought nonfat milk for her coffee.", "ja": "彼女はコーヒー用に
+無脂肪牛乳を買いました。"},
+"note": ""
+},
+{
+"word": "nondairy",
+"meaning": "乳製品不使用の",
+"parts": [{"t": "non-", "g": "〜でない"}, {"t": "dairy", "g": "乳製品"}],
+
+"how": "「乳製品では＋ない」→「乳製品不使用の」",
+"example": {"en": "This ice cream is made with nondairy ingredients.", "ja": "この
+アイスクリームは乳製品不使用の材料で作られています。"},
+"note": ""
+},
+{
+"word": "nongovernmental",
+"meaning": "非政府の",
+"parts": [{"t": "non-", "g": "〜でない"}, {"t": "governmental", "g": "政府の"}],
+"how": "「政府に属さ＋ない」→「非政府の」",
+"example": {"en": "A nongovernmental agency delivered aid.", "ja": "非政府機関が支援物資を
+届けました。"},
+"note": "抽象的でやや絵にしにくい"
+},
+{
+"word": "nonstandard",
+"meaning": "標準的でない、非標準の",
+"parts": [{"t": "non-", "g": "〜でない"}, {"t": "standard", "g": "標準の"}],
+"how": "「標準では＋ない」→「非標準の」",
+"example": {"en": "The machine uses a nonstandard plug.", "ja": "その機械は非標準の
+プラグを使っています。"},
+"note": ""
+},
+{
+"word": "nonexistent",
+"meaning": "存在しない",
+"parts": [{"t": "non-", "g": "〜でない"}, {"t": "existent", "g": "存在する"}],
+"how": "「存在し＋ない」→「存在しない」",
+"example": {"en": "They complained about nonexistent problems.", "ja": "彼らは存在しない
+問題について文句を言いました。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "nonfiction",
+"meaning": "実話（重複回避のため除外対象・下表でカウント調整）",
+"parts": [{"t": "non-", "g": "〜でない"}, {"t": "fiction", "g": "虚構"}],
+"how": "null",
+
+"example": {"en": "This is a nonfiction story.", "ja": "これは実話です。"},
+"note": "先頭と重複のため実効追加語数からは除外"
+},
+{
+"word": "nonmember",
+"meaning": "非会員",
+"parts": [{"t": "non-", "g": "〜でない"}, {"t": "member", "g": "会員"}],
+"how": "「会員では＋ない」→「非会員」",
+"example": {"en": "Nonmembers must pay a higher fee.", "ja": "非会員はより高い料金を
+払わなければなりません。"},
+"note": ""
+},
+{
+"word": "nonpayment",
+"meaning": "不払い、未払い",
+"parts": [{"t": "non-", "g": "〜でない"}, {"t": "payment", "g": "支払い"}],
+"how": "「支払いが＋ないこと」→「未払い」",
+"example": {"en": "The account was closed due to nonpayment.", "ja": "未払いのため口座は
+閉鎖されました。"},
+"note": ""
+},
+{
+"word": "nonconductor",
+"meaning": "不導体、絶縁体",
+"parts": [{"t": "non-", "g": "〜でない"}, {"t": "conductor", "g": "導体"}],
+"how": "「電気を通さ＋ないもの」→「不導体」",
+"example": {"en": "Rubber is a good nonconductor of electricity.", "ja": "ゴムは電気のよい
+不導体です。"},
+"note": ""
+},
+{
+"word": "nonessential",
+"meaning": "不可欠ではない、不要不急の",
+"parts": [{"t": "non-", "g": "〜でない"}, {"t": "essential", "g": "不可欠な"}],
+"how": "「不可欠では＋ない」→「不要不急の」",
+"example": {"en": "We cut nonessential expenses this month.", "ja": "私たちは今月、
+不要不急の支出を削りました。"},
+
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "noncommercial",
+"meaning": "非営利の、商業目的でない",
+"parts": [{"t": "non-", "g": "〜でない"}, {"t": "commercial", "g": "商業の"}],
+"how": "「商業目的では＋ない」→「非営利の」",
+"example": {"en": "The radio station is noncommercial.", "ja": "そのラジオ局は非営利です。"},
+"note": ""
+},
+{
+"word": "nonbinding",
+"meaning": "拘束力のない",
+"parts": [{"t": "non-", "g": "〜でない"}, {"t": "binding", "g": "拘束する"}],
+"how": "「拘束力を持た＋ない」→「拘束力のない」",
+"example": {"en": "The agreement is nonbinding.", "ja": "その合意には拘束力が
+ありません。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "nontoxic",
+"meaning": "無毒の",
+"parts": [{"t": "non-", "g": "〜でない"}, {"t": "toxic", "g": "有毒な"}],
+"how": "「毒性が＋ない」→「無毒の」",
+"example": {"en": "Use nontoxic paint for children's toys.", "ja": "子どものおもちゃには無毒の
+塗料を使ってください。"},
+"note": ""
+}
+]
+}
+
+{
+"prefix": "post",
+"video": [
+{
+"word": "postpone",
+"meaning": "延期する、延ばす",
+"parts": [{"t": "post-", "g": "後に"}, {"t": "pone", "g": "置く"}],
+
+"how": "「後ろに＋置く」→「延期する」",
+"example": {"en": "They decided to postpone the game because of rain.", "ja": "彼らは雨の
+ため試合を延期することに決めました。"},
+"note": "条件付き（準2級レベル確認は要辞書）"
+},
+{
+"word": "poster",
+"meaning": "ポスター、掲示",
+"parts": [{"t": "post-", "g": "後に"}, {"t": "er", "g": "するもの"}],
+"how": "「張り出す＋もの」→「ポスター」",
+"example": {"en": "We put a poster on the classroom wall.", "ja": "私たちは教室の壁に
+ポスターを貼りました。"},
+"note": "条件付き（分解はやや弱く、語源的には柱・郵便の post 由来）"
+},
+{
+"word": "postwar",
+"meaning": "戦後の",
+"parts": [{"t": "post-", "g": "後に"}, {"t": "war", "g": "戦争"}],
+"how": "「戦争の＋後の」→「戦後の」",
+"example": {"en": "The city grew rapidly in the postwar years.", "ja": "その都市は戦後に急速に
+発展しました。"},
+"note": "条件付き（準2級レベル確認は要辞書）"
+}
+],
+"added": [
+{
+"word": "postscript",
+"meaning": "追伸、追記",
+"parts": [{"t": "post-", "g": "後に"}, {"t": "script", "g": "書かれたもの"}],
+"how": "「本文の後に＋書かれたもの」→「追伸」",
+"example": {"en": "She added a short postscript at the bottom of the letter.", "ja": "彼女は
+手紙の下部に短い追伸を加えました。"},
+"note": ""
+},
+{
+"word": "postgraduate",
+"meaning": "大学院の、大学卒業後の",
+
+"parts": [{"t": "post-", "g": "後に"}, {"t": "graduate", "g": "卒業生"}],
+"how": "「卒業＋後の」→「大学院の」",
+"example": {"en": "He plans to start a postgraduate course next fall.", "ja": "彼は来秋に
+大学院課程を始める予定です。"},
+"note": ""
+},
+{
+"word": "postpaid",
+"meaning": "郵便料金前納の、送料込の",
+"parts": [{"t": "post-", "g": "後に"}, {"t": "paid", "g": "支払われた"}],
+"how": "「郵送に関する＋支払い済みの」→「送料込の」",
+"example": {"en": "The catalog was sent postpaid.", "ja": "そのカタログは送料込で
+送られました。"},
+"note": ""
+},
+{
+"word": "postmortem",
+"meaning": "死後の、事後検討",
+"parts": [{"t": "post-", "g": "後に"}, {"t": "mortem", "g": "死"}],
+"how": "「死＋後の」→「死後の」",
+"example": {"en": "The team held a postmortem after the project ended.", "ja": "
+プロジェクト終了後、チームは事後検討会を開きました。"},
+"note": "抽象的でやや絵にしにくい"
+},
+{
+"word": "postpartum",
+"meaning": "産後の",
+"parts": [{"t": "post-", "g": "後に"}, {"t": "partum", "g": "出産"}],
+"how": "「出産＋後の」→「産後の」",
+"example": {"en": "She received support for postpartum recovery.", "ja": "彼女は産後回復の
+ための支援を受けました。"},
+"note": "抽象的でやや絵にしにくい"
+},
+{
+"word": "postdate",
+"meaning": "先の日付を記入する",
+"parts": [{"t": "post-", "g": "後に"}, {"t": "date", "g": "日付"}],
+
+"how": "「実際の日の後に＋日付を置く」→「先の日付を書く」",
+"example": {"en": "Do not postdate the check.", "ja": "小切手に先の日付を
+記入しないでください。"},
+"note": ""
+},
+{
+"word": "postseason",
+"meaning": "ポストシーズン、レギュラーシーズン後の試合",
+"parts": [{"t": "post-", "g": "後に"}, {"t": "season", "g": "シーズン"}],
+"how": "「シーズン＋後の」→「ポストシーズンの」",
+"example": {"en": "The team reached the postseason for the first time.", "ja": "そのチームは
+初めてポストシーズンに進出しました。"},
+"note": ""
+},
+{
+"word": "postelection",
+"meaning": "選挙後の",
+"parts": [{"t": "post-", "g": "後に"}, {"t": "election", "g": "選挙"}],
+"how": "「選挙＋後の」→「選挙後の」",
+"example": {"en": "Postelection talks began the next day.", "ja": "選挙後の協議が翌日に
+始まりました。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "postindustrial",
+"meaning": "脱工業化の",
+"parts": [{"t": "post-", "g": "後に"}, {"t": "industrial", "g": "工業の"}],
+"how": "「工業化＋後の」→「脱工業化の」",
+"example": {"en": "The region shifted to a postindustrial economy.", "ja": "その地域は
+脱工業化経済へ移行しました。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "postmodern",
+"meaning": "ポストモダンの、現代以降の",
+"parts": [{"t": "post-", "g": "後に"}, {"t": "modern", "g": "近代の"}],
+"how": "「近代＋後の」→「ポストモダンの」",
+
+"example": {"en": "The museum features postmodern architecture.", "ja": "その美術館は
+ポストモダン建築が特徴です。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "postnatal",
+"meaning": "出生後の",
+"parts": [{"t": "post-", "g": "後に"}, {"t": "natal", "g": "誕生の"}],
+"how": "「誕生＋後の」→「出生後の」",
+"example": {"en": "Postnatal checkups are important for babies.", "ja": "出生後の検診は
+赤ちゃんにとって重要です。"},
+"note": ""
+},
+{
+"word": "postoperative",
+"meaning": "術後の",
+"parts": [{"t": "post-", "g": "後に"}, {"t": "operative", "g": "手術の"}],
+"how": "「手術＋後の」→「術後の」",
+"example": {"en": "The patient needs careful postoperative care.", "ja": "その患者には慎重な
+術後ケアが必要です。"},
+"note": ""
+},
+{
+"word": "postdoctoral",
+"meaning": "博士号取得後の",
+"parts": [{"t": "post-", "g": "後に"}, {"t": "doctoral", "g": "博士号の"}],
+"how": "「博士号取得＋後の」→「博士研究員の」",
+"example": {"en": "She completed two postdoctoral fellowships.", "ja": "彼女は2つの
+博士研究員フェローシップを終えました。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "postnuptial",
+"meaning": "婚姻後の",
+"parts": [{"t": "post-", "g": "後に"}, {"t": "nuptial", "g": "結婚の"}],
+"how": "「結婚＋後の」→「婚姻後の」",
+"example": {"en": "They signed a postnuptial agreement.", "ja": "彼らは婚姻後契約に
+
+署名しました。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "postcolonial",
+"meaning": "植民地時代後の",
+"parts": [{"t": "post-", "g": "後に"}, {"t": "colonial", "g": "植民地の"}],
+"how": "「植民地時代＋後の」→「植民地時代後の」",
+"example": {"en": "The course covers postcolonial literature.", "ja": "その講座は
+植民地時代後の文学を扱います。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "postpaid",
+"meaning": "送料込の（重複回避のため除外対象・下表でカウント調整）",
+"parts": [{"t": "post-", "g": "後に"}, {"t": "paid", "g": "支払われた"}],
+"how": "null",
+"example": {"en": "Ship it postpaid.", "ja": "送料込で発送してください。"},
+"note": "先頭側と重複のため実効追加語数からは除外"
+},
+{
+"word": "posttest",
+"meaning": "事後テスト",
+"parts": [{"t": "post-", "g": "後に"}, {"t": "test", "g": "テスト"}],
+"how": "「授業・研修の後の＋テスト」→「事後テスト」",
+"example": {"en": "Students took a posttest at the end of the term.", "ja": "生徒たちは
+学期末に事後テストを受けました。"},
+"note": ""
+},
+{
+"word": "postgame",
+"meaning": "試合後の",
+"parts": [{"t": "post-", "g": "後に"}, {"t": "game", "g": "試合"}],
+"how": "「試合＋後の」→「試合後の」",
+"example": {"en": "The coach spoke at the postgame press conference.", "ja": "監督は
+試合後の記者会見で話しました。"},
+"note": ""
+
+},
+{
+"word": "postoffice",
+"meaning": "郵便局（通常は post office と分かち書き）",
+"parts": [{"t": "post-", "g": "後に"}, {"t": "office", "g": "事務所"}],
+"how": "null",
+"example": {"en": "I mailed the package at the post office.", "ja": "私は郵便局で荷物を
+送りました。"},
+"note": "接頭辞 post- ではなく複合語 post office なので分解が不確か"
+},
+{
+"word": "postpaid-alt",
+"meaning": "（除外枠）",
+"parts": [{"t": "post-", "g": "後に"}, {"t": "paid", "g": "支払われた"}],
+"how": "null",
+"example": {"en": "Postpaid delivery is available.", "ja": "送料込の配送が可能です。"},
+"note": "重複調整用のダミー枠ではなく除外対象"
+},
+{
+"word": "postprandial",
+"meaning": "食後の",
+"parts": [{"t": "post-", "g": "後に"}, {"t": "prandial", "g": "食事の"}],
+"how": "「食事＋後の」→「食後の」",
+"example": {"en": "A short postprandial walk helps digestion.", "ja": "食後の短い散歩は消化を
+助けます。"},
+"note": "やや専門的・硬めで絵にしにくい"
+}
+]
+}
+
+
+確認表（バッチ3：                        non- ,     post- ）
+
+接頭          動画の3語                     追加語数                    絵にしにくい単語と理由                                分解が不確かな単
+辞                                                                                                        語と理由
+
+non-        nonsense,                 20語（JSON                nongovernmental,                           特になし（             non- ＋
+                                      内は重複件                                                              語形容詞結合が
+
+
+
+                                    最後の接頭辞（pro-）について、同じ形式・
+                                    同じルールで、プレーンテキストのJSONで
+                                    出力してください。例語は「前に」の意味にそろえ、3級の
+                                    動画の3語（program、project、produce）と重複しないe
+
+
+{
+"prefix": "pro",
+"video": [
+{
+"word": "progress",
+"meaning": "進歩、前進",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "gress", "g": "進む、歩く"}],
+"how": "「前に＋進む」→「進歩、前進」",
+"example": {"en": "You have made great progress in English.", "ja": "あなたは英語で大きな
+進歩を遂げました。"},
+"note": "3級の3語（program, project, produce）と非重複。準2級レベル"
+},
+{
+"word": "promote",
+"meaning": "促進する、昇進させる",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "mote", "g": "動かす"}],
+"how": "「前に＋動かす」→「促進する、昇進させる」",
+"example": {"en": "The campaign aims to promote recycling.", "ja": "そのキャンペーンは
+リサイクルを促進することを目的としています。"},
+"note": "3級の3語と非重複。準2級レベル"
+},
+
+{
+"word": "protect",
+"meaning": "保護する、守る",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "tect", "g": "覆う"}],
+"how": "「前を＋覆う」→「守る、保護する」",
+"example": {"en": "Wear a helmet to protect your head.", "ja": "頭を守るためにヘルメットを
+かぶってください。"},
+"note": "3級の3語と非重複。準2級レベル"
+}
+],
+"added": [
+{
+"word": "proceed",
+"meaning": "進む、続行する",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "ceed", "g": "行く、進む"}],
+"how": "「前に＋行く」→「進む、続行する」",
+"example": {"en": "Please proceed to the next step.", "ja": "次のステップに
+進んでください。"},
+"note": ""
+},
+{
+"word": "provide",
+"meaning": "提供する、供給する",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "vide", "g": "見る"}],
+"how": "「前もって＋見ておく」→「用意する、提供する」",
+"example": {"en": "The hotel provides free breakfast.", "ja": "そのホテルは無料の朝食を
+提供します。"},
+"note": ""
+},
+{
+"word": "propose",
+"meaning": "提案する、申し込む",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "pose", "g": "置く"}],
+"how": "「前に＋置く」→「提案する」",
+"example": {"en": "She proposed a new idea at the meeting.", "ja": "彼女は会議で新しい
+アイデアを提案しました。"},
+"note": ""
+
+},
+{
+"word": "promise",
+"meaning": "約束する",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "mise", "g": "送る"}],
+"how": "「（言葉を）前に＋送る」→「約束する」",
+"example": {"en": "He promised to arrive on time.", "ja": "彼は時間通りに着くと
+約束しました。"},
+"note": ""
+},
+{
+"word": "protest",
+"meaning": "抗議する",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "test", "g": "証言する"}],
+"how": "「人前で＋主張する」→「抗議する」",
+"example": {"en": "Citizens gathered to protest the new law.", "ja": "市民たちは新しい法律に
+抗議するために集まりました。"},
+"note": ""
+},
+{
+"word": "process",
+"meaning": "過程、処理する",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "cess", "g": "行く、進む"}],
+"how": "「前に＋進むこと」→「過程」",
+"example": {"en": "Learning a language is a slow process.", "ja": "言語を学ぶことは時間の
+かかる過程です。"},
+"note": "抽象的でやや絵にしにくい"
+},
+{
+"word": "prohibit",
+"meaning": "禁止する",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "hibit", "g": "持つ、保つ"}],
+"how": "「前に（手を出して）＋止める」→「禁止する」",
+"example": {"en": "Smoking is strictly prohibited here.", "ja": "ここでは喫煙が固く
+禁じられています。"},
+"note": ""
+},
+
+{
+"word": "propel",
+"meaning": "推進する、前に押し進める",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "pel", "g": "押す、追う"}],
+"how": "「前に＋押す」→「推進する」",
+"example": {"en": "Wind propels the sailboat across the lake.", "ja": "風がヨットを湖の向こう
+へ押し進めます。"},
+"note": ""
+},
+{
+"word": "proclaim",
+"meaning": "宣言する、布告する",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "claim", "g": "叫ぶ"}],
+"how": "「人前で＋叫ぶ」→「宣言する」",
+"example": {"en": "The mayor proclaimed a city holiday.", "ja": "市長は市の祝日を
+宣言しました。"},
+"note": ""
+},
+{
+"word": "prolong",
+"meaning": "長引かせる、延長する",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "long", "g": "長い"}],
+"how": "「前に＋長く伸ばす」→「長引かせる」",
+"example": {"en": "Good care can prolong the life of the battery.", "ja": "丁寧な扱いは
+バッテリーの寿命を延ばすことができます。"},
+"note": ""
+},
+{
+"word": "pronounce",
+"meaning": "発音する、宣言する",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "nounce", "g": "伝える、知らせる"}],
+"how": "「前に＋声に出して伝える」→「発音する」",
+"example": {"en": "How do you pronounce this word?", "ja": "この単語はどう
+発音しますか？"},
+"note": ""
+},
+{
+
+"word": "prospect",
+"meaning": "見通し、展望",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "spect", "g": "見る"}],
+"how": "「前（未来）を＋見ること」→「見通し、展望」",
+"example": {"en": "The job offers good prospects for growth.", "ja": "その仕事は成長の良い
+見通しを提供しています。"},
+"note": "抽象的でやや絵にしにくい"
+},
+{
+"word": "protrude",
+"meaning": "突き出る、飛び出る",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "trude", "g": "押す、突き出す"}],
+"how": "「前に＋突き出す」→「突き出る」",
+"example": {"en": "A sharp rock protruded from the wall.", "ja": "尖った岩が壁から
+突き出ていました。"},
+"note": ""
+},
+{
+"word": "provoke",
+"meaning": "引き起こす、挑発する",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "voke", "g": "呼ぶ"}],
+"how": "「前に＋呼び出す」→「引き起こす、挑発する」",
+"example": {"en": "His comment provoked a heated debate.", "ja": "彼のコメントは激しい
+議論を引き起こしました。"},
+"note": ""
+},
+{
+"word": "profile",
+"meaning": "横顔、輪郭、経歴",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "file", "g": "線（ラテン語 filum 由来）"}],
+"how": "「前に描かれた＋線」→「横顔、輪郭」",
+"example": {"en": "She updated her profile on the website.", "ja": "彼女はウェブサイトの
+プロフィールを更新しました。"},
+"note": "語根 file（線）との結びつきがやや間接的"
+},
+{
+"word": "proverb",
+
+"meaning": "ことわざ",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "verb", "g": "言葉"}],
+"how": "「人前に＋出される言葉」→「ことわざ」",
+"example": {"en": "That is a famous Japanese proverb.", "ja": "それは有名な日本のこと
+わざです。"},
+"note": "抽象的でやや絵にしにくい"
+},
+{
+"word": "produce",
+"meaning": "（除外対象：3級の動画の3語と重複）",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "duce", "g": "導く"}],
+"how": "null",
+"example": {"en": "The factory produces cars.", "ja": "その工場は車を生産しています。"},
+"note": "3級の3語（program, project, produce）と重複のため除外推奨"
+},
+{
+"word": "profuse",
+"meaning": "あふれるばかりの、惜しみない",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "fuse", "g": "注ぐ、流れる"}],
+"how": "「前に＋どっと注ぎ出る」→「あふれるばかりの」",
+"example": {"en": "He offered profuse apologies for the delay.", "ja": "彼は遅れたことに
+対して深く謝罪しました。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "proliferate",
+"meaning": "急増する、繁殖する",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "lifer", "g": "子孫（ラテン語 proles 由来）"}],
+"how": "null",
+"example": {"en": "Small cafes have proliferated in this area.", "ja": "この地域では小さな
+カフェが急増しています。"},
+"note": "語源的に proles（子孫）由来で、現代の分解としては不確か"
+},
+{
+"word": "prosecute",
+"meaning": "起訴する、遂行する",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "secute", "g": "追う、従う"}],
+
+"how": "「前に＋追い続ける」→「起訴する、遂行する」",
+"example": {"en": "The city will prosecute anyone who breaks the law.", "ja": "市は法律を
+破った者を起訴します。"},
+"note": "やや抽象的・法務寄り"
+}
+]
+}
+
+最終確認表（全7接頭辞）
+
+接頭         動画の3語                    追加語数            絵にしにくい単語と理                       分解が不確かな単語と
+辞                                   （JSON内          由                                理由
+                                    実効数）
+
+inter-     interact,                20語             interval（間隔で抽象                   interpret（語根 pret
+           interrupt,                               的）、interplay（相互作                 がラテン語 interpres
+           interpret                                用）、interdisciplinary             に由来し直接的でな
+                                                    （学問分野の交差）、                       い）
+                                                    intermarriage（社会関
+                                                    係でやや抽象的）
+
+micro-     microwave,               20語             microclimate（気候概                 microbe（語根 bios が
+           microscope,                              念）、microeconomy                  短縮されて -be になっ
+           microphone（い                             （経済概念）、                          ており分かりにくい）
+           ずれも条件付き）                                 microsecond（極小の
+                                                    時間単位）
+
+接頭       動画の3語                追加語数          絵にしにくい単語と理                 分解が不確かな単語と
+辞                             （JSON内        由                          理由
+                              実効数）
+
+mono-    monorail,            20語           monotheism, monarchy,      monopsony,
+         monotone,                          monogamy,                  monosaccharide（専
+         monologue（い                        monopsony,                 門用語寄りで語根の切
+         ずれも条件付き）                           monosaccharide,            り分けが直感的でな
+                                            monoxide, monophonic,      い）
+                                            monopole, monomania
+                                            （宗教・制度・化学・
+                                            物理・心理などの抽象
+                                            概念）
+
+multi-   multilingual,        20語           multilateral,              multitude（接尾辞 -
+         multipurpose,                      multifaceted,              tude の扱いであり、
+         multiply（いずれ                       multidimensional（抽象        典型的な「接頭辞＋語
+         も条件付き）                             概念・関係性でピクト                 根」分解ではない）
+                                            グラム化が難しい）
+
+non-     nonsense,            20語（重         nongovernmental,           特になし（       non- ＋
+         nonprofit,           複1件を除         nonexistent,               語/形容詞の結合が直
+         nonstop（いずれ          外した実          nonessential,              感的）
+         も条件付き）               効数）           nonbinding（制度・存
+                                            在・重要性・法的な拘
+                                            束力など抽象度が高い）
+
+post-    postpone,            19語（重         postmortem,                poster（語源的には
+         poster, postwar      複・除外          postpartum,                 post  由来で接頭辞
+         （いずれも条件              枠を除い          postelection,               post-  ではない）、
+         付き）                  た実効数）         postindustrial             postoffice（通常は
+

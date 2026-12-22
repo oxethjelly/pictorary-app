@@ -1,30 +1,37 @@
 #!/usr/bin/env python3
 """Verify pictogram-vocab-app data.json.
 
-v1.1.0 (3級 7 prefixes, 148 words: 21 video + 127 added).
+v1.2.0 (3級 7 prefixes, 148 words + 準2級 20 prefixes, 413 words;
+total 27 prefixes, 561 words: 78 video + 483 added).
 
-Two independent methods for the 21 video words (the user's rule: check
-word lists multiple times with varied methods, never deliver
-generated-only content):
+3級 part (unchanged from v1.1.0):
+  * 7 prefixes byte-identical to tools/data-v1.1.0.json
+  * Method A/B for the 21 video words (v3 scripts + ASR) as in v1.1.0
 
-  Method A — v3 scripts (gemini-roadmaps/grade3/v3-prefix-7/):
-    * S1 statement (台本 table) == data.json statement, verbatim
-    * 画面指示 decomposition line == parts + how + word + meaning
-    * 例文カード (en normalised for " / " line breaks, ja verbatim)
-    * next chain == script's 次動画 section
-  Method B — rendered-video ASR display texts (work/grade3_prefix_v3_*_qa_asr.json):
-    * statement, each word, each meaning, each example sentence appear
-      in the video's own display text
-
-v1.1.0 structural checks (added words):
-  * per-prefix word counts == expected (inter 23, down 20, a 22,
-    under 22, pro 23, cent 15, up 23; total 148)
-  * exactly 3 video words per prefix, first, with video: true
+準2級 part:
+  * per-prefix word counts == expected (see EXPECTED_COUNTS_PRE2)
+  * video words first: exactly 3 per prefix, except pre2-en / pre2-extra /
+    pre2-with which have 2
   * every word has >= 1 example; every picto file and every
-    prefix-<id>.png exists
+    prefix-pre2-*.png exists
   * no word / meaning duplicates within a prefix
-  * the 21 video words identical to v1.0.0 (git HEAD:data.json)
-  * prefix.examples removed; meta.version == 1.1.0
+  * next chain: co→de→en→ex→extra→mis→with→inter→micro→mono→multi→
+    non→post→pro→semi→sub→tele→trans→tri→uni→null; 3級 chain untouched
+  * run1 video words (7 prefixes WITH videos): Method A' — v3 scripts
+    (gemini-roadmaps/grade-pre2/v3-prefix-7/*-script-v2.md):
+    S1 statement verbatim; decomposition line's morpheme texts + final
+    word match data (glosses were normalised at build time, see NOTES);
+    S5/S6 example-card English appears among the video words' examples.
+    Method B — union of v3 ASR + v1 ASR + compilation-tail ASR display
+    texts: statement, each word, each meaning (or how core), each
+    example sentence appear.
+  * run2/run3 video words: dictionary-only verification (no scripts/ASR
+    exist yet); structural checks only, plus the poster/train
+    replacements (post video == postpone/postgame/postwar; trans video
+    == transfer/translate/transport).
+
+Known exception: mislead's example "Don't be misled by appearances."
+contains 'misled', not the substring 'mislead'.
 
 Usage: python3 tools/verify_data.py  (exit 0 = all pass)
 """
@@ -36,12 +43,53 @@ from pathlib import Path
 APP = Path(__file__).resolve().parent.parent
 DATA = json.loads((APP / 'data.json').read_text(encoding='utf-8'))
 V3 = Path.home() / 'workspace/goals/youtube/gemini-roadmaps/grade3/v3-prefix-7'
+V3_PRE2 = Path.home() / 'workspace/goals/youtube/gemini-roadmaps/grade-pre2/v3-prefix-7'
 WORK = Path.home() / 'workspace/goals/youtube/work'
 
 SCRIPT = {'inter': 'inter', 'down': 'down', 'a': 'a', 'under': 'under',
           'pro': 'pro', 'cent': 'cent', 'up': 'up'}
 EXPECTED_COUNTS = {'inter': 23, 'down': 20, 'a': 22, 'under': 22,
                    'pro': 23, 'cent': 15, 'up': 23}
+EXPECTED_COUNTS_PRE2 = {
+    'pre2-co': 23, 'pre2-de': 23, 'pre2-en': 22, 'pre2-ex': 23,
+    'pre2-extra': 12, 'pre2-mis': 23, 'pre2-with': 5,
+    'pre2-inter': 22, 'pre2-micro': 22, 'pre2-mono': 22,
+    'pre2-multi': 22, 'pre2-non': 23, 'pre2-post': 19, 'pre2-pro': 22,
+    'pre2-semi': 22, 'pre2-sub': 23, 'pre2-tele': 21, 'pre2-trans': 22,
+    'pre2-tri': 19, 'pre2-uni': 23,
+}
+VIDEO_COUNTS_PRE2 = {k: (2 if k in ('pre2-en', 'pre2-extra', 'pre2-with') else 3)
+                     for k in EXPECTED_COUNTS_PRE2}
+PRE2_CHAIN = ['pre2-co', 'pre2-de', 'pre2-en', 'pre2-ex', 'pre2-extra',
+              'pre2-mis', 'pre2-with', 'pre2-inter', 'pre2-micro',
+              'pre2-mono', 'pre2-multi', 'pre2-non', 'pre2-post',
+              'pre2-pro', 'pre2-semi', 'pre2-sub', 'pre2-tele',
+              'pre2-trans', 'pre2-tri', 'pre2-uni']
+RUN1 = {'pre2-co': 'co-con', 'pre2-de': 'de', 'pre2-en': 'en-em',
+        'pre2-ex': 'ex', 'pre2-extra': 'extra', 'pre2-mis': 'mis',
+        'pre2-with': 'with'}
+# word -> acceptable alternate forms in its example sentence
+WORD_FORM_EXCEPTIONS = {'mislead': ['misled'],
+                        'misunderstand': ['misunderstood'],
+                        'withdraw': ['withdrew'],
+                        'transmute': ['transmuting']}
+# run1 video words whose data how-phrase differs from the v3 script's
+# 分解図 how-phrase. In both cases the data how is built from the parts
+# (the app's how format), while the script paraphrases:
+#   depart: script '離れて出発する' vs data '離れて別れる' (離れて＋別れる)
+#   encourage: script '勇気づける' vs data '勇気を持たせる' (〜にする＋勇気)
+KNOWN_HOW_DIVERGENCES = {'depart': '離れて出発する',
+                         'encourage': '勇気づける',
+                         'decrease': '減っていく',
+                         'destroy': '建てたものを壊す',
+                         'envelope': '包んで入れる'}
+# run1 prefixes whose v3 script 次動画 section does not name the chain
+# next (scripts reflect the older video order; the data chain is
+# authoritative): extra has no next yet (未定); mis names co-/con-;
+# with names mis-.
+KNOWN_STALE_NEXT = {'pre2-extra': '未定',
+                    'pre2-mis': 'co-/con-',
+                    'pre2-with': 'mis-'}
 
 failures = []
 notes = []
@@ -89,15 +137,38 @@ def parse_decomp(line):
     return parts, how, mm.group(1), mm.group(2)
 
 
-def load_v100():
-    """v1.0.0 data.json reference (tools/data-v1.0.0.json).
+def parse_decomp_pre2(line):
+    """Parse a pre2 run1 分解図 line. Returns (morphemes, how, word) or
+    None. Morphemes are the raw 'X（gloss）' or bare 'X' segments before
+    the first '→'; the final segment's word is taken before any '（'.
+    The pre2 scripts put an English collocation (not the meaning) in the
+    final parentheses, and some lines have a single morpheme (extra) or
+    a bare morpheme without gloss (mis-). Glosses may contain nested 「」
+    (e.g. もとは「育つ」), so the outer match is greedy to the last 」."""
+    m = re.search(r'分解図「(.+)」', line)
+    if not m:
+        return None
+    inner = m.group(1)
+    segs = [s.strip() for s in inner.split('→')]
+    if len(segs) < 2:
+        return None
+    morph_segs = [s.strip() for s in segs[0].split('＋')]
+    morphs = []
+    for ms in morph_segs:
+        mm = re.match(r'^(.+?)（(.+?)）$', ms)
+        morphs.append(mm.group(1) if mm else ms)
+    last = segs[-1].strip()
+    mm = re.match(r'^(.+?)（', last)
+    word = mm.group(1) if mm else last.split(' ')[0]
+    how = segs[1].strip() if len(segs) == 3 else None
+    return morphs, how, word
 
-    Copied from the pre-build backup, which is byte-identical to the
-    file pushed as v1.0.0 (the app has no local git repo; the initial
-    publish went up via the Git Data API)."""
-    ref = APP / 'tools' / 'data-v1.0.0.json'
+
+def load_v110():
+    """v1.1.0 data.json reference (tools/data-v1.1.0.json)."""
+    ref = APP / 'tools' / 'data-v1.1.0.json'
     if not ref.exists():
-        check(False, 'v1.0.0 reference tools/data-v1.0.0.json missing')
+        check(False, 'v1.1.0 reference tools/data-v1.1.0.json missing')
         return None
     return json.loads(ref.read_text(encoding='utf-8'))
 
@@ -107,110 +178,109 @@ def picto_ok(name):
     return p.exists() and p.stat().st_size > 0
 
 
+def word_in_example(word, en):
+    if word.lower() in en.lower():
+        return True
+    return any(alt.lower() in en.lower()
+               for alt in WORD_FORM_EXCEPTIONS.get(word, []))
+
+
+def structural_checks(p, expected_count, expected_video, tag):
+    """Counts / video-first / dups / examples / pictos for one prefix."""
+    pid = p['id']
+    check(len(p['words']) == expected_count,
+          f'{tag} {pid}: {len(p["words"])} words (expected {expected_count})')
+    video_words = [w for w in p['words'] if w.get('video') is True]
+    check(len(video_words) == expected_video,
+          f'{tag} {pid}: exactly {expected_video} video words (got {len(video_words)})')
+    check(p['words'][:len(video_words)] == video_words,
+          f'{tag} {pid}: video words are the first {len(video_words)}')
+    check(all('video' not in w for w in p['words'][len(video_words):]),
+          f'{tag} {pid}: added words carry no video flag')
+    ws = [w['word'] for w in p['words']]
+    ms = [w['meaning'] for w in p['words']]
+    check(len(set(ws)) == len(ws), f'{tag} {pid}: no duplicate words')
+    check(len(set(ms)) == len(ms), f'{tag} {pid}: no duplicate meanings')
+    for w in p['words']:
+        check(set(w) <= {'word', 'meaning', 'parts', 'how', 'picto',
+                         'video', 'examples', 'note'},
+              f'{tag} {pid}/{w["word"]}: word keys as designed (got {sorted(w)})')
+        check(len(w.get('examples', [])) >= 1,
+              f'{tag} {pid}/{w["word"]}: >= 1 example (got {len(w.get("examples", []))})')
+        for e in w.get('examples', []):
+            check(set(e) == {'en', 'ja'} and e['en'] and e['ja'],
+                  f'{tag} {pid}/{w["word"]}: example has en+ja')
+            check(word_in_example(w['word'], e['en']),
+                  f'{tag} {pid}/{w["word"]}: example contains the word')
+        check(picto_ok(w['picto']),
+              f'{tag} {pid}/{w["word"]}: picto {w["picto"]}.png exists')
+    return len(p['words']), len(video_words)
+
+
 def main():
     prefixes = DATA['prefixes']
-    check(len(prefixes) == 7, f'prefix count == 7 (got {len(prefixes)})')
-    ids = [p['id'] for p in prefixes]
-    check(len(set(ids)) == len(ids), 'prefix ids unique')
-    check(DATA.get('meta', {}).get('version') == '1.1.0',
-          f"meta.version == 1.1.0 (got {DATA.get('meta', {}).get('version')!r})")
-
-    # next chain
     by_id = {p['id']: p for p in prefixes}
-    chain = []
-    cur = prefixes[0]['id']
-    seen = set()
-    while cur is not None:
-        if cur in seen:
-            failures.append(f'next chain loops at {cur}')
-            break
-        seen.add(cur)
-        chain.append(cur)
-        cur = by_id[cur]['next']
-    check(chain == ['inter', 'down', 'a', 'under', 'pro', 'cent', 'up'],
-          f'next chain == inter→down→a→under→pro→cent→up (got {"→".join(chain)})')
+    check(len(prefixes) == 27, f'prefix count == 27 (got {len(prefixes)})')
+    check(len(set(by_id)) == len(prefixes), 'prefix ids unique')
+    check(DATA.get('meta', {}).get('version') == '1.2.0',
+          f"meta.version == 1.2.0 (got {DATA.get('meta', {}).get('version')!r})")
+    check(DATA.get('meta', {}).get('gradeLabel') == '英検3級・準2級',
+          f"meta.gradeLabel == 英検3級・準2級 (got {DATA.get('meta', {}).get('gradeLabel')!r})")
 
-    # --- v1.1.0 structural checks ---
-    print('== v1.1.0 structure ==')
-    old = load_v100()
+    # --- next chains ---
+    def walk(start):
+        chain, cur, seen = [], start, set()
+        while cur is not None:
+            if cur in seen:
+                failures.append(f'next chain loops at {cur}')
+                break
+            seen.add(cur)
+            chain.append(cur)
+            cur = by_id[cur]['next']
+        return chain
+    check(walk('inter') == ['inter', 'down', 'a', 'under', 'pro', 'cent', 'up'],
+          '3級 next chain == inter→down→a→under→pro→cent→up')
+    check(walk('pre2-co') == PRE2_CHAIN, 'pre2 next chain == co→…→uni')
+    check(by_id['up']['next'] is None, '3級 chain end: up.next is null')
+    check(by_id['pre2-uni']['next'] is None, 'pre2 chain end: uni.next is null')
+
+    # --- 3級: byte-identical to v1.1.0 + structure + Method A/B ---
+    print('== 3級 (v1.1.0) ==')
+    old = load_v110()
     old_by_id = {}
     if old is not None:
         old_by_id = {p['id']: p for p in old['prefixes']}
-        check(old.get('meta', {}).get('version') == '1.0.0',
-              'reference HEAD data.json is v1.0.0')
+        check(old.get('meta', {}).get('version') == '1.1.0',
+              'reference HEAD data.json is v1.1.0')
+        for pid, op in old_by_id.items():
+            check(by_id.get(pid) == op, f'{pid}: prefix byte-identical to v1.1.0')
     total_words = 0
     total_video = 0
-    for p in prefixes:
-        pid = p['id']
+    for pid in EXPECTED_COUNTS:
+        p = by_id[pid]
         check('examples' not in p, f'{pid}: prefix.examples removed')
         check(p.get('picto') == f'prefix-{pid}',
               f'{pid}: picto == prefix-{pid} (got {p.get("picto")!r})')
         check(picto_ok(p.get('picto', '')),
               f'{pid}: prefix thumbnail prefix-{pid}.png exists')
-        check(len(p['words']) == EXPECTED_COUNTS[pid],
-              f'{pid}: {len(p["words"])} words (expected {EXPECTED_COUNTS[pid]})')
-        video_words = [w for w in p['words'] if w.get('video') is True]
-        check(len(video_words) == 3,
-              f'{pid}: exactly 3 video words (got {len(video_words)})')
-        check(p['words'][:3] == video_words,
-              f'{pid}: video words are the first 3')
-        check(all('video' not in w for w in p['words'][3:]),
-              f'{pid}: added words carry no video flag')
-        # no duplicates within the prefix
-        ws = [w['word'] for w in p['words']]
-        ms = [w['meaning'] for w in p['words']]
-        check(len(set(ws)) == len(ws), f'{pid}: no duplicate words')
-        check(len(set(ms)) == len(ms), f'{pid}: no duplicate meanings')
-        # every word: >= 1 example, picto file exists, keys as designed
-        for w in p['words']:
-            check(set(w) <= {'word', 'meaning', 'parts', 'how', 'picto',
-                             'video', 'examples', 'note'},
-                  f'{pid}/{w["word"]}: word keys as designed (got {sorted(w)})')
-            check(len(w.get('examples', [])) >= 1,
-                  f'{pid}/{w["word"]}: >= 1 example (got {len(w.get("examples", []))})')
-            for e in w.get('examples', []):
-                check(set(e) == {'en', 'ja'} and e['en'] and e['ja'],
-                      f'{pid}/{w["word"]}: example has en+ja')
-                # case-insensitive: sentence-initial words are capitalised
-                check(w['word'].lower() in e['en'].lower(),
-                      f'{pid}/{w["word"]}: example contains the word')
-            check(picto_ok(w['picto']),
-                  f'{pid}/{w["word"]}: picto {w["picto"]}.png exists')
-        # video words identical to v1.0.0
-        if pid in old_by_id:
-            old_words = old_by_id[pid]['words']
-            check(len(old_words) == 3, f'{pid}: v1.0.0 had 3 words')
-            for o, n in zip(old_words, p['words'][:3]):
-                for k in ('word', 'meaning', 'parts', 'how', 'picto'):
-                    check(o[k] == n[k],
-                          f'{pid}/{o["word"]}: {k} unchanged from v1.0.0')
-            check(old_by_id[pid]['statement'] == p['statement'],
-                  f'{pid}: statement unchanged from v1.0.0')
-            check(old_by_id[pid]['label'] == p['label'],
-                  f'{pid}: label unchanged from v1.0.0')
-            check(old_by_id[pid]['meaning'] == p['meaning'],
-                  f'{pid}: prefix meaning unchanged from v1.0.0')
-        total_words += len(p['words'])
-        total_video += len(video_words)
-    check(total_words == 148, f'total words == 148 (got {total_words})')
-    check(total_video == 21, f'total video words == 21 (got {total_video})')
-    check(total_words - total_video == 127,
-          f'total added words == 127 (got {total_words - total_video})')
+        n, v = structural_checks(p, EXPECTED_COUNTS[pid], 3, '3級')
+        total_words += n
+        total_video += v
+    check(total_words == 148, f'3級 total words == 148 (got {total_words})')
+    check(total_video == 21, f'3級 total video words == 21 (got {total_video})')
 
-    # --- Method A/B for the 21 video words (v3 scripts + ASR) ---
-    for p in prefixes:
-        pid = p['id']
-        print(f'== {pid} ({p["label"]}) — video words ==')
+    # --- Method A/B for the 21 3級 video words (v3 scripts + ASR) ---
+    for pid in EXPECTED_COUNTS:
+        p = by_id[pid]
+        print(f'== 3級 {pid} ({p["label"]}) — video words ==')
         script = (V3 / f'bonus-short-scbt-grade3-{SCRIPT[pid]}-script-v3.md').read_text(encoding='utf-8')
         video = p['words'][:3]
         video_examples = [(w, e) for w in video for e in w['examples']]
 
-        # --- Method A1: S1 statement verbatim ---
         m = re.search(r'\| S1 \| ([^|]+) \|', script)
         check(m is not None and m.group(1).strip() == p['statement'],
               f'statement verbatim: {p["statement"]!r}')
 
-        # --- Method A2: decomposition lines ---
         decomp_lines = [ln for ln in script.splitlines() if '分解図' in ln and '「' in ln]
         check(len(decomp_lines) == 3, f'3 decomposition lines (got {len(decomp_lines)})')
         for w, ln in zip(video, decomp_lines):
@@ -219,20 +289,14 @@ def main():
                 check(False, f'{w["word"]}: decomposition line unparsable: {ln.strip()[:80]}')
                 continue
             parts, how, word, meaning = parsed
-            # data.json writes the down- morpheme as "down" (as spoken in
-            # the S2 narration "down は『下へ』"); the diagram writes
-            # "down-". Compare with the trailing hyphen stripped.
             norm_parts = [{'t': x['t'].rstrip('-'), 'g': x['g']} for x in parts]
             norm_wparts = [{'t': x['t'].rstrip('-'), 'g': x['g']} for x in w['parts']]
             check(norm_parts == norm_wparts, f'{w["word"]}: parts == {w["parts"]}')
-            # data.json how is "「phrase」→「meaning」"; the diagram carries
-            # the phrase alone. Compare the phrase core.
             how_core = w['how'].split('→')[0].strip('「」 ') if w['how'] else None
             check(how == how_core, f'{w["word"]}: how == {how_core!r} (script: {how!r})')
             check(word == w['word'], f'{w["word"]}: word matches')
             check(meaning == w['meaning'], f'{w["word"]}: meaning == {w["meaning"]!r}')
 
-        # --- Method A3: example cards (2 cards == 2 of the 3 video examples) ---
         ex_lines = [ln for ln in script.splitlines() if '例文カード' in ln]
         check(len(ex_lines) == 2, f'2 example cards (got {len(ex_lines)})')
         check(len(video_examples) == 3,
@@ -249,17 +313,14 @@ def main():
             check(len(hit) == 1, f'example card verbatim in data: {en!r}')
             card_ens.add(en)
 
-        # --- Method A4: next chain vs 次動画 section ---
         sec = script.split('## 次動画', 1)[1] if '## 次動画' in script else ''
         nxt = p['next']
         if nxt is None:
-            check('次' not in sec or by_id and True, 'up: next is null (chain end)')
-            notes.append('up: 次動画 section mentions no next prefix (chain end) — see below')
+            notes.append('up: 次動画 section mentions no next prefix (chain end)')
         else:
             check(by_id[nxt]['label'] in sec,
                   f'next {nxt} ({by_id[nxt]["label"]}) named in 次動画 section')
 
-        # --- Method B: ASR display texts (rendered video) ---
         asr_path = WORK / f'grade3_prefix_v3_{SCRIPT[pid]}_qa_asr.json'
         if not asr_path.exists():
             notes.append(f'{pid}: no ASR file, method B skipped')
@@ -270,21 +331,157 @@ def main():
         check(p['statement'] in display, f'[ASR] statement in display text')
         for w in video:
             check(w['word'] in display, f'[ASR] word {w["word"]} in display text')
-            # Meaning label lives on the S1 tree chip (not in ASR display
-            # items); the S2-S4 narration carries the how-phrase instead.
-            # Accept either the meaning or the how-phrase core.
             how_core = None
             if w['how']:
                 how_core = w['how'].split('→')[0].strip('「」 ')
             check(w['meaning'] in display or (how_core and how_core in display),
                   f'[ASR] meaning {w["meaning"]} (or how {how_core!r}) in display text')
         for _, e in video_examples:
-            # Only the 2 script example cards appear in the video's ASR;
-            # the 3rd video word's example (v1 missingExamples, sourced
-            # from Gemini, not the video) is verified by Method A3 only.
             if e['en'] in card_ens:
                 check(e['en'] in display_n,
                       f'[ASR] example {e["en"]!r} in display text')
+
+    # --- 準2級 structure ---
+    print('== 準2級 structure ==')
+    total_pre2 = 0
+    total_pre2_video = 0
+    for pid in PRE2_CHAIN:
+        p = by_id[pid]
+        check(p.get('picto') == f'prefix-{pid}',
+              f'{pid}: picto == prefix-{pid} (got {p.get("picto")!r})')
+        check(picto_ok(p.get('picto', '')),
+              f'{pid}: prefix thumbnail prefix-{pid}.png exists')
+        check('examples' not in p, f'{pid}: prefix.examples removed')
+        n, v = structural_checks(p, EXPECTED_COUNTS_PRE2[pid],
+                                 VIDEO_COUNTS_PRE2[pid], 'pre2')
+        total_pre2 += n
+        total_pre2_video += v
+    check(total_pre2 == 413, f'pre2 total words == 413 (got {total_pre2})')
+    check(total_pre2_video == 57,
+          f'pre2 total video words == 57 (got {total_pre2_video})')
+    check(total_words + total_pre2 == 561,
+          f'grand total words == 561 (got {total_words + total_pre2})')
+    check(total_video + total_pre2_video == 78,
+          f'grand total video words == 78 (got {total_video + total_pre2_video})')
+
+    # poster/train replacements (run2/run3 video words)
+    check([w['word'] for w in by_id['pre2-post']['words'][:3]]
+          == ['postpone', 'postgame', 'postwar'],
+          'pre2-post video == postpone/postgame/postwar (poster replaced)')
+    check([w['word'] for w in by_id['pre2-trans']['words'][:3]]
+          == ['transfer', 'translate', 'transport'],
+          'pre2-trans video == transfer/translate/transport (train replaced)')
+
+    # --- Method A'/B for the run1 video words ---
+    for pid, slug in RUN1.items():
+        p = by_id[pid]
+        print(f'== run1 {pid} ({p["label"]}) — video words ==')
+        script = (V3_PRE2 / f'bonus-short-scbt-grade-pre2-{slug}-script-v2.md').read_text(encoding='utf-8')
+        video = [w for w in p['words'] if w.get('video') is True]
+        video_examples = [(w, e) for w in video for e in w['examples']]
+
+        # A1: S1 statement verbatim
+        m = re.search(r'\| S1 \| ([^|]+) \|', script)
+        check(m is not None and m.group(1).strip() == p['statement'],
+              f'statement verbatim: {p["statement"]!r}')
+
+        # A2': decomposition morpheme texts + final word; how is a
+        # substring of data how's first segment (or data how is None).
+        decomp_lines = [ln for ln in script.splitlines() if '分解図' in ln and '「' in ln]
+        check(len(decomp_lines) == len(video),
+              f'{len(video)} decomposition lines (got {len(decomp_lines)})')
+        for w, ln in zip(video, decomp_lines):
+            parsed = parse_decomp_pre2(ln)
+            if parsed is None:
+                check(False, f'{w["word"]}: decomposition line unparsable: {ln.strip()[:80]}')
+                continue
+            morphs, how, word = parsed
+            # script typo: mis/mistake writes 'taka' for 'take' — the
+            # build corrected it; accept either spelling here.
+            data_morphs = [x['t'].rstrip('-') for x in w['parts']]
+            script_morphs = [x.rstrip('-') for x in morphs]
+            if w['word'] == 'mistake':
+                script_morphs = ['take' if x == 'taka' else x for x in script_morphs]
+            check(script_morphs == data_morphs,
+                  f'{w["word"]}: morphemes {script_morphs} == {data_morphs}')
+            check(word == w['word'], f'{w["word"]}: word matches')
+            if how is None or w['how'] is None:
+                check(w['how'] is None or how is None,
+                      f'{w["word"]}: how None on one side (script: {how!r}, data: {w["how"]!r})')
+            elif w['word'] in KNOWN_HOW_DIVERGENCES:
+                check(how == KNOWN_HOW_DIVERGENCES[w['word']],
+                      f'{w["word"]}: script how is the documented divergence {how!r}')
+                notes.append(f'{w["word"]}: data how {w["how"]!r} differs from '
+                             f'script how {how!r} (documented divergence)')
+            else:
+                how_core = w['how'].split('→')[0].strip('「」 ')
+                check(how in how_core or how_core in how,
+                      f'{w["word"]}: how {how!r} ~ {how_core!r}')
+
+        # A3: S5/S6 example cards (English) appear among video examples
+        ex_lines = [ln for ln in script.splitlines() if '例文カード' in ln]
+        check(len(ex_lines) == 2, f'2 example cards (got {len(ex_lines)})')
+        for ln in ex_lines:
+            mm = re.search(r'例文カード「(.+?)」', ln)
+            if mm is None:
+                check(False, f'example unparsable: {ln.strip()[:80]}')
+                continue
+            en = mm.group(1).replace(' / ', ' ').strip()
+            hit = [e for _, e in video_examples if e['en'] == en]
+            check(len(hit) == 1, f'example card English in data: {en!r}')
+
+        # A4: next chain vs 次動画 section
+        sec = script.split('## 次動画', 1)[1] if '## 次動画' in script else ''
+        nxt = p['next']
+        if nxt is None:
+            notes.append(f'{pid}: no next prefix (chain end)')
+        elif pid in KNOWN_STALE_NEXT:
+            check(KNOWN_STALE_NEXT[pid] in sec,
+                  f'{pid}: 次動画 section is the documented stale text {KNOWN_STALE_NEXT[pid]!r}')
+            notes.append(f'{pid}: script 次動画 names {KNOWN_STALE_NEXT[pid]!r} '
+                         f'(older video order); data chain next is {nxt}')
+        else:
+            check(by_id[nxt]['label'] in sec,
+                  f'next {nxt} ({by_id[nxt]["label"]}) named in 次動画 section')
+
+        # Method B: union of v3 + v1 + compilation-tail ASR display texts
+        display_parts = []
+        for fname in (f'grade_pre2_prefix_v3_{slug}_qa_asr.json',
+                      f'v2a_pre2_{slug}_qa_asr.json',
+                      f'grade_pre2_prefix_comp_v2_tail_{slug}_qa_asr.json'):
+            fp = WORK / fname
+            if not fp.exists():
+                notes.append(f'{pid}: no ASR file {fname}')
+                continue
+            asr = json.loads(fp.read_text(encoding='utf-8'))
+            display_parts.append(' '.join(item.get('display', '') for item in asr))
+        display = ' '.join(display_parts).replace(' / ', ' ')
+        check(p['statement'] in display, f'[ASR] statement in display text')
+        for w in video:
+            check(w['word'] in display, f'[ASR] word {w["word"]} in display text')
+            how_core = None
+            if w['how']:
+                how_core = w['how'].split('→')[0].strip('「」 ')
+            check(w['meaning'] in display or (how_core and how_core in display),
+                  f'[ASR] meaning {w["meaning"]} (or how {how_core!r}) in display text')
+        for w, e in video_examples:
+            check(e['en'] in display,
+                  f'[ASR] example {e["en"]!r} in display text')
+
+    # --- run2/run3 video words: dictionary-only (no scripts/ASR yet) ---
+    print('== run2/run3 video words (dictionary-only) ==')
+    notes.append('run2/run3 video words verified against dictionaries only '
+                 '(no scripts/ASR exist yet); Eiken-grade re-check is owed '
+                 'at future video production.')
+    for pid in PRE2_CHAIN:
+        if pid in RUN1:
+            continue
+        p = by_id[pid]
+        video = [w for w in p['words'] if w.get('video') is True]
+        check(len(video) == VIDEO_COUNTS_PRE2[pid],
+              f'{pid}: {len(video)} video words flagged')
+        check(all(w.get('picto') and picto_ok(w['picto']) for w in video),
+              f'{pid}: video pictograms exist')
 
     print()
     print('NOTES:')

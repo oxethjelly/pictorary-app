@@ -1,14 +1,16 @@
 #!/usr/bin/env node
-/* Pictorary v1.1.0 — headless-Chromium E2E check via CDP (pure Node, no deps).
+/* Pictorary v1.2.0 — headless-Chromium E2E check via CDP (pure Node, no deps).
  *
  * Usage:  python3 -m http.server 8000  (in the app dir, separate shell)
  *         node tools/e2e_check.mjs [http://localhost:8000/]
  * Screenshots -> tools/e2e-shots/*.png ; exits non-zero on any failure.
  *
- * Flow: home (7 cards + thumbnails, 148 words) -> prefix page inter
- * (23 rows, 3 video badges) -> word page (video word + added word,
- * word.examples) -> quiz (6 questions, 4 choices each, sampled from
- * all words) -> progress save/restore -> settings export/import ->
+ * Flow: home (27 cards grouped by grade + thumbnails, 561 words) ->
+ * prefix page pre2-co (23 rows, 3 video badges, vocab-only video card)
+ * + pre2-en (22 rows, 2 video badges) + inter (3級 video card has both
+ * playlists) -> word page (video word + added word, word.examples) ->
+ * quiz on pre2-co (6 questions, 4 choices each, sampled from all words)
+ * -> progress save/restore -> settings export/import ->
  * mobile 390px overflow check. Console errors fail the run.
  */
 import { spawn, execSync } from 'node:child_process';
@@ -97,62 +99,90 @@ async function main() {
     await sleep(1200);
 
     // ---- home ----
-    check(await evalJs(`document.querySelectorAll('.prefix-card').length === 7`), 'home: 7 prefix cards');
-    check(await evalJs(`document.querySelectorAll('.p-thumb').length === 7`), 'home: 7 thumbnails');
+    check(await evalJs(`document.querySelectorAll('.prefix-card').length === 27`), 'home: 27 prefix cards');
+    check(await evalJs(`document.querySelectorAll('.p-thumb').length === 27`), 'home: 27 thumbnails');
     check(await evalJs(`[...document.querySelectorAll('.p-thumb')].every(i => i.complete && i.naturalWidth > 0)`), 'home: all thumbnails loaded');
+    check(await evalJs(`[...document.querySelectorAll('.grade-heading')].map(h => h.textContent).join(',') === '英検3級,英検準2級'`), 'home: grade headings 3級 / 準2級');
+    check(await evalJs(`document.querySelectorAll('.grade-heading').length === 2`), 'home: exactly 2 grade headings');
     check(await evalJs(`document.body.innerText.includes('今日の3分をはじめる')`), 'home: start button present');
-    check(await evalJs(`document.body.innerText.includes('覚えた単語 0/148')`), 'home: progress 0/148 initially');
+    check(await evalJs(`document.body.innerText.includes('覚えた単語 0/561')`), 'home: progress 0/561 initially');
     check(await evalJs(`document.body.innerText.includes('覚えた 0/23')`), 'home: inter card count 0/23');
-    check(await evalJs(`document.body.innerText.includes('覚えた 0/15')`), 'home: cent card count 0/15');
-    check(await evalJs(`document.getElementById('footer-count')?.textContent.includes('148語')`), 'home: footer count 148');
+    check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'pre2-co')?.textContent.includes('覚えた 0/23')`), 'home: pre2-co card count 0/23');
+    check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'pre2-with')?.textContent.includes('覚えた 0/5')`), 'home: pre2-with card count 0/5');
+    check(await evalJs(`document.getElementById('footer-count')?.textContent.includes('561語')`), 'home: footer count 561');
     await shot('01-home-desktop.png');
 
-    // ---- prefix page (inter, 23 words) ----
+    // ---- prefix page (pre2-co, 23 words, 3 video badges) ----
+    check((await click(`[data-act="prefix"][data-arg="pre2-co"]`)) === 'clicked', 'click pre2-co card');
+    await sleep(300);
+    check(await evalJs(`document.querySelector('.tree-chip')?.textContent.includes('co-')`), 'prefix pre2-co: tree chip co-');
+    check(await evalJs(`document.querySelectorAll('.word-row').length === 23`), 'prefix pre2-co: 23 word rows');
+    check(await evalJs(`document.querySelectorAll('.video-badge').length === 3`), 'prefix pre2-co: exactly 3 video badges');
+    check(await evalJs(`document.body.innerText.includes('1つの語源で、23つの単語が覚えられます。')`), 'prefix pre2-co: closing line present');
+    check(await evalJs(`document.body.innerText.includes('英単語リスト（語源と接頭辞で覚える）')`), 'prefix pre2-co: vocab playlist link present');
+    check(await evalJs(`!document.body.innerText.includes('3級編プレイリスト')`), 'prefix pre2-co: no 3級 playlist link (grade-aware video card)');
+    await shot('02-prefix-pre2-co.png');
+
+    // ---- prefix page (pre2-en, 22 words, 2 video badges) ----
+    check((await click(`[data-act="home"]`)) === 'clicked', 'back home');
+    await sleep(300);
+    check((await click(`[data-act="prefix"][data-arg="pre2-en"]`)) === 'clicked', 'click pre2-en card');
+    await sleep(300);
+    check(await evalJs(`document.querySelectorAll('.word-row').length === 22`), 'prefix pre2-en: 22 word rows');
+    check(await evalJs(`document.querySelectorAll('.video-badge').length === 2`), 'prefix pre2-en: exactly 2 video badges (2-video prefix)');
+    check(await evalJs(`!document.body.innerText.includes('3級編プレイリスト')`), 'prefix pre2-en: no 3級 playlist link');
+
+    // ---- prefix page (inter, 3級 video card has both playlists) ----
+    check((await click(`[data-act="home"]`)) === 'clicked', 'back home');
+    await sleep(300);
     check((await click(`[data-act="prefix"][data-arg="inter"]`)) === 'clicked', 'click inter card');
     await sleep(300);
-    check(await evalJs(`document.querySelector('.tree-chip')?.textContent.includes('inter-')`), 'prefix: tree chip inter-');
-    check(await evalJs(`document.querySelectorAll('.word-row').length === 23`), 'prefix: 23 word rows');
-    check(await evalJs(`document.querySelectorAll('.video-badge').length === 3`), 'prefix: exactly 3 video badges');
+    check(await evalJs(`document.querySelectorAll('.word-row').length === 23`), 'prefix inter: 23 word rows');
+    check(await evalJs(`document.querySelectorAll('.video-badge').length === 3`), 'prefix inter: exactly 3 video badges');
+    check(await evalJs(`document.body.innerText.includes('3級編プレイリスト')`), 'prefix inter: 3級 playlist link present');
+    check(await evalJs(`document.body.innerText.includes('英単語リスト（語源と接頭辞で覚える）')`), 'prefix inter: vocab playlist link present');
     check(await evalJs(`!document.body.innerText.includes('金枠')`), 'prefix: no prefix-picto card mention');
-    check(await evalJs(`document.body.innerText.includes('1つの語源で、23つの単語が覚えられます。')`), 'prefix: closing line present');
-    await shot('02-prefix-inter.png');
 
-    // ---- word page (internet: video word, 1 example) ----
-    check((await click(`[data-act="word"][data-arg="inter:internet"]`)) === 'clicked', 'click internet row');
+    // ---- word page (coworker: pre2 video word, 1 example) ----
+    check((await click(`[data-act="home"]`)) === 'clicked', 'back home');
     await sleep(300);
-    check(await evalJs(`document.querySelector('.word-hero .w-en')?.textContent === 'internet'`), 'word: hero word');
-    check(await evalJs(`document.querySelector('.word-hero .w-ja')?.textContent === 'インターネット'`), 'word: hero meaning');
+    check((await click(`[data-act="prefix"][data-arg="pre2-co"]`)) === 'clicked', 'click pre2-co card');
+    await sleep(300);
+    check((await click(`[data-act="word"][data-arg="pre2-co:coworker"]`)) === 'clicked', 'click coworker row');
+    await sleep(300);
+    check(await evalJs(`document.querySelector('.word-hero .w-en')?.textContent === 'coworker'`), 'word: hero word');
+    check(await evalJs(`document.querySelector('.word-hero .w-ja')?.textContent === '同僚'`), 'word: hero meaning');
     check(await evalJs(`document.querySelector('.word-hero .video-badge')?.textContent === '動画で紹介'`), 'word: video badge on hero (video word)');
     check(await evalJs(`document.querySelectorAll('.example').length === 1`), 'word: 1 example shown (word.examples)');
-    check(await evalJs(`document.body.innerText.includes('People use the internet every day.')`), 'word: own example text present');
+    check(await evalJs(`document.body.innerText.includes('A friendly coworker covered my shift.')`), 'word: own example text present');
     check(await evalJs(`!document.body.innerText.includes('この単語の例文です')`), 'word: old own-example tag gone');
     // speak button must not throw (headless has no voices; call must be safe)
     check((await click(`[data-act="speak"]`)) === 'clicked', 'word: speak button clickable');
     await sleep(300);
     check(await evalJs(`!document.body.innerText.includes('ドパガキ')`), 'word: no banned word');
-    await shot('03-word-internet.png');
+    await shot('03-word-coworker.png');
 
     // ---- toggle learned ----
     check((await click(`[data-act="toggle-learned"]`)) === 'clicked', 'click learned toggle');
     await sleep(200);
-    check(await evalJs(`JSON.parse(localStorage.getItem('pictorary.learned.v1') || '{}').internet === true`), 'learned saved to localStorage');
+    check(await evalJs(`JSON.parse(localStorage.getItem('pictorary.learned.v1') || '{}').coworker === true`), 'learned saved to localStorage');
     check(await evalJs(`document.body.innerText.includes('覚えた ✓')`), 'learned button shows ✓');
 
-    // ---- added word page (interact: no badge, 1 example) ----
-    check((await click(`[data-act="prefix"][data-arg="inter"]`)) === 'clicked', 'back to prefix page');
+    // ---- added word page (cooperate: no badge, 1 example) ----
+    check((await click(`[data-act="prefix"][data-arg="pre2-co"]`)) === 'clicked', 'back to prefix page');
     await sleep(300);
-    check((await click(`[data-act="word"][data-arg="inter:interact"]`)) === 'clicked', 'click interact row (added word)');
+    check((await click(`[data-act="word"][data-arg="pre2-co:cooperate"]`)) === 'clicked', 'click cooperate row (added word)');
     await sleep(300);
-    check(await evalJs(`document.querySelector('.word-hero .w-en')?.textContent === 'interact'`), 'added word: hero word');
+    check(await evalJs(`document.querySelector('.word-hero .w-en')?.textContent === 'cooperate'`), 'added word: hero word');
     check(await evalJs(`!document.querySelector('.word-hero .video-badge')`), 'added word: no video badge');
     check(await evalJs(`document.querySelectorAll('.example').length === 1`), 'added word: 1 example shown');
-    check(await evalJs(`document.body.innerText.includes('Students interact with each other.')`), 'added word: own example text present');
-    await shot('03b-word-interact.png');
+    check(await evalJs(`document.body.innerText.includes('We need to cooperate to finish the project.')`), 'added word: own example text present');
+    await shot('03b-word-cooperate.png');
 
     // ---- back to prefix, start quiz ----
-    check((await click(`[data-act="prefix"][data-arg="inter"]`)) === 'clicked', 'back to prefix page');
+    check((await click(`[data-act="prefix"][data-arg="pre2-co"]`)) === 'clicked', 'back to prefix page');
     await sleep(300);
-    check((await click(`[data-act="quiz"][data-arg="inter"]`)) === 'clicked', 'start quiz');
+    check((await click(`[data-act="quiz"][data-arg="pre2-co"]`)) === 'clicked', 'start quiz');
     await sleep(300);
     check(await evalJs(`document.body.innerText.includes('のクイズ 1/6')`), 'quiz: question 1/6 shown');
     check(await evalJs(`document.querySelectorAll('.choice').length === 4`), 'quiz: 4 choices');
@@ -199,26 +229,26 @@ async function main() {
       await sleep(300);
     }
     check(await evalJs(`document.querySelector('.score-big')?.textContent.trim() === '5 / 6'`), 'quiz result: score 5/6');
-    check(await evalJs(`JSON.parse(localStorage.getItem('pictorary.quiz.v1') || '{}').inter === 5`), 'quiz best 5 saved');
+    check(await evalJs(`JSON.parse(localStorage.getItem('pictorary.quiz.v1') || '{}')['pre2-co'] === 5`), 'quiz best 5 saved');
     check(await evalJs(`document.body.innerText.includes('最高記録を更新しました')`), 'quiz result: new-best message');
     check(await evalJs(`document.body.innerText.includes('新しく「覚えた」になった単語')`), 'quiz result: newly-learned words listed');
     await shot('05-quiz-result.png');
 
     // ---- persistence across reload ----
-    // learned = internet (toggle) + 5 correct answers, minus internet if
+    // learned = coworker (toggle) + 5 correct answers, minus coworker if
     // it was sampled and answered correctly (already learned) = 5 or 6.
     await send('Page.navigate', { url: BASE });
     await sleep(1200);
     const learnedN = await evalJs(`Object.keys(JSON.parse(localStorage.getItem('pictorary.learned.v1') || '{}')).length`);
     check(learnedN === 5 || learnedN === 6, `reload: learned count persisted (${learnedN}, expected 5 or 6)`);
-    check(await evalJs(`document.body.innerText.includes('覚えた単語 ${learnedN}/148')`), 'reload: home shows persisted count');
-    check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.textContent.includes('inter-'))?.textContent.includes('クイズ最高 5/6')`), 'reload: quiz best persisted on card');
+    check(await evalJs(`document.body.innerText.includes('覚えた単語 ${learnedN}/561')`), 'reload: home shows persisted count');
+    check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'pre2-co')?.textContent.includes('クイズ最高 5/6')`), 'reload: quiz best persisted on card');
 
     // ---- settings: export/import ----
     check((await click(`[data-act="settings"]`)) === 'clicked', 'open settings');
     await sleep(300);
     check(await evalJs(`!!document.querySelector('#import-file')`), 'settings: import input present');
-    check(await evalJs(`document.body.innerText.includes('148語')`), 'settings: dynamic word count');
+    check(await evalJs(`document.body.innerText.includes('561語')`), 'settings: dynamic word count');
     const imported = await evalJs(`(async () => {
       const file = new File([JSON.stringify({ version: 1, learned: { downtown: true, asleep: true }, quizBest: { down: 4 } })], 'pictorary-backup.json', { type: 'application/json' });
       const dt = new DataTransfer(); dt.items.add(file);
@@ -251,11 +281,11 @@ async function main() {
     await sleep(1200);
     check(await evalJs(`document.documentElement.scrollWidth <= 391`), 'mobile 390px: no horizontal overflow');
     await shot('07-home-mobile.png');
-    check((await click(`[data-act="prefix"][data-arg="up"]`)) === 'clicked', 'mobile: open up prefix');
+    check((await click(`[data-act="prefix"][data-arg="pre2-uni"]`)) === 'clicked', 'mobile: open pre2-uni prefix');
     await sleep(300);
     check(await evalJs(`document.documentElement.scrollWidth <= 391`), 'mobile prefix page (23 rows): no horizontal overflow');
     await shot('08-prefix-mobile.png');
-    check((await click(`[data-act="word"][data-arg="up:upstairs"]`)) === 'clicked', 'mobile: open a word page');
+    check((await click(`[data-act="word"][data-arg="pre2-uni:uniform"]`)) === 'clicked', 'mobile: open a word page');
     await sleep(300);
     check(await evalJs(`document.documentElement.scrollWidth <= 391`), 'mobile word page: no horizontal overflow');
     await shot('09-word-mobile.png');

@@ -1,0 +1,1203 @@
+                                    あなたは英単語リストを作るアシスタントです。
+                                    ピクトグラム単語帳アプリ「Pictorary」のために、英検準
+                                    2級の接頭辞7つについて、各接頭辞の単語を動画の語
+                                    （3語、または2語）から大幅に増やします。                                                             e
+
+
+ご指定のルールに従い、ピクトグラム単語帳アプリ「Pictorary」用の追加単語リストを
+出力します。出力が長くなるため、まずは co-/con- と de- の2つをプレーンテキストの
+JSON 形式で出力します（残りの接頭辞は、ご指示いただき次第続けて出力します）。
+
+{
+"prefix": "co",
+"added": [
+{
+"word": "cooperate",
+"meaning": "協力する",
+"parts": [{"t": "co-", "g": "共に"}, {"t": "operate", "g": "働く・操作する"}],
+"how": "「共に働く」→「協力する」",
+"example": {"en": "We need to cooperate to finish the project.", "ja": "その計画を終えるには
+協力する必要がある。"},
+"note": ""
+},
+{
+"word": "coexist",
+"meaning": "共存する",
+"parts": [{"t": "co-", "g": "共に"}, {"t": "exist", "g": "存在する"}],
+"how": "「共に存在する」→「共存する」",
+"example": {"en": "Humans and wildlife must coexist peacefully.", "ja": "人間と野生動物は
+平和に共存しなければならない。"},
+"note": ""
+},
+{
+"word": "copilot",
+"meaning": "副操縦士",
+
+"parts": [{"t": "co-", "g": "共に"}, {"t": "pilot", "g": "操縦士"}],
+"how": "「共に操縦する人」→「副操縦士」",
+"example": {"en": "The copilot checked the instruments before takeoff.", "ja": "副操縦士は
+離陸前に計器を確認した。"},
+"note": ""
+},
+{
+"word": "coauthor",
+"meaning": "共著者",
+"parts": [{"t": "co-", "g": "共に"}, {"t": "author", "g": "著者"}],
+"how": "「共に書く著者」→「共著者」",
+"example": {"en": "She is the coauthor of the bestselling book.", "ja": "彼女はその
+ベストセラー本の共著者だ。"},
+"note": ""
+},
+{
+"word": "co-founder",
+"meaning": "共同創業者",
+"parts": [{"t": "co-", "g": "共に"}, {"t": "founder", "g": "創業者"}],
+"how": "「共に立ち上げる創業者」→「共同創業者」",
+"example": {"en": "He is the co-founder of the software company.", "ja": "彼はその
+ソフトウェア会社の共同創業者だ。"},
+"note": "抽象的・役割的な語のため、2人で握手をしたり会社を建てたりする絵にすると
+よい。"
+},
+{
+"word": "connect",
+"meaning": "つなぐ",
+"parts": [{"t": "con-", "g": "共に"}, {"t": "nect", "g": "結ぶ"}],
+"how": "「共に結ぶ」→「つなぐ」",
+"example": {"en": "Please connect the cable to the computer.", "ja": "ケーブルをパソコンに
+つないでください。"},
+"note": ""
+},
+{
+"word": "collect",
+"meaning": "集める",
+
+"parts": [{"t": "col-", "g": "共に"}, {"t": "lect", "g": "選ぶ・集める"}],
+"how": "「共に選び集める」→「集める」",
+"example": {"en": "I like to collect stamps from around the world.", "ja": "世界中の切手を
+集めるのが好きだ。"},
+"note": "con- が l の前で col- に変化した形。"
+},
+{
+"word": "combine",
+"meaning": "組み合わせる",
+"parts": [{"t": "com-", "g": "共に"}, {"t": "bine", "g": "2つの"}],
+"how": "「2つのものを共にする」→「組み合わせる」",
+"example": {"en": "Combine the flour and sugar in a large bowl.", "ja": "大きなボウルで
+小麦粉と砂糖を混ぜ合わせなさい。"},
+"note": "con- が b の前で com- に変化した形。"
+},
+{
+"word": "contact",
+"meaning": "連絡する・接触する",
+"parts": [{"t": "con-", "g": "共に"}, {"t": "tact", "g": "触れる"}],
+"how": "「共に触れ合う」→「連絡する・接触する」",
+"example": {"en": "Feel free to contact me anytime.", "ja": "いつでも気軽に
+連絡してください。"},
+"note": ""
+},
+{
+"word": "concert",
+"meaning": "コンサート",
+"parts": [{"t": "con-", "g": "共に"}, {"t": "cert", "g": "調和させる・競う"}],
+"how": "「音や心を共にする」→「コンサート」",
+"example": {"en": "We went to a rock concert last night.", "ja": "昨夜ロックコンサートに
+行った。"},
+"note": ""
+},
+{
+"word": "construct",
+"meaning": "建設する",
+"parts": [{"t": "con-", "g": "共に"}, {"t": "struct", "g": "積む・建てる"}],
+
+"how": "「材料を共に積み上げる」→「建設する」",
+"example": {"en": "They plan to construct a new bridge here.", "ja": "彼らはここに新しい橋を
+建設する計画だ。"},
+"note": ""
+},
+{
+"word": "compose",
+"meaning": "作曲する・構成する",
+"parts": [{"t": "com-", "g": "共に"}, {"t": "pose", "g": "置く"}],
+"how": "「音や要素を共に置く」→「作曲する・構成する」",
+"example": {"en": "She began to compose music at age ten.", "ja": "彼女は10歳で作曲を
+始めた。"},
+"note": "con- が p の前で com- に変化した形。"
+},
+{
+"word": "compress",
+"meaning": "圧縮する",
+"parts": [{"t": "com-", "g": "共に"}, {"t": "press", "g": "押す"}],
+"how": "「共に押し縮める」→「圧縮する」",
+"example": {"en": "You can compress the file to save space.", "ja": "容量を節約するために
+ファイルを圧縮できる。"},
+"note": "con- が p の前で com- に変化した形。"
+},
+{
+"word": "concentrate",
+"meaning": "集中する",
+"parts": [{"t": "con-", "g": "共に"}, {"t": "center", "g": "中心"}],
+"how": "「共に中心へ集める」→「集中する」",
+"example": {"en": "I cannot concentrate with all this noise.", "ja": "この騒音の中では
+集中できない。"},
+"note": ""
+},
+{
+"word": "converge",
+"meaning": "一点に集まる",
+"parts": [{"t": "con-", "g": "共に"}, {"t": "verge", "g": "傾く・向かう"}],
+"how": "「共に向かう」→「一点に集まる」",
+
+"example": {"en": "Three roads converge at the town square.", "ja": "3つの道が町の広場で
+一点に集まっている。"},
+"note": ""
+},
+{
+"word": "collaborate",
+"meaning": "共同作業する",
+"parts": [{"t": "col-", "g": "共に"}, {"t": "labor", "g": "働く"}],
+"how": "「共に働く」→「共同作業する」",
+"example": {"en": "The two artists decided to collaborate on a painting.", "ja": "2人の芸術家は
+その絵で共同作業をすることにした。"},
+"note": "con- が l の前で col- に変化した形。cooperate と意味がやや近いので、絵で
+差別化するとよい。"
+},
+{
+"word": "collapse",
+"meaning": "崩壊する",
+"parts": [{"t": "col-", "g": "共に"}, {"t": "lapse", "g": "滑る・落ちる"}],
+"how": "「まとめて崩れ落ちる」→「崩壊する」",
+"example": {"en": "The old roof might collapse under heavy snow.", "ja": "古い屋根は大雪で
+崩壊するかもしれない。"},
+"note": "con- が l の前で col- に変化した形。"
+},
+{
+"word": "collide",
+"meaning": "衝突する",
+"parts": [{"t": "col-", "g": "共に"}, {"t": "lide", "g": "打つ"}],
+"how": "「共に打ち当たる」→「衝突する」",
+"example": {"en": "The two cars collided at the intersection.", "ja": "2台の車が交差点で
+衝突した。"},
+"note": "con- が l の前で col- に変化した形。"
+},
+{
+"word": "compact",
+"meaning": "小型の・ぎっしり詰まった",
+"parts": [{"t": "com-", "g": "共に"}, {"t": "pact", "g": "固める・締める"}],
+"how": "「共に固く締められた」→「小型の」",
+
+"example": {"en": "I bought a compact car for city driving.", "ja": "街乗り用に小型車を
+買った。"},
+"note": "con- が p の前で com- に変化した形。"
+},
+{
+"word": "company",
+"meaning": "会社・仲間",
+"parts": [{"t": "com-", "g": "共に"}, {"t": "pan", "g": "パン"}],
+"how": "「共にパンを食べる仲間」→「会社・仲間」",
+"example": {"en": "He works for a large tech company.", "ja": "彼は大手のIT会社で
+働いている。"},
+"note": "con- が p の前で com- に変化した形。語源（パンを共にする）と現代の意味の
+橋渡しがやや間接的。"
+}
+]
+}
+
+{
+"prefix": "de",
+"added": [
+{
+"word": "delete",
+"meaning": "削除する",
+"parts": [{"t": "de-", "g": "取り除く"}, {"t": "lete", "g": "消す・塗りつぶす"}],
+"how": "「消して取り除く」→「削除する」",
+"example": {"en": "I accidentally deleted an important email.", "ja": "うっかり大切なメールを
+削除してしまった。"},
+"note": ""
+},
+{
+"word": "defrost",
+"meaning": "解凍する・霜取りをする",
+"parts": [{"t": "de-", "g": "取り除く"}, {"t": "frost", "g": "霜"}],
+"how": "「霜を取り除く」→「解凍する・霜取りをする」",
+"example": {"en": "Please defrost the chicken before cooking.", "ja": "調理する前に鶏肉を
+解凍してください。"},
+"note": ""
+},
+
+{
+"word": "dehydrate",
+"meaning": "脱水する・水分を取り除く",
+"parts": [{"t": "de-", "g": "取り除く"}, {"t": "hydrate", "g": "水分"}],
+"how": "「水分を取り除く」→「脱水する」",
+"example": {"en": "You can dehydrate fruit to make healthy snacks.", "ja": "果物の水分を
+抜いて健康的なおやつを作れる。"},
+"note": ""
+},
+{
+"word": "deforest",
+"meaning": "森林を伐採する",
+"parts": [{"t": "de-", "g": "取り除く"}, {"t": "forest", "g": "森林"}],
+"how": "「森林を取り除く」→「森林を伐採する」",
+"example": {"en": "Large areas were deforested for farming.", "ja": "農業のために広大な
+地域が伐採された。"},
+"note": ""
+},
+{
+"word": "decode",
+"meaning": "解読する",
+"parts": [{"t": "de-", "g": "取り除く"}, {"t": "code", "g": "暗号"}],
+"how": "「暗号を取り除く」→「解読する」",
+"example": {"en": "Experts worked to decode the secret message.", "ja": "専門家たちは
+秘密のメッセージを解読しようとした。"},
+"note": ""
+},
+{
+"word": "debug",
+"meaning": "バグを取り除く",
+"parts": [{"t": "de-", "g": "取り除く"}, {"t": "bug", "g": "虫・不具合"}],
+"how": "「不具合（虫）を取り除く」→「バグを取り除く」",
+"example": {"en": "It took hours to debug the new app.", "ja": "新しいアプリのバグを
+取り除くのに何時間もかかった。"},
+"note": ""
+},
+{
+
+"word": "deactivate",
+"meaning": "無効にする",
+"parts": [{"t": "de-", "g": "取り除く"}, {"t": "activate", "g": "有効にする"}],
+"how": "「有効な状態を取り除く」→「無効にする」",
+"example": {"en": "You can deactivate your account at any time.", "ja": "いつでもアカウントを
+無効にできる。"},
+"note": ""
+},
+{
+"word": "detox",
+"meaning": "解毒する",
+"parts": [{"t": "de-", "g": "取り除く"}, {"t": "tox", "g": "毒"}],
+"how": "「毒を取り除く」→「解毒する」",
+"example": {"en": "She started a juice diet to detox her body.", "ja": "彼女は体を解毒する
+ためにジュースダイエットを始めた。"},
+"note": ""
+},
+{
+"word": "decelerate",
+"meaning": "減速する",
+"parts": [{"t": "de-", "g": "下へ・減らす"}, {"t": "celerate", "g": "速くする"}],
+"how": "「速さを減らす」→「減速する」",
+"example": {"en": "The car began to decelerate near the curve.", "ja": "車はカーブの近くで
+減速し始めた。"},
+"note": ""
+},
+{
+"word": "descend",
+"meaning": "下りる",
+"parts": [{"t": "de-", "g": "下へ"}, {"t": "scend", "g": "登る"}],
+"how": "「下へ移動する」→「下りる」",
+"example": {"en": "The airplane started to descend toward the airport.", "ja": "飛行機は空港に
+向かって降下し始めた。"},
+"note": ""
+},
+{
+"word": "decline",
+
+"meaning": "減少する・断る",
+"parts": [{"t": "de-", "g": "下へ"}, {"t": "cline", "g": "傾く"}],
+"how": "「下へ傾く」→「減少する・断る」",
+"example": {"en": "Sales continued to decline this year.", "ja": "今年は売上が減少し続けた。"},
+"note": "decrease と意味が重なるため、絵では「下り坂の傾き」や「断るジェスチャー」
+などで区別するとよい。"
+},
+{
+"word": "depress",
+"meaning": "落ち込ませる・押し下げる",
+"parts": [{"t": "de-", "g": "下へ"}, {"t": "press", "g": "押す"}],
+"how": "「下へ押す」→「落ち込ませる」",
+"example": {"en": "Rainy days always depress me.", "ja": "雨の日はいつも私を
+落ち込ませる。"},
+"note": ""
+},
+{
+"word": "detach",
+"meaning": "取り外す",
+"parts": [{"t": "de-", "g": "離して・取り除く"}, {"t": "tach", "g": "留める・付ける"}],
+"how": "「付けたものを離す」→「取り外す」",
+"example": {"en": "You can detach the strap from the bag.", "ja": "バッグからストラップを
+取り外せる。"},
+"note": ""
+},
+{
+"word": "defend",
+"meaning": "守る・防御する",
+"parts": [{"t": "de-", "g": "離して・取り除く"}, {"t": "fend", "g": "打つ・払う"}],
+"how": "「攻撃を払い除ける」→「守る・防御する」",
+"example": {"en": "Soldiers fought to defend their city.", "ja": "兵士たちは自分たちの街を守る
+ために戦った。"},
+"note": ""
+},
+{
+"word": "delay",
+"meaning": "遅らせる",
+
+"parts": [{"t": "de-", "g": "離して・後ろへ"}, {"t": "lay", "g": "置く"}],
+"how": null,
+"example": {"en": "Bad weather may delay the flight.", "ja": "悪天候で便が
+遅れるかもしれない。"},
+"note": "分解は古フランス語由来で、現代英語の lay（置く）とは直接つながらない。"
+},
+{
+"word": "detect",
+"meaning": "見つける・探知する",
+"parts": [{"t": "de-", "g": "取り除く"}, {"t": "tect", "g": "覆い"}],
+"how": "「覆いを取り除く」→「見つける・探知する」",
+"example": {"en": "The sensor can detect smoke immediately.", "ja": "そのセンサーはすぐに
+煙を探知できる。"},
+"note": ""
+},
+{
+"word": "defect",
+"meaning": "欠陥",
+"parts": [{"t": "de-", "g": "離れて・ない"}, {"t": "fect", "g": "作る"}],
+"how": "「作りが不十分で欠けている」→「欠陥」",
+"example": {"en": "The toy had a small defect in the wheel.", "ja": "そのおもちゃは車輪に
+小さな欠陥があった。"},
+"note": ""
+},
+{
+"word": "deflate",
+"meaning": "空気を抜く",
+"parts": [{"t": "de-", "g": "取り除く"}, {"t": "flate", "g": "吹く・膨らませる"}],
+"how": "「吹き込んだ空気を取り除く」→「空気を抜く」",
+"example": {"en": "I forgot to deflate the air mattress.", "ja": "エアマットレスの空気を
+抜くのを忘れた。"},
+"note": ""
+},
+{
+"word": "derail",
+"meaning": "脱線する",
+"parts": [{"t": "de-", "g": "離れる・取り除く"}, {"t": "rail", "g": "線路"}],
+
+"how": "「線路から離れる」→「脱線する」",
+"example": {"en": "The train derailed due to a broken track.", "ja": "線路の破損により列車が
+脱線した。"},
+"note": ""
+},
+{
+"word": "deduct",
+"meaning": "差し引く",
+"parts": [{"t": "de-", "g": "取り除く・下へ"}, {"t": "duct", "g": "導く"}],
+"how": "「全体から外へ導き出す」→「差し引く」",
+"example": {"en": "They will deduct the tax from your salary.", "ja": "彼らはあなたの給料から
+税金を差し引くだろう。"},
+"note": ""
+}
+]
+}
+
+確認表（第1回：co-/con-、de-）
+
+接頭辞             追加         絵にしにくい単語・理由                                                分解が不確かな単語・理由
+                語数
+
+co-/con-        20         co-founder（役割の概念のため、握                                      なし（ただし company は「パ
+                語          手や会社を建てる絵での表現が必                                            ン」の語源と現代の意味の橋渡
+                           要）、collaborate（cooperateと絵が                                しがやや間接的）
+                           似やすいため差別化が必要）
+
+
+
+
+                                    続けてください。次に en-/em- と ex- を同じ形式で
+                                    出力してください。
+
+{
+"prefix": "en",
+"added": [
+{
+"word": "enable",
+"meaning": "可能にする",
+"parts": [{"t": "en-", "g": "〜にする"}, {"t": "able", "g": "できる"}],
+"how": "「できるようにする」→「可能にする」",
+"example": {"en": "This app enables you to learn vocabulary fast.", "ja": "このアプリを使うと
+語彙を素早く学べる。"},
+"note": ""
+},
+{
+"word": "enrich",
+"meaning": "豊かにする",
+"parts": [{"t": "en-", "g": "〜にする"}, {"t": "rich", "g": "豊かな"}],
+"how": "「豊かにする」→「豊かにする」",
+"example": {"en": "Traveling can enrich your life.", "ja": "旅行はあなたの人生を豊かに
+しうる。"},
+"note": ""
+},
+{
+"word": "enlarge",
+"meaning": "拡大する",
+"parts": [{"t": "en-", "g": "〜にする"}, {"t": "large", "g": "大きい"}],
+"how": "「大きくする」→「拡大する」",
+"example": {"en": "Please enlarge the photo so we can see it.", "ja": "見えるように写真を
+拡大してください。"},
+"note": ""
+},
+{
+"word": "ensure",
+"meaning": "確実にする",
+"parts": [{"t": "en-", "g": "〜にする"}, {"t": "sure", "g": "確かな"}],
+"how": "「確かにする」→「確実にする」",
+"example": {"en": "Check the door to ensure it is locked.", "ja": "鍵がかかっているか確かめる
+ためにドアを確認しなさい。"},
+
+"note": ""
+},
+{
+"word": "endanger",
+"meaning": "危険にさらす",
+"parts": [{"t": "en-", "g": "〜にする"}, {"t": "danger", "g": "危険"}],
+"how": "「危険な状態にする」→「危険にさらす」",
+"example": {"en": "Pollution endangers sea turtles.", "ja": "汚染はウミガメを危険に
+さらす。"},
+"note": ""
+},
+{
+"word": "encode",
+"meaning": "符号化する",
+"parts": [{"t": "en-", "g": "中に・〜にする"}, {"t": "code", "g": "暗号・記号"}],
+"how": "「記号の中に入れる」→「符号化する」",
+"example": {"en": "The system encodes your password automatically.", "ja": "そのシステムは
+パスワードを自動で符号化する。"},
+"note": "抽象的な処理なので、鍵や暗号箱に文字が入る絵にするとよい。"
+},
+{
+"word": "encircle",
+"meaning": "囲む",
+"parts": [{"t": "en-", "g": "中に・〜にする"}, {"t": "circle", "g": "円"}],
+"how": "「円の中に入れる」→「囲む」",
+"example": {"en": "High mountains encircle the small village.", "ja": "高い山々がその小さな
+村を囲んでいる。"},
+"note": ""
+},
+{
+"word": "enclose",
+"meaning": "同封する・囲む",
+"parts": [{"t": "en-", "g": "中に"}, {"t": "close", "g": "閉じる"}],
+"how": "「中に閉じて入れる」→「同封する・囲む」",
+"example": {"en": "I enclosed a photo with the letter.", "ja": "手紙に写真を同封した。"},
+"note": ""
+},
+
+{
+"word": "embed",
+"meaning": "埋め込む",
+"parts": [{"t": "em-", "g": "中に"}, {"t": "bed", "g": "床・土台"}],
+"how": "「土台の中に収める」→「埋め込む」",
+"example": {"en": "You can embed a video in the blog post.", "ja": "ブログ記事に動画を
+埋め込める。"},
+"note": ""
+},
+{
+"word": "empower",
+"meaning": "力を与える",
+"parts": [{"t": "em-", "g": "〜にする"}, {"t": "power", "g": "力"}],
+"how": "「力を持たせる」→「力を与える」",
+"example": {"en": "Education empowers people to make choices.", "ja": "教育は人々に
+選択する力を与える。"},
+"note": "抽象的な概念のため、光やバッテリーがチャージされるピクトグラムが
+向きやすい。"
+},
+{
+"word": "employ",
+"meaning": "雇う",
+"parts": [{"t": "em-", "g": "中に"}, {"t": "ploy", "g": "折る・畳む"}],
+"how": null,
+"example": {"en": "The cafe employs ten part-time workers.", "ja": "そのカフェは10人の
+アルバイトを雇っている。"},
+"note": "分解は古フランス語由来で、現代英語の ploy と直接つながらないため how は
+null。"
+},
+{
+"word": "embrace",
+"meaning": "抱きしめる",
+"parts": [{"t": "em-", "g": "中に"}, {"t": "brace", "g": "腕・支え"}],
+"how": "「腕の中に抱える」→「抱きしめる」",
+"example": {"en": "The mother embraced her child at the station.", "ja": "母親は駅で子どもを
+抱きしめた。"},
+"note": ""
+
+},
+{
+"word": "entitle",
+"meaning": "題名をつける・権利を与える",
+"parts": [{"t": "en-", "g": "〜にする"}, {"t": "title", "g": "題名"}],
+"how": "「題名を与える」→「題名をつける」",
+"example": {"en": "The book is entitled 'Morning Light.'", "ja": "その本は「朝の光」と
+題されている。"},
+"note": ""
+},
+{
+"word": "endear",
+"meaning": "好かせる・慕わせる",
+"parts": [{"t": "en-", "g": "〜にする"}, {"t": "dear", "g": "大切な・親愛な"}],
+"how": "「大切な存在にする」→「好かせる」",
+"example": {"en": "Her kindness endeared her to everyone.", "ja": "彼女の優しさはみんなに
+好かれた。"},
+"note": "感情や関係性の変化を表すため、絵にしにくい。"
+},
+{
+"word": "enlist",
+"meaning": "入隊する・協力を求める",
+"parts": [{"t": "en-", "g": "中に"}, {"t": "list", "g": "名簿"}],
+"how": "「名簿の中に入れる」→「入隊する・協力を求める」",
+"example": {"en": "We enlisted volunteers for the cleanup.", "ja": "清掃のために
+ボランティアの協力を求めた。"},
+"note": ""
+},
+{
+"word": "entangle",
+"meaning": "絡ませる",
+"parts": [{"t": "en-", "g": "中に"}, {"t": "tangle", "g": "もつれ"}],
+"how": "「もつれの中に入れる」→「絡ませる」",
+"example": {"en": "The fishing line became entangled in the weeds.", "ja": "釣り糸が水草に
+絡まった。"},
+"note": ""
+},
+
+{
+"word": "engulf",
+"meaning": "飲み込む・覆い尽くす",
+"parts": [{"t": "en-", "g": "中に"}, {"t": "gulf", "g": "深い穴・湾"}],
+"how": "「深い流れの中に取り込む」→「飲み込む」",
+"example": {"en": "Dark smoke engulfed the building.", "ja": "黒い煙がその建物を
+飲み込んだ。"},
+"note": ""
+},
+{
+"word": "enrage",
+"meaning": "激怒させる",
+"parts": [{"t": "en-", "g": "〜にする"}, {"t": "rage", "g": "激怒"}],
+"how": "「激怒した状態にする」→「激怒させる」",
+"example": {"en": "The unfair rule enraged the fans.", "ja": "その不公平なルールはファンを
+激怒させた。"},
+"note": ""
+},
+{
+"word": "engrave",
+"meaning": "彫り込む",
+"parts": [{"t": "en-", "g": "中に"}, {"t": "grave", "g": "刻む・墓"}],
+"how": "「表面の中に刻み込む」→「彫り込む」",
+"example": {"en": "They engraved the date inside the ring.", "ja": "彼らは指輪の内側に日付を
+彫り込んだ。"},
+"note": ""
+},
+{
+"word": "enact",
+"meaning": "制定する",
+"parts": [{"t": "en-", "g": "〜にする"}, {"t": "act", "g": "行為・法律"}],
+"how": "「法として形にする」→「制定する」",
+"example": {"en": "Parliament enacted a new safety law.", "ja": "議会は新しい安全法を
+制定した。"},
+"note": "制度や手続きを表す語のため、ハンコや法律書の絵での補助が必要。"
+}
+
+]
+}
+
+{
+"prefix": "ex",
+"added": [
+{
+"word": "exit",
+"meaning": "出口・退出する",
+"parts": [{"t": "ex-", "g": "外へ"}, {"t": "it", "g": "行く"}],
+"how": "「外へ行く」→「出口・退出する」",
+"example": {"en": "Please use the emergency exit.", "ja": "非常口をご利用ください。"},
+"note": ""
+},
+{
+"word": "expand",
+"meaning": "広げる・膨張する",
+"parts": [{"t": "ex-", "g": "外へ"}, {"t": "pand", "g": "広げる"}],
+"how": "「外へ広げる」→「広げる・膨張する」",
+"example": {"en": "Water expands when it freezes.", "ja": "水は凍ると膨張する。"},
+"note": ""
+},
+{
+"word": "extend",
+"meaning": "伸ばす・延長する",
+"parts": [{"t": "ex-", "g": "外へ"}, {"t": "tend", "g": "伸ばす"}],
+"how": "「外へ伸ばす」→「伸ばす・延長する」",
+"example": {"en": "Can you extend the deadline by two days?", "ja": "締め切りを
+2日延ばせますか。"},
+"note": ""
+},
+{
+"word": "extract",
+"meaning": "抽出する・引き抜く",
+"parts": [{"t": "ex-", "g": "外へ"}, {"t": "tract", "g": "引く"}],
+"how": "「外へ引き抜く」→「抽出する・引き抜く」",
+"example": {"en": "Vanilla extract adds a nice flavor.", "ja": "バニラエッセンスはよい風味を
+加える。"},
+
+"note": ""
+},
+{
+"word": "exclude",
+"meaning": "除外する",
+"parts": [{"t": "ex-", "g": "外へ"}, {"t": "clude", "g": "閉じる"}],
+"how": "「外に閉め出す」→「除外する」",
+"example": {"en": "The price excludes tax.", "ja": "その価格には税金が含まれない。"},
+"note": ""
+},
+{
+"word": "explode",
+"meaning": "爆発する",
+"parts": [{"t": "ex-", "g": "外へ"}, {"t": "plode", "g": "叩く・音を立てる"}],
+"how": "「外へ向かって破裂する」→「爆発する」",
+"example": {"en": "The balloon exploded with a loud bang.", "ja": "風船が大きな音を立てて
+破裂した。"},
+"note": ""
+},
+{
+"word": "expose",
+"meaning": "さらす・露出する",
+"parts": [{"t": "ex-", "g": "外へ"}, {"t": "pose", "g": "置く"}],
+"how": "「外にさらして置く」→「さらす・露出する」",
+"example": {"en": "Do not expose the film to direct sunlight.", "ja": "フィルムを直射日光に
+さらさないでください。"},
+"note": ""
+},
+{
+"word": "exhale",
+"meaning": "息を吐く",
+"parts": [{"t": "ex-", "g": "外へ"}, {"t": "hale", "g": "息をする"}],
+"how": "「外へ息を出す」→「息を吐く」",
+"example": {"en": "Inhale deeply, then exhale slowly.", "ja": "深く息を吸い、それからゆっくり
+吐きなさい。"},
+"note": ""
+},
+
+{
+"word": "exhaust",
+"meaning": "疲れ果てさせる・使い果たす",
+"parts": [{"t": "ex-", "g": "外へ"}, {"t": "haust", "g": "汲み出す"}],
+"how": "「力を外へ汲み尽くす」→「疲れ果てさせる」",
+"example": {"en": "The long hike exhausted everyone.", "ja": "長いハイキングでみんな
+疲れ果てた。"},
+"note": ""
+},
+{
+"word": "exile",
+"meaning": "追放する・亡命",
+"parts": [{"t": "ex-", "g": "外へ"}, {"t": "ile", "g": "土地・国"}],
+"how": "「国や土地の外へ出す」→「追放する」",
+"example": {"en": "He lived in exile for ten years.", "ja": "彼は10年間亡命生活を送った。"},
+"note": ""
+},
+{
+"word": "expel",
+"meaning": "追い出す・退学させる",
+"parts": [{"t": "ex-", "g": "外へ"}, {"t": "pel", "g": "押す・追いやる"}],
+"how": "「外へ押し出す」→「追い出す」",
+"example": {"en": "The lungs expel air when you breathe out.", "ja": "息を吐くと肺が空気を
+押し出す。"},
+"note": ""
+},
+{
+"word": "exhibit",
+"meaning": "展示する",
+"parts": [{"t": "ex-", "g": "外へ"}, {"t": "hibit", "g": "持つ・保つ"}],
+"how": "「外に向けて差し出す」→「展示する」",
+"example": {"en": "Her paintings are exhibited at the museum.", "ja": "彼女の絵は美術館に
+展示されている。"},
+"note": ""
+},
+{
+"word": "expandable",
+
+"meaning": "拡張可能な",
+"parts": [{"t": "ex-", "g": "外へ"}, {"t": "pand", "g": "広げる"}],
+"how": "「外へ広げられる」→「拡張可能な」",
+"example": {"en": "This suitcase has an expandable zipper.", "ja": "このスーツケースは
+拡張できるファスナーがついている。"},
+"note": "expand と意味が重なるため、絵ではファスナーや棚が伸びる構造で差別化すると
+よい。"
+},
+{
+"word": "excrete",
+"meaning": "排出する",
+"parts": [{"t": "ex-", "g": "外へ"}, {"t": "crete", "g": "ふるい分ける"}],
+"how": "「外へふるい出す」→「排出する」",
+"example": {"en": "Plants excrete oxygen during photosynthesis.", "ja": "植物は光合成の間に
+酸素を排出する。"},
+"note": ""
+},
+{
+"word": "extinguish",
+"meaning": "消す",
+"parts": [{"t": "ex-", "g": "外へ・完全に"}, {"t": "tinguish", "g": "刺す・消す"}],
+"how": "「火を完全に消す」→「消す」",
+"example": {"en": "Firefighters extinguished the blaze quickly.", "ja": "消防士たちは素早く炎を
+消した。"},
+"note": ""
+},
+{
+"word": "exhume",
+"meaning": "掘り起こす",
+"parts": [{"t": "ex-", "g": "外へ"}, {"t": "hume", "g": "土・地面"}],
+"how": "「土の外へ出す」→「掘り起こす」",
+"example": {"en": "Archaeologists exhumed ancient tools.", "ja": "考古学者たちは古代の
+道具を掘り起こした。"},
+"note": "やや専門的・法医学的な文脈で使われやすいため、一般語彙としては注意が
+必要。"
+},
+{
+
+"word": "exterior",
+"meaning": "外部・外側",
+"parts": [{"t": "ex-", "g": "外へ"}, {"t": "terior", "g": "比較級（〜側の）"}],
+"how": "「外側の部分」→「外部・外側」",
+"example": {"en": "The exterior of the house is painted white.", "ja": "家の外側は白く
+塗られている。"},
+"note": ""
+},
+{
+"word": "exodus",
+"meaning": "大量流出・大移動",
+"parts": [{"t": "ex-", "g": "外へ"}, {"t": "odus", "g": "道・旅"}],
+"how": "「外へ向かう大移動」→「大量流出」",
+"example": {"en": "There was an exodus of commuters at five.", "ja": "5時に通勤客の大移動が
+あった。"},
+"note": ""
+},
+{
+"word": "exfoliate",
+"meaning": "角質を取り除く・はがす",
+"parts": [{"t": "ex-", "g": "外へ"}, {"t": "foliate", "g": "葉・薄片"}],
+"how": "「薄片を外へはがす」→「角質を取り除く」",
+"example": {"en": "Use a gentle scrub to exfoliate your skin.", "ja": "肌を角質ケアするには
+優しいスクラブを使いなさい。"},
+"note": ""
+},
+{
+"word": "extricate",
+"meaning": "救出する・引き出す",
+"parts": [{"t": "ex-", "g": "外へ"}, {"t": "tricate", "g": "もつれ・罠"}],
+"how": "「もつれの外へ引き出す」→「救出する」",
+"example": {"en": "Rescuers worked to extricate the driver.", "ja": "救助隊は運転手を
+救出しようとした。"},
+"note": ""
+}
+]
+}
+
+確認表（第2回：en-/em-、ex-）
+
+接頭辞            追加          絵にしにくい単語・理由                                               分解が不確かな単語・理由
+               語数
+
+en-/em-        20          endear（感情や好意の変化を表すた                                       employ（古フランス語由来で現
+
+
+
+                                    続けてください。次に extra- と mis- を同じ形式で
+                                    出力してください。
+
+
+{
+"prefix": "extra",
+"added": [
+{
+"word": "extraordinary",
+"meaning": "並外れた・驚くべき",
+"parts": [{"t": "extra-", "g": "外に・超えて"}, {"t": "ordinary", "g": "普通の"}],
+"how": "「普通を超えた」→「並外れた・驚くべき」",
+"example": {"en": "She has an extraordinary memory.", "ja": "彼女は並外れた記憶力を
+持っている。"},
+"note": "英検準1級寄りの語。抽象的な評価語のため、ピクトグラムでは星や枠を
+突き抜ける表現にするとよい。"
+},
+{
+"word": "extracurricular",
+"meaning": "課外の・正課外の",
+"parts": [{"t": "extra-", "g": "外に・余分に"}, {"t": "curricular", "g": "教育課程の"}],
+"how": "「授業の枠外の」→「課外の」",
+"example": {"en": "Students join extracurricular clubs after school.", "ja": "生徒たちは
+放課後に課外クラブに参加する。"},
+"note": "英検準1級寄りの語。"
+},
+
+{
+"word": "extramarital",
+"meaning": "婚外の",
+"parts": [{"t": "extra-", "g": "外に"}, {"t": "marital", "g": "結婚の"}],
+"how": "「結婚の枠外の」→「婚外の」",
+"example": {"en": "The scandal involved an extramarital affair.", "ja": "そのスキャンダルは
+婚外交渉に関わっていた。"},
+"note": "人間関係・制度の語のため絵にしにくい。一般単語帳では優先度を下げても
+よい。"
+},
+{
+"word": "extraterrestrial",
+"meaning": "地球外の・宇宙人",
+"parts": [{"t": "extra-", "g": "外に"}, {"t": "terrestrial", "g": "地球の"}],
+"how": "「地球の外の」→「地球外の・宇宙人」",
+"example": {"en": "Scientists search for signs of extraterrestrial life.", "ja": "科学者たちは
+地球外生命の兆候を探している。"},
+"note": ""
+},
+{
+"word": "extrovert",
+"meaning": "外交的な人",
+"parts": [{"t": "extro-", "g": "外へ"}, {"t": "vert", "g": "向ける"}],
+"how": "「関心を外へ向ける人」→「外交的な人」",
+"example": {"en": "He is an extrovert who loves parties.", "ja": "彼はパーティーが大好きな
+外交的な人だ。"},
+"note": "extra- の異形態 extro- を含む語。"
+},
+{
+"word": "extravagant",
+"meaning": "贅沢すぎる・法外な",
+"parts": [{"t": "extra-", "g": "外に・超えて"}, {"t": "vagant", "g": "さまよう"}],
+"how": "「枠を超えてさまよう」→「贅沢すぎる」",
+"example": {"en": "They spent an extravagant amount on the wedding.", "ja": "彼らは結婚式に
+法外な金額を使った。"},
+"note": "抽象的な度合いを表すため、お金が溢れる絵などで補助が必要。"
+},
+
+{
+"word": "extrapolate",
+"meaning": "外挿する・推測する",
+"parts": [{"t": "extra-", "g": "外に"}, {"t": "polate", "g": "磨く・整える"}],
+"how": null,
+"example": {"en": "We can extrapolate the trend from past data.", "ja": "過去のデータから
+傾向を推測できる。"},
+"note": "統計・数学寄りの専門語。語源の橋渡しが直接的ではないため how は null。"
+},
+{
+"word": "extroverted",
+"meaning": "外向的な",
+"parts": [{"t": "extro-", "g": "外へ"}, {"t": "verted", "g": "向けられた"}],
+"how": "「外へ向けられた」→「外向的な」",
+"example": {"en": "She is more extroverted than her brother.", "ja": "彼女は兄よりも
+外向的だ。"},
+"note": "extrovert と意味が重なるため、品詞やクイズ選択肢での併存に注意。"
+},
+{
+"word": "extravagance",
+"meaning": "浪費・贅沢",
+"parts": [{"t": "extra-", "g": "外に・超えて"}, {"t": "vagance", "g": "さまようこと"}],
+"how": "「限度を超えて広がる状態」→「浪費・贅沢」",
+"example": {"en": "Her shopping extravagances worried her family.", "ja": "彼女の買い物での
+浪費は家族を心配させた。"},
+"note": "extravagant と意味が近い。"
+},
+{
+"word": "extrasensory",
+"meaning": "超感覚の",
+"parts": [{"t": "extra-", "g": "外に・超えて"}, {"t": "sensory", "g": "感覚の"}],
+"how": "「通常の感覚を超えた」→「超感覚の」",
+"example": {"en": "The story features a character with extrasensory powers.", "ja": "その
+物語には超感覚の力を持つ登場人物が出る。"},
+"note": "やや特殊・フィクション寄りの語。"
+},
+{
+
+"word": "extradite",
+"meaning": "身柄を引き渡す",
+"parts": [{"t": "ex-", "g": "外へ"}, {"t": "tradite", "g": "渡す"}],
+"how": "「国境の外へ引き渡す」→「身柄を引き渡す」",
+"example": {"en": "The suspect was extradited to face trial.", "ja": "容疑者は裁判を受ける
+ために身柄を引き渡された。"},
+"note": "法律用語に近く、extra- ではなく ex-＋tradite 由来。絵にしにくい。"
+},
+{
+"word": "extravert",
+"meaning": "外向的な人",
+"parts": [{"t": "extra-", "g": "外へ"}, {"t": "vert", "g": "向ける"}],
+"how": "「外へ向ける人」→「外向的な人」",
+"example": {"en": "An extravert usually recharges by meeting friends.", "ja": "外向的な人は
+通常、友人と会って元気を取り戻す。"},
+"note": "extrovert の別表記。重複回避のため運用上はどちらか一方に絞るのが望ましい。"
+}
+]
+}
+
+{
+"prefix": "mis",
+"added": [
+{
+"word": "misuse",
+"meaning": "誤用する・悪用する",
+"parts": [{"t": "mis-", "g": "誤って"}, {"t": "use", "g": "使う"}],
+"how": "「誤って使う」→「誤用する」",
+"example": {"en": "Do not misuse the emergency button.", "ja": "非常ボタンを
+誤用しないでください。"},
+"note": ""
+},
+{
+"word": "misplace",
+"meaning": "置き忘れる",
+"parts": [{"t": "mis-", "g": "誤って"}, {"t": "place", "g": "置く"}],
+"how": "「誤って置く」→「置き忘れる」",
+"example": {"en": "I misplaced my keys somewhere in the room.", "ja": "部屋のどこかに鍵を
+
+置き忘れてしまった。"},
+"note": ""
+},
+{
+"word": "misspell",
+"meaning": "つづりを間違える",
+"parts": [{"t": "mis-", "g": "誤って"}, {"t": "spell", "g": "つづる"}],
+"how": "「誤ってつづる」→「つづりを間違える」",
+"example": {"en": "Students often misspell 'receive.'", "ja": "生徒たちは receive のつづりを
+よく間違える。"},
+"note": ""
+},
+{
+"word": "misread",
+"meaning": "読み間違える",
+"parts": [{"t": "mis-", "g": "誤って"}, {"t": "read", "g": "読む"}],
+"how": "「誤って読む」→「読み間違える」",
+"example": {"en": "I misread the train schedule.", "ja": "電車の時刻表を読み間違えた。"},
+"note": ""
+},
+{
+"word": "misjudge",
+"meaning": "判断を誤る",
+"parts": [{"t": "mis-", "g": "誤って"}, {"t": "judge", "g": "判断する"}],
+"how": "「誤って判断する」→「判断を誤る」",
+"example": {"en": "Never misjudge someone by their appearance.", "ja": "見た目で人を
+判断してはいけない。"},
+"note": ""
+},
+{
+"word": "misfortune",
+"meaning": "不運・災難",
+"parts": [{"t": "mis-", "g": "誤って・悪く"}, {"t": "fortune", "g": "運"}],
+"how": "「悪い運」→「不運・災難」",
+"example": {"en": "They suffered a series of misfortunes.", "ja": "彼らは一連の不運に
+見舞われた。"},
+"note": ""
+
+},
+{
+"word": "mistrust",
+"meaning": "信用しない・不信感",
+"parts": [{"t": "mis-", "g": "誤って・否定"}, {"t": "trust", "g": "信用する"}],
+"how": "「信用しないこと」→「不信感」",
+"example": {"en": "There was deep mistrust between the two sides.", "ja": "双方の間には深い
+不信感があった。"},
+"note": ""
+},
+{
+"word": "misinform",
+"meaning": "誤った情報を与える",
+"parts": [{"t": "mis-", "g": "誤って"}, {"t": "inform", "g": "知らせる"}],
+"how": "「誤って知らせる」→「誤った情報を与える」",
+"example": {"en": "The brochure misinformed visitors about the hours.", "ja": "その
+パンフレットは営業時間について誤った情報を載せていた。"},
+"note": "mislead と意味が重なりやすいので注意。"
+},
+{
+"word": "misinterpret",
+"meaning": "誤解する・誤って解釈する",
+"parts": [{"t": "mis-", "g": "誤って"}, {"t": "interpret", "g": "解釈する"}],
+"how": "「誤って解釈する」→「誤解する」",
+"example": {"en": "His silence was misinterpreted as agreement.", "ja": "彼の沈黙は同意と
+誤解された。"},
+"note": "misunderstand と意味が重なる。"
+},
+{
+"word": "misbehave",
+"meaning": "行儀悪く振る舞う",
+"parts": [{"t": "mis-", "g": "誤って・悪く"}, {"t": "behave", "g": "振る舞う"}],
+"how": "「悪く振る舞う」→「行儀悪く振る舞う」",
+"example": {"en": "The children began to misbehave in class.", "ja": "子どもたちは授業中に
+悪ふざけをし始めた。"},
+"note": ""
+},
+
+{
+"word": "miscalculate",
+"meaning": "計算を間違える",
+"parts": [{"t": "mis-", "g": "誤って"}, {"t": "calculate", "g": "計算する"}],
+"how": "「誤って計算する」→「計算を間違える」",
+"example": {"en": "We miscalculated the cost of the trip.", "ja": "私たちは旅行の費用を計算間
+違えした。"},
+"note": ""
+},
+{
+"word": "misprint",
+"meaning": "誤植・印刷ミス",
+"parts": [{"t": "mis-", "g": "誤って"}, {"t": "print", "g": "印刷する"}],
+"how": "「誤って印刷すること」→「誤植」",
+"example": {"en": "There is a misprint on page twelve.", "ja": "12ページに誤植がある。"},
+"note": ""
+},
+{
+"word": "mismatch",
+"meaning": "不釣り合い・ミスマッチ",
+"parts": [{"t": "mis-", "g": "誤って"}, {"t": "match", "g": "合わせる"}],
+"how": "「合わない組み合わせ」→「不釣り合い」",
+"example": {"en": "The socks were a mismatch of colors.", "ja": "その靴下は色の組み合わせが
+合っていなかった。"},
+"note": ""
+},
+{
+"word": "mismanage",
+"meaning": "ずさんに管理する",
+"parts": [{"t": "mis-", "g": "誤って"}, {"t": "manage", "g": "管理する"}],
+"how": "「誤って管理する」→「ずさんに管理する」",
+"example": {"en": "The company was mismanaged for years.", "ja": "その会社は
+何年もずさんに経営されていた。"},
+"note": ""
+},
+{
+"word": "misdirect",
+
+"meaning": "誤った方向へ向ける",
+"parts": [{"t": "mis-", "g": "誤って"}, {"t": "direct", "g": "向ける"}],
+"how": "「誤った方向に向ける」→「誤った方向へ向ける」",
+"example": {"en": "The sign misdirected tourists to the wrong gate.", "ja": "その標識は
+観光客を間違った門へ案内してしまった。"},
+"note": ""
+},
+{
+"word": "misquote",
+"meaning": "引用を間違える",
+"parts": [{"t": "mis-", "g": "誤って"}, {"t": "quote", "g": "引用する"}],
+"how": "「誤って引用する」→「引用を間違える」",
+"example": {"en": "The article misquoted the mayor.", "ja": "その記事は市長の発言を誤って
+引用した。"},
+"note": ""
+},
+{
+"word": "mishear",
+"meaning": "聞き間違える",
+"parts": [{"t": "mis-", "g": "誤って"}, {"t": "hear", "g": "聞く"}],
+"how": "「誤って聞く」→「聞き間違える」",
+"example": {"en": "I must have misheard your phone number.", "ja": "電話番号を
+聞き間違えたに違いない。"},
+"note": ""
+},
+{
+"word": "miscount",
+"meaning": "数え間違える",
+"parts": [{"t": "mis-", "g": "誤って"}, {"t": "count", "g": "数える"}],
+"how": "「誤って数える」→「数え間違える」",
+"example": {"en": "The cashier miscounted the change.", "ja": "レジ係はお釣りを
+数え間違えた。"},
+"note": ""
+},
+{
+"word": "misstep",
+"meaning": "踏み外し・失策",
+
+"parts": [{"t": "mis-", "g": "誤って"}, {"t": "step", "g": "踏み出す・一歩"}],
+"how": "「誤った一歩」→「踏み外し・失策」",
+"example": {"en": "One misstep on the stairs could be dangerous.", "ja": "階段で
+一歩踏み外すと危険かもしれない。"},
+"note": ""
+},
+{
+"word": "misspend",
+"meaning": "浪費する・使い間違える",
+"parts": [{"t": "mis-", "g": "誤って"}, {"t": "spend", "g": "使う・費やす"}],
+"how": "「誤って使う」→「浪費する」",
+"example": {"en": "Do not misspend your allowance.", "ja": "お小遣いを
+無駄遣いしてはいけない。"},
+"note": ""
+}
+]
+}
+
+確認表（第3回：extra-、mis-）
+
+接頭           追          絵にしにくい単語・理由                                                 分解が不確かな単語・理由
+辞            加
+             語
+             数
+
+extra-       12語        extramarital（制度・関係性の語）、                                     extrapolate（語源の橋渡しが直接
+                        extrapolate（統計・数学寄りの抽象                                      的ではないため how を null に設
+                        操作）、extradite（法律用語に近く絵                                      定）、extradite（extra- ではなく
+                        にしにくい）                                                      ex-＋tradite 由来で接頭辞の扱いに
+                                                                                    注意）
+
+                                    続けてください。最後に with- を同じ形式で
+                                    出力してください。その後、7つの接頭辞すべてについての
+                                    最終確認表もつけてください。
+
+
+{
+"prefix": "with",
+"added": [
+{
+"word": "withdraw",
+"meaning": "引き出す・撤回する",
+"parts": [{"t": "with-", "g": "離れて・後ろへ"}, {"t": "draw", "g": "引く"}],
+"how": "「後ろへ引く」→「引き出す・撤回する」",
+"example": {"en": "I withdrew some cash from the ATM.", "ja": "ATMから現金をいくらか
+引き出した。"},
+"note": ""
+},
+{
+"word": "withstand",
+"meaning": "耐える・持ちこたえる",
+"parts": [{"t": "with-", "g": "逆らって・対抗して"}, {"t": "stand", "g": "立つ"}],
+"how": "「逆らって立ち向かう」→「耐える・持ちこたえる」",
+"example": {"en": "The bridge can withstand strong earthquakes.", "ja": "その橋は強い地震に
+耐えられる。"},
+"note": ""
+},
+{
+"word": "withdrawable",
+"meaning": "引き出し可能な",
+"parts": [{"t": "with-", "g": "離れて・後ろへ"}, {"t": "draw", "g": "引く"}],
+"how": "「後ろへ引き出せる」→「引き出し可能な」",
+"example": {"en": "The funds are withdrawable without penalty.", "ja": "その資金は
+手数料なしで引き出し可能だ。"},
+"note": "withdraw と意味が重なりやすいため、クイズ選択肢での併存に注意。"
+}
+
+]
+}
+
+最終確認表（全7接頭辞）
+
+接頭辞          追        絵にしにくい単語・理由                                      分解が不確かな単語・理由
+             加
+             語
+             数
+
+co-/con-     20       co-founder（役割の概念のため、握                            なし（ただし company は「パ
+             語        手や会社を建てる絵での表現が必                                  ン」の語源と現代の意味の橋渡し
+                      要）、collaborate（cooperateと絵が                      がやや間接的）
+                      似やすいため差別化が必要）
+
+de-          20       decline（decreaseと意味が重なるた                         delay（古フランス語由来のた
+             語        め、坂道や断るポーズでの区別が必                                 め、現代英語の lay と直接つなげ
+                      要）                                               ず how を null に設定）
+
+en-/em-      20       endear（感情や好意の変化を表すた                              employ（古フランス語由来で現
+             語        め）、empower（抽象的な概念のた                              代英語の ploy と直接つながらな
+                      め）、enact（制度・手続きのため）                              いため how を null に設定）
+
+ex-          20       expandable（expandと意味が重なり                         なし
+             語        やすく、構造の違いを見せる工夫が
+                      必要）、exhume（やや特殊・専門的
+                      な文脈になりやすい）
+
+extra-       12語      extramarital（制度・関係性の語）、                          extrapolate（語源の橋渡しが直
+                      extrapolate（統計・数学寄りの抽象                           接的ではないため how を null に
+                      操作）、extradite（法律用語に近く絵                           設定）、extradite（extra- ではな
+                      にしにくい）                                           く ex-＋tradite 由来で接頭辞の扱
+                                                                       いに注意）
+
+接頭辞      追     絵にしにくい単語・理由                      分解が不確かな単語・理由
+         加
+         語
+         数
+
+mis-     20    misinterpret（misunderstandと意味    なし
+         語     が重なる）     misinform（misleadと意
+

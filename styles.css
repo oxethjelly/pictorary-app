@@ -98,6 +98,7 @@ button {
 
 /* ---- home: prefix list ---- */
 .progress-line { font-size: 15px; color: var(--muted); }
+.grade-heading { margin: 24px 0 4px; font-size: 20px; color: var(--gold); }
 .prefix-card {
   display: flex;
   align-items: center;
