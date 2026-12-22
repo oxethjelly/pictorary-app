@@ -46,18 +46,6 @@ function packById(id) {
     || (DATA.suffixes || []).find(p => p.id === id);
 }
 function prefixById(id) { return packById(id); }
-function isPre2(prefix) { return prefix.id.startsWith('pre2-'); }
-function isSuffix(pack) { return pack.kind === 'suffix'; }
-/* 難易度（星5つ形式）：3級パック ★1、準2級パック ★2。
- * マッピング（将来の級も同じ形）：準2級プラス ★2、2級 ★3、準1級 ★4、1級 ★5。
- * 英検の級名は UI に出さない（ユーザー決定 2026-12-22 22:30）。
- * stars フィールドがあるパックはそれを使い、ない接頭辞パックは
- * 従来どおり id から判定する（v1.3.0 までのデータと互換）。 */
-function stars(n) { return '★'.repeat(n) + '☆'.repeat(5 - n); }
-function packStars(pack) {
-  return pack.stars ?? (isPre2(pack) ? 2 : 1);
-}
-function gradeStars(pack) { return stars(packStars(pack)); }
 /* 頻度・レベル表示（v1.3.0）：ある部分だけを出す。
  * 頻度 高 · A2 / 頻度 中 / A2 / （どちらもなし → 何も出さない）。 */
 function corpusMark(w) {
@@ -112,8 +100,9 @@ function renderHome() {
       rec = p; recKey = key;
     }
   }
-  // ホームのカードは種別（接頭辞／接尾辞）と星ごとに分ける。
-  // 見出しは星表示（★☆☆☆☆ / ★★☆☆☆）。級名は UI に出さない。
+  // ホームのカードは種別（接頭辞／接尾辞）で分けるだけ。
+  // 難易度の表示はなし（ユーザー決定 2026-12-23：星をなくす）。
+  // カードの並びはデータ順＝つぎへのチェーン順（学習の順番）。
   const cardFor = (p) => {
     const n = learnedCount(p);
     const best = quizBest[p.id];
@@ -125,31 +114,17 @@ function renderHome() {
       <span class="p-text">
         <span class="p-label" lang="en">${esc(p.label)}</span>
         <span class="p-meaning">${esc(p.meaning)}</span>
-        <span class="p-stars" aria-label="難易度${packStars(p)}">${gradeStars(p)}</span>
         <span class="p-progress">覚えた ${n}/${p.words.length}${best !== undefined ? `<br>クイズ最高 ${best}/6` : ''}</span>
       </span>
     </button>`;
   };
-  // 星の値ごとにカードをまとめる（昇順）。
-  const grouped = (list) => {
-    const byStars = new Map();
-    for (const p of list) {
-      const s = packStars(p);
-      if (!byStars.has(s)) byStars.set(s, []);
-      byStars.get(s).push(p);
-    }
-    return [...byStars.entries()].sort((a, b) => a[0] - b[0])
-      .map(([s, ps]) =>
-        `<h2 class="grade-heading">${stars(s)}</h2>${ps.map(cardFor).join('')}`).join('');
-  };
   const prefixSection = DATA.prefixes.length > 0
-    ? `<h2>接頭辞</h2>${grouped(DATA.prefixes)}` : '';
+    ? `<h2>接頭辞</h2>${DATA.prefixes.map(cardFor).join('')}` : '';
   const suffixSection = (DATA.suffixes || []).length > 0
-    ? `<h2>接尾辞</h2>${grouped(DATA.suffixes)}` : '';
+    ? `<h2>接尾辞</h2>${DATA.suffixes.map(cardFor).join('')}` : '';
   screen.innerHTML = `
     <div class="card">
       <p class="progress-line">覚えた単語 ${total}/${totalWords()}</p>
-      <p class="legend">★は難易度です。★1が一番やさしく、★5が一番むずかしいです。</p>
       <p>絵を見れば意味が分かり、接頭辞・接尾辞の意味が分かればまとめて覚えられます。</p>
       <button type="button" class="btn btn-blue" data-act="quiz" data-arg="${rec.id}">今日の3分をはじめる：${esc(rec.label)}</button>
     </div>
@@ -159,6 +134,13 @@ function renderHome() {
 }
 
 /* ---------- prefix page (tree card; NO prefix picto card) ---------- */
+/* まとめ長編（3級コンピレーション）に含まれるパックの固定集合。
+ * 3級の7接頭辞＋10接尾辞。3級は完成済みで増えない。 */
+const GRADE3_COMPILATION = new Set([
+  'inter', 'down', 'a', 'under', 'pro', 'cent', 'up',
+  'suf-ful', 'suf-less', 'suf-eror', 'suf-ly', 'suf-y',
+  'suf-ish', 'suf-en', 'suf-ness', 'suf-ment', 'suf-ous',
+]);
 function renderPrefix() {
   const p = packById(route.prefixId);
   if (!p) { go({ name: 'home' }); return; }
@@ -173,7 +155,6 @@ function renderPrefix() {
     ${backBtn('ホームへ戻る', 'home')}
     <div class="card">
       <span class="tree-chip" lang="en">${esc(p.label)}</span> <span style="font-size:20px;font-weight:700">＝ ${esc(p.meaning)}</span>
-      <p class="grade-stars" aria-label="難易度${packStars(p)}">${gradeStars(p)}</p>
       <p>${esc(p.statement)}</p>
       ${rows}
       <p>1つの語源で、${p.words.length}つの単語が覚えられます。</p>
@@ -184,16 +165,18 @@ function renderPrefix() {
     </div>
     <div class="card">
       <h3>動画で見る</h3>
-      ${/* 準2級パック（pre2- 接頭辞と ★2 接尾辞）は動画のみのカード。
-         * まとめ長編リンクは 3級コンピレーションのプレイリスト
-         * （DATA.playlists.grade3）のため、準2級パックには出さない。
-         * 準2級コンピレーション用のプレイリストができたら差し替える。 */
-        (isPre2(p) || packStars(p) === 2) ? `
-      <p><a href="${esc(DATA.playlists.vocab)}" target="_blank" rel="noopener">英単語リスト（語源と接頭辞で覚える）</a></p>
-      <p class="muted">ショート動画はこちらのリストにまとめています。</p>` : `
+      ${/* まとめ長編リンクは 3級コンピレーションのプレイリスト
+         * （DATA.playlists.grade3）。対象は 3級の7接頭辞＋10接尾辞の
+         * 固定集合で判定する。星・級の表示をなくしたため（ユーザー決定
+         * 2026-12-23）、級ではなくパック id で判定している。3級は
+         * 完成済みで増えないため、新しいパックはすべて語源リストのみ
+         * （まとめ長編リンクなし）になる。 */
+        GRADE3_COMPILATION.has(p.id) ? `
       <p><a href="${esc(DATA.playlists.grade3)}" target="_blank" rel="noopener">まとめ長編プレイリスト</a></p>
       <p><a href="${esc(DATA.playlists.vocab)}" target="_blank" rel="noopener">英単語リスト（語源と接頭辞で覚える）</a></p>
-      <p class="muted">各ショートの公開後に、ここから直接その動画へ行けるようにします。</p>`}
+      <p class="muted">各ショートの公開後に、ここから直接その動画へ行けるようにします。</p>` : `
+      <p><a href="${esc(DATA.playlists.vocab)}" target="_blank" rel="noopener">英単語リスト（語源と接頭辞で覚える）</a></p>
+      <p class="muted">ショート動画はこちらのリストにまとめています。</p>`}
     </div>`;
 }
 
@@ -224,7 +207,6 @@ function renderWord() {
       <p class="w-en" lang="en">${esc(w.word)}</p>
       <p class="w-ja">${esc(w.meaning)}</p>
       ${mark ? `<p class="corpus-mark">${esc(mark)}</p>` : ''}
-      <p class="grade-stars" aria-label="難易度${packStars(p)}">${gradeStars(p)}</p>
       ${w.video ? '<p><span class="video-badge">動画で紹介</span></p>' : ''}
       ${HAS_SPEECH ? `<button type="button" class="speak-btn" data-act="speak" data-arg="${esc(w.word)}">🔊 単語を聞く</button>` : ''}
     </div>
@@ -292,7 +274,7 @@ function renderQuiz() {
   screen.innerHTML = `
     ${backBtn(`${p.label}へ戻る`, 'prefix', p.id)}
     <div class="card">
-      <p class="progress-line">${gradeStars(p)} ${esc(p.label)}のクイズ ${n}/6・正解 ${quiz.score}問</p>
+      <p class="progress-line">${esc(p.label)}のクイズ ${n}/6・正解 ${quiz.score}問</p>
       ${prompt}
       ${choices}
       ${feedback}
@@ -308,7 +290,7 @@ function renderQuizResult(p) {
     ? `<p>新しく「覚えた」になった単語：${quiz.newlyLearned.map(esc).join('、')}</p>` : '';
   screen.innerHTML = `
     <div class="card">
-      <h2>${gradeStars(p)} ${esc(p.label)}のクイズ結果</h2>
+      <h2>${esc(p.label)}のクイズ結果</h2>
       <p class="score-big">${quiz.score} / 6</p>
       <p>${isNewBest ? '最高記録を更新しました！' : `最高記録：${Math.max(best, quiz.score)} / 6`}</p>
       ${newly}

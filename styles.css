@@ -98,7 +98,6 @@ button {
 
 /* ---- home: prefix list ---- */
 .progress-line { font-size: 15px; color: var(--muted); }
-.grade-heading { margin: 24px 0 4px; font-size: 20px; color: var(--gold); }
 .prefix-card {
   display: flex;
   align-items: center;
@@ -175,10 +174,7 @@ button {
 .btn-row { display: flex; gap: 10px; margin: 12px 0; }
 .btn-row .btn { flex: 1; }
 
-/* ---- 難易度（星5つ形式）・頻度／レベル表示（v1.3.0） ---- */
-.grade-stars { color: var(--gold); font-size: 18px; letter-spacing: .12em; }
-.p-stars { font-size: 14px; color: var(--gold); letter-spacing: .1em; }
-.legend { font-size: 14px; color: var(--muted); }
+/* ---- 頻度／レベル表示（v1.3.0） ---- */
 .corpus-mark { font-size: 15px; color: var(--muted); margin: 2px 0 0; }
 
 /* ---- quiz ---- */

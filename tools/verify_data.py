@@ -1,10 +1,15 @@
 #!/usr/bin/env python3
 """Verify pictogram-vocab-app data.json.
 
+v1.6.0 (2026-12-23): star difficulty system removed entirely (user
+decision 「星はなくそう」). No pack carries a 'stars' field; the check
+below asserts its absence on every pack. Home groups by kind only
+(接頭辞／接尾辞) in chain order; corpus marks are unchanged.
+
 v1.5.0 (3級 7 prefixes, 148 words + 準2級 20 prefixes, 413 words +
 10 3級 suffixes, 225 words + 12 準2級 suffixes, 267 words; total
 49 packs, 1053 words: 143 video + 910 added).
-New in v1.5.0: the 12 準2級 suffix packs (kind 'suffix', stars 2)
+New in v1.5.0: the 12 準2級 suffix packs (kind 'suffix')
 appended to the suffix chain after suf-ous; per-word corpus fields
 on the new words (same CEFR-J + NGSL join as v1.3.0). The 27 prefixes
 + 10 suffixes are byte-identical to tools/data-v1.4.0.json.
@@ -39,7 +44,7 @@ on the new words (same CEFR-J + NGSL join as v1.3.0). The 27 prefixes
   * per-suffix word counts == expected (see EXPECTED_COUNTS_SUF)
   * video words first: exactly 3 per suffix, except suf-less which has 2
   * every word has >= 1 example; every picto file and every
-    prefix-suf-*.png exists; kind == 'suffix', stars == 1
+    prefix-suf-*.png exists; kind == 'suffix'
   * no word / meaning duplicates within a suffix
   * next chain: ful→less→er-or→ly→y→ish→en→ness→ment→ous→null
   * run1A video words (5 suffixes WITH videos): Method A'' — v3a suffix
@@ -346,8 +351,10 @@ def main():
     check(len(suffixes) == 22, f'suffix count == 22 (got {len(suffixes)})')
     check(len(set(by_id)) == len(prefixes) + len(suffixes),
           'pack ids unique across prefixes + suffixes')
-    check(DATA.get('meta', {}).get('version') == '1.5.0',
-          f"meta.version == 1.5.0 (got {DATA.get('meta', {}).get('version')!r})")
+    check(DATA.get('meta', {}).get('version') == '1.6.0',
+          f"meta.version == 1.6.0 (got {DATA.get('meta', {}).get('version')!r})")
+    check(not any('stars' in p for p in prefixes + suffixes),
+          'no pack carries a stars field (v1.6.0 star removal)')
     check(DATA.get('meta', {}).get('gradeLabel') == '英検3級・準2級',
           f"meta.gradeLabel == 英検3級・準2級 (got {DATA.get('meta', {}).get('gradeLabel')!r})")
 
@@ -501,9 +508,8 @@ def main():
         p = by_id[pid]
         check(p.get('kind') == 'suffix',
               f'{pid}: kind == suffix (got {p.get("kind")!r})')
-        exp_stars = 2 if pid in RUN2_SUF_VIDEO else 1
-        check(p.get('stars') == exp_stars,
-              f'{pid}: stars == {exp_stars} (got {p.get("stars")!r})')
+        check('stars' not in p,
+              f'{pid}: no stars field (v1.6.0 star removal)')
         check(p.get('picto') == f'prefix-{pid}',
               f'{pid}: picto == prefix-{pid} (got {p.get("picto")!r})')
         check(picto_ok(p.get('picto', '')),
@@ -583,34 +589,29 @@ def main():
         for pid, op in old120_by_id.items():
             check(strip_corpus(by_id.get(pid)) == op,
                   f'{pid}: byte-identical to v1.2.0 (ignoring corpus fields)')
-    # v1.5.0: the 27 prefixes + 10 suffixes are byte-identical to
-    # v1.4.0 (exact, including corpus fields — the enrich join is
-    # deterministic).
-    ref140 = APP / 'tools' / 'data-v1.4.0.json'
-    if not ref140.exists():
-        check(False, 'v1.4.0 reference tools/data-v1.4.0.json missing')
+    # v1.6.0: all 49 packs are identical to v1.5.0 except the removed
+    # 'stars' field (exact otherwise, including corpus fields — the
+    # enrich join is deterministic). This proves the star removal
+    # touched nothing else.
+    ref150 = APP / 'tools' / 'data-v1.5.0.json'
+    if not ref150.exists():
+        check(False, 'v1.5.0 reference tools/data-v1.5.0.json missing')
     else:
-        old140 = json.loads(ref140.read_text(encoding='utf-8'))
-        check(old140.get('meta', {}).get('version') == '1.4.0',
-              'reference data.json is v1.4.0')
-        old140_by_id = {p['id']: p for p in
-                        old140['prefixes'] + old140['suffixes']}
-        for pid, op in old140_by_id.items():
-            if pid == 'suf-ous':
-                # intended v1.5.0 change only: next null -> suf-ive
-                # (the new chain is appended after suf-ous).
-                import copy
-                op_next = copy.deepcopy(op)
-                op_next['next'] = 'suf-ive'
-                check(by_id.get(pid) == op_next,
-                      f'{pid}: byte-identical to v1.4.0 except next == suf-ive')
-            else:
-                check(by_id.get(pid) == op,
-                      f'{pid}: byte-identical to v1.4.0')
-    # meta: version 1.5.0; source/verifyNote/corpusNote are the new
-    # v1.5.0 texts (corpusNote coverage numbers checked above).
-    check(DATA.get('meta', {}).get('version') == '1.5.0',
-          'meta.version == 1.5.0')
+        old150 = json.loads(ref150.read_text(encoding='utf-8'))
+        check(old150.get('meta', {}).get('version') == '1.5.0',
+              'reference data.json is v1.5.0')
+        old150_by_id = {p['id']: p for p in
+                        old150['prefixes'] + old150['suffixes']}
+        for pid, op in old150_by_id.items():
+            op_nostar = {k: v for k, v in op.items() if k != 'stars'}
+            check(by_id.get(pid) == op_nostar,
+                  f'{pid}: identical to v1.5.0 except stars removed')
+    # meta: version 1.6.0; source/verifyNote/corpusNote are the new
+    # v1.6.0 texts (corpusNote coverage numbers checked above).
+    check(DATA.get('meta', {}).get('version') == '1.6.0',
+          'meta.version == 1.6.0')
+    check('星システムを全面廃止' in DATA.get('meta', {}).get('verifyNote', ''),
+          'meta.verifyNote records the star removal')
     check('準2級接尾辞拡張' in DATA.get('meta', {}).get('source', ''),
           'meta.source mentions the 準2級 suffix expansion')
     check('準2級接尾辞' in DATA.get('meta', {}).get('verifyNote', ''),
