@@ -1,9 +1,15 @@
 #!/usr/bin/env node
-/* Pictorary MVP — headless-Chromium E2E check via CDP (pure Node, no deps).
+/* Pictorary v1.1.0 — headless-Chromium E2E check via CDP (pure Node, no deps).
  *
  * Usage:  python3 -m http.server 8000  (in the app dir, separate shell)
  *         node tools/e2e_check.mjs [http://localhost:8000/]
  * Screenshots -> tools/e2e-shots/*.png ; exits non-zero on any failure.
+ *
+ * Flow: home (7 cards + thumbnails, 148 words) -> prefix page inter
+ * (23 rows, 3 video badges) -> word page (video word + added word,
+ * word.examples) -> quiz (6 questions, 4 choices each, sampled from
+ * all words) -> progress save/restore -> settings export/import ->
+ * mobile 390px overflow check. Console errors fail the run.
  */
 import { spawn, execSync } from 'node:child_process';
 import fs from 'node:fs';
@@ -92,31 +98,39 @@ async function main() {
 
     // ---- home ----
     check(await evalJs(`document.querySelectorAll('.prefix-card').length === 7`), 'home: 7 prefix cards');
+    check(await evalJs(`document.querySelectorAll('.p-thumb').length === 7`), 'home: 7 thumbnails');
+    check(await evalJs(`[...document.querySelectorAll('.p-thumb')].every(i => i.complete && i.naturalWidth > 0)`), 'home: all thumbnails loaded');
     check(await evalJs(`document.body.innerText.includes('今日の3分をはじめる')`), 'home: start button present');
-    check(await evalJs(`document.body.innerText.includes('覚えた単語 0/21')`), 'home: progress 0/21 initially');
+    check(await evalJs(`document.body.innerText.includes('覚えた単語 0/148')`), 'home: progress 0/148 initially');
+    check(await evalJs(`document.body.innerText.includes('覚えた 0/23')`), 'home: inter card count 0/23');
+    check(await evalJs(`document.body.innerText.includes('覚えた 0/15')`), 'home: cent card count 0/15');
+    check(await evalJs(`document.getElementById('footer-count')?.textContent.includes('148語')`), 'home: footer count 148');
     await shot('01-home-desktop.png');
 
-    // ---- prefix page (inter) ----
+    // ---- prefix page (inter, 23 words) ----
     check((await click(`[data-act="prefix"][data-arg="inter"]`)) === 'clicked', 'click inter card');
     await sleep(300);
     check(await evalJs(`document.querySelector('.tree-chip')?.textContent.includes('inter-')`), 'prefix: tree chip inter-');
-    check(await evalJs(`document.querySelectorAll('.word-row').length === 3`), 'prefix: 3 word rows');
+    check(await evalJs(`document.querySelectorAll('.word-row').length === 23`), 'prefix: 23 word rows');
+    check(await evalJs(`document.querySelectorAll('.video-badge').length === 3`), 'prefix: exactly 3 video badges');
     check(await evalJs(`!document.body.innerText.includes('金枠')`), 'prefix: no prefix-picto card mention');
-    check(await evalJs(`document.body.innerText.includes('1つの語源で、3つの単語が覚えられます。')`), 'prefix: closing line present');
+    check(await evalJs(`document.body.innerText.includes('1つの語源で、23つの単語が覚えられます。')`), 'prefix: closing line present');
     await shot('02-prefix-inter.png');
 
-    // ---- word page (internet: has its own example) ----
+    // ---- word page (internet: video word, 1 example) ----
     check((await click(`[data-act="word"][data-arg="inter:internet"]`)) === 'clicked', 'click internet row');
     await sleep(300);
     check(await evalJs(`document.querySelector('.word-hero .w-en')?.textContent === 'internet'`), 'word: hero word');
     check(await evalJs(`document.querySelector('.word-hero .w-ja')?.textContent === 'インターネット'`), 'word: hero meaning');
-    check(await evalJs(`document.querySelectorAll('.example').length === 2`), 'word: 2 examples shown');
-    check(await evalJs(`document.body.innerText.includes('この単語の例文です')`), 'word: own-example tag present');
+    check(await evalJs(`document.querySelector('.word-hero .video-badge')?.textContent === '動画で紹介'`), 'word: video badge on hero (video word)');
+    check(await evalJs(`document.querySelectorAll('.example').length === 1`), 'word: 1 example shown (word.examples)');
+    check(await evalJs(`document.body.innerText.includes('People use the internet every day.')`), 'word: own example text present');
+    check(await evalJs(`!document.body.innerText.includes('この単語の例文です')`), 'word: old own-example tag gone');
     // speak button must not throw (headless has no voices; call must be safe)
     check((await click(`[data-act="speak"]`)) === 'clicked', 'word: speak button clickable');
     await sleep(300);
     check(await evalJs(`!document.body.innerText.includes('ドパガキ')`), 'word: no banned word');
-    await shot('03-word-international.png');
+    await shot('03-word-internet.png');
 
     // ---- toggle learned ----
     check((await click(`[data-act="toggle-learned"]`)) === 'clicked', 'click learned toggle');
@@ -124,12 +138,24 @@ async function main() {
     check(await evalJs(`JSON.parse(localStorage.getItem('pictorary.learned.v1') || '{}').internet === true`), 'learned saved to localStorage');
     check(await evalJs(`document.body.innerText.includes('覚えた ✓')`), 'learned button shows ✓');
 
+    // ---- added word page (interact: no badge, 1 example) ----
+    check((await click(`[data-act="prefix"][data-arg="inter"]`)) === 'clicked', 'back to prefix page');
+    await sleep(300);
+    check((await click(`[data-act="word"][data-arg="inter:interact"]`)) === 'clicked', 'click interact row (added word)');
+    await sleep(300);
+    check(await evalJs(`document.querySelector('.word-hero .w-en')?.textContent === 'interact'`), 'added word: hero word');
+    check(await evalJs(`!document.querySelector('.word-hero .video-badge')`), 'added word: no video badge');
+    check(await evalJs(`document.querySelectorAll('.example').length === 1`), 'added word: 1 example shown');
+    check(await evalJs(`document.body.innerText.includes('Students interact with each other.')`), 'added word: own example text present');
+    await shot('03b-word-interact.png');
+
     // ---- back to prefix, start quiz ----
     check((await click(`[data-act="prefix"][data-arg="inter"]`)) === 'clicked', 'back to prefix page');
     await sleep(300);
     check((await click(`[data-act="quiz"][data-arg="inter"]`)) === 'clicked', 'start quiz');
     await sleep(300);
     check(await evalJs(`document.body.innerText.includes('のクイズ 1/6')`), 'quiz: question 1/6 shown');
+    check(await evalJs(`document.querySelectorAll('.choice').length === 4`), 'quiz: 4 choices');
     await shot('04-quiz-q1.png');
 
     // ---- answer 6 questions: 1 wrong, 5 right ----
@@ -143,6 +169,7 @@ async function main() {
         const choices = [...document.querySelectorAll('.choice')].map(b => b.textContent.trim());
         return { picto: img ? img.getAttribute('src') : null, promptWord, choices };
       })()`);
+      check(state.choices.length === 4, `quiz Q${i + 1}: 4 choices`);
       let correct;
       if (state.picto) {
         correct = state.picto.split('/').pop().replace('.png', '');
@@ -174,20 +201,24 @@ async function main() {
     check(await evalJs(`document.querySelector('.score-big')?.textContent.trim() === '5 / 6'`), 'quiz result: score 5/6');
     check(await evalJs(`JSON.parse(localStorage.getItem('pictorary.quiz.v1') || '{}').inter === 5`), 'quiz best 5 saved');
     check(await evalJs(`document.body.innerText.includes('最高記録を更新しました')`), 'quiz result: new-best message');
-    check(await evalJs(`document.body.innerText.includes('international') && document.body.innerText.includes('interview')`), 'quiz result: newly-learned words listed');
+    check(await evalJs(`document.body.innerText.includes('新しく「覚えた」になった単語')`), 'quiz result: newly-learned words listed');
     await shot('05-quiz-result.png');
 
     // ---- persistence across reload ----
-    // learned = internet (toggle) + all 3 inter words (quiz correct) = 3 words
+    // learned = internet (toggle) + 5 correct answers, minus internet if
+    // it was sampled and answered correctly (already learned) = 5 or 6.
     await send('Page.navigate', { url: BASE });
     await sleep(1200);
-    check(await evalJs(`document.body.innerText.includes('覚えた単語 3/21')`), 'reload: learned count persisted (3/21)');
+    const learnedN = await evalJs(`Object.keys(JSON.parse(localStorage.getItem('pictorary.learned.v1') || '{}')).length`);
+    check(learnedN === 5 || learnedN === 6, `reload: learned count persisted (${learnedN}, expected 5 or 6)`);
+    check(await evalJs(`document.body.innerText.includes('覚えた単語 ${learnedN}/148')`), 'reload: home shows persisted count');
     check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.textContent.includes('inter-'))?.textContent.includes('クイズ最高 5/6')`), 'reload: quiz best persisted on card');
 
     // ---- settings: export/import ----
     check((await click(`[data-act="settings"]`)) === 'clicked', 'open settings');
     await sleep(300);
     check(await evalJs(`!!document.querySelector('#import-file')`), 'settings: import input present');
+    check(await evalJs(`document.body.innerText.includes('148語')`), 'settings: dynamic word count');
     const imported = await evalJs(`(async () => {
       const file = new File([JSON.stringify({ version: 1, learned: { downtown: true, asleep: true }, quizBest: { down: 4 } })], 'pictorary-backup.json', { type: 'application/json' });
       const dt = new DataTransfer(); dt.items.add(file);
@@ -222,8 +253,12 @@ async function main() {
     await shot('07-home-mobile.png');
     check((await click(`[data-act="prefix"][data-arg="up"]`)) === 'clicked', 'mobile: open up prefix');
     await sleep(300);
-    check(await evalJs(`document.documentElement.scrollWidth <= 391`), 'mobile prefix page: no horizontal overflow');
+    check(await evalJs(`document.documentElement.scrollWidth <= 391`), 'mobile prefix page (23 rows): no horizontal overflow');
     await shot('08-prefix-mobile.png');
+    check((await click(`[data-act="word"][data-arg="up:upstairs"]`)) === 'clicked', 'mobile: open a word page');
+    await sleep(300);
+    check(await evalJs(`document.documentElement.scrollWidth <= 391`), 'mobile word page: no horizontal overflow');
+    await shot('09-word-mobile.png');
 
     // ---- console errors ----
     check(errors.length === 0, `no console/page errors (${errors.length})`);

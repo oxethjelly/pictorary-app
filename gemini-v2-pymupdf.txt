@@ -1,0 +1,1349 @@
+                                    あなたは英単語リストを作るアシスタントです。
+                                    ピクトグラム単語帳アプリ「Pictorary」のために、英検
+                                    3級の接頭辞7つについて、各接頭辞の単語を現在の3語から
+                                    大幅に増やします。                                                                         e
+
+
+{
+"prefix": "inter",
+"added": [
+{
+"word": "interact",
+"meaning": "交流する",
+"parts": [{"t": "inter-", "g": "相互に"}, {"t": "act", "g": "行動する"}],
+"how": "相互に行動する→交流する",
+"example": {"en": "Students interact with each other.", "ja": "生徒たちは互いに交流する。"},
+"note": ""
+},
+{
+"word": "interrupt",
+"meaning": "遮る",
+"parts": [{"t": "inter-", "g": "間に"}, {"t": "rupt", "g": "壊す"}],
+"how": "間に入って壊す→遮る",
+"example": {"en": "Please do not interrupt the speaker.", "ja": "話す人の邪魔を
+しないでください。"},
+"note": ""
+},
+{
+"word": "interval",
+"meaning": "間隔",
+"parts": [{"t": "inter-", "g": "間に"}, {"t": "val", "g": "囲い・壁"}],
+"how": null,
+"example": {"en": "Trains run at ten-minute intervals.", "ja": "電車は10分間隔で
+運行している。"},
+
+"note": "橋渡しなし"
+},
+{
+"word": "intersection",
+"meaning": "交差点",
+"parts": [{"t": "inter-", "g": "互いに"}, {"t": "sect", "g": "切る"}],
+"how": "互いに切り合う場所→交差点",
+"example": {"en": "Turn left at the next intersection.", "ja": "次の交差点で
+左折してください。"},
+"note": ""
+},
+{
+"word": "interface",
+"meaning": "接点",
+"parts": [{"t": "inter-", "g": "間に"}, {"t": "face", "g": "面"}],
+"how": "向かい合う面→接点",
+"example": {"en": "The app has a simple interface.", "ja": "そのアプリはシンプルな
+画面構成だ。"},
+"note": "やや抽象的でピクトグラム化しにくい"
+},
+{
+"word": "intersect",
+"meaning": "交差する",
+"parts": [{"t": "inter-", "g": "互いに"}, {"t": "sect", "g": "切る"}],
+"how": "互いに切り合う→交差する",
+"example": {"en": "Two roads intersect here.", "ja": "2本の道路がここで交差している。"},
+"note": ""
+},
+{
+"word": "intermission",
+"meaning": "幕間",
+"parts": [{"t": "inter-", "g": "間に"}, {"t": "mission", "g": "送り出すこと"}],
+"how": null,
+"example": {"en": "We bought drinks during the intermission.", "ja": "幕間に飲み物を
+買った。"},
+"note": "橋渡しなし"
+},
+
+{
+"word": "intercity",
+"meaning": "都市間の",
+"parts": [{"t": "inter-", "g": "間に"}, {"t": "city", "g": "都市"}],
+"how": "都市と都市の間の→都市間の",
+"example": {"en": "She took an intercity train.", "ja": "彼女は都市間列車に乗った。"},
+"note": ""
+},
+{
+"word": "interstate",
+"meaning": "州間の",
+"parts": [{"t": "inter-", "g": "間に"}, {"t": "state", "g": "州"}],
+"how": "州と州の間の→州間の",
+"example": {"en": "Trucks drive on the interstate highway.", "ja": "トラックは州間高速道路を
+走る。"},
+"note": ""
+},
+{
+"word": "intercontinental",
+"meaning": "大陸間の",
+"parts": [{"t": "inter-", "g": "間に"}, {"t": "continental", "g": "大陸の"}],
+"how": "大陸と大陸の間の→大陸間の",
+"example": {"en": "They booked an intercontinental flight.", "ja": "彼らは大陸間フライトを
+予約した。"},
+"note": ""
+},
+{
+"word": "intergalactic",
+"meaning": "銀河間の",
+"parts": [{"t": "inter-", "g": "間に"}, {"t": "galactic", "g": "銀河の"}],
+"how": "銀河と銀河の間の→銀河間の",
+"example": {"en": "The story is set in intergalactic space.", "ja": "その物語は銀河間空間が
+舞台だ。"},
+"note": ""
+},
+{
+"word": "interlude",
+
+"meaning": "合間",
+"parts": [{"t": "inter-", "g": "間に"}, {"t": "lude", "g": "遊ぶ"}],
+"how": null,
+"example": {"en": "A short piano interlude followed.", "ja": "短いピアノの合間が続いた。"},
+"note": "橋渡しなし"
+},
+{
+"word": "interlock",
+"meaning": "かみ合う",
+"parts": [{"t": "inter-", "g": "互いに"}, {"t": "lock", "g": "錠・かむ"}],
+"how": "互いにかみ合わせる→かみ合う",
+"example": {"en": "The puzzle pieces interlock tightly.", "ja": "パズルのピースが
+しっかりかみ合う。"},
+"note": ""
+},
+{
+"word": "interweave",
+"meaning": "織り合わせる",
+"parts": [{"t": "inter-", "g": "互いに"}, {"t": "weave", "g": "織る"}],
+"how": "互いに織り込む→織り合わせる",
+"example": {"en": "The artist interweaves threads of gold.", "ja": "その芸術家は金の糸を
+織り合わせる。"},
+"note": ""
+},
+{
+"word": "interoffice",
+"meaning": "社内間の",
+"parts": [{"t": "inter-", "g": "間に"}, {"t": "office", "g": "事務所"}],
+"how": "部署や事務所の間の→社内間の",
+"example": {"en": "Send an interoffice memo before noon.", "ja": "正午までに社内連絡メモを
+送って。"},
+"note": "やや抽象的"
+},
+{
+"word": "interbank",
+"meaning": "銀行間の",
+"parts": [{"t": "inter-", "g": "間に"}, {"t": "bank", "g": "銀行"}],
+
+"how": "銀行と銀行の間の→銀行間の",
+"example": {"en": "Interbank transfers settled quickly.", "ja": "銀行間送金は素早く
+決済された。"},
+"note": "やや抽象的"
+},
+{
+"word": "interracial",
+"meaning": "人種間の",
+"parts": [{"t": "inter-", "g": "間に"}, {"t": "racial", "g": "人種の"}],
+"how": "人種と人種の間の→人種間の",
+"example": {"en": "The photo shows an interracial family.", "ja": "その写真は異人種間の家族を
+写している。"},
+"note": "人物表現になりピクトグラムは工夫が必要"
+},
+{
+"word": "interchange",
+"meaning": "立体交差",
+"parts": [{"t": "inter-", "g": "相互に"}, {"t": "change", "g": "変える"}],
+"how": "互いに乗り換える場所→立体交差",
+"example": {"en": "Exit at the next interchange.", "ja": "次のインターチェンジで
+降りてください。"},
+"note": ""
+},
+{
+"word": "interconnect",
+"meaning": "相互接続する",
+"parts": [{"t": "inter-", "g": "互いに"}, {"t": "connect", "g": "つなぐ"}],
+"how": "互いにつなぐ→相互接続する",
+"example": {"en": "Sensors interconnect across the room.", "ja": "センサーが部屋中で
+相互接続する。"},
+"note": ""
+},
+{
+"word": "intertwine",
+"meaning": "絡み合う",
+"parts": [{"t": "inter-", "g": "互いに"}, {"t": "twine", "g": "よる・巻く"}],
+"how": "互いに絡みつく→絡み合う",
+
+"example": {"en": "Vines intertwine around the fence.", "ja": "つるがフェンスに絡み合う。"},
+"note": ""
+}
+]
+}
+
+{
+"prefix": "down",
+"added": [
+{
+"word": "downhill",
+"meaning": "下り坂",
+"parts": [{"t": "down-", "g": "下へ"}, {"t": "hill", "g": "丘"}],
+"how": "丘を下る方向→下り坂",
+"example": {"en": "We rode our bikes downhill.", "ja": "私たちは自転車で下り坂を走った。"},
+"note": ""
+},
+{
+"word": "downpour",
+"meaning": "土砂降り",
+"parts": [{"t": "down-", "g": "下へ"}, {"t": "pour", "g": "注ぐ"}],
+"how": "下へ向かって注ぐ雨→土砂降り",
+"example": {"en": "A sudden downpour soaked everyone.", "ja": "突然の土砂降りで
+みんなずぶ濡れになった。"},
+"note": ""
+},
+{
+"word": "downward",
+"meaning": "下向きの",
+"parts": [{"t": "down-", "g": "下へ"}, {"t": "-ward", "g": "〜向きの"}],
+"how": "下へ向かう→下向きの",
+"example": {"en": "Look at the downward arrow.", "ja": "下向きの矢印を見てください。"},
+"note": ""
+},
+{
+"word": "downgrade",
+"meaning": "格下げする",
+"parts": [{"t": "down-", "g": "下へ"}, {"t": "grade", "g": "等級"}],
+
+"how": "等級を下げて→格下げする",
+"example": {"en": "The storm was downgraded to a tropical depression.", "ja": "その嵐は
+熱帯低気圧に格下げされた。"},
+"note": "抽象的でピクトグラム化しにくい"
+},
+{
+"word": "downcast",
+"meaning": "伏し目がちの",
+"parts": [{"t": "down-", "g": "下へ"}, {"t": "cast", "g": "投げる・向ける"}],
+"how": "視線を下に向ける→伏し目がちの",
+"example": {"en": "She kept her eyes downcast.", "ja": "彼女は目を伏せていた。"},
+"note": ""
+},
+{
+"word": "downsize",
+"meaning": "縮小する",
+"parts": [{"t": "down-", "g": "下へ"}, {"t": "size", "g": "大きさ"}],
+"how": "大きさを下げる→縮小する",
+"example": {"en": "They decided to downsize their apartment.", "ja": "彼らはアパートを
+小さくすることにした。"},
+"note": ""
+},
+{
+"word": "downside",
+"meaning": "欠点",
+"parts": [{"t": "down-", "g": "下へ"}, {"t": "side", "g": "面"}],
+"how": "下の面→欠点",
+"example": {"en": "Every plan has a downside.", "ja": "どの計画にも欠点がある。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "downpayment",
+"meaning": "頭金",
+"parts": [{"t": "down-", "g": "下に"}, {"t": "payment", "g": "支払い"}],
+"how": "先に下ろす支払い→頭金",
+"example": {"en": "They saved for a down payment.", "ja": "彼らは頭金のために貯金した。"},
+"note": "やや抽象的"
+
+},
+{
+"word": "downstream",
+"meaning": "下流の",
+"parts": [{"t": "down-", "g": "下へ"}, {"t": "stream", "g": "流れ"}],
+"how": "流れの下の方向→下流の",
+"example": {"en": "A bridge crosses the river downstream.", "ja": "下流で橋が川を
+横切っている。"},
+"note": ""
+},
+{
+"word": "downwind",
+"meaning": "風下の",
+"parts": [{"t": "down-", "g": "下へ"}, {"t": "wind", "g": "風"}],
+"how": "風が吹いていく下側→風下の",
+"example": {"en": "Smoke drifted downwind from the camp.", "ja": "煙がキャンプから風下へ
+流れた。"},
+"note": ""
+},
+{
+"word": "downhearted",
+"meaning": "落胆した",
+"parts": [{"t": "down-", "g": "下へ"}, {"t": "hearted", "g": "心を持った"}],
+"how": "心が下を向いた→落胆した",
+"example": {"en": "Do not feel downhearted after one loss.", "ja": "1敗しただけで
+落胆しないで。"},
+"note": "感情表現のため絵は補助的"
+},
+{
+"word": "downscale",
+"meaning": "規模を縮小する",
+"parts": [{"t": "down-", "g": "下へ"}, {"t": "scale", "g": "目盛り・規模"}],
+"how": "規模を下げて→規模を縮小する",
+"example": {"en": "The event was downscaled this year.", "ja": "今年はイベントの規模が
+縮小された。"},
+"note": "抽象的"
+},
+
+{
+"word": "downplay",
+"meaning": "軽視する",
+"parts": [{"t": "down-", "g": "下へ"}, {"t": "play", "g": "演じる・扱う"}],
+"how": "低く扱う→軽視する",
+"example": {"en": "He tried to downplay the mistake.", "ja": "彼はそのミスを小さく
+見せようとした。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "downslope",
+"meaning": "下り斜面",
+"parts": [{"t": "down-", "g": "下へ"}, {"t": "slope", "g": "斜面"}],
+"how": "下向きの斜面→下り斜面",
+"example": {"en": "Snow piled up on the downslope.", "ja": "下り斜面に雪が積もった。"},
+"note": ""
+},
+{
+"word": "downfield",
+"meaning": "陣地奥へ",
+"parts": [{"t": "down-", "g": "下へ"}, {"t": "field", "g": "競技場"}],
+"how": "フィールドの奥方向へ→陣地奥へ",
+"example": {"en": "The receiver ran far downfield.", "ja": "レシーバーはフィールド奥まで
+走った。"},
+"note": ""
+},
+{
+"word": "downrange",
+"meaning": "発射方向へ",
+"parts": [{"t": "down-", "g": "下へ"}, {"t": "range", "g": "射程"}],
+"how": "射程の奥方向へ→発射方向へ",
+"example": {"en": "The target sits downrange.", "ja": "標的は発射方向先にある。"},
+"note": "やや専門的"
+},
+{
+"word": "downburst",
+"meaning": "下降気流",
+
+"parts": [{"t": "down-", "g": "下へ"}, {"t": "burst", "g": "破裂"}],
+"how": "下へ吹き降ろす突風→下降気流",
+"example": {"en": "A strong downburst bent the trees.", "ja": "強い下降気流が木々を
+曲げた。"},
+"note": ""
+},
+{
+"word": "downer",
+"meaning": "気が滅入るもの",
+"parts": [{"t": "down-", "g": "下へ"}, {"t": "-er", "g": "〜するもの"}],
+"how": "気分を下げるもの→気が滅入るもの",
+"example": {"en": "Rainy Mondays can be a downer.", "ja": "雨の月曜日は気が滅入る
+ことがある。"},
+"note": "抽象的・口語寄り"
+},
+{
+"word": "downspout",
+"meaning": "縦樋",
+"parts": [{"t": "down-", "g": "下へ"}, {"t": "spout", "g": "注ぎ口"}],
+"how": "水を下へ流す管→縦樋",
+"example": {"en": "Leaves clogged the downspout.", "ja": "落ち葉が縦樋を詰まらせた。"},
+"note": ""
+},
+{
+"word": "downdraft",
+"meaning": "吹き降ろし",
+"parts": [{"t": "down-", "g": "下へ"}, {"t": "draft", "g": "気流"}],
+"how": "下向きの気流→吹き降ろし",
+"example": {"en": "A downdraft pushed smoke back down the chimney.", "ja": "吹き降ろしが
+煙突の煙を押し戻した。"},
+"note": ""
+}
+]
+}
+
+
+確認表
+
+接頭           追          絵にしにくい単語と理由                                               分解が不確かな単語と理由
+辞            加
+             語
+             数
+
+inter-       20         interface（抽象的）、interoffice（抽                              interval（語根の橋渡しなし）、
+                        象的）、interbank（抽象的）、                                       intermission（語根の橋渡しなし）、
+                        interracial（人物表現になり工夫が必                                   interlude（語根の橋渡しなし）
+                        要）
+
+
+
+
+                                    続きをお願いします。同じ形式（プレーンテキストの
+                                    JSON、コードブロックなし）で、次は a- と under- の
+                                    2つの接頭辞について、各20語以上を目標に
+                                    出してください。現在の3語との重複は禁止です。
+
+
+{
+"prefix": "a",
+"added": [
+{
+"word": "afloat",
+"meaning": "浮かんで",
+"parts": [{"t": "a-", "g": "〜の状態で"}, {"t": "float", "g": "浮かぶ"}],
+"how": "浮かんでいる状態で→浮かんで",
+"example": {"en": "The small boat stayed afloat.", "ja": "その小さなボートは
+浮いたままだった。"},
+"note": ""
+},
+{
+"word": "ablaze",
+"meaning": "燃え上がって",
+"parts": [{"t": "a-", "g": "〜の状態で"}, {"t": "blaze", "g": "炎・燃える"}],
+
+"how": "燃えている状態で→燃え上がって",
+"example": {"en": "The old barn was ablaze.", "ja": "その古い納屋は燃え上がっていた。"},
+"note": ""
+},
+{
+"word": "afire",
+"meaning": "火がついて",
+"parts": [{"t": "a-", "g": "〜の状態で"}, {"t": "fire", "g": "火"}],
+"how": "火のついた状態で→火がついて",
+"example": {"en": "Dry leaves quickly set the field afire.", "ja": "枯れ葉がすぐに畑に火を
+つけた。"},
+"note": "ablazeと意味が近いが、fireの語根が分かりやすい"
+},
+{
+"word": "aglow",
+"meaning": "赤く輝いて",
+"parts": [{"t": "a-", "g": "〜の状態で"}, {"t": "glow", "g": "光る・輝く"}],
+"how": "光っている状態で→赤く輝いて",
+"example": {"en": "The sky was aglow at sunset.", "ja": "夕焼けで空が赤く輝いていた。"},
+"note": ""
+},
+{
+"word": "ashamed",
+"meaning": "恥じて",
+"parts": [{"t": "a-", "g": "〜の状態で"}, {"t": "shame", "g": "恥"}],
+"how": "恥を感じている状態で→恥じて",
+"example": {"en": "He felt ashamed of his mistake.", "ja": "彼は自分のミスを恥じた。"},
+"note": "感情表現のためピクトグラムは工夫が必要"
+},
+{
+"word": "afraid",
+"meaning": "恐れて",
+"parts": [{"t": "a-", "g": "〜の状態で"}, {"t": "fraid", "g": "恐れ（古語由来）"}],
+"how": null,
+"example": {"en": "She is afraid of spiders.", "ja": "彼女はクモが怖い。"},
+"note": "橋渡しなし。語源的には古フランス語由来の動詞過去分詞で接頭辞a-とは
+厳密には異なる"
+
+},
+{
+"word": "alone",
+"meaning": "ひとりで",
+"parts": [{"t": "a-", "g": "1つ（all）"}, {"t": "lone", "g": "孤独な（one）"}],
+"how": "まったく1人の状態で→ひとりで",
+"example": {"en": "He lives alone in a small town.", "ja": "彼は小さな町でひとりで
+暮らしている。"},
+"note": "語源はall＋oneであり厳密には状態接頭辞a-ではないが、意味の
+学習上わかりやすい"
+},
+{
+"word": "alike",
+"meaning": "よく似た",
+"parts": [{"t": "a-", "g": "〜の状態で"}, {"t": "like", "g": "似た"}],
+"how": "似ている状態で→よく似た",
+"example": {"en": "The twins look very alike.", "ja": "その双子はとてもよく似ている。"},
+"note": ""
+},
+{
+"word": "aloud",
+"meaning": "声に出して",
+"parts": [{"t": "a-", "g": "〜の状態で"}, {"t": "loud", "g": "大きな声の"}],
+"how": "声の大きい状態で→声に出して",
+"example": {"en": "Please read the poem aloud.", "ja": "その詩を声に出して
+読んでください。"},
+"note": ""
+},
+{
+"word": "ashore",
+"meaning": "岸へ・陸に",
+"parts": [{"t": "a-", "g": "〜の上に・へ"}, {"t": "shore", "g": "岸"}],
+"how": "岸の上へ→岸へ・陸に",
+"example": {"en": "The sailors came ashore.", "ja": "船員たちは岸へ上がった。"},
+"note": ""
+},
+{
+
+"word": "abroad",
+"meaning": "海外に",
+"parts": [{"t": "a-", "g": "〜の状態で"}, {"t": "broad", "g": "広い"}],
+"how": "広く外へ出た状態で→海外に",
+"example": {"en": "She plans to study abroad.", "ja": "彼女は海外で学ぶ予定だ。"},
+"note": "語根broadと海外の意味の橋渡しがやや間接的"
+},
+{
+"word": "aboard",
+"meaning": "乗って（船・飛行機に）",
+"parts": [{"t": "a-", "g": "〜の上に"}, {"t": "board", "g": "板・甲板"}],
+"how": "甲板の上に→乗って",
+"example": {"en": "Welcome aboard the flight.", "ja": "ご搭乗ありがとうございます。"},
+"note": ""
+},
+{
+"word": "ahead",
+"meaning": "前方に",
+"parts": [{"t": "a-", "g": "〜に・へ"}, {"t": "head", "g": "頭・先頭"}],
+"how": "頭の先へ→前方に",
+"example": {"en": "Walk straight ahead.", "ja": "まっすぐ前に歩いてください。"},
+"note": ""
+},
+{
+"word": "aside",
+"meaning": "脇に",
+"parts": [{"t": "a-", "g": "〜に・へ"}, {"t": "side", "g": "横・脇"}],
+"how": "横の方へ→脇に",
+"example": {"en": "Please step aside for a moment.", "ja": "少し脇へよけてください。"},
+"note": ""
+},
+{
+"word": "apart",
+"meaning": "離れて",
+"parts": [{"t": "a-", "g": "〜に"}, {"t": "part", "g": "部分"}],
+"how": "別々の部分になって→離れて",
+"example": {"en": "The two towns are ten miles apart.", "ja": "その2つの町は
+
+10マイル離れている。"},
+"note": ""
+},
+{
+"word": "adrift",
+"meaning": "漂流して",
+"parts": [{"t": "a-", "g": "〜の状態で"}, {"t": "drift", "g": "漂う"}],
+"how": "漂っている状態で→漂流して",
+"example": {"en": "The boat was set adrift.", "ja": "そのボートは漂流させられた。"},
+"note": ""
+},
+{
+"word": "afoot",
+"meaning": "徒歩で",
+"parts": [{"t": "a-", "g": "〜で・に"}, {"t": "foot", "g": "足"}],
+"how": "足を使って→徒歩で",
+"example": {"en": "They traveled through the village afoot.", "ja": "彼らは徒歩でその村を
+旅した。"},
+"note": "やや文語的"
+},
+{
+"word": "aright",
+"meaning": "正しく",
+"parts": [{"t": "a-", "g": "〜の状態で"}, {"t": "right", "g": "正しい"}],
+"how": "正しい状態で→正しく",
+"example": {"en": "If I heard you aright, the train is late.", "ja": "聞き間違いでなければ、電車は
+遅れている。"},
+"note": "やや古風・抽象的で絵にしにくい"
+},
+{
+"word": "astir",
+"meaning": "動き出して",
+"parts": [{"t": "a-", "g": "〜の状態で"}, {"t": "stir", "g": "かき混ぜる・動く"}],
+"how": "動いている状態で→動き出して",
+"example": {"en": "The whole town was astir at dawn.", "ja": "夜明けには町中が
+動き出していた。"},
+"note": "やや文語的"
+
+},
+{
+"word": "atilt",
+"meaning": "傾いて",
+"parts": [{"t": "a-", "g": "〜の状態で"}, {"t": "tilt", "g": "傾く"}],
+"how": "傾いた状態で→傾いて",
+"example": {"en": "His hat sat atilt on his head.", "ja": "彼の帽子は頭の上で傾いていた。"},
+"note": "ややまれな語だが絵にはしやすい"
+}
+]
+}
+
+{
+"prefix": "under",
+"added": [
+{
+"word": "underwater",
+"meaning": "水中の",
+"parts": [{"t": "under-", "g": "下に"}, {"t": "water", "g": "水"}],
+"how": "水の下にある→水中の",
+"example": {"en": "Divers explored an underwater cave.", "ja": "ダイバーたちは水中洞窟を
+探検した。"},
+"note": ""
+},
+{
+"word": "underpass",
+"meaning": "地下道",
+"parts": [{"t": "under-", "g": "下に"}, {"t": "pass", "g": "通り道"}],
+"how": "下を通る道→地下道",
+"example": {"en": "Use the underpass to cross the road.", "ja": "道路を渡るには地下道を
+使ってください。"},
+"note": ""
+},
+{
+"word": "underwear",
+"meaning": "下着",
+"parts": [{"t": "under-", "g": "下に"}, {"t": "wear", "g": "着るもの"}],
+"how": "下に着るもの→下着",
+
+"example": {"en": "Pack extra underwear for the trip.", "ja": "旅行用に予備の下着を
+詰めなさい。"},
+"note": ""
+},
+{
+"word": "undershirt",
+"meaning": "肌着・下シャツ",
+"parts": [{"t": "under-", "g": "下に"}, {"t": "shirt", "g": "シャツ"}],
+"how": "下に着るシャツ→肌着",
+"example": {"en": "He wore a white undershirt.", "ja": "彼は白い肌着を着ていた。"},
+"note": ""
+},
+{
+"word": "underarm",
+"meaning": "わきの下",
+"parts": [{"t": "under-", "g": "下に"}, {"t": "arm", "g": "腕"}],
+"how": "腕の下の部分→わきの下",
+"example": {"en": "He held the folder under his arm.", "ja": "彼はわきの下にファイルを
+抱えていた。"},
+"note": ""
+},
+{
+"word": "underbrush",
+"meaning": "下草・やぶ",
+"parts": [{"t": "under-", "g": "下に"}, {"t": "brush", "g": "低木・やぶ"}],
+"how": "木の下のやぶ→下草",
+"example": {"en": "A rabbit ran into the underbrush.", "ja": "ウサギが下草の中へ走り
+込んだ。"},
+"note": ""
+},
+{
+"word": "undercut",
+"meaning": "下を削る",
+"parts": [{"t": "under-", "g": "下に"}, {"t": "cut", "g": "切る・削る"}],
+"how": "下の部分を切る→下を削る",
+"example": {"en": "Waves slowly undercut the cliff.", "ja": "波がゆっくりと崖の下を削る。"},
+"note": ""
+
+},
+{
+"word": "undersea",
+"meaning": "海底の",
+"parts": [{"t": "under-", "g": "下に"}, {"t": "sea", "g": "海"}],
+"how": "海の下の→海底の",
+"example": {"en": "They built an undersea tunnel.", "ja": "彼らは海底トンネルを建設した。"},
+"note": "underwaterと近いが海に限定"
+},
+{
+"word": "underneath",
+"meaning": "すぐ下に",
+"parts": [{"t": "under-", "g": "下に"}, {"t": "neath", "g": "下（古語）"}],
+"how": "下にある→すぐ下に",
+"example": {"en": "The keys are underneath the book.", "ja": "鍵は本のすぐ下にある。"},
+"note": ""
+},
+{
+"word": "underfoot",
+"meaning": "足元に",
+"parts": [{"t": "under-", "g": "下に"}, {"t": "foot", "g": "足"}],
+"how": "足の下に→足元に",
+"example": {"en": "Dry leaves crunched underfoot.", "ja": "枯れ葉が足元で音を立てた。"},
+"note": ""
+},
+{
+"word": "undergo",
+"meaning": "経験する・受ける",
+"parts": [{"t": "under-", "g": "下に"}, {"t": "go", "g": "行く"}],
+"how": null,
+"example": {"en": "The building will undergo repairs.", "ja": "その建物は修理を受ける
+予定だ。"},
+"note": "橋渡しなし。抽象的で絵にしにくい"
+},
+{
+"word": "underage",
+"meaning": "未成年の",
+
+"parts": [{"t": "under-", "g": "〜未満"}, {"t": "age", "g": "年齢"}],
+"how": "基準の年齢より下→未成年の",
+"example": {"en": "Underage drinking is illegal.", "ja": "未成年の飲酒は違法である。"},
+"note": "年齢制限マークなどのピクトグラムなら表現可能"
+},
+{
+"word": "underweight",
+"meaning": "体重不足の",
+"parts": [{"t": "under-", "g": "〜未満"}, {"t": "weight", "g": "体重"}],
+"how": "適正な体重より下→体重不足の",
+"example": {"en": "The puppy was small and underweight.", "ja": "その子犬は小さく
+体重不足だった。"},
+"note": ""
+},
+{
+"word": "underpay",
+"meaning": "薄給で雇う",
+"parts": [{"t": "under-", "g": "不足して"}, {"t": "pay", "g": "支払う"}],
+"how": "支払い額が下回る→薄給で雇う",
+"example": {"en": "The company was accused of underpaying workers.", "ja": "その会社は
+労働者に安く支払っていると非難された。"},
+"note": "抽象的"
+},
+{
+"word": "underdog",
+"meaning": "負け犬・弱者",
+"parts": [{"t": "under-", "g": "下に"}, {"t": "dog", "g": "犬"}],
+"how": "下に組み敷かれた犬→弱者",
+"example": {"en": "Everyone cheered for the underdog team.", "ja": "みんな弱者チームを
+応援した。"},
+"note": "比喩的表現のため絵は犬や表彰台の構図など工夫が必要"
+},
+{
+"word": "underbelly",
+"meaning": "下腹部",
+"parts": [{"t": "under-", "g": "下に"}, {"t": "belly", "g": "腹"}],
+"how": "体の下の腹→下腹部",
+
+"example": {"en": "The shark has a white underbelly.", "ja": "そのサメは白い下腹部を
+している。"},
+"note": ""
+},
+{
+"word": "undercarriage",
+"meaning": "（飛行機・車の）車輪装置",
+"parts": [{"t": "under-", "g": "下に"}, {"t": "carriage", "g": "車台"}],
+"how": "下の車台→車輪装置",
+"example": {"en": "The plane lowered its undercarriage.", "ja": "その飛行機は車輪装置を
+下ろした。"},
+"note": ""
+},
+{
+"word": "underclothes",
+"meaning": "肌着・下着類",
+"parts": [{"t": "under-", "g": "下に"}, {"t": "clothes", "g": "衣服"}],
+"how": "下に着る衣服→下着類",
+"example": {"en": "She washed her underclothes by hand.", "ja": "彼女は下着類を
+手洗いした。"},
+"note": "underwearと意味が重なる"
+},
+{
+"word": "undercoat",
+"meaning": "下塗り",
+"parts": [{"t": "under-", "g": "下に"}, {"t": "coat", "g": "塗り層"}],
+"how": "下に塗る層→下塗り",
+"example": {"en": "Apply an undercoat before painting the wall.", "ja": "壁を塗る前に下塗りを
+しなさい。"},
+"note": ""
+},
+{
+"word": "undercurrent",
+"meaning": "底流",
+"parts": [{"t": "under-", "g": "下に"}, {"t": "current", "g": "流れ"}],
+"how": "水面の下の流れ→底流",
+"example": {"en": "There is a strong undercurrent in the river.", "ja": "その川には強い底流が
+
+ある。"},
+"note": ""
+}
+]
+}
+
+確認表
+
+接頭          追加         絵にしにくい単語と理由                                        分解が不確かな単語と理由
+辞           語数
+
+a-          20         ashamed（感情表現）、aright（抽                             afraid（語源的には古フランス語の過
+                       象的・古風）、abroad（橋渡しが間                                去分詞）、alone（all＋one由来で厳密
+                       接的）、afoot・astir（やや文語的）                             な状態接頭辞ではない）、atilt（やや
+                                                                                      ）
+
+
+
+                                  続きをお願いします。同じ形式（プレーンテキストの
+                                  JSON、コードブロックなし）で、次は pro- と cent- の
+                                  2つの接頭辞について、各20語以上を目標に
+                                  出してください。現在の3語との重複は禁止です。
+
+
+{
+"prefix": "pro",
+"added": [
+{
+"word": "progress",
+"meaning": "前進・進歩",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "gress", "g": "歩く・進む"}],
+"how": "前に進む→前進・進歩",
+"example": {"en": "She is making good progress in English.", "ja": "彼女は英語で順調に
+進歩している。"},
+"note": ""
+
+},
+{
+"word": "promote",
+"meaning": "昇進させる・促進する",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "mote", "g": "動かす"}],
+"how": "前へ動かす→昇進させる・促進する",
+"example": {"en": "They promoted her to manager.", "ja": "彼らは彼女をマネージャーに
+昇進させた。"},
+"note": "やや抽象的"
+},
+{
+"word": "protect",
+"meaning": "保護する・守る",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "tect", "g": "覆う"}],
+"how": "前で覆う→保護する・守る",
+"example": {"en": "Wear a helmet to protect your head.", "ja": "頭を守るためにヘルメットを
+かぶりなさい。"},
+"note": ""
+},
+{
+"word": "proceed",
+"meaning": "進む・続行する",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "ceed", "g": "行く"}],
+"how": "前に行く→進む・続行する",
+"example": {"en": "Please proceed to the next gate.", "ja": "次のゲートへお進みください。"},
+"note": ""
+},
+{
+"word": "propose",
+"meaning": "提案する",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "pose", "g": "置く"}],
+"how": "前に置く（差し出す）→提案する",
+"example": {"en": "He proposed a new plan.", "ja": "彼は新しい計画を提案した。"},
+"note": "やや抽象的"
+},
+{
+"word": "provide",
+
+"meaning": "提供する",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "vide", "g": "見る"}],
+"how": null,
+"example": {"en": "The hotel provides free breakfast.", "ja": "そのホテルは無料の朝食を
+提供している。"},
+"note": "橋渡しなし（語源は「前もって見る→準備する→提供する」）。やや抽象的"
+},
+{
+"word": "protest",
+"meaning": "抗議する",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "test", "g": "証言する"}],
+"how": "前で公に証言する→抗議する",
+"example": {"en": "People gathered to protest the decision.", "ja": "人々はその決定に
+抗議するために集まった。"},
+"note": ""
+},
+{
+"word": "promise",
+"meaning": "約束する",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "mise", "g": "送る"}],
+"how": "前に送り出す→約束する",
+"example": {"en": "I promise to call you tonight.", "ja": "今夜電話すると約束します。"},
+"note": "やや抽象的"
+},
+{
+"word": "profile",
+"meaning": "横顔・プロフィール",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "file", "g": "線（糸）"}],
+"how": "前に引く輪郭線→横顔・プロフィール",
+"example": {"en": "Draw a profile of her face.", "ja": "彼女の横顔を描きなさい。"},
+"note": ""
+},
+{
+"word": "propel",
+"meaning": "推進する",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "pel", "g": "押す"}],
+"how": "前に押す→推進する",
+
+"example": {"en": "Engines propel the boat forward.", "ja": "エンジンがボートを前に
+推進する。"},
+"note": ""
+},
+{
+"word": "protrude",
+"meaning": "突き出る",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "trude", "g": "押す・突き出す"}],
+"how": "前に突き出す→突き出る",
+"example": {"en": "Rocks protrude from the cliff.", "ja": "岩が崖から突き出ている。"},
+"note": ""
+},
+{
+"word": "proclaim",
+"meaning": "宣言する",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "claim", "g": "叫ぶ"}],
+"how": "公の前で叫ぶ→宣言する",
+"example": {"en": "The mayor proclaimed a holiday.", "ja": "市長は祝日を宣言した。"},
+"note": ""
+},
+{
+"word": "prolong",
+"meaning": "延長する",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "long", "g": "長い"}],
+"how": "前に長く伸ばす→延長する",
+"example": {"en": "They decided to prolong their stay.", "ja": "彼らは滞在を延長することに
+した。"},
+"note": ""
+},
+{
+"word": "process",
+"meaning": "過程・手順",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "cess", "g": "行く"}],
+"how": "前に進んでいくこと→過程・手順",
+"example": {"en": "Learning a language is a slow process.", "ja": "言語を学ぶのは時間の
+かかる過程だ。"},
+"note": "抽象的"
+
+},
+{
+"word": "procession",
+"meaning": "行列",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "cess", "g": "行く"}],
+"how": "前に進んでいく列→行列",
+"example": {"en": "A long procession moved down the street.", "ja": "長い行列が通りを
+進んだ。"},
+"note": ""
+},
+{
+"word": "prohibit",
+"meaning": "禁止する",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "hibit", "g": "持つ・止める"}],
+"how": "前で止める→禁止する",
+"example": {"en": "Signs prohibit smoking here.", "ja": "標識がここでの喫煙を
+禁止している。"},
+"note": ""
+},
+{
+"word": "prophecy",
+"meaning": "予言",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "phecy", "g": "話す"}],
+"how": "起こる前に話す→予言",
+"example": {"en": "The old prophecy came true.", "ja": "その古い予言は実現した。"},
+"note": "抽象的"
+},
+{
+"word": "prologue",
+"meaning": "序章",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "logue", "g": "言葉・話"}],
+"how": "本編の前にある言葉→序章",
+"example": {"en": "Read the prologue before chapter one.", "ja": "第1章の前に序章を
+読みなさい。"},
+"note": ""
+},
+{
+
+"word": "product",
+"meaning": "製品",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "duct", "g": "導く"}],
+"how": "前へ導き出したもの→製品",
+"example": {"en": "This product is made in Japan.", "ja": "この製品は日本製だ。"},
+"note": "produceの名詞形"
+},
+{
+"word": "prospect",
+"meaning": "見通し・眺め",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "spect", "g": "見る"}],
+"how": "前を見る→見通し・眺め",
+"example": {"en": "The hilltop offers a wide prospect.", "ja": "丘の上からは広い眺めが
+見える。"},
+"note": ""
+}
+]
+}
+
+{
+"prefix": "cent",
+"added": [
+{
+"word": "cent",
+"meaning": "セント（通貨単位）",
+"parts": [{"t": "cent", "g": "100"}],
+"how": "1ドルの100分の1→セント",
+"example": {"en": "The candy costs fifty cents.", "ja": "そのキャンディは50セントです。"},
+"note": ""
+},
+{
+"word": "centipede",
+"meaning": "ムカデ",
+"parts": [{"t": "centi-", "g": "100"}, {"t": "pede", "g": "足"}],
+"how": "100本の足を持つ虫→ムカデ",
+"example": {"en": "I saw a centipede under the rock.", "ja": "岩の下にムカデを見つけた。"},
+"note": ""
+},
+
+{
+"word": "centennial",
+"meaning": "100周年",
+"parts": [{"t": "cent-", "g": "100"}, {"t": "ennial", "g": "年"}],
+"how": "100年目の記念→100周年",
+"example": {"en": "The city celebrated its centennial.", "ja": "その市は100周年を祝った。"},
+"note": ""
+},
+{
+"word": "centigrade",
+"meaning": "摂氏の",
+"parts": [{"t": "centi-", "g": "100"}, {"t": "grade", "g": "目盛り・段階"}],
+"how": "100の目盛りに分けた温度→摂氏の",
+"example": {"en": "Water boils at 100 degrees centigrade.", "ja": "水は摂氏100度で
+沸騰する。"},
+"note": "Celsiusと同義"
+},
+{
+"word": "centigram",
+"meaning": "センチグラム",
+"parts": [{"t": "centi-", "g": "100分の1"}, {"t": "gram", "g": "グラム"}],
+"how": "1グラムの100分の1→センチグラム",
+"example": {"en": "A centigram is one hundredth of a gram.", "ja": "センチグラムは1グラムの
+100分の1です。"},
+"note": "単位のため絵にしにくい"
+},
+{
+"word": "centiliter",
+"meaning": "センチリットル",
+"parts": [{"t": "centi-", "g": "100分の1"}, {"t": "liter", "g": "リットル"}],
+"how": "1リットルの100分の1→センチリットル",
+"example": {"en": "The bottle holds fifty centiliters.", "ja": "そのボトルは
+50センチリットル入る。"},
+"note": "単位のため絵にしにくい"
+},
+{
+"word": "centurion",
+
+"meaning": "百人隊長",
+"parts": [{"t": "cent-", "g": "100"}, {"t": "-urion", "g": "〜を率いる人"}],
+"how": "100人の兵を率いる人→百人隊長",
+"example": {"en": "The Roman centurion led the soldiers.", "ja": "ローマの百人隊長が
+兵士たちを率いた。"},
+"note": "歴史用語"
+},
+{
+"word": "percentage",
+"meaning": "百分率・割合",
+"parts": [{"t": "per-", "g": "〜につき"}, {"t": "cent", "g": "100"}, {"t": "-age", "g": "〜の状態・
+割合"}],
+"how": "100あたりの割合→百分率",
+"example": {"en": "A high percentage of students passed.", "ja": "高い割合の生徒が
+合格した。"},
+"note": "percentと意味が重なる"
+},
+{
+"word": "percentile",
+"meaning": "パーセンタイル",
+"parts": [{"t": "per-", "g": "〜につき"}, {"t": "cent", "g": "100"}, {"t": "-ile", "g": "〜の区分"}],
+"how": "100等分した区分→パーセンタイル",
+"example": {"en": "She scored in the ninetieth percentile.", "ja": "彼女は90パーセンタイルの
+得点だった。"},
+"note": "統計用語・抽象的"
+},
+{
+"word": "bicentennial",
+"meaning": "200周年",
+"parts": [{"t": "bi-", "g": "2"}, {"t": "cent-", "g": "100"}, {"t": "ennial", "g": "年"}],
+"how": "2×100年目の記念→200周年",
+"example": {"en": "They attended the bicentennial festival.", "ja": "彼らは200周年祭に
+参加した。"},
+"note": ""
+},
+{
+"word": "tricentennial",
+
+"meaning": "300周年",
+"parts": [{"t": "tri-", "g": "3"}, {"t": "cent-", "g": "100"}, {"t": "ennial", "g": "年"}],
+"how": "3×100年目の記念→300周年",
+"example": {"en": "The town prepared for its tricentennial.", "ja": "その町は300周年の準備を
+した。"},
+"note": ""
+},
+{
+"word": "centenary",
+"meaning": "100年祭",
+"parts": [{"t": "cent-", "g": "100"}, {"t": "-enary", "g": "〜年の"}],
+"how": "100年の記念→100年祭",
+"example": {"en": "The museum marked its centenary.", "ja": "その博物館は100年祭を
+迎えた。"},
+"note": "centennialと意味が重なる"
+},
+{
+"word": "centuple",
+"meaning": "100倍の",
+"parts": [{"t": "cent-", "g": "100"}, {"t": "-uple", "g": "〜倍"}],
+"how": "100倍の→100倍の",
+"example": {"en": "The effort brought a centuple reward.", "ja": "その努力は100倍の報酬を
+もたらした。"},
+"note": "ややまれな語・抽象的"
+},
+{
+"word": "centurion",
+"meaning": "百人隊長",
+"parts": [{"t": "cent-", "g": "100"}, {"t": "-urion", "g": "〜を率いる人"}],
+"how": "100人の兵を率いる人→百人隊長",
+"example": {"en": "The centurion stood by the gate.", "ja": "百人隊長は門のそばに
+立っていた。"},
+"note": "（重複のため除外推奨）"
+}
+]
+}
+
+確認表
+
+接頭          追加語            絵にしにくい単語と理由                                              分解が不確かな単語と理由
+辞           数
+
+pro-        20             promote・propose・provide・                                 provide（橋渡しなし）、product
+                           promise・process・prophecy（い                               （produceの名詞形のため既存語
+                           ずれも抽象的な行為や概念）                                            と近い）
+
+cent-       13（有           centigram・centiliter（単位）、                                cent- を持つ一般的な英単語は限ら
+            効語             percentage・percentile（統計・割                               れるため20語には届かず13語を収
+            数）             合で抽象的）                     t   l （抽象的                    録     なお最後の1件は                      t   i    の
+
+
+
+                                    続きをお願いします。同じ形式（プレーンテキストの
+                                    JSON、コードブロックなし）で、最後に up- について、
+                                    20語以上を目標に出してください。現在の3語との重複は
+                                    禁止です。その後、7つの接頭辞すべてを対象とした最終のe
+
+
+{
+"prefix": "up",
+"added": [
+{
+"word": "uphill",
+"meaning": "上り坂",
+"parts": [{"t": "up-", "g": "上へ"}, {"t": "hill", "g": "丘"}],
+"how": "丘を上る方向→上り坂",
+"example": {"en": "It is a hard walk uphill.", "ja": "上り坂を歩くのは大変だ。"},
+"note": ""
+},
+{
+"word": "upward",
+"meaning": "上向きの",
+
+"parts": [{"t": "up-", "g": "上へ"}, {"t": "-ward", "g": "〜向きの"}],
+"how": "上へ向かう→上向きの",
+"example": {"en": "Follow the upward arrow.", "ja": "上向きの矢印に従ってください。"},
+"note": ""
+},
+{
+"word": "upgrade",
+"meaning": "格上げする・向上させる",
+"parts": [{"t": "up-", "g": "上へ"}, {"t": "grade", "g": "等級"}],
+"how": "等級を上に上げる→格上げする",
+"example": {"en": "We upgraded our seats to first class.", "ja": "私たちは座席を
+ファーストクラスにアップグレードした。"},
+"note": "やや抽象的"
+},
+{
+"word": "update",
+"meaning": "更新する",
+"parts": [{"t": "up-", "g": "上へ・最新に"}, {"t": "date", "g": "日付"}],
+"how": "日付を最新まで引き上げる→更新する",
+"example": {"en": "Please update the app today.", "ja": "今日そのアプリを
+更新してください。"},
+"note": ""
+},
+{
+"word": "upright",
+"meaning": "直立した",
+"parts": [{"t": "up-", "g": "上へ"}, {"t": "right", "g": "まっすぐ"}],
+"how": "上へまっすぐ→直立した",
+"example": {"en": "Keep your back upright.", "ja": "背筋をまっすぐ伸ばしなさい。"},
+"note": ""
+},
+{
+"word": "upstream",
+"meaning": "上流の",
+"parts": [{"t": "up-", "g": "上へ"}, {"t": "stream", "g": "流れ"}],
+"how": "流れを上る方向→上流の",
+"example": {"en": "Salmon swim upstream to lay eggs.", "ja": "サケは産卵のために上流へ
+
+泳ぐ。"},
+"note": ""
+},
+{
+"word": "upwind",
+"meaning": "風上の",
+"parts": [{"t": "up-", "g": "上へ"}, {"t": "wind", "g": "風"}],
+"how": "風が吹いてくる上側→風上の",
+"example": {"en": "Stand upwind of the campfire.", "ja": "焚き火の風上に立ちなさい。"},
+"note": ""
+},
+{
+"word": "uplift",
+"meaning": "持ち上げる・高める",
+"parts": [{"t": "up-", "g": "上へ"}, {"t": "lift", "g": "持ち上げる"}],
+"how": "上へ持ち上げる→持ち上げる・高める",
+"example": {"en": "The cheerful song uplifted everyone.", "ja": "その明るい歌がみんなを
+元気づけた。"},
+"note": "比喩的な「元気づける」の意味ではやや抽象的"
+},
+{
+"word": "upbeat",
+"meaning": "前向きな・明るい",
+"parts": [{"t": "up-", "g": "上へ"}, {"t": "beat", "g": "拍子・鼓動"}],
+"how": "拍子が上向きの→前向きな・明るい",
+"example": {"en": "She stayed upbeat all day.", "ja": "彼女は一日中前向きだった。"},
+"note": "感情・気分の表現で抽象的"
+},
+{
+"word": "uproot",
+"meaning": "根こそぎにする",
+"parts": [{"t": "up-", "g": "上へ"}, {"t": "root", "g": "根"}],
+"how": "根から上へ引き抜く→根こそぎにする",
+"example": {"en": "The strong wind uprooted the tree.", "ja": "強風が木を根こそぎ倒した。"},
+"note": ""
+},
+{
+
+"word": "uproar",
+"meaning": "大騒ぎ",
+"parts": [{"t": "up-", "g": "上へ"}, {"t": "roar", "g": "ほえる・轟音"}],
+"how": "轟音が湧き上がる→大騒ぎ",
+"example": {"en": "The news caused an uproar in the hall.", "ja": "そのニュースで会場は
+大騒ぎになった。"},
+"note": "音や状況の表現のため絵は工夫が必要"
+},
+{
+"word": "uprising",
+"meaning": "暴動・反乱",
+"parts": [{"t": "up-", "g": "上へ"}, {"t": "rising", "g": "立ち上がること"}],
+"how": "上へ立ち上がること→暴動・反乱",
+"example": {"en": "The uprising began in the capital.", "ja": "反乱は首都で始まった。"},
+"note": ""
+},
+{
+"word": "upside",
+"meaning": "上側・良い面",
+"parts": [{"t": "up-", "g": "上へ"}, {"t": "side", "g": "面"}],
+"how": "上の面→上側・良い面",
+"example": {"en": "Look on the upside of the situation.", "ja": "その状況の良い面に目を
+向けなさい。"},
+"note": "比喩的意味（良い面）は抽象的"
+},
+{
+"word": "uptown",
+"meaning": "山の手・住宅街",
+"parts": [{"t": "up-", "g": "上へ"}, {"t": "town", "g": "町"}],
+"how": "町の上（高台・中心部以外）→山の手・住宅街",
+"example": {"en": "They moved to an apartment uptown.", "ja": "彼らは山の手のアパートに
+引っ越した。"},
+"note": "downtownとの対比で絵にしやすい"
+},
+{
+"word": "upend",
+"meaning": "ひっくり返す",
+
+"parts": [{"t": "up-", "g": "上へ"}, {"t": "end", "g": "端"}],
+"how": "端を上にして立てる→ひっくり返す",
+"example": {"en": "He accidentally upended the bucket.", "ja": "彼は誤ってバケツを
+ひっくり返した。"},
+"note": ""
+},
+{
+"word": "updraft",
+"meaning": "上昇気流",
+"parts": [{"t": "up-", "g": "上へ"}, {"t": "draft", "g": "気流"}],
+"how": "上向きの気流→上昇気流",
+"example": {"en": "The bird soared on a warm updraft.", "ja": "その鳥は暖かい上昇気流に
+乗って舞い上がった。"},
+"note": ""
+},
+{
+"word": "upstage",
+"meaning": "舞台奥の",
+"parts": [{"t": "up-", "g": "上へ"}, {"t": "stage", "g": "舞台"}],
+"how": "舞台の上（奥側）→舞台奥の",
+"example": {"en": "The actor walked upstage.", "ja": "その俳優は舞台の奥へ歩いた。"},
+"note": ""
+},
+{
+"word": "upstroke",
+"meaning": "上向きの一筆・上昇行程",
+"parts": [{"t": "up-", "g": "上へ"}, {"t": "stroke", "g": "一筆・ひと動き"}],
+"how": "上へ引くひと動き→上向きの一筆",
+"example": {"en": "Make a light upstroke with the brush.", "ja": "筆で軽く上向きの線を
+引きなさい。"},
+"note": ""
+},
+{
+"word": "upkeep",
+"meaning": "維持・手入れ",
+"parts": [{"t": "up-", "g": "上に"}, {"t": "keep", "g": "保つ"}],
+"how": "良い状態に保ち上げる→維持・手入れ",
+
+"example": {"en": "The upkeep of a garden takes time.", "ja": "庭の手入れには時間が
+かかる。"},
+"note": "やや抽象的"
+},
+{
+"word": "upbringing",
+"meaning": "しつけ・育てられ方",
+"parts": [{"t": "up-", "g": "上に"}, {"t": "bringing", "g": "連れてくること・育てること"}],
+"how": "上へと育て上げること→しつけ・育てられ方",
+"example": {"en": "She had a strict upbringing.", "ja": "彼女は厳しいしつけを受けて
+育った。"},
+"note": "抽象的で絵にしにくい"
+}
+]
+}
+
+最終確認表（全7接頭辞）
+
+接頭            追         絵にしにくい単語と理由                                               分解が不確かな単語と理由
+辞             加
+              語
+              数
+
+inter-        20        interface（抽象的）、interoffice（抽                              interval（語根の橋渡しなし）、
+                        象的）、interbank（抽象的）、                                       intermission（語根の橋渡しなし）、
+                        interracial（人物表現になり工夫が必                                   interlude（語根の橋渡しなし）
+                        要）
+
+down-         20        downgrade（抽象的）、downside                                   なし（いずれも複合語・派生語とし
+                        （抽象的）、downpayment（やや抽                                     て明確。downrange はやや専門的）
+                        象的）、downhearted（感情表現）、
+                        downscale（抽象的）、downplay（抽
+                        象的）、downer（抽象的）
+
+a-            20        ashamed（感情表現）、aright（抽象                                   afraid（語源的には古フランス語の
+                        的・古風）、abroad（橋渡しが間接                                       過去分詞）、alone（all＋one由来で
+
+接頭      追     絵にしにくい単語と理由                      分解が不確かな単語と理由
+辞       加
+        語
+        数
+
+              的）、afoot・astir（やや文語的）            厳密な状態接頭辞ではない）、atilt
+                                               （ややまれな語）
+
+under-  20    undergo（抽象的）、underpay（抽象         undergo（橋渡しなし）、
+              的）、underdog（比喩表現）                underneath（neathが古語）、
+                                               underclothes（underwearと意味が
+                                               重複するため選択時注意）
+
+pro-    20    promote・propose・provide・         provide（橋渡しなし）、product
+              promise・process・prophecy（いず      （produceの名詞形のため既存語と
+              れも抽象的な行為や概念）                     近い）
+
+cent-   13    centigram・centiliter（単位）、        一般的な英単語が限られるため20
+              percentage・percentile（統計・割       語に届かず13語。前回の末尾の
+              合で抽象的）、centuple（抽象的・ま            centurion 重複1件を除外。
+              れ）                               centenary と centennial、
+                                               percentage と percent は意味が重
+                                               なるため選定時に注意が必要
+
+up-     20    upgrade（やや抽象的）、uplift（比          なし（いずれも明確な複合語・派生
+              喩的意味は抽象的）、upbeat（感               語）
+              情・気分）、uproar（音・状況）、
+

@@ -45,6 +45,9 @@ function prefixById(id) { return DATA.prefixes.find(p => p.id === id); }
 function learnedCount(prefix) {
   return prefix.words.filter(w => learned[w.word]).length;
 }
+function totalWords() {
+  return DATA.prefixes.reduce((n, p) => n + p.words.length, 0);
+}
 function totalLearned() {
   return DATA.prefixes.reduce((n, p) => n + learnedCount(p), 0);
 }
@@ -84,17 +87,23 @@ function renderHome() {
   const cards = DATA.prefixes.map(p => {
     const n = learnedCount(p);
     const best = quizBest[p.id];
+    // サムネイルは装飾（alt=""）。画像がない場合はテキストのみの表示。
+    const thumb = p.picto
+      ? `<img class="p-thumb" src="assets/pictos/${esc(p.picto)}.png" alt="">` : '';
     return `<button type="button" class="prefix-card" data-act="prefix" data-arg="${p.id}">
-      <span class="p-label" lang="en">${esc(p.label)}</span>
-      <span class="p-meaning">${esc(p.meaning)}</span>
-      <span class="p-progress">覚えた ${n}/3${best !== undefined ? `<br>クイズ最高 ${best}/6` : ''}</span>
+      ${thumb}
+      <span class="p-text">
+        <span class="p-label" lang="en">${esc(p.label)}</span>
+        <span class="p-meaning">${esc(p.meaning)}</span>
+        <span class="p-progress">覚えた ${n}/${p.words.length}${best !== undefined ? `<br>クイズ最高 ${best}/6` : ''}</span>
+      </span>
     </button>`;
   }).join('');
   screen.innerHTML = `
     <div class="card">
       <h2>${esc(DATA.meta.gradeLabel)}・接頭辞</h2>
-      <p class="progress-line">覚えた単語 ${total}/21</p>
-      <p>絵を見れば意味が分かり、接頭辞の意味が分かれば3語まとめて覚えられます。</p>
+      <p class="progress-line">覚えた単語 ${total}/${totalWords()}</p>
+      <p>絵を見れば意味が分かり、接頭辞の意味が分かればまとめて覚えられます。</p>
       <button type="button" class="btn btn-blue" data-act="quiz" data-arg="${rec.id}">今日の3分をはじめる：${esc(rec.label)}</button>
     </div>
     ${cards}
@@ -108,7 +117,7 @@ function renderPrefix() {
   const rows = p.words.map(w => `
     <button type="button" class="word-row" data-act="word" data-arg="${p.id}:${w.word}">
       ${pictoImg(w)}
-      <span><span class="w-en" lang="en">${esc(w.word)}</span><br><span class="w-ja">${esc(w.meaning)}</span></span>
+      <span><span class="w-en" lang="en">${esc(w.word)}</span>${w.video ? ' <span class="video-badge">動画で紹介</span>' : ''}<br><span class="w-ja">${esc(w.meaning)}</span></span>
       ${learned[w.word] ? '<span class="w-learned">覚えた ✓</span>' : ''}
     </button>`).join('');
   const next = p.next ? prefixById(p.next) : null;
@@ -118,7 +127,7 @@ function renderPrefix() {
       <span class="tree-chip" lang="en">${esc(p.label)}</span> <span style="font-size:20px;font-weight:700">＝ ${esc(p.meaning)}</span>
       <p>${esc(p.statement)}</p>
       ${rows}
-      <p>1つの語源で、3つの単語が覚えられます。</p>
+      <p>1つの語源で、${p.words.length}つの単語が覚えられます。</p>
     </div>
     <div class="btn-row">
       <button type="button" class="btn" data-act="quiz" data-arg="${p.id}">クイズに挑戦</button>
@@ -142,15 +151,12 @@ function renderWord() {
   const decomp = w.how
     ? `${decompParts}<span class="how">${esc(w.how)}</span>`
     : `${decompParts}<span class="how">分解と意味を並べています。橋渡しの文言はありません。</span>`;
-  // 例文は接頭辞ごとに2つ（v3 台本の S5・S6）。単語ページでは2つとも出し、
-  // 今の単語の例文を先に並べる。新しい例文は作らない。
-  const examples = p.examples.slice().sort((a, b) =>
-    (b.word === w.word) - (a.word === w.word));
-  const exHtml = examples.map(e => `
+  // 例文は単語ごと（word.examples）。表示する例文はすべてこの単語のもの。
+  // 新しい例文は作らない。
+  const exHtml = w.examples.map(e => `
     <div class="example">
       <p class="ex-en" lang="en">${esc(e.en)}</p>
       <p class="ex-ja">${esc(e.ja)}</p>
-      ${e.word === w.word ? '<p class="muted">↑ この単語の例文です。</p>' : ''}
       ${HAS_SPEECH ? `<button type="button" class="speak-btn" data-act="speak" data-arg="${esc(e.en)}">🔊 例文を聞く</button>` : ''}
     </div>`).join('');
   const isLearned = !!learned[w.word];
@@ -160,6 +166,7 @@ function renderWord() {
       ${pictoImg(w)}
       <p class="w-en" lang="en">${esc(w.word)}</p>
       <p class="w-ja">${esc(w.meaning)}</p>
+      ${w.video ? '<p><span class="video-badge">動画で紹介</span></p>' : ''}
       ${HAS_SPEECH ? `<button type="button" class="speak-btn" data-act="speak" data-arg="${esc(w.word)}">🔊 単語を聞く</button>` : ''}
     </div>
     <div class="card">
@@ -167,7 +174,7 @@ function renderWord() {
       <p class="decomp">${decomp}</p>
     </div>
     <div class="card">
-      <h3>例文（この接頭辞の例文2つ）</h3>
+      <h3>例文</h3>
       ${exHtml}
       <p class="muted">音声はブラウザの読み上げです（任意機能）。</p>
     </div>
@@ -179,11 +186,19 @@ function renderWord() {
 function startQuiz(prefixId) {
   const p = prefixById(prefixId);
   if (!p) return;
+  // 6問を全単語からサンプリング（絵→単語 3問＋単語→意味 3問、1語につき最大1問）。
+  // 各問は4択（正解＋同じ接頭辞の他の単語からランダムに3つ）。
+  const sampled = shuffle(p.words).slice(0, 6);
+  const others = (word) => shuffle(p.words.filter(x => x.word !== word.word));
   const qs = [];
-  for (const w of p.words) {
-    qs.push({ type: 'picto', word: w, choices: shuffle(p.words.map(x => x.word)), answer: w.word });
-    qs.push({ type: 'meaning', word: w, choices: shuffle(p.words.map(x => x.meaning)), answer: w.meaning });
-  }
+  sampled.slice(0, 3).forEach(w => {
+    const ch = others(w).slice(0, 3).map(x => x.word);
+    qs.push({ type: 'picto', word: w, choices: shuffle([w.word, ...ch]), answer: w.word });
+  });
+  sampled.slice(3).forEach(w => {
+    const ch = others(w).slice(0, 3).map(x => x.meaning);
+    qs.push({ type: 'meaning', word: w, choices: shuffle([w.meaning, ...ch]), answer: w.meaning });
+  });
   quiz = { prefixId, questions: shuffle(qs), index: 0, score: 0, answered: null, newlyLearned: [] };
   go({ name: 'quiz' });
 }
@@ -263,8 +278,8 @@ function renderSettings() {
     </div>
     <div class="card">
       <h3>このアプリについて</h3>
-      <p>Pictorary — ピクトグラムで覚える単語帳。${esc(DATA.meta.gradeLabel)}の接頭辞7つ／21語。</p>
-      <p class="muted">出典：公開ソースで検証済みの3級 v3 台本。音声はブラウザの読み上げです（任意機能）。</p>
+      <p>Pictorary — ピクトグラムで覚える単語帳。${esc(DATA.meta.gradeLabel)}の接頭辞${DATA.prefixes.length}つ／${totalWords()}語。</p>
+      <p class="muted">出典：${esc(DATA.meta.source)}</p>
       <button type="button" class="btn btn-secondary" data-act="reset-progress">進捗をすべて消す</button>
     </div>`;
 }
@@ -372,7 +387,12 @@ screen.addEventListener('change', (ev) => {
 /* ---------- boot ---------- */
 fetch(DATA_URL)
   .then(r => { if (!r.ok) throw new Error('data.json を読めませんでした'); return r.json(); })
-  .then(json => { DATA = json; render(); })
+  .then(json => {
+    DATA = json;
+    const f = document.getElementById('footer-count');
+    if (f) f.textContent = `${DATA.meta.gradeLabel}・接頭辞${DATA.prefixes.length}つ／${totalWords()}語。絵と接頭辞の意味で、まとめて覚えます。`;
+    render();
+  })
   .catch(() => {
     screen.innerHTML = `<div class="card"><h2>データを読み込めませんでした</h2>
       <p>ローカルで開くときは、ターミナルでこのフォルダで次のコマンドを実行してから、ブラウザで開いてください。</p>

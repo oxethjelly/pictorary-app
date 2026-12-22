@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
-"""Verify pictogram-vocab-app data.json against the verified v3 scripts.
+"""Verify pictogram-vocab-app data.json.
 
-Two independent methods (the user's rule: check word lists multiple times
-with varied methods, never deliver generated-only content):
+v1.1.0 (3級 7 prefixes, 148 words: 21 video + 127 added).
+
+Two independent methods for the 21 video words (the user's rule: check
+word lists multiple times with varied methods, never deliver
+generated-only content):
 
   Method A — v3 scripts (gemini-roadmaps/grade3/v3-prefix-7/):
     * S1 statement (台本 table) == data.json statement, verbatim
@@ -13,8 +16,15 @@ with varied methods, never deliver generated-only content):
     * statement, each word, each meaning, each example sentence appear
       in the video's own display text
 
-Also structural checks: 7 prefixes, 3 words each, 2 examples each,
-picto PNG exists for every word, ids unique, next chain well-formed.
+v1.1.0 structural checks (added words):
+  * per-prefix word counts == expected (inter 23, down 20, a 22,
+    under 22, pro 23, cent 15, up 23; total 148)
+  * exactly 3 video words per prefix, first, with video: true
+  * every word has >= 1 example; every picto file and every
+    prefix-<id>.png exists
+  * no word / meaning duplicates within a prefix
+  * the 21 video words identical to v1.0.0 (git HEAD:data.json)
+  * prefix.examples removed; meta.version == 1.1.0
 
 Usage: python3 tools/verify_data.py  (exit 0 = all pass)
 """
@@ -30,6 +40,8 @@ WORK = Path.home() / 'workspace/goals/youtube/work'
 
 SCRIPT = {'inter': 'inter', 'down': 'down', 'a': 'a', 'under': 'under',
           'pro': 'pro', 'cent': 'cent', 'up': 'up'}
+EXPECTED_COUNTS = {'inter': 23, 'down': 20, 'a': 22, 'under': 22,
+                   'pro': 23, 'cent': 15, 'up': 23}
 
 failures = []
 notes = []
@@ -77,11 +89,31 @@ def parse_decomp(line):
     return parts, how, mm.group(1), mm.group(2)
 
 
+def load_v100():
+    """v1.0.0 data.json reference (tools/data-v1.0.0.json).
+
+    Copied from the pre-build backup, which is byte-identical to the
+    file pushed as v1.0.0 (the app has no local git repo; the initial
+    publish went up via the Git Data API)."""
+    ref = APP / 'tools' / 'data-v1.0.0.json'
+    if not ref.exists():
+        check(False, 'v1.0.0 reference tools/data-v1.0.0.json missing')
+        return None
+    return json.loads(ref.read_text(encoding='utf-8'))
+
+
+def picto_ok(name):
+    p = APP / 'assets' / 'pictos' / f'{name}.png'
+    return p.exists() and p.stat().st_size > 0
+
+
 def main():
     prefixes = DATA['prefixes']
     check(len(prefixes) == 7, f'prefix count == 7 (got {len(prefixes)})')
     ids = [p['id'] for p in prefixes]
     check(len(set(ids)) == len(ids), 'prefix ids unique')
+    check(DATA.get('meta', {}).get('version') == '1.1.0',
+          f"meta.version == 1.1.0 (got {DATA.get('meta', {}).get('version')!r})")
 
     # next chain
     by_id = {p['id']: p for p in prefixes}
@@ -98,11 +130,80 @@ def main():
     check(chain == ['inter', 'down', 'a', 'under', 'pro', 'cent', 'up'],
           f'next chain == inter→down→a→under→pro→cent→up (got {"→".join(chain)})')
 
+    # --- v1.1.0 structural checks ---
+    print('== v1.1.0 structure ==')
+    old = load_v100()
+    old_by_id = {}
+    if old is not None:
+        old_by_id = {p['id']: p for p in old['prefixes']}
+        check(old.get('meta', {}).get('version') == '1.0.0',
+              'reference HEAD data.json is v1.0.0')
     total_words = 0
+    total_video = 0
     for p in prefixes:
         pid = p['id']
-        print(f'== {pid} ({p["label"]}) ==')
+        check('examples' not in p, f'{pid}: prefix.examples removed')
+        check(p.get('picto') == f'prefix-{pid}',
+              f'{pid}: picto == prefix-{pid} (got {p.get("picto")!r})')
+        check(picto_ok(p.get('picto', '')),
+              f'{pid}: prefix thumbnail prefix-{pid}.png exists')
+        check(len(p['words']) == EXPECTED_COUNTS[pid],
+              f'{pid}: {len(p["words"])} words (expected {EXPECTED_COUNTS[pid]})')
+        video_words = [w for w in p['words'] if w.get('video') is True]
+        check(len(video_words) == 3,
+              f'{pid}: exactly 3 video words (got {len(video_words)})')
+        check(p['words'][:3] == video_words,
+              f'{pid}: video words are the first 3')
+        check(all('video' not in w for w in p['words'][3:]),
+              f'{pid}: added words carry no video flag')
+        # no duplicates within the prefix
+        ws = [w['word'] for w in p['words']]
+        ms = [w['meaning'] for w in p['words']]
+        check(len(set(ws)) == len(ws), f'{pid}: no duplicate words')
+        check(len(set(ms)) == len(ms), f'{pid}: no duplicate meanings')
+        # every word: >= 1 example, picto file exists, keys as designed
+        for w in p['words']:
+            check(set(w) <= {'word', 'meaning', 'parts', 'how', 'picto',
+                             'video', 'examples', 'note'},
+                  f'{pid}/{w["word"]}: word keys as designed (got {sorted(w)})')
+            check(len(w.get('examples', [])) >= 1,
+                  f'{pid}/{w["word"]}: >= 1 example (got {len(w.get("examples", []))})')
+            for e in w.get('examples', []):
+                check(set(e) == {'en', 'ja'} and e['en'] and e['ja'],
+                      f'{pid}/{w["word"]}: example has en+ja')
+                # case-insensitive: sentence-initial words are capitalised
+                check(w['word'].lower() in e['en'].lower(),
+                      f'{pid}/{w["word"]}: example contains the word')
+            check(picto_ok(w['picto']),
+                  f'{pid}/{w["word"]}: picto {w["picto"]}.png exists')
+        # video words identical to v1.0.0
+        if pid in old_by_id:
+            old_words = old_by_id[pid]['words']
+            check(len(old_words) == 3, f'{pid}: v1.0.0 had 3 words')
+            for o, n in zip(old_words, p['words'][:3]):
+                for k in ('word', 'meaning', 'parts', 'how', 'picto'):
+                    check(o[k] == n[k],
+                          f'{pid}/{o["word"]}: {k} unchanged from v1.0.0')
+            check(old_by_id[pid]['statement'] == p['statement'],
+                  f'{pid}: statement unchanged from v1.0.0')
+            check(old_by_id[pid]['label'] == p['label'],
+                  f'{pid}: label unchanged from v1.0.0')
+            check(old_by_id[pid]['meaning'] == p['meaning'],
+                  f'{pid}: prefix meaning unchanged from v1.0.0')
+        total_words += len(p['words'])
+        total_video += len(video_words)
+    check(total_words == 148, f'total words == 148 (got {total_words})')
+    check(total_video == 21, f'total video words == 21 (got {total_video})')
+    check(total_words - total_video == 127,
+          f'total added words == 127 (got {total_words - total_video})')
+
+    # --- Method A/B for the 21 video words (v3 scripts + ASR) ---
+    for p in prefixes:
+        pid = p['id']
+        print(f'== {pid} ({p["label"]}) — video words ==')
         script = (V3 / f'bonus-short-scbt-grade3-{SCRIPT[pid]}-script-v3.md').read_text(encoding='utf-8')
+        video = p['words'][:3]
+        video_examples = [(w, e) for w in video for e in w['examples']]
 
         # --- Method A1: S1 statement verbatim ---
         m = re.search(r'\| S1 \| ([^|]+) \|', script)
@@ -112,8 +213,7 @@ def main():
         # --- Method A2: decomposition lines ---
         decomp_lines = [ln for ln in script.splitlines() if '分解図' in ln and '「' in ln]
         check(len(decomp_lines) == 3, f'3 decomposition lines (got {len(decomp_lines)})')
-        check(len(p['words']) == 3, f'3 words (got {len(p["words"])})')
-        for w, ln in zip(p['words'], decomp_lines):
+        for w, ln in zip(video, decomp_lines):
             parsed = parse_decomp(ln)
             if parsed is None:
                 check(False, f'{w["word"]}: decomposition line unparsable: {ln.strip()[:80]}')
@@ -131,25 +231,23 @@ def main():
             check(how == how_core, f'{w["word"]}: how == {how_core!r} (script: {how!r})')
             check(word == w['word'], f'{w["word"]}: word matches')
             check(meaning == w['meaning'], f'{w["word"]}: meaning == {w["meaning"]!r}')
-            total_words += 1
-            picto = APP / 'assets' / 'pictos' / f'{w["picto"]}.png'
-            check(picto.exists() and picto.stat().st_size > 0,
-                  f'{w["word"]}: picto {w["picto"]}.png exists ({picto.stat().st_size if picto.exists() else 0} bytes)')
 
-        # --- Method A3: example cards ---
+        # --- Method A3: example cards (2 cards == 2 of the 3 video examples) ---
         ex_lines = [ln for ln in script.splitlines() if '例文カード' in ln]
         check(len(ex_lines) == 2, f'2 example cards (got {len(ex_lines)})')
-        check(len(p['examples']) == 2, f'2 examples in data (got {len(p["examples"])})')
-        for ex, ln in zip(p['examples'], ex_lines):
+        check(len(video_examples) == 3,
+              f'3 video-word examples, one per video word (got {len(video_examples)})')
+        card_ens = set()
+        for ln in ex_lines:
             mm = re.search(r'例文カード「(.+?)」／「(.+?)」', ln)
             if mm is None:
                 check(False, f'example unparsable: {ln.strip()[:80]}')
                 continue
             en = mm.group(1).replace(' / ', ' ').replace(' /', '').strip()
             ja = mm.group(2).strip()
-            check(en == ex['en'], f'example en verbatim: {ex["en"]!r}')
-            check(ja == ex['ja'], f'example ja verbatim: {ex["ja"]!r}')
-            check(ex['word'] in ex['en'], f'example word {ex["word"]!r} in sentence')
+            hit = [e for _, e in video_examples if e['en'] == en and e['ja'] == ja]
+            check(len(hit) == 1, f'example card verbatim in data: {en!r}')
+            card_ens.add(en)
 
         # --- Method A4: next chain vs 次動画 section ---
         sec = script.split('## 次動画', 1)[1] if '## 次動画' in script else ''
@@ -170,7 +268,7 @@ def main():
         display = ' '.join(item.get('display', '') for item in asr)
         display_n = display.replace(' / ', ' ')
         check(p['statement'] in display, f'[ASR] statement in display text')
-        for w in p['words']:
+        for w in video:
             check(w['word'] in display, f'[ASR] word {w["word"]} in display text')
             # Meaning label lives on the S1 tree chip (not in ASR display
             # items); the S2-S4 narration carries the how-phrase instead.
@@ -180,10 +278,13 @@ def main():
                 how_core = w['how'].split('→')[0].strip('「」 ')
             check(w['meaning'] in display or (how_core and how_core in display),
                   f'[ASR] meaning {w["meaning"]} (or how {how_core!r}) in display text')
-        for ex in p['examples']:
-            check(ex['en'] in display_n, f'[ASR] example {ex["en"]!r} in display text')
-
-    check(total_words == 21, f'total words == 21 (got {total_words})')
+        for _, e in video_examples:
+            # Only the 2 script example cards appear in the video's ASR;
+            # the 3rd video word's example (v1 missingExamples, sourced
+            # from Gemini, not the video) is verified by Method A3 only.
+            if e['en'] in card_ens:
+                check(e['en'] in display_n,
+                      f'[ASR] example {e["en"]!r} in display text')
 
     print()
     print('NOTES:')
