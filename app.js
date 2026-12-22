@@ -1,0 +1,381 @@
+'use strict';
+/* Pictorary MVP — ピクトグラムで覚える英検3級の単語帳（静的サイト）。
+ * 画面は4つ（ホーム／接頭辞／単語／クイズ）＋設定。
+ * 学習が第一。ガチャなし。二つ名なし（MVP）。
+ * 進捗は localStorage のみ。クイズの正解も「覚えた」に反映する。
+ * 音声はブラウザの読み上げ（任意機能）。v1.1 で単語音声クリップに差し替え予定。
+ */
+
+const DATA_URL = 'data.json';
+const LS_LEARNED = 'pictorary.learned.v1';
+const LS_QUIZ = 'pictorary.quiz.v1';
+const HAS_SPEECH = 'speechSynthesis' in window;
+
+let DATA = null;
+let learned = loadJSON(LS_LEARNED, {});
+let quizBest = loadJSON(LS_QUIZ, {});
+let route = { name: 'home' };
+let quiz = null; // { prefixId, questions, index, score, answered }
+
+const screen = document.getElementById('screen');
+
+/* ---------- helpers ---------- */
+function loadJSON(key, fallback) {
+  try {
+    const raw = localStorage.getItem(key);
+    return raw ? JSON.parse(raw) : fallback;
+  } catch (e) { return fallback; }
+}
+function saveJSON(key, value) {
+  try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) { /* 保存できない端末では無視 */ }
+}
+function esc(s) {
+  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+function shuffle(arr) {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+function prefixById(id) { return DATA.prefixes.find(p => p.id === id); }
+function learnedCount(prefix) {
+  return prefix.words.filter(w => learned[w.word]).length;
+}
+function totalLearned() {
+  return DATA.prefixes.reduce((n, p) => n + learnedCount(p), 0);
+}
+function speak(text) {
+  if (!HAS_SPEECH) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+}
+function pictoImg(word, cls, alt) {
+  // クイズでは alt に答えの単語を入れない（スクリーンリーダーに答えが漏れるため）。
+  const altText = alt !== undefined ? alt : `${word.word}のピクトグラム`;
+  return `<img src="assets/pictos/${esc(word.picto)}.png" alt="${esc(altText)}"${cls ? ` class="${cls}"` : ''}>`;
+}
+
+/* ---------- routing ---------- */
+function go(next) { route = next; render(); window.scrollTo(0, 0); }
+function backBtn(label, act, arg) {
+  return `<p><button type="button" class="link-btn" data-act="${act}"${arg ? ` data-arg="${esc(arg)}"` : ''}>← ${esc(label)}</button></p>`;
+}
+
+/* ---------- home ---------- */
+function renderHome() {
+  const total = totalLearned();
+  // 今日の3分：覚えた数が一番少ない接頭辞（同数ならチェーン順で先）。
+  // 全部覚えたらクイズ最高点が一番低い接頭辞。
+  let rec = DATA.prefixes[0];
+  let recKey = [learnedCount(rec), quizBest[rec.id] ?? 0];
+  for (const p of DATA.prefixes) {
+    const key = [learnedCount(p), quizBest[p.id] ?? 0];
+    if (key[0] < recKey[0] || (key[0] === recKey[0] && key[1] < recKey[1])) {
+      rec = p; recKey = key;
+    }
+  }
+  const cards = DATA.prefixes.map(p => {
+    const n = learnedCount(p);
+    const best = quizBest[p.id];
+    return `<button type="button" class="prefix-card" data-act="prefix" data-arg="${p.id}">
+      <span class="p-label" lang="en">${esc(p.label)}</span>
+      <span class="p-meaning">${esc(p.meaning)}</span>
+      <span class="p-progress">覚えた ${n}/3${best !== undefined ? `<br>クイズ最高 ${best}/6` : ''}</span>
+    </button>`;
+  }).join('');
+  screen.innerHTML = `
+    <div class="card">
+      <h2>${esc(DATA.meta.gradeLabel)}・接頭辞</h2>
+      <p class="progress-line">覚えた単語 ${total}/21</p>
+      <p>絵を見れば意味が分かり、接頭辞の意味が分かれば3語まとめて覚えられます。</p>
+      <button type="button" class="btn btn-blue" data-act="quiz" data-arg="${rec.id}">今日の3分をはじめる：${esc(rec.label)}</button>
+    </div>
+    ${cards}
+    <p class="muted">出典：公開ソースで検証済みの3級 v3 台本。新しい単語・意味は作っていません。</p>`;
+}
+
+/* ---------- prefix page (tree card; NO prefix picto card) ---------- */
+function renderPrefix() {
+  const p = prefixById(route.prefixId);
+  if (!p) { go({ name: 'home' }); return; }
+  const rows = p.words.map(w => `
+    <button type="button" class="word-row" data-act="word" data-arg="${p.id}:${w.word}">
+      ${pictoImg(w)}
+      <span><span class="w-en" lang="en">${esc(w.word)}</span><br><span class="w-ja">${esc(w.meaning)}</span></span>
+      ${learned[w.word] ? '<span class="w-learned">覚えた ✓</span>' : ''}
+    </button>`).join('');
+  const next = p.next ? prefixById(p.next) : null;
+  screen.innerHTML = `
+    ${backBtn('ホームへ戻る', 'home')}
+    <div class="card">
+      <span class="tree-chip" lang="en">${esc(p.label)}</span> <span style="font-size:20px;font-weight:700">＝ ${esc(p.meaning)}</span>
+      <p>${esc(p.statement)}</p>
+      ${rows}
+      <p>1つの語源で、3つの単語が覚えられます。</p>
+    </div>
+    <div class="btn-row">
+      <button type="button" class="btn" data-act="quiz" data-arg="${p.id}">クイズに挑戦</button>
+      ${next ? `<button type="button" class="btn btn-secondary" data-act="prefix" data-arg="${next.id}">つぎ：${esc(next.label)}</button>` : ''}
+    </div>
+    <div class="card">
+      <h3>動画で見る</h3>
+      <p><a href="${esc(DATA.playlists.grade3)}" target="_blank" rel="noopener">3級編プレイリスト（まとめ長編）</a></p>
+      <p><a href="${esc(DATA.playlists.vocab)}" target="_blank" rel="noopener">英単語リスト（語源と接頭辞で覚える）</a></p>
+      <p class="muted">各ショートの公開後に、ここから直接その動画へ行けるようにします。</p>
+    </div>`;
+}
+
+/* ---------- word page ---------- */
+function renderWord() {
+  const p = prefixById(route.prefixId);
+  const w = p && p.words.find(x => x.word === route.word);
+  if (!w) { go({ name: 'home' }); return; }
+  const decompParts = w.parts.map(pt =>
+    `<span class="part"><b lang="en">${esc(pt.t)}</b> ${esc(pt.g)}</span>`).join(' ＋ ');
+  const decomp = w.how
+    ? `${decompParts}<span class="how">${esc(w.how)}</span>`
+    : `${decompParts}<span class="how">分解と意味を並べています。橋渡しの文言はありません。</span>`;
+  // 例文は接頭辞ごとに2つ（v3 台本の S5・S6）。単語ページでは2つとも出し、
+  // 今の単語の例文を先に並べる。新しい例文は作らない。
+  const examples = p.examples.slice().sort((a, b) =>
+    (b.word === w.word) - (a.word === w.word));
+  const exHtml = examples.map(e => `
+    <div class="example">
+      <p class="ex-en" lang="en">${esc(e.en)}</p>
+      <p class="ex-ja">${esc(e.ja)}</p>
+      ${e.word === w.word ? '<p class="muted">↑ この単語の例文です。</p>' : ''}
+      ${HAS_SPEECH ? `<button type="button" class="speak-btn" data-act="speak" data-arg="${esc(e.en)}">🔊 例文を聞く</button>` : ''}
+    </div>`).join('');
+  const isLearned = !!learned[w.word];
+  screen.innerHTML = `
+    ${backBtn(`${p.label}へ戻る`, 'prefix', p.id)}
+    <div class="card word-hero">
+      ${pictoImg(w)}
+      <p class="w-en" lang="en">${esc(w.word)}</p>
+      <p class="w-ja">${esc(w.meaning)}</p>
+      ${HAS_SPEECH ? `<button type="button" class="speak-btn" data-act="speak" data-arg="${esc(w.word)}">🔊 単語を聞く</button>` : ''}
+    </div>
+    <div class="card">
+      <h3>分解</h3>
+      <p class="decomp">${decomp}</p>
+    </div>
+    <div class="card">
+      <h3>例文（この接頭辞の例文2つ）</h3>
+      ${exHtml}
+      <p class="muted">音声はブラウザの読み上げです（任意機能）。</p>
+    </div>
+    <button type="button" class="btn ${isLearned ? 'btn-secondary' : ''}" data-act="toggle-learned" data-arg="${p.id}:${w.word}">${isLearned ? '覚えた ✓（タップで取り消し）' : '覚えたにする'}</button>
+    <p class="muted">クイズで正解した単語も、自動で「覚えた」になります。</p>`;
+}
+
+/* ---------- quiz ---------- */
+function startQuiz(prefixId) {
+  const p = prefixById(prefixId);
+  if (!p) return;
+  const qs = [];
+  for (const w of p.words) {
+    qs.push({ type: 'picto', word: w, choices: shuffle(p.words.map(x => x.word)), answer: w.word });
+    qs.push({ type: 'meaning', word: w, choices: shuffle(p.words.map(x => x.meaning)), answer: w.meaning });
+  }
+  quiz = { prefixId, questions: shuffle(qs), index: 0, score: 0, answered: null, newlyLearned: [] };
+  go({ name: 'quiz' });
+}
+function renderQuiz() {
+  const p = prefixById(quiz.prefixId);
+  if (!quiz || !p) { go({ name: 'home' }); return; }
+  if (quiz.index >= quiz.questions.length) { renderQuizResult(p); return; }
+  const q = quiz.questions[quiz.index];
+  const n = quiz.index + 1;
+  let prompt;
+  if (q.type === 'picto') {
+    prompt = `<div class="quiz-picto">${pictoImg(q.word, null, '問題の絵')}</div>
+      <p class="quiz-q">この絵の単語はどれ？</p>`;
+  } else {
+    prompt = `<p class="quiz-q"><span lang="en">${esc(q.word.word)}</span> の意味はどれ？</p>`;
+  }
+  const choices = q.choices.map(c => {
+    let cls = 'choice';
+    if (quiz.answered !== null) {
+      if (c === q.answer) cls += ' correct';
+      else if (c === quiz.answered) cls += ' wrong';
+    }
+    const disabled = quiz.answered !== null ? ' disabled' : '';
+    return `<button type="button" class="${cls}" data-act="answer" data-arg="${esc(c)}"${disabled}>${esc(c)}</button>`;
+  }).join('');
+  const feedback = quiz.answered === null ? '' :
+    (quiz.answered === q.answer
+      ? `<p class="feedback ok">○ 正解！</p>`
+      : `<p class="feedback ng">× 正解は「${esc(q.answer)}」です。</p>`);
+  const nextBtn = quiz.answered !== null
+    ? `<button type="button" class="btn" data-act="quiz-next">${quiz.index + 1 >= quiz.questions.length ? '結果を見る' : 'つぎへ'}</button>` : '';
+  screen.innerHTML = `
+    ${backBtn(`${p.label}へ戻る`, 'prefix', p.id)}
+    <div class="card">
+      <p class="progress-line">${esc(p.label)}のクイズ ${n}/6・正解 ${quiz.score}問</p>
+      ${prompt}
+      ${choices}
+      ${feedback}
+      ${nextBtn}
+    </div>
+    <p class="muted">クイズは学習とは別のモードです。絵と意味を先に学んでから挑戦しましょう。</p>`;
+}
+function renderQuizResult(p) {
+  const best = quizBest[p.id] ?? 0;
+  const isNewBest = quiz.score > best;
+  if (isNewBest) { quizBest[p.id] = quiz.score; saveJSON(LS_QUIZ, quizBest); }
+  const newly = quiz.newlyLearned.length
+    ? `<p>新しく「覚えた」になった単語：${quiz.newlyLearned.map(esc).join('、')}</p>` : '';
+  screen.innerHTML = `
+    <div class="card">
+      <h2>${esc(p.label)}のクイズ結果</h2>
+      <p class="score-big">${quiz.score} / 6</p>
+      <p>${isNewBest ? '最高記録を更新しました！' : `最高記録：${Math.max(best, quiz.score)} / 6`}</p>
+      ${newly}
+    </div>
+    <div class="btn-row">
+      <button type="button" class="btn" data-act="quiz" data-arg="${p.id}">もう一度</button>
+      <button type="button" class="btn btn-secondary" data-act="prefix" data-arg="${p.id}">接頭辞ページへ</button>
+    </div>
+    <button type="button" class="btn btn-secondary" data-act="home">ホームへ戻る</button>`;
+}
+
+/* ---------- settings: export / import ---------- */
+function renderSettings() {
+  screen.innerHTML = `
+    ${backBtn('ホームへ戻る', 'home')}
+    <div class="card">
+      <h2>設定</h2>
+      <h3>進捗のバックアップ</h3>
+      <p>覚えた単語とクイズの最高記録を JSON ファイルで保存・復元できます。アカウントはありません。データはこの端末の中だけにあります。</p>
+      <div class="btn-row">
+        <button type="button" class="btn" data-act="export">エクスポート</button>
+      </div>
+      <label for="import-file">インポート（JSON ファイルを選択）</label>
+      <input type="file" id="import-file" accept="application/json,.json">
+      <p class="muted" id="import-msg"></p>
+    </div>
+    <div class="card">
+      <h3>このアプリについて</h3>
+      <p>Pictorary — ピクトグラムで覚える単語帳。${esc(DATA.meta.gradeLabel)}の接頭辞7つ／21語。</p>
+      <p class="muted">出典：公開ソースで検証済みの3級 v3 台本。音声はブラウザの読み上げです（任意機能）。</p>
+      <button type="button" class="btn btn-secondary" data-act="reset-progress">進捗をすべて消す</button>
+    </div>`;
+}
+function exportProgress() {
+  const blob = new Blob([JSON.stringify({ version: 1, learned, quizBest }, null, 2)],
+    { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'pictorary-backup.json';
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+function importProgress(file) {
+  const msg = document.getElementById('import-msg');
+  const reader = new FileReader();
+  reader.onload = () => {
+    try {
+      const data = JSON.parse(reader.result);
+      if (!data || typeof data !== 'object') throw new Error('bad file');
+      const knownWords = new Set(DATA.prefixes.flatMap(p => p.words.map(w => w.word)));
+      const knownIds = new Set(DATA.prefixes.map(p => p.id));
+      const newLearned = {};
+      if (data.learned && typeof data.learned === 'object') {
+        for (const [k, v] of Object.entries(data.learned)) {
+          if (knownWords.has(k) && v === true) newLearned[k] = true;
+        }
+      }
+      const newBest = {};
+      if (data.quizBest && typeof data.quizBest === 'object') {
+        for (const [k, v] of Object.entries(data.quizBest)) {
+          if (knownIds.has(k) && Number.isInteger(v) && v >= 0 && v <= 6) newBest[k] = v;
+        }
+      }
+      learned = newLearned; quizBest = newBest;
+      saveJSON(LS_LEARNED, learned); saveJSON(LS_QUIZ, quizBest);
+      msg.textContent = `読み込みました。覚えた単語 ${Object.keys(learned).length}語、クイズ記録 ${Object.keys(quizBest).length}件。`;
+    } catch (e) {
+      msg.textContent = '読み込めませんでした。Pictorary のエクスポートファイルを選んでください。';
+    }
+  };
+  reader.readAsText(file);
+}
+
+/* ---------- render + events ---------- */
+function render() {
+  if (!DATA) return;
+  if (route.name === 'home') renderHome();
+  else if (route.name === 'prefix') renderPrefix();
+  else if (route.name === 'word') renderWord();
+  else if (route.name === 'quiz') renderQuiz();
+  else if (route.name === 'settings') renderSettings();
+  else renderHome();
+}
+
+/* ヘッダーの設定ボタンは #screen の外にあるため、委譲は document で受ける */
+document.addEventListener('click', (ev) => {
+  const el = ev.target.closest('[data-act]');
+  if (!el) return;
+  const act = el.dataset.act;
+  const arg = el.dataset.arg || '';
+  if (act === 'home') go({ name: 'home' });
+  else if (act === 'settings') go({ name: 'settings' });
+  else if (act === 'prefix') go({ name: 'prefix', prefixId: arg });
+  else if (act === 'word') {
+    const [pid, word] = arg.split(':');
+    go({ name: 'word', prefixId: pid, word });
+  } else if (act === 'quiz') startQuiz(arg);
+  else if (act === 'speak') speak(arg);
+  else if (act === 'toggle-learned') {
+    const [pid, word] = arg.split(':');
+    if (learned[word]) delete learned[word]; else learned[word] = true;
+    saveJSON(LS_LEARNED, learned);
+    render();
+  } else if (act === 'answer') {
+    if (quiz.answered !== null) return;
+    const q = quiz.questions[quiz.index];
+    quiz.answered = arg;
+    if (arg === q.answer) {
+      quiz.score += 1;
+      if (!learned[q.word.word]) {
+        learned[q.word.word] = true;
+        quiz.newlyLearned.push(q.word.word);
+        saveJSON(LS_LEARNED, learned);
+      }
+    }
+    render();
+  } else if (act === 'quiz-next') {
+    quiz.index += 1; quiz.answered = null;
+    render();
+  } else if (act === 'export') exportProgress();
+  else if (act === 'reset-progress') {
+    if (window.confirm('覚えた単語とクイズの記録をすべて消します。よろしいですか？')) {
+      learned = {}; quizBest = {};
+      saveJSON(LS_LEARNED, learned); saveJSON(LS_QUIZ, quizBest);
+      render();
+    }
+  }
+});
+screen.addEventListener('change', (ev) => {
+  if (ev.target.id === 'import-file' && ev.target.files.length > 0) {
+    importProgress(ev.target.files[0]);
+  }
+});
+
+/* ---------- boot ---------- */
+fetch(DATA_URL)
+  .then(r => { if (!r.ok) throw new Error('data.json を読めませんでした'); return r.json(); })
+  .then(json => { DATA = json; render(); })
+  .catch(() => {
+    screen.innerHTML = `<div class="card"><h2>データを読み込めませんでした</h2>
+      <p>ローカルで開くときは、ターミナルでこのフォルダで次のコマンドを実行してから、ブラウザで開いてください。</p>
+      <p><code>python3 -m http.server 8000</code></p>
+      <p><a href="http://localhost:8000/">http://localhost:8000/</a></p></div>`;
+  });

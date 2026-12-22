@@ -1,0 +1,186 @@
+/* Pictorary MVP — 紺＋金／青／オレンジ。モバイル優先。動画の標準スタイルに合わせる。 */
+:root {
+  --navy: #0D1B3E;
+  --navy-2: #16264D;
+  --navy-3: #1E3260;
+  --gold: #F2B705;
+  --blue: #4A90D9;
+  --orange: #F28C28;
+  --ink: #FFFFFF;
+  --muted: #B9C4DE;
+  --line: #2A3F6E;
+  --ok: #37B24D;
+  --ng: #E5484D;
+  --radius: 16px;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--navy);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Hiragino Kaku Gothic ProN",
+    "Noto Sans JP", "Yu Gothic", sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.wrap { max-width: 520px; margin: 0 auto; padding: 0 16px; }
+
+a { color: var(--blue); }
+
+/* ---- header / footer ---- */
+.app-header { padding: 18px 0 10px; border-bottom: 1px solid var(--line); }
+.header-inner { display: flex; align-items: center; justify-content: space-between; }
+.app-title { margin: 0; font-size: 28px; letter-spacing: .04em; color: var(--gold); }
+.app-sub { margin: 0; color: var(--muted); font-size: 14px; }
+.app-footer { padding: 18px 0 28px; color: var(--muted); font-size: 13px; }
+.app-footer p { margin: 0; }
+
+/* ---- buttons: tap target 44px+ ---- */
+button {
+  font: inherit;
+  color: inherit;
+  min-height: 44px;
+  min-width: 44px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+.btn {
+  display: block;
+  width: 100%;
+  padding: 12px 16px;
+  border: none;
+  background: var(--gold);
+  color: #1A1400;
+  font-weight: 700;
+  text-align: center;
+}
+.btn-secondary {
+  background: var(--navy-3);
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+.btn-blue { background: var(--blue); color: #fff; }
+.btn-orange { background: var(--orange); color: #fff; }
+.btn[disabled] { opacity: .45; cursor: default; }
+.icon-btn {
+  padding: 8px 14px;
+  background: var(--navy-2);
+  border: 1px solid var(--line);
+  color: var(--ink);
+}
+.link-btn {
+  min-height: 44px;
+  padding: 10px 14px;
+  background: none;
+  border: 1px solid var(--line);
+  color: var(--blue);
+  text-align: left;
+  width: 100%;
+}
+
+/* ---- cards ---- */
+.card {
+  background: var(--navy-2);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px;
+  margin: 16px 0;
+}
+.card h2 { margin: 0 0 8px; font-size: 20px; }
+.card h3 { margin: 0 0 6px; font-size: 16px; color: var(--gold); }
+.card p { margin: 6px 0; }
+.muted { color: var(--muted); font-size: 14px; }
+
+/* ---- home: prefix list ---- */
+.progress-line { font-size: 15px; color: var(--muted); }
+.prefix-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 14px 16px;
+  margin: 10px 0;
+  background: var(--navy-2);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  text-align: left;
+}
+.prefix-card .p-label { font-size: 22px; font-weight: 700; color: var(--gold); min-width: 84px; }
+.prefix-card .p-meaning { flex: 1; font-size: 15px; }
+.prefix-card .p-progress { font-size: 13px; color: var(--muted); white-space: nowrap; }
+
+/* ---- prefix page: tree card (no prefix picto card) ---- */
+.tree-chip {
+  display: inline-block;
+  background: var(--gold);
+  color: #1A1400;
+  font-weight: 700;
+  font-size: 20px;
+  border-radius: 999px;
+  padding: 8px 18px;
+  margin: 4px 0 14px;
+}
+.word-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  padding: 10px 12px;
+  margin: 8px 0;
+  background: var(--navy-3);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  text-align: left;
+}
+.word-row img { width: 72px; height: 72px; object-fit: contain; flex: none; }
+.word-row .w-en { font-size: 19px; font-weight: 700; }
+.word-row .w-ja { font-size: 15px; color: var(--muted); }
+.word-row .w-learned { margin-left: auto; font-size: 13px; color: var(--ok); white-space: nowrap; }
+
+/* ---- word page ---- */
+.word-hero { text-align: center; padding: 8px 0 4px; }
+.word-hero img { width: 180px; height: 180px; object-fit: contain; }
+.word-hero .w-en { font-size: 30px; font-weight: 700; margin: 4px 0 0; }
+.word-hero .w-ja { font-size: 20px; color: var(--gold); margin: 2px 0 0; }
+.decomp { font-size: 17px; line-height: 2; }
+.decomp .part { display: inline-block; background: var(--navy-3); border: 1px solid var(--line); border-radius: 8px; padding: 2px 10px; margin: 2px; }
+.decomp .part b { color: var(--gold); }
+.decomp .how { display: block; margin-top: 8px; color: var(--muted); }
+.example { border-top: 1px solid var(--line); padding: 12px 0 4px; }
+.example p { margin: 4px 0; }
+.example .ex-en { font-size: 18px; }
+.example .ex-ja { color: var(--muted); }
+.speak-btn { padding: 6px 12px; min-height: 44px; background: var(--navy-3); border: 1px solid var(--line); }
+.btn-row { display: flex; gap: 10px; margin: 12px 0; }
+.btn-row .btn { flex: 1; }
+
+/* ---- quiz ---- */
+.quiz-q { font-size: 19px; }
+.quiz-picto { text-align: center; }
+.quiz-picto img { width: 160px; height: 160px; object-fit: contain; }
+.choice {
+  display: block;
+  width: 100%;
+  padding: 12px 16px;
+  margin: 8px 0;
+  background: var(--navy-3);
+  border: 2px solid var(--line);
+  font-size: 18px;
+  text-align: left;
+}
+.choice.correct { border-color: var(--ok); background: #12351B; }
+.choice.wrong { border-color: var(--ng); background: #3D1418; }
+.choice:disabled { opacity: 1; cursor: default; }
+.feedback { font-size: 18px; font-weight: 700; margin: 12px 0; }
+.feedback.ok { color: var(--ok); }
+.feedback.ng { color: var(--ng); }
+.score-big { font-size: 44px; font-weight: 700; color: var(--gold); text-align: center; margin: 8px 0; }
+
+/* ---- settings ---- */
+.settings input[type="file"] { display: block; margin: 10px 0; font: inherit; color: var(--ink); }
+textarea { width: 100%; min-height: 120px; font: inherit; color: var(--ink); background: var(--navy-3); border: 1px solid var(--line); border-radius: 12px; padding: 10px; }

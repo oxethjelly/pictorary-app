@@ -1,0 +1,268 @@
+  OK  prefix count == 7 (got 7)
+  OK  prefix ids unique
+  OK  next chain == inter→down→a→under→pro→cent→up (got inter→down→a→under→pro→cent→up)
+== inter (inter-) ==
+  OK  statement verbatim: 'inter- は「〜の間に・相互に」という意味です。'
+  OK  3 decomposition lines (got 3)
+  OK  3 words (got 3)
+  OK  international: parts == [{'g': '〜の間に', 't': 'inter-'}, {'g': '国の', 't': 'national'}]
+  OK  international: how == '国の間に' (script: '国の間に')
+  OK  international: word matches
+  OK  international: meaning == '国際的な'
+  OK  international: picto international.png exists (44247 bytes)
+  OK  internet: parts == [{'g': '〜の間に', 't': 'inter-'}, {'g': '網', 't': 'net'}]
+  OK  internet: how == '網の間に' (script: '網の間に')
+  OK  internet: word matches
+  OK  internet: meaning == 'インターネット'
+  OK  internet: picto internet.png exists (52732 bytes)
+  OK  interview: parts == [{'g': '相互に', 't': 'inter-'}, {'g': '見る', 't': 'view'}]
+  OK  interview: how == '互いに見る' (script: '互いに見る')
+  OK  interview: word matches
+  OK  interview: meaning == '面接'
+  OK  interview: picto interview.png exists (24451 bytes)
+  OK  2 example cards (got 2)
+  OK  2 examples in data (got 2)
+  OK  example en verbatim: 'People use the internet every day.'
+  OK  example ja verbatim: '人々は、毎日インターネットを使います。'
+  OK  example word 'internet' in sentence
+  OK  example en verbatim: 'I have an interview tomorrow.'
+  OK  example ja verbatim: '明日、面接があります。'
+  OK  example word 'interview' in sentence
+  OK  next down (down-) named in 次動画 section
+  OK  [ASR] statement in display text
+  OK  [ASR] word international in display text
+  OK  [ASR] meaning 国際的な (or how '国の間に') in display text
+  OK  [ASR] word internet in display text
+  OK  [ASR] meaning インターネット (or how '網の間に') in display text
+  OK  [ASR] word interview in display text
+  OK  [ASR] meaning 面接 (or how '互いに見る') in display text
+  OK  [ASR] example 'People use the internet every day.' in display text
+  OK  [ASR] example 'I have an interview tomorrow.' in display text
+== down (down-) ==
+  OK  statement verbatim: 'down- は「下へ」という意味です。'
+  OK  3 decomposition lines (got 3)
+  OK  3 words (got 3)
+  OK  downtown: parts == [{'g': '下へ', 't': 'down'}, {'g': '町', 't': 'town'}]
+  OK  downtown: how == '町の中心部' (script: '町の中心部')
+  OK  downtown: word matches
+  OK  downtown: meaning == '繁華街'
+  OK  downtown: picto downtown.png exists (6795 bytes)
+  OK  downstairs: parts == [{'g': '下へ', 't': 'down'}, {'g': '階段', 't': 'stairs'}]
+  OK  downstairs: how == '下の階へ' (script: '下の階へ')
+  OK  downstairs: word matches
+  OK  downstairs: meaning == '階下に'
+  OK  downstairs: picto downstairs.png exists (6604 bytes)
+  OK  download: parts == [{'g': '下へ', 't': 'down'}, {'g': '載せる', 't': 'load'}]
+  OK  download: how == '下へ取り込む' (script: '下へ取り込む')
+  OK  download: word matches
+  OK  download: meaning == 'ダウンロードする'
+  OK  download: picto download.png exists (6355 bytes)
+  OK  2 example cards (got 2)
+  OK  2 examples in data (got 2)
+  OK  example en verbatim: 'There are many shops downtown.'
+  OK  example ja verbatim: '繁華街には、たくさんのお店があります。'
+  OK  example word 'downtown' in sentence
+  OK  example en verbatim: 'I go downstairs every morning.'
+  OK  example ja verbatim: '毎朝、下の階へ行きます。'
+  OK  example word 'downstairs' in sentence
+  OK  next a (a-) named in 次動画 section
+  OK  [ASR] statement in display text
+  OK  [ASR] word downtown in display text
+  OK  [ASR] meaning 繁華街 (or how '町の中心部') in display text
+  OK  [ASR] word downstairs in display text
+  OK  [ASR] meaning 階下に (or how '下の階へ') in display text
+  OK  [ASR] word download in display text
+  OK  [ASR] meaning ダウンロードする (or how '下へ取り込む') in display text
+  OK  [ASR] example 'There are many shops downtown.' in display text
+  OK  [ASR] example 'I go downstairs every morning.' in display text
+== a (a-) ==
+  OK  statement verbatim: 'a- は「〜の状態で」という意味です。'
+  OK  3 decomposition lines (got 3)
+  OK  3 words (got 3)
+  OK  asleep: parts == [{'g': '〜の状態で', 't': 'a-'}, {'g': '眠る', 't': 'sleep'}]
+  OK  asleep: how == '眠った状態で' (script: '眠った状態で')
+  OK  asleep: word matches
+  OK  asleep: meaning == '眠っている'
+  OK  asleep: picto asleep.png exists (26978 bytes)
+  OK  awake: parts == [{'g': '〜の状態で', 't': 'a-'}, {'g': '目覚める', 't': 'wake'}]
+  OK  awake: how == '目覚めた状態で' (script: '目覚めた状態で')
+  OK  awake: word matches
+  OK  awake: meaning == '目覚めている'
+  OK  awake: picto awake.png exists (26299 bytes)
+  OK  alive: parts == [{'g': '〜の状態で', 't': 'a-'}, {'g': '生きる', 't': 'live'}]
+  OK  alive: how == '生きている状態で' (script: '生きている状態で')
+  OK  alive: word matches
+  OK  alive: meaning == '生きている'
+  OK  alive: picto alive.png exists (13763 bytes)
+  OK  2 example cards (got 2)
+  OK  2 examples in data (got 2)
+  OK  example en verbatim: 'The baby is asleep.'
+  OK  example ja verbatim: '赤ちゃんは眠っています。'
+  OK  example word 'asleep' in sentence
+  OK  example en verbatim: 'I am awake now.'
+  OK  example ja verbatim: '今、目覚めています。'
+  OK  example word 'awake' in sentence
+  OK  next under (under-) named in 次動画 section
+  OK  [ASR] statement in display text
+  OK  [ASR] word asleep in display text
+  OK  [ASR] meaning 眠っている (or how '眠った状態で') in display text
+  OK  [ASR] word awake in display text
+  OK  [ASR] meaning 目覚めている (or how '目覚めた状態で') in display text
+  OK  [ASR] word alive in display text
+  OK  [ASR] meaning 生きている (or how '生きている状態で') in display text
+  OK  [ASR] example 'The baby is asleep.' in display text
+  OK  [ASR] example 'I am awake now.' in display text
+== under (under-) ==
+  OK  statement verbatim: 'under- は「下に」という意味です。'
+  OK  3 decomposition lines (got 3)
+  OK  3 words (got 3)
+  OK  understand: parts == [{'g': '下に', 't': 'under-'}, {'g': '立つ', 't': 'stand'}]
+  OK  understand: how == None (script: None)
+  OK  understand: word matches
+  OK  understand: meaning == '理解する'
+  OK  understand: picto understand.png exists (25067 bytes)
+  OK  underground: parts == [{'g': '下に', 't': 'under-'}, {'g': '地面', 't': 'ground'}]
+  OK  underground: how == '地面の下' (script: '地面の下')
+  OK  underground: word matches
+  OK  underground: meaning == '地下'
+  OK  underground: picto underground.png exists (15290 bytes)
+  OK  underline: parts == [{'g': '下に', 't': 'under-'}, {'g': '線', 't': 'line'}]
+  OK  underline: how == '下に線を引く' (script: '下に線を引く')
+  OK  underline: word matches
+  OK  underline: meaning == '下線を引く'
+  OK  underline: picto underline.png exists (6549 bytes)
+  OK  2 example cards (got 2)
+  OK  2 examples in data (got 2)
+  OK  example en verbatim: 'I understand the question.'
+  OK  example ja verbatim: 'その質問が分かります。'
+  OK  example word 'understand' in sentence
+  OK  example en verbatim: 'The train goes underground.'
+  OK  example ja verbatim: '電車は、地下を走ります。'
+  OK  example word 'underground' in sentence
+  OK  next pro (pro-) named in 次動画 section
+  OK  [ASR] statement in display text
+  OK  [ASR] word understand in display text
+  OK  [ASR] meaning 理解する (or how None) in display text
+  OK  [ASR] word underground in display text
+  OK  [ASR] meaning 地下 (or how '地面の下') in display text
+  OK  [ASR] word underline in display text
+  OK  [ASR] meaning 下線を引く (or how '下に線を引く') in display text
+  OK  [ASR] example 'I understand the question.' in display text
+  OK  [ASR] example 'The train goes underground.' in display text
+== pro (pro-) ==
+  OK  statement verbatim: 'pro- は「前に」という意味です。'
+  OK  3 decomposition lines (got 3)
+  OK  3 words (got 3)
+  OK  program: parts == [{'g': '前に', 't': 'pro-'}, {'g': '書く', 't': 'gram'}]
+  OK  program: how == 'あらかじめ書かれたもの' (script: 'あらかじめ書かれたもの')
+  OK  program: word matches
+  OK  program: meaning == '番組・予定'
+  OK  program: picto program.png exists (9121 bytes)
+  OK  project: parts == [{'g': '前に', 't': 'pro-'}, {'g': '投げる', 't': 'ject'}]
+  OK  project: how == '前に投げ出す' (script: '前に投げ出す')
+  OK  project: word matches
+  OK  project: meaning == '企画'
+  OK  project: picto project.png exists (11596 bytes)
+  OK  produce: parts == [{'g': '前に', 't': 'pro-'}, {'g': '導く', 't': 'duce'}]
+  OK  produce: how == '前に導き出す' (script: '前に導き出す')
+  OK  produce: word matches
+  OK  produce: meaning == '生み出す'
+  OK  produce: picto produce.png exists (24388 bytes)
+  OK  2 example cards (got 2)
+  OK  2 examples in data (got 2)
+  OK  example en verbatim: 'I watch a TV program every day.'
+  OK  example ja verbatim: '毎日、テレビ番組を見ます。'
+  OK  example word 'program' in sentence
+  OK  example en verbatim: 'Our project starts on Monday.'
+  OK  example ja verbatim: '私たちの企画は、月曜日に始まります。'
+  OK  example word 'project' in sentence
+  OK  next cent (cent-) named in 次動画 section
+  OK  [ASR] statement in display text
+  OK  [ASR] word program in display text
+  OK  [ASR] meaning 番組・予定 (or how 'あらかじめ書かれたもの') in display text
+  OK  [ASR] word project in display text
+  OK  [ASR] meaning 企画 (or how '前に投げ出す') in display text
+  OK  [ASR] word produce in display text
+  OK  [ASR] meaning 生み出す (or how '前に導き出す') in display text
+  OK  [ASR] example 'I watch a TV program every day.' in display text
+  OK  [ASR] example 'Our project starts on Monday.' in display text
+== cent (cent-) ==
+  OK  statement verbatim: 'cent- は「100」という意味です。'
+  OK  3 decomposition lines (got 3)
+  OK  3 words (got 3)
+  OK  century: parts == [{'g': '100', 't': 'cent-'}, {'g': '年', 't': 'ury'}]
+  OK  century: how == '100年' (script: '100年')
+  OK  century: word matches
+  OK  century: meaning == '世紀'
+  OK  century: picto century.png exists (17948 bytes)
+  OK  centimeter: parts == [{'g': '100分の1', 't': 'centi-'}, {'g': 'メートル', 't': 'meter'}]
+  OK  centimeter: how == '100分の1メートル' (script: '100分の1メートル')
+  OK  centimeter: word matches
+  OK  centimeter: meaning == 'センチメートル'
+  OK  centimeter: picto centimeter.png exists (15801 bytes)
+  OK  percent: parts == [{'g': '〜につき', 't': 'per-'}, {'g': '100', 't': 'cent'}]
+  OK  percent: how == '100につき' (script: '100につき')
+  OK  percent: word matches
+  OK  percent: meaning == 'パーセント'
+  OK  percent: picto percent.png exists (43011 bytes)
+  OK  2 example cards (got 2)
+  OK  2 examples in data (got 2)
+  OK  example en verbatim: 'A century is 100 years.'
+  OK  example ja verbatim: '1世紀は、100年です。'
+  OK  example word 'century' in sentence
+  OK  example en verbatim: 'I got 100 percent on the test.'
+  OK  example ja verbatim: 'テストで100%を取りました。'
+  OK  example word 'percent' in sentence
+  OK  next up (up-) named in 次動画 section
+  OK  [ASR] statement in display text
+  OK  [ASR] word century in display text
+  OK  [ASR] meaning 世紀 (or how '100年') in display text
+  OK  [ASR] word centimeter in display text
+  OK  [ASR] meaning センチメートル (or how '100分の1メートル') in display text
+  OK  [ASR] word percent in display text
+  OK  [ASR] meaning パーセント (or how '100につき') in display text
+  OK  [ASR] example 'A century is 100 years.' in display text
+  OK  [ASR] example 'I got 100 percent on the test.' in display text
+== up (up-) ==
+  OK  statement verbatim: 'up- は「上へ」という意味です。'
+  OK  3 decomposition lines (got 3)
+  OK  3 words (got 3)
+  OK  upstairs: parts == [{'g': '上へ', 't': 'up-'}, {'g': '階段', 't': 'stairs'}]
+  OK  upstairs: how == '上の階へ' (script: '上の階へ')
+  OK  upstairs: word matches
+  OK  upstairs: meaning == '階上に'
+  OK  upstairs: picto upstairs.png exists (6194 bytes)
+  OK  upload: parts == [{'g': '上へ', 't': 'up-'}, {'g': '載せる', 't': 'load'}]
+  OK  upload: how == '上へ載せる' (script: '上へ載せる')
+  OK  upload: word matches
+  OK  upload: meaning == 'アップロードする'
+  OK  upload: picto upload.png exists (6136 bytes)
+  OK  upset: parts == [{'g': '上へ', 't': 'up-'}, {'g': '置く', 't': 'set'}]
+  OK  upset: how == 'ひっくり返す' (script: 'ひっくり返す')
+  OK  upset: word matches
+  OK  upset: meaning == '動揺する'
+  OK  upset: picto upset.png exists (7091 bytes)
+  OK  2 example cards (got 2)
+  OK  2 examples in data (got 2)
+  OK  example en verbatim: 'My room is upstairs.'
+  OK  example ja verbatim: '私の部屋は上の階にあります。'
+  OK  example word 'upstairs' in sentence
+  OK  example en verbatim: 'I will upload the photo.'
+  OK  example ja verbatim: 'その写真をアップロードします。'
+  OK  example word 'upload' in sentence
+  OK  up: next is null (chain end)
+  OK  [ASR] statement in display text
+  OK  [ASR] word upstairs in display text
+  OK  [ASR] meaning 階上に (or how '上の階へ') in display text
+  OK  [ASR] word upload in display text
+  OK  [ASR] meaning アップロードする (or how '上へ載せる') in display text
+  OK  [ASR] word upset in display text
+  OK  [ASR] meaning 動揺する (or how 'ひっくり返す') in display text
+  OK  [ASR] example 'My room is upstairs.' in display text
+  OK  [ASR] example 'I will upload the photo.' in display text
+  OK  total words == 21 (got 21)
+
+NOTES:
+  - up: 次動画 section mentions no next prefix (chain end) — see below
+
+RESULT: ALL CHECKS PASSED
