@@ -43,6 +43,19 @@ function shuffle(arr) {
 }
 function prefixById(id) { return DATA.prefixes.find(p => p.id === id); }
 function isPre2(prefix) { return prefix.id.startsWith('pre2-'); }
+/* 難易度（星5つ形式）：3級パック ★1、準2級パック ★2。
+ * マッピング（将来の級も同じ形）：準2級プラス ★2、2級 ★3、準1級 ★4、1級 ★5。
+ * 英検の級名は UI に出さない（ユーザー決定 2026-12-22 22:30）。 */
+function stars(n) { return '★'.repeat(n) + '☆'.repeat(5 - n); }
+function gradeStars(prefix) { return stars(isPre2(prefix) ? 2 : 1); }
+/* 頻度・レベル表示（v1.3.0）：ある部分だけを出す。
+ * 頻度 高 · A2 / 頻度 中 / A2 / （どちらもなし → 何も出さない）。 */
+function corpusMark(w) {
+  const parts = [];
+  if (w.freqBand) parts.push(`頻度 ${w.freqBand}`);
+  if (w.level) parts.push(w.level);
+  return parts.join(' · ');
+}
 function learnedCount(prefix) {
   return prefix.words.filter(w => learned[w.word]).length;
 }
@@ -86,6 +99,7 @@ function renderHome() {
     }
   }
   // ホームのカードは級ごとに分ける（3級→準2級の順）。
+  // 見出しは星表示（★☆☆☆☆ / ★★☆☆☆）。級名は UI に出さない。
   const cardFor = (p) => {
     const n = learnedCount(p);
     const best = quizBest[p.id];
@@ -97,24 +111,26 @@ function renderHome() {
       <span class="p-text">
         <span class="p-label" lang="en">${esc(p.label)}</span>
         <span class="p-meaning">${esc(p.meaning)}</span>
+        <span class="p-stars" aria-label="難易度${isPre2(p) ? 2 : 1}">${gradeStars(p)}</span>
         <span class="p-progress">覚えた ${n}/${p.words.length}${best !== undefined ? `<br>クイズ最高 ${best}/6` : ''}</span>
       </span>
     </button>`;
   };
-  const cards = [['英検3級', DATA.prefixes.filter(p => !isPre2(p))],
-                 ['英検準2級', DATA.prefixes.filter(isPre2)]]
+  const cards = [[stars(1), DATA.prefixes.filter(p => !isPre2(p))],
+                 [stars(2), DATA.prefixes.filter(isPre2)]]
     .filter(([, list]) => list.length > 0)
-    .map(([grade, list]) =>
-      `<h2 class="grade-heading">${grade}</h2>${list.map(cardFor).join('')}`).join('');
+    .map(([starsText, list]) =>
+      `<h2 class="grade-heading">${starsText}</h2>${list.map(cardFor).join('')}`).join('');
   screen.innerHTML = `
     <div class="card">
-      <h2>${esc(DATA.meta.gradeLabel)}・接頭辞</h2>
+      <h2>接頭辞</h2>
       <p class="progress-line">覚えた単語 ${total}/${totalWords()}</p>
+      <p class="legend">★は難易度です。★1が一番やさしく、★5が一番むずかしいです。</p>
       <p>絵を見れば意味が分かり、接頭辞の意味が分かればまとめて覚えられます。</p>
       <button type="button" class="btn btn-blue" data-act="quiz" data-arg="${rec.id}">今日の3分をはじめる：${esc(rec.label)}</button>
     </div>
     ${cards}
-    <p class="muted">出典：公開ソースで検証済み（3級・準2級）。新しい単語・意味は作っていません。</p>`;
+    <p class="muted">出典：公開ソースで検証済み。新しい単語・意味は作っていません。</p>`;
 }
 
 /* ---------- prefix page (tree card; NO prefix picto card) ---------- */
@@ -132,6 +148,7 @@ function renderPrefix() {
     ${backBtn('ホームへ戻る', 'home')}
     <div class="card">
       <span class="tree-chip" lang="en">${esc(p.label)}</span> <span style="font-size:20px;font-weight:700">＝ ${esc(p.meaning)}</span>
+      <p class="grade-stars" aria-label="難易度${isPre2(p) ? 2 : 1}">${gradeStars(p)}</p>
       <p>${esc(p.statement)}</p>
       ${rows}
       <p>1つの語源で、${p.words.length}つの単語が覚えられます。</p>
@@ -144,8 +161,8 @@ function renderPrefix() {
       <h3>動画で見る</h3>
       ${isPre2(p) ? `
       <p><a href="${esc(DATA.playlists.vocab)}" target="_blank" rel="noopener">英単語リスト（語源と接頭辞で覚える）</a></p>
-      <p class="muted">準2級のショート動画はこちらのリストにまとめています。</p>` : `
-      <p><a href="${esc(DATA.playlists.grade3)}" target="_blank" rel="noopener">3級編プレイリスト（まとめ長編）</a></p>
+      <p class="muted">ショート動画はこちらのリストにまとめています。</p>` : `
+      <p><a href="${esc(DATA.playlists.grade3)}" target="_blank" rel="noopener">まとめ長編プレイリスト</a></p>
       <p><a href="${esc(DATA.playlists.vocab)}" target="_blank" rel="noopener">英単語リスト（語源と接頭辞で覚える）</a></p>
       <p class="muted">各ショートの公開後に、ここから直接その動画へ行けるようにします。</p>`}
     </div>`;
@@ -170,12 +187,15 @@ function renderWord() {
       ${HAS_SPEECH ? `<button type="button" class="speak-btn" data-act="speak" data-arg="${esc(e.en)}">🔊 例文を聞く</button>` : ''}
     </div>`).join('');
   const isLearned = !!learned[w.word];
+  const mark = corpusMark(w);
   screen.innerHTML = `
     ${backBtn(`${p.label}へ戻る`, 'prefix', p.id)}
     <div class="card word-hero">
       ${pictoImg(w)}
       <p class="w-en" lang="en">${esc(w.word)}</p>
       <p class="w-ja">${esc(w.meaning)}</p>
+      ${mark ? `<p class="corpus-mark">${esc(mark)}</p>` : ''}
+      <p class="grade-stars" aria-label="難易度${isPre2(p) ? 2 : 1}">${gradeStars(p)}</p>
       ${w.video ? '<p><span class="video-badge">動画で紹介</span></p>' : ''}
       ${HAS_SPEECH ? `<button type="button" class="speak-btn" data-act="speak" data-arg="${esc(w.word)}">🔊 単語を聞く</button>` : ''}
     </div>
@@ -243,7 +263,7 @@ function renderQuiz() {
   screen.innerHTML = `
     ${backBtn(`${p.label}へ戻る`, 'prefix', p.id)}
     <div class="card">
-      <p class="progress-line">${esc(p.label)}のクイズ ${n}/6・正解 ${quiz.score}問</p>
+      <p class="progress-line">${gradeStars(p)} ${esc(p.label)}のクイズ ${n}/6・正解 ${quiz.score}問</p>
       ${prompt}
       ${choices}
       ${feedback}
@@ -259,7 +279,7 @@ function renderQuizResult(p) {
     ? `<p>新しく「覚えた」になった単語：${quiz.newlyLearned.map(esc).join('、')}</p>` : '';
   screen.innerHTML = `
     <div class="card">
-      <h2>${esc(p.label)}のクイズ結果</h2>
+      <h2>${gradeStars(p)} ${esc(p.label)}のクイズ結果</h2>
       <p class="score-big">${quiz.score} / 6</p>
       <p>${isNewBest ? '最高記録を更新しました！' : `最高記録：${Math.max(best, quiz.score)} / 6`}</p>
       ${newly}
@@ -288,8 +308,9 @@ function renderSettings() {
     </div>
     <div class="card">
       <h3>このアプリについて</h3>
-      <p>Pictorary — ピクトグラムで覚える単語帳。${esc(DATA.meta.gradeLabel)}の接頭辞${DATA.prefixes.length}つ／${totalWords()}語。</p>
-      <p class="muted">出典：${esc(DATA.meta.source)}</p>
+      <p>Pictorary — ピクトグラムで覚える単語帳。接頭辞${DATA.prefixes.length}つ／${totalWords()}語。</p>
+      <p class="muted">出典：公開ソースで検証済み。新しい単語・意味は作っていません。</p>
+      <p class="muted">頻度・レベル：${esc(DATA.meta.corpusNote)}</p>
       <button type="button" class="btn btn-secondary" data-act="reset-progress">進捗をすべて消す</button>
     </div>`;
 }
@@ -400,7 +421,7 @@ fetch(DATA_URL)
   .then(json => {
     DATA = json;
     const f = document.getElementById('footer-count');
-    if (f) f.textContent = `${DATA.meta.gradeLabel}・接頭辞${DATA.prefixes.length}つ／${totalWords()}語。絵と接頭辞の意味で、まとめて覚えます。`;
+    if (f) f.textContent = `接頭辞${DATA.prefixes.length}つ／${totalWords()}語。絵と接頭辞の意味で、まとめて覚えます。`;
     render();
   })
   .catch(() => {

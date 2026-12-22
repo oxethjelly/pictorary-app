@@ -1,5 +1,10 @@
 #!/usr/bin/env node
-/* Pictorary v1.2.0 — headless-Chromium E2E check via CDP (pure Node, no deps).
+/* Pictorary v1.3.0 — headless-Chromium E2E check via CDP (pure Node, no deps).
+ *
+ * v1.3.0 additions: per-word frequency+level mark (CEFR-J + NGSL) on the
+ * word page; Eiken grade labels replaced by 5-star difficulty display
+ * (3級 ★1, 準2級 ★2) on every screen + a legend on home. No grade-label
+ * text (英検 / 3級 / 準2級) may appear in the rendered UI on any screen.
  *
  * Usage:  python3 -m http.server 8000  (in the app dir, separate shell)
  *         node tools/e2e_check.mjs [http://localhost:8000/]
@@ -102,8 +107,15 @@ async function main() {
     check(await evalJs(`document.querySelectorAll('.prefix-card').length === 27`), 'home: 27 prefix cards');
     check(await evalJs(`document.querySelectorAll('.p-thumb').length === 27`), 'home: 27 thumbnails');
     check(await evalJs(`[...document.querySelectorAll('.p-thumb')].every(i => i.complete && i.naturalWidth > 0)`), 'home: all thumbnails loaded');
-    check(await evalJs(`[...document.querySelectorAll('.grade-heading')].map(h => h.textContent).join(',') === '英検3級,英検準2級'`), 'home: grade headings 3級 / 準2級');
+    check(await evalJs(`[...document.querySelectorAll('.grade-heading')].map(h => h.textContent).join(',') === '★☆☆☆☆,★★☆☆☆'`), 'home: grade headings are stars ★☆☆☆☆ / ★★☆☆☆');
     check(await evalJs(`document.querySelectorAll('.grade-heading').length === 2`), 'home: exactly 2 grade headings');
+    check(await evalJs(`document.body.innerText.includes('★は難易度です。★1が一番やさしく、★5が一番むずかしいです。')`), 'home: star legend present');
+    check(await evalJs(`document.querySelectorAll('.p-stars').length === 27`), 'home: 27 prefix cards show stars');
+    check(await evalJs(`[...document.querySelectorAll('.p-stars')].filter(s => s.textContent === '★☆☆☆☆').length === 7`), 'home: 7 cards ★1 (3級 packs)');
+    check(await evalJs(`[...document.querySelectorAll('.p-stars')].filter(s => s.textContent === '★★☆☆☆').length === 20`), 'home: 20 cards ★2 (準2級 packs)');
+    check(await evalJs(`!/(英検|3級|準2級)/.test(document.body.innerText)`), 'home: no grade-label text in UI');
+    check(await evalJs(`document.title === 'Pictorary — ピクトグラムで覚える単語帳'`), 'home: title has no grade label');
+    check(await evalJs(`document.getElementById('footer-count')?.textContent.includes('接頭辞27つ／561語')`), 'home: footer count, no grade label');
     check(await evalJs(`document.body.innerText.includes('今日の3分をはじめる')`), 'home: start button present');
     check(await evalJs(`document.body.innerText.includes('覚えた単語 0/561')`), 'home: progress 0/561 initially');
     check(await evalJs(`document.body.innerText.includes('覚えた 0/23')`), 'home: inter card count 0/23');
@@ -121,6 +133,8 @@ async function main() {
     check(await evalJs(`document.body.innerText.includes('1つの語源で、23つの単語が覚えられます。')`), 'prefix pre2-co: closing line present');
     check(await evalJs(`document.body.innerText.includes('英単語リスト（語源と接頭辞で覚える）')`), 'prefix pre2-co: vocab playlist link present');
     check(await evalJs(`!document.body.innerText.includes('3級編プレイリスト')`), 'prefix pre2-co: no 3級 playlist link (grade-aware video card)');
+    check(await evalJs(`document.querySelector('.grade-stars')?.textContent === '★★☆☆☆'`), 'prefix pre2-co: stars ★★☆☆☆');
+    check(await evalJs(`!/(英検|3級|準2級)/.test(document.body.innerText)`), 'prefix pre2-co: no grade-label text in UI');
     await shot('02-prefix-pre2-co.png');
 
     // ---- prefix page (pre2-en, 22 words, 2 video badges) ----
@@ -139,7 +153,9 @@ async function main() {
     await sleep(300);
     check(await evalJs(`document.querySelectorAll('.word-row').length === 23`), 'prefix inter: 23 word rows');
     check(await evalJs(`document.querySelectorAll('.video-badge').length === 3`), 'prefix inter: exactly 3 video badges');
-    check(await evalJs(`document.body.innerText.includes('3級編プレイリスト')`), 'prefix inter: 3級 playlist link present');
+    check(await evalJs(`document.body.innerText.includes('まとめ長編プレイリスト')`), 'prefix inter: まとめ長編 playlist link present');
+    check(await evalJs(`!document.body.innerText.includes('3級編プレイリスト')`), 'prefix inter: no old grade playlist label');
+    check(await evalJs(`!/(英検|3級|準2級)/.test(document.body.innerText)`), 'prefix inter: no grade-label text in UI');
     check(await evalJs(`document.body.innerText.includes('英単語リスト（語源と接頭辞で覚える）')`), 'prefix inter: vocab playlist link present');
     check(await evalJs(`!document.body.innerText.includes('金枠')`), 'prefix: no prefix-picto card mention');
 
@@ -153,6 +169,9 @@ async function main() {
     check(await evalJs(`document.querySelector('.word-hero .w-en')?.textContent === 'coworker'`), 'word: hero word');
     check(await evalJs(`document.querySelector('.word-hero .w-ja')?.textContent === '同僚'`), 'word: hero meaning');
     check(await evalJs(`document.querySelector('.word-hero .video-badge')?.textContent === '動画で紹介'`), 'word: video badge on hero (video word)');
+    check(await evalJs(`!document.querySelector('.word-hero .corpus-mark')`), 'word coworker: no corpus mark (in neither list)');
+    check(await evalJs(`document.querySelector('.word-hero .grade-stars')?.textContent === '★★☆☆☆'`), 'word coworker: stars ★★☆☆☆');
+    check(await evalJs(`!/(英検|3級|準2級)/.test(document.body.innerText)`), 'word coworker: no grade-label text in UI');
     check(await evalJs(`document.querySelectorAll('.example').length === 1`), 'word: 1 example shown (word.examples)');
     check(await evalJs(`document.body.innerText.includes('A friendly coworker covered my shift.')`), 'word: own example text present');
     check(await evalJs(`!document.body.innerText.includes('この単語の例文です')`), 'word: old own-example tag gone');
@@ -175,9 +194,29 @@ async function main() {
     await sleep(300);
     check(await evalJs(`document.querySelector('.word-hero .w-en')?.textContent === 'cooperate'`), 'added word: hero word');
     check(await evalJs(`!document.querySelector('.word-hero .video-badge')`), 'added word: no video badge');
+    check(await evalJs(`document.querySelector('.word-hero .corpus-mark')?.textContent === 'B2'`), 'added word cooperate: corpus mark level-only (B2)');
     check(await evalJs(`document.querySelectorAll('.example').length === 1`), 'added word: 1 example shown');
     check(await evalJs(`document.body.innerText.includes('We need to cooperate to finish the project.')`), 'added word: own example text present');
     await shot('03b-word-cooperate.png');
+
+    // ---- word page (international: freq + level both) ----
+    check((await click(`[data-act="prefix"][data-arg="pre2-co"]`)) === 'clicked', 'back to pre2-co prefix page');
+    await sleep(300);
+    check((await click(`[data-act="home"]`)) === 'clicked', 'back home before inter');
+    await sleep(300);
+    check((await click(`[data-act="prefix"][data-arg="inter"]`)) === 'clicked', 'open inter prefix page');
+    await sleep(300);
+    check((await click(`[data-act="word"][data-arg="inter:international"]`)) === 'clicked', 'click international row (freq + level)');
+    await sleep(300);
+    check(await evalJs(`document.querySelector('.word-hero .w-en')?.textContent === 'international'`), 'both-mark word: hero word');
+    check(await evalJs(`document.querySelector('.word-hero .corpus-mark')?.textContent === '頻度 高 · A2'`), 'both-mark word international: mark 頻度 高 · A2');
+    check(await evalJs(`document.querySelector('.word-hero .grade-stars')?.textContent === '★☆☆☆☆'`), 'both-mark word international: stars ★☆☆☆☆');
+    check(await evalJs(`!/(英検|3級|準2級)/.test(document.body.innerText)`), 'word international: no grade-label text in UI');
+    await shot('03c-word-international.png');
+    check((await click(`[data-act="prefix"][data-arg="inter"]`)) === 'clicked', 'back to inter prefix page');
+    await sleep(300);
+    check((await click(`[data-act="home"]`)) === 'clicked', 'back home from inter prefix page');
+    await sleep(300);
 
     // ---- back to prefix, start quiz ----
     check((await click(`[data-act="prefix"][data-arg="pre2-co"]`)) === 'clicked', 'back to prefix page');
@@ -185,6 +224,8 @@ async function main() {
     check((await click(`[data-act="quiz"][data-arg="pre2-co"]`)) === 'clicked', 'start quiz');
     await sleep(300);
     check(await evalJs(`document.body.innerText.includes('のクイズ 1/6')`), 'quiz: question 1/6 shown');
+    check(await evalJs(`document.querySelector('.progress-line')?.textContent.startsWith('★★☆☆☆')`), 'quiz: stars ★★☆☆☆ in progress line');
+    check(await evalJs(`!/(英検|3級|準2級)/.test(document.body.innerText)`), 'quiz: no grade-label text in UI');
     check(await evalJs(`document.querySelectorAll('.choice').length === 4`), 'quiz: 4 choices');
     await shot('04-quiz-q1.png');
 
@@ -229,6 +270,8 @@ async function main() {
       await sleep(300);
     }
     check(await evalJs(`document.querySelector('.score-big')?.textContent.trim() === '5 / 6'`), 'quiz result: score 5/6');
+    check(await evalJs(`document.querySelector('h2')?.textContent.startsWith('★★☆☆☆')`), 'quiz result: stars ★★☆☆☆ in heading');
+    check(await evalJs(`!/(英検|3級|準2級)/.test(document.body.innerText)`), 'quiz result: no grade-label text in UI');
     check(await evalJs(`JSON.parse(localStorage.getItem('pictorary.quiz.v1') || '{}')['pre2-co'] === 5`), 'quiz best 5 saved');
     check(await evalJs(`document.body.innerText.includes('最高記録を更新しました')`), 'quiz result: new-best message');
     check(await evalJs(`document.body.innerText.includes('新しく「覚えた」になった単語')`), 'quiz result: newly-learned words listed');
@@ -249,6 +292,8 @@ async function main() {
     await sleep(300);
     check(await evalJs(`!!document.querySelector('#import-file')`), 'settings: import input present');
     check(await evalJs(`document.body.innerText.includes('561語')`), 'settings: dynamic word count');
+    check(await evalJs(`document.body.innerText.includes('CEFR-J Wordlist v1.5')`), 'settings: corpus sources shown');
+    check(await evalJs(`!/(英検|3級|準2級)/.test(document.body.innerText)`), 'settings: no grade-label text in UI');
     const imported = await evalJs(`(async () => {
       const file = new File([JSON.stringify({ version: 1, learned: { downtown: true, asleep: true }, quizBest: { down: 4 } })], 'pictorary-backup.json', { type: 'application/json' });
       const dt = new DataTransfer(); dt.items.add(file);
@@ -288,6 +333,9 @@ async function main() {
     check((await click(`[data-act="word"][data-arg="pre2-uni:uniform"]`)) === 'clicked', 'mobile: open a word page');
     await sleep(300);
     check(await evalJs(`document.documentElement.scrollWidth <= 391`), 'mobile word page: no horizontal overflow');
+    check(await evalJs(`document.querySelector('.word-hero .corpus-mark')?.textContent === '頻度 中 · A2'`), 'mobile word uniform: mark 頻度 中 · A2');
+    check(await evalJs(`document.querySelector('.word-hero .grade-stars')?.textContent === '★★☆☆☆'`), 'mobile word uniform: stars ★★☆☆☆');
+    check(await evalJs(`!/(英検|3級|準2級)/.test(document.body.innerText)`), 'mobile word page: no grade-label text in UI');
     await shot('09-word-mobile.png');
 
     // ---- console errors ----

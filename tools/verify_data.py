@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
 """Verify pictogram-vocab-app data.json.
 
-v1.2.0 (3級 7 prefixes, 148 words + 準2級 20 prefixes, 413 words;
+v1.3.0 (3級 7 prefixes, 148 words + 準2級 20 prefixes, 413 words;
 total 27 prefixes, 561 words: 78 video + 483 added).
+New in v1.3.0: per-word corpus fields level / freqRank / freqBand
+(CEFR-J Wordlist v1.5 + NGSL 1.2; see tools/enrich_corpus.py) and
+meta.corpusNote. Every other word field is byte-identical to
+tools/data-v1.2.0.json; meta is identical except version + corpusNote.
 
 3級 part (unchanged from v1.1.0):
   * 7 prefixes byte-identical to tools/data-v1.1.0.json
@@ -35,6 +39,7 @@ contains 'misled', not the substring 'mislead'.
 
 Usage: python3 tools/verify_data.py  (exit 0 = all pass)
 """
+import csv
 import json
 import re
 import sys
@@ -164,6 +169,45 @@ def parse_decomp_pre2(line):
     return morphs, how, word
 
 
+def load_v120():
+    """v1.2.0 data.json reference (tools/data-v1.2.0.json)."""
+    ref = APP / 'tools' / 'data-v1.2.0.json'
+    if not ref.exists():
+        check(False, 'v1.2.0 reference tools/data-v1.2.0.json missing')
+        return None
+    return json.loads(ref.read_text(encoding='utf-8'))
+
+
+def load_corpus():
+    """Recompute the CEFR-J (lowest level) + NGSL joins from the CSVs.
+    Returns (levels, ranks) keyed by lower-cased headword."""
+    order = {'A1': 1, 'A2': 2, 'B1': 3, 'B2': 4, 'C1': 5, 'C2': 6}
+    levels = {}
+    with open(APP / 'tools' / 'cefr-j-wordlist-v1.5.csv',
+              newline='', encoding='utf-8') as f:
+        for row in csv.DictReader(f):
+            hw = row['headword'].strip().lower()
+            lvl = row['CEFR'].strip()
+            if hw not in levels or order[lvl] < order[levels[hw]]:
+                levels[hw] = lvl
+    ranks = {}
+    with open(APP / 'tools' / 'ngsl-rank.csv',
+              newline='', encoding='utf-8') as f:
+        for row in csv.DictReader(f):
+            ranks[row['word'].strip().lower()] = int(row['ngsl_rank'])
+    return levels, ranks
+
+
+def strip_corpus(prefix):
+    """Deep copy of a prefix with the v1.3.0 corpus fields removed."""
+    import copy
+    p = copy.deepcopy(prefix)
+    for w in p['words']:
+        for k in ('level', 'freqRank', 'freqBand'):
+            w.pop(k, None)
+    return p
+
+
 def load_v110():
     """v1.1.0 data.json reference (tools/data-v1.1.0.json)."""
     ref = APP / 'tools' / 'data-v1.1.0.json'
@@ -203,7 +247,8 @@ def structural_checks(p, expected_count, expected_video, tag):
     check(len(set(ms)) == len(ms), f'{tag} {pid}: no duplicate meanings')
     for w in p['words']:
         check(set(w) <= {'word', 'meaning', 'parts', 'how', 'picto',
-                         'video', 'examples', 'note'},
+                         'video', 'examples', 'note',
+                         'level', 'freqRank', 'freqBand'},
               f'{tag} {pid}/{w["word"]}: word keys as designed (got {sorted(w)})')
         check(len(w.get('examples', [])) >= 1,
               f'{tag} {pid}/{w["word"]}: >= 1 example (got {len(w.get("examples", []))})')
@@ -222,8 +267,8 @@ def main():
     by_id = {p['id']: p for p in prefixes}
     check(len(prefixes) == 27, f'prefix count == 27 (got {len(prefixes)})')
     check(len(set(by_id)) == len(prefixes), 'prefix ids unique')
-    check(DATA.get('meta', {}).get('version') == '1.2.0',
-          f"meta.version == 1.2.0 (got {DATA.get('meta', {}).get('version')!r})")
+    check(DATA.get('meta', {}).get('version') == '1.3.0',
+          f"meta.version == 1.3.0 (got {DATA.get('meta', {}).get('version')!r})")
     check(DATA.get('meta', {}).get('gradeLabel') == '英検3級・準2級',
           f"meta.gradeLabel == 英検3級・準2級 (got {DATA.get('meta', {}).get('gradeLabel')!r})")
 
@@ -253,7 +298,8 @@ def main():
         check(old.get('meta', {}).get('version') == '1.1.0',
               'reference HEAD data.json is v1.1.0')
         for pid, op in old_by_id.items():
-            check(by_id.get(pid) == op, f'{pid}: prefix byte-identical to v1.1.0')
+            check(strip_corpus(by_id.get(pid)) == op,
+                  f'{pid}: prefix byte-identical to v1.1.0 (ignoring v1.3.0 corpus fields)')
     total_words = 0
     total_video = 0
     for pid in EXPECTED_COUNTS:
@@ -363,6 +409,74 @@ def main():
           f'grand total words == 561 (got {total_words + total_pre2})')
     check(total_video + total_pre2_video == 78,
           f'grand total video words == 78 (got {total_video + total_pre2_video})')
+
+    # --- v1.3.0 corpus fields: types, CSV join, coverage, byte-identity ---
+    print('== v1.3.0 corpus (CEFR-J + NGSL) ==')
+    note = DATA.get('meta', {}).get('corpusNote', '')
+    check('raw.githubusercontent.com/openlanguageprofiles/olp-en-cefrj' in note,
+          'meta.corpusNote cites the CEFR-J source URL')
+    check('www.wordecks.app/ngsl/wordecks-ngsl-levels.csv' in note,
+          'meta.corpusNote cites the NGSL source URL')
+    check('最も低いもの' in note and 'リスト外は「低」を作らず空欄' in note,
+          'meta.corpusNote records the lowest-level + no-invented-low rules')
+    levels, ranks = load_corpus()
+    check(len(levels) == 6863, f'CEFR-J lowest-level headwords == 6863 (got {len(levels)})')
+    check(len(ranks) == 2809, f'NGSL words == 2809 (got {len(ranks)})')
+    all_words = [w for p in prefixes for w in p['words']]
+    n_cefr = n_ngsl = n_both = n_neither = 0
+    n_v_cefr = n_v_ngsl = n_v_both = n_v_neither = 0
+    for w in all_words:
+        key = w['word'].lower()
+        exp_level = levels.get(key)
+        exp_rank = ranks.get(key)
+        exp_band = '高' if exp_rank is not None and exp_rank <= 1000 else (
+            '中' if exp_rank is not None else None)
+        check(set(w) >= {'level', 'freqRank', 'freqBand'},
+              f"{w['word']}: has level/freqRank/freqBand")
+        check(w['level'] == exp_level,
+              f"{w['word']}: level == {exp_level!r} (got {w['level']!r})")
+        check(w['freqRank'] == exp_rank,
+              f"{w['word']}: freqRank == {exp_rank!r} (got {w['freqRank']!r})")
+        check(w['freqBand'] == exp_band,
+              f"{w['word']}: freqBand == {exp_band!r} (got {w['freqBand']!r})")
+        check(w['level'] is None or w['level'] in {'A1', 'A2', 'B1', 'B2', 'C1', 'C2'},
+              f"{w['word']}: level value valid")
+        check(w['freqRank'] is None or (isinstance(w['freqRank'], int)
+                                        and 1 <= w['freqRank'] <= 2809),
+              f"{w['word']}: freqRank range valid")
+        check(w['freqBand'] in (None, '高', '中'),
+              f"{w['word']}: freqBand value valid")
+        has_c, has_n = exp_level is not None, exp_rank is not None
+        n_cefr += has_c; n_ngsl += has_n
+        n_both += has_c and has_n; n_neither += not has_c and not has_n
+        if w.get('video'):
+            n_v_cefr += has_c; n_v_ngsl += has_n
+            n_v_both += has_c and has_n; n_v_neither += not has_c and not has_n
+    check((n_cefr, n_ngsl, n_both, n_neither) == (182, 101, 98, 376),
+          f'coverage all == CEFR 182 / NGSL 101 / both 98 / neither 376 '
+          f'(got {n_cefr} / {n_ngsl} / {n_both} / {n_neither})')
+    check((n_v_cefr, n_v_ngsl, n_v_both, n_v_neither) == (57, 31, 29, 19),
+          f'coverage video == CEFR 57 / NGSL 31 / both 29 / neither 19 '
+          f'(got {n_v_cefr} / {n_v_ngsl} / {n_v_both} / {n_v_neither})')
+    check(f'CEFR {n_cefr}語' in note and f'NGSL {n_ngsl}語' in note
+          and f'両方 {n_both}語' in note and f'どちらもなし {n_neither}語' in note,
+          'meta.corpusNote records the measured coverage numbers')
+    # every other field byte-identical to v1.2.0
+    old120 = load_v120()
+    if old120 is not None:
+        old120_meta = dict(old120.get('meta', {}))
+        new_meta = dict(DATA.get('meta', {}))
+        check(old120_meta.get('version') == '1.2.0',
+              'reference data.json is v1.2.0')
+        check(new_meta.get('version') == '1.3.0'
+              and set(new_meta) == set(old120_meta) | {'corpusNote'}
+              and all(new_meta[k] == old120_meta[k]
+                      for k in old120_meta if k != 'version'),
+              'meta identical to v1.2.0 except version + corpusNote')
+        old120_by_id = {p['id']: p for p in old120['prefixes']}
+        for pid, op in old120_by_id.items():
+            check(strip_corpus(by_id.get(pid)) == op,
+                  f'{pid}: byte-identical to v1.2.0 (ignoring corpus fields)')
 
     # poster/train replacements (run2/run3 video words)
     check([w['word'] for w in by_id['pre2-post']['words'][:3]]
