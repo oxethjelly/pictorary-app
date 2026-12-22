@@ -184,7 +184,11 @@ function renderPrefix() {
     </div>
     <div class="card">
       <h3>動画で見る</h3>
-      ${isPre2(p) ? `
+      ${/* 準2級パック（pre2- 接頭辞と ★2 接尾辞）は動画のみのカード。
+         * まとめ長編リンクは 3級コンピレーションのプレイリスト
+         * （DATA.playlists.grade3）のため、準2級パックには出さない。
+         * 準2級コンピレーション用のプレイリストができたら差し替える。 */
+        (isPre2(p) || packStars(p) === 2) ? `
       <p><a href="${esc(DATA.playlists.vocab)}" target="_blank" rel="noopener">英単語リスト（語源と接頭辞で覚える）</a></p>
       <p class="muted">ショート動画はこちらのリストにまとめています。</p>` : `
       <p><a href="${esc(DATA.playlists.grade3)}" target="_blank" rel="noopener">まとめ長編プレイリスト</a></p>

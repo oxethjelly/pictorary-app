@@ -1,0 +1,1283 @@
+                                    あなたは英単語リストを作るアシスタントです。
+                                    ピクトグラム単語帳アプリ「Pictorary」のために、英検準
+                                    2級の接尾辞6つについて、各接尾辞の単語リストを
+                                    作ります。                                                                             e
+
+
+{
+"suffix": "ive",
+"video": [
+{
+"word": "active",
+"meaning": "活発な",
+"parts": [{"t": "act", "g": "行動する"}, {"t": "-ive", "g": "〜する性質の"}],
+"how": "「行動する性質の」→「活発な」",
+"example": {"en": "She is very active in sports.", "ja": "彼女はスポーツにとても活発だ。"},
+"note": ""
+},
+{
+"word": "creative",
+"meaning": "創造的な",
+"parts": [{"t": "creat(e)", "g": "創る"}, {"t": "-ive", "g": "〜する性質の"}],
+"how": "「創る性質の」→「創造的な」",
+"example": {"en": "He has many creative ideas.", "ja": "彼はたくさんの創造的なアイデアを
+持っている。"},
+"note": ""
+},
+{
+"word": "expensive",
+"meaning": "高価な",
+"parts": [{"t": "expens(e)", "g": "費用"}, {"t": "-ive", "g": "〜する性質の"}],
+"how": null,
+"example": {"en": "This watch is too expensive.", "ja": "この時計は高価すぎる。"},
+"note": ""
+
+}
+],
+"added": [
+{
+"word": "attractive",
+"meaning": "魅力的な",
+"parts": [{"t": "attract", "g": "引きつける"}, {"t": "-ive", "g": "〜する性質の"}],
+"how": "「引きつける性質の」→「魅力的な」",
+"example": {"en": "It is an attractive city.", "ja": "それは魅力的な街だ。"},
+"note": ""
+},
+{
+"word": "effective",
+"meaning": "効果的な",
+"parts": [{"t": "effect", "g": "効果"}, {"t": "-ive", "g": "〜する性質の"}],
+"how": "「効果を生む性質の」→「効果的な」",
+"example": {"en": "This medicine is very effective.", "ja": "この薬はとても効果的だ。"},
+"note": ""
+},
+{
+"word": "protective",
+"meaning": "保護する",
+"parts": [{"t": "protect", "g": "守る"}, {"t": "-ive", "g": "〜する性質の"}],
+"how": "「守る性質の」→「保護する」",
+"example": {"en": "Wear protective glasses.", "ja": "保護メガネをかけなさい。"},
+"note": ""
+},
+{
+"word": "destructive",
+"meaning": "破壊的な",
+"parts": [{"t": "destruct", "g": "破壊"}, {"t": "-ive", "g": "〜する性質の"}],
+"how": "「破壊する性質の」→「破壊的な」",
+"example": {"en": "The storm was destructive.", "ja": "その嵐は破壊的だった。"},
+"note": ""
+},
+{
+"word": "productive",
+
+"meaning": "生産的な",
+"parts": [{"t": "product", "g": "生産物"}, {"t": "-ive", "g": "〜する性質の"}],
+"how": "「生産する性質の」→「生産的な」",
+"example": {"en": "We had a productive meeting.", "ja": "私たちは生産的な会議をした。"},
+"note": ""
+},
+{
+"word": "informative",
+"meaning": "有益な情報を与える",
+"parts": [{"t": "inform", "g": "知らせる"}, {"t": "-ative", "g": "〜する性質の"}],
+"how": "「知らせる性質の」→「有益な情報を与える」",
+"example": {"en": "The book is very informative.", "ja": "その本はとても有益だ。"},
+"note": ""
+},
+{
+"word": "talkative",
+"meaning": "おしゃべりな",
+"parts": [{"t": "talk", "g": "話す"}, {"t": "-ative", "g": "〜する傾向の"}],
+"how": "「話す傾向の」→「おしゃべりな」",
+"example": {"en": "He is a talkative boy.", "ja": "彼はよくしゃべる男の子だ。"},
+"note": ""
+},
+{
+"word": "inventive",
+"meaning": "発明の才がある",
+"parts": [{"t": "invent", "g": "発明する"}, {"t": "-ive", "g": "〜する性質の"}],
+"how": "「発明する性質の」→「発明の才がある」",
+"example": {"en": "She has an inventive mind.", "ja": "彼女は独創的な頭脳を持っている。"},
+"note": ""
+},
+{
+"word": "decorative",
+"meaning": "装飾的な",
+"parts": [{"t": "decorat(e)", "g": "飾る"}, {"t": "-ive", "g": "〜する性質の"}],
+"how": "「飾る性質の」→「装飾的な」",
+"example": {"en": "They hung decorative lights.", "ja": "彼らは装飾用のライトをつるした。"},
+"note": ""
+
+},
+{
+"word": "explosive",
+"meaning": "爆発性の",
+"parts": [{"t": "explos(ion)", "g": "爆発"}, {"t": "-ive", "g": "〜する性質の"}],
+"how": "「爆発する性質の」→「爆発性の」",
+"example": {"en": "Keep explosive materials away.", "ja": "爆発物を近づけないで。"},
+"note": ""
+},
+{
+"word": "impressive",
+"meaning": "印象的な",
+"parts": [{"t": "impress", "g": "感動させる"}, {"t": "-ive", "g": "〜する性質の"}],
+"how": "「感動させる性質の」→「印象的な」",
+"example": {"en": "It was an impressive speech.", "ja": "それは印象的なスピーチだった。"},
+"note": ""
+},
+{
+"word": "aggressive",
+"meaning": "攻撃的な",
+"parts": [{"t": "aggress", "g": "襲う"}, {"t": "-ive", "g": "〜する性質の"}],
+"how": "「襲う性質の」→「攻撃的な」",
+"example": {"en": "The dog looks aggressive.", "ja": "その犬は攻撃的に見える。"},
+"note": ""
+},
+{
+"word": "defensive",
+"meaning": "防御的な",
+"parts": [{"t": "defens(e)", "g": "防御"}, {"t": "-ive", "g": "〜する性質の"}],
+"how": "「守る性質の」→「防御的な」",
+"example": {"en": "They took a defensive position.", "ja": "彼らは守備の態勢をとった。"},
+"note": ""
+},
+{
+"word": "offensive",
+"meaning": "攻撃的な",
+"parts": [{"t": "offens(e)", "g": "攻撃・違反"}, {"t": "-ive", "g": "〜する性質の"}],
+
+"how": null,
+"example": {"en": "That remark was offensive.", "ja": "その発言は不快だった。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "sensitive",
+"meaning": "敏感な",
+"parts": [{"t": "sens(e)", "g": "感覚"}, {"t": "-ive", "g": "〜する性質の"}],
+"how": "「感じやすい性質の」→「敏感な」",
+"example": {"en": "Her skin is very sensitive.", "ja": "彼女の肌はとても敏感だ。"},
+"note": ""
+},
+{
+"word": "positive",
+"meaning": "前向きな",
+"parts": [{"t": "posit", "g": "置く"}, {"t": "-ive", "g": "〜する性質の"}],
+"how": null,
+"example": {"en": "Try to stay positive.", "ja": "前向きでいよう。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "negative",
+"meaning": "否定的な",
+"parts": [{"t": "negat(e)", "g": "否定する"}, {"t": "-ive", "g": "〜する性質の"}],
+"how": null,
+"example": {"en": "Don't be so negative.", "ja": "そんなに否定的にならないで。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "native",
+"meaning": "出生地の",
+"parts": [{"t": "nat(e)", "g": "生まれる"}, {"t": "-ive", "g": "〜の"}],
+"how": "「生まれた場所の」→「出生地の」",
+"example": {"en": "English is her native language.", "ja": "英語は彼女の母語だ。"},
+"note": ""
+},
+{
+
+"word": "massive",
+"meaning": "巨大な",
+"parts": [{"t": "mass", "g": "塊"}, {"t": "-ive", "g": "〜の性質の"}],
+"how": "「塊のように大きい」→「巨大な」",
+"example": {"en": "A massive rock blocked the road.", "ja": "巨大な岩が道をふさいだ。"},
+"note": ""
+},
+{
+"word": "supportive",
+"meaning": "支えになる",
+"parts": [{"t": "support", "g": "支える"}, {"t": "-ive", "g": "〜する性質の"}],
+"how": "「支える性質の」→「支えになる」",
+"example": {"en": "My family is very supportive.", "ja": "私の家族はとても協力的だ。"},
+"note": ""
+}
+]
+}
+
+{
+"suffix": "ity",
+"video": [
+{
+"word": "city",
+"meaning": "都市",
+"parts": [{"t": "cit(y)", "g": "不明"}, {"t": "-y", "g": "名詞化"}],
+"how": null,
+"example": {"en": "Tokyo is a big city.", "ja": "東京は大きな都市だ。"},
+"note": "条件付き（接尾辞 -ity の実例としては語源分解が不確か）"
+},
+{
+"word": "ability",
+"meaning": "能力",
+"parts": [{"t": "abil(e)", "g": "できる"}, {"t": "-ity", "g": "〜であること"}],
+"how": "「できること」→「能力」",
+"example": {"en": "She has the ability to swim.", "ja": "彼女には泳ぐ能力がある。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+
+"word": "activity",
+"meaning": "活動",
+"parts": [{"t": "activ(e)", "g": "活発な"}, {"t": "-ity", "g": "〜であること"}],
+"how": "「活発であること」→「活動」",
+"example": {"en": "Outdoor activities are fun.", "ja": "屋外活動は楽しい。"},
+"note": ""
+}
+],
+"added": [
+{
+"word": "electricity",
+"meaning": "電気",
+"parts": [{"t": "electr(ic)", "g": "電気の"}, {"t": "-ity", "g": "〜であること"}],
+"how": "「電気の性質」→「電気」",
+"example": {"en": "Electricity powers the lights.", "ja": "電気が照明を動かす。"},
+"note": ""
+},
+{
+"word": "security",
+"meaning": "安全",
+"parts": [{"t": "secur(e)", "g": "安全な"}, {"t": "-ity", "g": "〜であること"}],
+"how": "「安全であること」→「安全」",
+"example": {"en": "Airport security is strict.", "ja": "空港の保安検査は厳しい。"},
+"note": ""
+},
+{
+"word": "community",
+"meaning": "地域社会",
+"parts": [{"t": "commun(e)", "g": "共有の"}, {"t": "-ity", "g": "〜の状態"}],
+"how": null,
+"example": {"en": "They help the local community.", "ja": "彼らは地域社会を助けている。"},
+"note": ""
+},
+{
+"word": "university",
+"meaning": "大学",
+"parts": [{"t": "univers(al)", "g": "全体の"}, {"t": "-ity", "g": "名詞化"}],
+
+"how": null,
+"example": {"en": "She studies at a university.", "ja": "彼女は大学で学んでいる。"},
+"note": ""
+},
+{
+"word": "hospitality",
+"meaning": "もてなし",
+"parts": [{"t": "hospit(al)", "g": "客・宿"}, {"t": "-ity", "g": "〜の性質"}],
+"how": "「客をもてなす性質」→「もてなし」",
+"example": {"en": "Thank you for your hospitality.", "ja": "おもてなしをありがとう
+ございます。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "humidity",
+"meaning": "湿度",
+"parts": [{"t": "humid", "g": "湿った"}, {"t": "-ity", "g": "〜の状態"}],
+"how": "「湿っている状態」→「湿度」",
+"example": {"en": "The humidity is high today.", "ja": "今日は湿度が高い。"},
+"note": ""
+},
+{
+"word": "gravity",
+"meaning": "重力",
+"parts": [{"t": "grav(e)", "g": "重い"}, {"t": "-ity", "g": "〜の状態"}],
+"how": "「重さ・重み」→「重力」",
+"example": {"en": "Gravity keeps us on Earth.", "ja": "重力が私たちを地球にとどめる。"},
+"note": ""
+},
+{
+"word": "density",
+"meaning": "密度",
+"parts": [{"t": "dens(e)", "g": "密集した"}, {"t": "-ity", "g": "〜の状態"}],
+"how": "「密集している度合い」→「密度」",
+"example": {"en": "Population density is high.", "ja": "人口密度が高い。"},
+"note": ""
+},
+
+{
+"word": "purity",
+"meaning": "純度",
+"parts": [{"t": "pur(e)", "g": "純粋な"}, {"t": "-ity", "g": "〜であること"}],
+"how": "「純粋であること」→「純度」",
+"example": {"en": "Water purity is important.", "ja": "水の純度は重要だ。"},
+"note": ""
+},
+{
+"word": "safety",
+"meaning": "安全",
+"parts": [{"t": "safe", "g": "安全な"}, {"t": "-ty", "g": "〜であること"}],
+"how": "「安全であること」→「安全」",
+"example": {"en": "Safety comes first.", "ja": "安全が第一だ。"},
+"note": ""
+},
+{
+"word": "beauty",
+"meaning": "美しさ",
+"parts": [{"t": "beau(t)", "g": "美しい"}, {"t": "-ty", "g": "〜であること"}],
+"how": "「美しいこと」→「美しさ」",
+"example": {"en": "I admire the beauty of nature.", "ja": "私は自然の美しさに感嘆する。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "liberty",
+"meaning": "自由",
+"parts": [{"t": "liber", "g": "自由な"}, {"t": "-ty", "g": "〜の状態"}],
+"how": "「自由であること」→「自由」",
+"example": {"en": "The Statue of Liberty is famous.", "ja": "自由の女神像は有名だ。"},
+"note": ""
+},
+{
+"word": "property",
+"meaning": "財産",
+"parts": [{"t": "proper", "g": "固有の"}, {"t": "-ty", "g": "〜のもの"}],
+"how": null,
+
+"example": {"en": "Do not enter private property.", "ja": "私有地に立ち入らないで。"},
+"note": ""
+},
+{
+"word": "equality",
+"meaning": "平等",
+"parts": [{"t": "equal", "g": "等しい"}, {"t": "-ity", "g": "〜であること"}],
+"how": "「等しいこと」→「平等」",
+"example": {"en": "They fight for equality.", "ja": "彼らは平等のために戦う。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "majority",
+"meaning": "多数",
+"parts": [{"t": "major", "g": "大きい"}, {"t": "-ity", "g": "〜の状態"}],
+"how": "「多数を占めること」→「多数」",
+"example": {"en": "The majority agreed.", "ja": "多数が賛成した。"},
+"note": ""
+},
+{
+"word": "minority",
+"meaning": "少数",
+"parts": [{"t": "minor", "g": "小さい"}, {"t": "-ity", "g": "〜の状態"}],
+"how": "「少数であること」→「少数」",
+"example": {"en": "Only a minority voted no.", "ja": "反対票を投じたのは少数だけだった。"},
+"note": ""
+},
+{
+"word": "curiosity",
+"meaning": "好奇心",
+"parts": [{"t": "curious", "g": "好奇心が強い"}, {"t": "-ity", "g": "〜であること"}],
+"how": "「知りたがる性質」→「好奇心」",
+"example": {"en": "Cats have strong curiosity.", "ja": "猫は強い好奇心を持っている。"},
+"note": ""
+},
+{
+"word": "popularity",
+
+"meaning": "人気",
+"parts": [{"t": "popular", "g": "人気のある"}, {"t": "-ity", "g": "〜であること"}],
+"how": "「人気があること」→「人気」",
+"example": {"en": "The game's popularity grew.", "ja": "そのゲームの人気が高まった。"},
+"note": ""
+},
+{
+"word": "possibility",
+"meaning": "可能性",
+"parts": [{"t": "possibl(e)", "g": "可能な"}, {"t": "-ity", "g": "〜であること"}],
+"how": "「可能であること」→「可能性」",
+"example": {"en": "There is a possibility of rain.", "ja": "雨の可能性がある。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "priority",
+"meaning": "優先事項",
+"parts": [{"t": "prior", "g": "前の"}, {"t": "-ity", "g": "〜の度合い"}],
+"how": null,
+"example": {"en": "Health is my top priority.", "ja": "健康が私の最優先事項だ。"},
+"note": "抽象的で絵にしにくい"
+}
+]
+}
+
+
+確認表（今回出力分：-ive / -ity）
+
+接         video 3語                  追加          video の「条件付                   絵にしにくい追加語                           分解が不確か
+尾                                   語数          き」                                                                な語
+辞
+
+-ive      active,                   20          なし                            offensive, positive,                なし（語幹短
+
+                                     続けてください。次の2接尾辞（-al、-ic/-ical）について、
+                                     同じ形式・同じルールで出力してください。
+
+
+{
+"suffix": "al",
+"video": [
+{
+"word": "natural",
+"meaning": "自然の",
+"parts": [{"t": "natur(e)", "g": "自然"}, {"t": "-al", "g": "〜の"}],
+"how": "「自然の性質を持つ」→「自然の」",
+"example": {"en": "I love natural beauty.", "ja": "私は自然の美しさが大好きだ。"},
+"note": ""
+},
+{
+"word": "national",
+"meaning": "国の",
+"parts": [{"t": "nation", "g": "国"}, {"t": "-al", "g": "〜の"}],
+"how": "「国に属する」→「国の」",
+"example": {"en": "It is a national holiday.", "ja": "それは国民の祝日だ。"},
+"note": ""
+},
+{
+"word": "musical",
+"meaning": "音楽の",
+"parts": [{"t": "music", "g": "音楽"}, {"t": "-al", "g": "〜の"}],
+"how": "「音楽に関係する」→「音楽の」",
+"example": {"en": "She plays a musical instrument.", "ja": "彼女は楽器を演奏する。"},
+"note": ""
+}
+],
+"added": [
+{
+"word": "personal",
+"meaning": "個人の",
+
+"parts": [{"t": "person", "g": "人"}, {"t": "-al", "g": "〜の"}],
+"how": "「その人の」→「個人の」",
+"example": {"en": "That is my personal opinion.", "ja": "それは私の個人的な意見だ。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "cultural",
+"meaning": "文化の",
+"parts": [{"t": "cultur(e)", "g": "文化"}, {"t": "-al", "g": "〜の"}],
+"how": "「文化の」→「文化的な」",
+"example": {"en": "We learned about cultural differences.", "ja": "私たちは文化の違いに
+ついて学んだ。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "central",
+"meaning": "中央の",
+"parts": [{"t": "centr(e)", "g": "中心"}, {"t": "-al", "g": "〜の"}],
+"how": "「中心の」→「中央の」",
+"example": {"en": "The station is in the central area.", "ja": "駅は中央エリアにある。"},
+"note": ""
+},
+{
+"word": "original",
+"meaning": "最初の",
+"parts": [{"t": "origin", "g": "起源"}, {"t": "-al", "g": "〜の"}],
+"how": "「起源にある」→「最初の」",
+"example": {"en": "This is the original painting.", "ja": "これが元の絵画だ。"},
+"note": ""
+},
+{
+"word": "global",
+"meaning": "世界的な",
+"parts": [{"t": "glob(e)", "g": "地球"}, {"t": "-al", "g": "〜の"}],
+"how": "「地球全体の」→「世界的な」",
+"example": {"en": "Warming is a global issue.", "ja": "温暖化は世界的な問題だ。"},
+"note": ""
+
+},
+{
+"word": "tropical",
+"meaning": "熱帯の",
+"parts": [{"t": "tropic", "g": "熱帯"}, {"t": "-al", "g": "〜の"}],
+"how": "「熱帯の」→「熱帯地方の」",
+"example": {"en": "They live on a tropical island.", "ja": "彼らは熱帯の島に住んでいる。"},
+"note": ""
+},
+{
+"word": "coastal",
+"meaning": "沿岸の",
+"parts": [{"t": "coast", "g": "海岸"}, {"t": "-al", "g": "〜の"}],
+"how": "「海岸沿いの」→「沿岸の」",
+"example": {"en": "We drove along the coastal road.", "ja": "私たちは沿岸道路を走った。"},
+"note": ""
+},
+{
+"word": "seasonal",
+"meaning": "季節の",
+"parts": [{"t": "season", "g": "季節"}, {"t": "-al", "g": "〜の"}],
+"how": "「季節ごとの」→「季節の」",
+"example": {"en": "They serve seasonal fruits.", "ja": "彼らは季節の果物を出す。"},
+"note": ""
+},
+{
+"word": "magical",
+"meaning": "魔法の",
+"parts": [{"t": "magic", "g": "魔法"}, {"t": "-al", "g": "〜の"}],
+"how": "「魔法のような」→「魔法の」",
+"example": {"en": "It was a magical night.", "ja": "それは魔法のような夜だった。"},
+"note": ""
+},
+{
+"word": "medical",
+"meaning": "医療の",
+"parts": [{"t": "medic", "g": "医者・薬"}, {"t": "-al", "g": "〜の"}],
+
+"how": "「医療の」→「医学的な」",
+"example": {"en": "He needs medical help.", "ja": "彼には医療の助けが必要だ。"},
+"note": ""
+},
+{
+"word": "physical",
+"meaning": "身体の",
+"parts": [{"t": "physic", "g": "体・自然"}, {"t": "-al", "g": "〜の"}],
+"how": "「体に関する」→「身体の」",
+"example": {"en": "Physical exercise is good for you.", "ja": "運動は体に良い。"},
+"note": ""
+},
+{
+"word": "arrival",
+"meaning": "到着",
+"parts": [{"t": "arriv(e)", "g": "到着する"}, {"t": "-al", "g": "〜すること"}],
+"how": "「到着すること」→「到着」",
+"example": {"en": "We waited for her arrival.", "ja": "私たちは彼女の到着を待った。"},
+"note": ""
+},
+{
+"word": "survival",
+"meaning": "生存",
+"parts": [{"t": "surviv(e)", "g": "生き残る"}, {"t": "-al", "g": "〜すること"}],
+"how": "「生き残ること」→「生存」",
+"example": {"en": "Water is vital for survival.", "ja": "水は生存に不可欠だ。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "signal",
+"meaning": "合図",
+"parts": [{"t": "sign", "g": "しるし"}, {"t": "-al", "g": "〜のもの"}],
+"how": "「しるしとなるもの」→「合図」",
+"example": {"en": "Wait for the green signal.", "ja": "青信号を待ちなさい。"},
+"note": ""
+},
+{
+
+"word": "facial",
+"meaning": "顔の",
+"parts": [{"t": "fac(e)", "g": "顔"}, {"t": "-ial", "g": "〜の"}],
+"how": "「顔に関する」→「顔の」",
+"example": {"en": "His facial expression changed.", "ja": "彼の表情が変わった。"},
+"note": ""
+},
+{
+"word": "manual",
+"meaning": "手の",
+"parts": [{"t": "manu", "g": "手"}, {"t": "-al", "g": "〜の"}],
+"how": "「手で行う」→「手動の・手の」",
+"example": {"en": "It requires manual work.", "ja": "それは手作業を必要とする。"},
+"note": ""
+},
+{
+"word": "vertical",
+"meaning": "垂直の",
+"parts": [{"t": "vert(ex)", "g": "頂点"}, {"t": "-ical", "g": "〜の"}],
+"how": "「頂点へ向かう」→「垂直の」",
+"example": {"en": "Draw a vertical line.", "ja": "垂直な線を引きなさい。"},
+"note": ""
+},
+{
+"word": "horizontal",
+"meaning": "水平の",
+"parts": [{"t": "horizon", "g": "地平線"}, {"t": "-tal", "g": "〜の"}],
+"how": "「地平線のような」→「水平の」",
+"example": {"en": "Keep the picture horizontal.", "ja": "絵を水平に保ちなさい。"},
+"note": ""
+},
+{
+"word": "dental",
+"meaning": "歯の",
+"parts": [{"t": "dent", "g": "歯"}, {"t": "-al", "g": "〜の"}],
+"how": "「歯に関する」→「歯の」",
+"example": {"en": "I have a dental appointment.", "ja": "歯医者の予約がある。"},
+
+"note": ""
+},
+{
+"word": "formal",
+"meaning": "正式な",
+"parts": [{"t": "form", "g": "形"}, {"t": "-al", "g": "〜の"}],
+"how": "「決まった形の」→「正式な」",
+"example": {"en": "Wear formal clothes to the party.", "ja": "パーティーには正装を
+着ていきなさい。"},
+"note": ""
+}
+]
+}
+
+{
+"suffix": "ic",
+"video": [
+{
+"word": "historic",
+"meaning": "歴史的な",
+"parts": [{"t": "histor(y)", "g": "歴史"}, {"t": "-ic", "g": "〜の"}],
+"how": "「歴史上重要な」→「歴史的な」",
+"example": {"en": "We visited a historic castle.", "ja": "私たちは歴史的な城を訪れた。"},
+"note": ""
+},
+{
+"word": "electric",
+"meaning": "電気の",
+"parts": [{"t": "electr(on)", "g": "電子・電気"}, {"t": "-ic", "g": "〜の"}],
+"how": "「電気を使う」→「電気の」",
+"example": {"en": "He drives an electric car.", "ja": "彼は電気自動車を運転している。"},
+"note": ""
+},
+{
+"word": "scientific",
+"meaning": "科学的な",
+"parts": [{"t": "scient(ist)", "g": "科学"}, {"t": "-ific", "g": "〜の"}],
+"how": "「科学の」→「科学的な」",
+
+"example": {"en": "They did scientific research.", "ja": "彼らは科学的な研究を行った。"},
+"note": ""
+}
+],
+"added": [
+{
+"word": "volcanic",
+"meaning": "火山の",
+"parts": [{"t": "volcan(o)", "g": "火山"}, {"t": "-ic", "g": "〜の"}],
+"how": "「火山から出た」→「火山の」",
+"example": {"en": "It is a volcanic island.", "ja": "それは火山島だ。"},
+"note": ""
+},
+{
+"word": "atomic",
+"meaning": "原子の",
+"parts": [{"t": "atom", "g": "原子"}, {"t": "-ic", "g": "〜の"}],
+"how": "「原子に関する」→「原子の」",
+"example": {"en": "They study atomic energy.", "ja": "彼らは原子エネルギーを
+研究している。"},
+"note": ""
+},
+{
+"word": "magnet",
+"meaning": "磁気の",
+"parts": [{"t": "magnet", "g": "磁石"}, {"t": "-ic", "g": "〜の"}],
+"how": "「磁石の性質を持つ」→「磁気の」",
+"example": {"en": "This board is magnetic.", "ja": "このボードは磁石がつく。"},
+"note": "見出し語のつづりは magnetic（誤記修正済みとして扱う）"
+},
+{
+"word": "metallic",
+"meaning": "金属の",
+"parts": [{"t": "metal", "g": "金属"}, {"t": "-ic", "g": "〜の"}],
+"how": "「金属のような」→「金属の」",
+"example": {"en": "The car has a metallic color.", "ja": "その車は金属的な色をしている。"},
+"note": ""
+
+},
+{
+"word": "plastic",
+"meaning": "プラスチックの",
+"parts": [{"t": "plast", "g": "形作る"}, {"t": "-ic", "g": "〜できる"}],
+"how": null,
+"example": {"en": "Don't use plastic bags.", "ja": "レジ袋を使わないで。"},
+"note": ""
+},
+{
+"word": "athletic",
+"meaning": "運動の",
+"parts": [{"t": "athlet(e)", "g": "運動選手"}, {"t": "-ic", "g": "〜の"}],
+"how": "「運動選手のような」→「運動の」",
+"example": {"en": "She is very athletic.", "ja": "彼女はとても運動神経が良い。"},
+"note": ""
+},
+{
+"word": "artistic",
+"meaning": "芸術的な",
+"parts": [{"t": "artist", "g": "芸術家"}, {"t": "-ic", "g": "〜の"}],
+"how": "「芸術家の性質を持つ」→「芸術的な」",
+"example": {"en": "He has artistic talent.", "ja": "彼には芸術的な才能がある。"},
+"note": ""
+},
+{
+"word": "heroic",
+"meaning": "英雄的な",
+"parts": [{"t": "hero", "g": "英雄"}, {"t": "-ic", "g": "〜の"}],
+"how": "「英雄のような」→「英雄的な」",
+"example": {"en": "The firefighter did a heroic act.", "ja": "消防士は英雄的な行動をした。"},
+"note": ""
+},
+{
+"word": "comic",
+"meaning": "こっけいな",
+"parts": [{"t": "com(edy)", "g": "喜劇"}, {"t": "-ic", "g": "〜の"}],
+
+"how": "「喜劇のような」→「こっけいな」",
+"example": {"en": "I read a comic book.", "ja": "私は漫画を読んだ。"},
+"note": ""
+},
+{
+"word": "giant",
+"meaning": "巨大な",
+"parts": [{"t": "gigant", "g": "巨人"}, {"t": "-ic", "g": "〜の"}],
+"how": "「巨人のような」→「巨大な」",
+"example": {"en": "It was a gigantic wave.", "ja": "それは巨大な波だった。"},
+"note": "見出し語のつづりは gigantic"
+},
+{
+"word": "basic",
+"meaning": "基本的な",
+"parts": [{"t": "bas(e)", "g": "土台"}, {"t": "-ic", "g": "〜の"}],
+"how": "「土台となる」→「基本的な」",
+"example": {"en": "Learn the basic rules first.", "ja": "まず基本ルールを学びなさい。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "classic",
+"meaning": "古典的な",
+"parts": [{"t": "class", "g": "等級・古典"}, {"t": "-ic", "g": "〜の"}],
+"how": null,
+"example": {"en": "This is a classic movie.", "ja": "これは名作映画だ。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "dramatic",
+"meaning": "劇的な",
+"parts": [{"t": "drama", "g": "劇"}, {"t": "-tic", "g": "〜の"}],
+"how": "「劇のような」→「劇的な」",
+"example": {"en": "There was a dramatic change.", "ja": "劇的な変化があった。"},
+"note": ""
+},
+{
+
+"word": "organic",
+"meaning": "有機の",
+"parts": [{"t": "organ", "g": "器官・生物"}, {"t": "-ic", "g": "〜の"}],
+"how": "「生物由来の」→「有機の」",
+"example": {"en": "We buy organic vegetables.", "ja": "私たちは有機野菜を買う。"},
+"note": ""
+},
+{
+"word": "economic",
+"meaning": "経済の",
+"parts": [{"t": "econom(y)", "g": "経済"}, {"t": "-ic", "g": "〜の"}],
+"how": "「経済に関する」→「経済の」",
+"example": {"en": "The city has economic growth.", "ja": "その都市は経済成長している。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "historical",
+"meaning": "歴史上の",
+"parts": [{"t": "histor(y)", "g": "歴史"}, {"t": "-ical", "g": "〜の"}],
+"how": "「歴史に関係する」→「歴史上の」",
+"example": {"en": "She reads historical novels.", "ja": "彼女は歴史小説を読む。"},
+"note": "historic と意味が近いためクイズの選択肢には注意"
+},
+{
+"word": "chemical",
+"meaning": "化学の",
+"parts": [{"t": "chem(istry)", "g": "化学"}, {"t": "-ical", "g": "〜の"}],
+"how": "「化学に関する」→「化学の」",
+"example": {"en": "Wear gloves for chemical use.", "ja": "薬品を使う時は手袋を
+着用しなさい。"},
+"note": ""
+},
+{
+"word": "logical",
+"meaning": "論理的な",
+"parts": [{"t": "logic", "g": "論理"}, {"t": "-al", "g": "〜の"}],
+"how": "「論理に従った」→「論理的な」",
+
+"example": {"en": "That is a logical answer.", "ja": "それは論理的な答えだ。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "practical",
+"meaning": "実用的な",
+"parts": [{"t": "practic(e)", "g": "実践"}, {"t": "-al", "g": "〜の"}],
+"how": "「実践に役立つ」→「実用的な」",
+"example": {"en": "It is a practical tool.", "ja": "それは実用的な道具だ。"},
+"note": ""
+},
+{
+"word": "typical",
+"meaning": "典型的な",
+"parts": [{"t": "typ(e)", "g": "型"}, {"t": "-ical", "g": "〜の"}],
+"how": "「その型の特徴を表す」→「典型的な」",
+"example": {"en": "It is a typical Japanese meal.", "ja": "それは典型的な日本食だ。"},
+"note": "抽象的で絵にしにくい"
+}
+]
+}
+
+
+確認表（今回出力分：-al / -ic・-ical）
+
+接尾         video 3語                  追加          video の              絵にしにくい追加語                         分解が不確かな語
+辞                                    語数          「条件付
+                                                 き」
+
+-al        natural,                  20          なし                   personal, cultural,               なし
+           national,                                                  survival
+           musical
+
+ic /       historic                  20          なし                   basic classic                     plastic（     ic の意味と
+
+                                     続けてください。最後の2接尾辞（-ate、-ify/-fy）に
+                                     ついて、同じ形式・同じルールで出力してください。その
+                                     後、6接尾辞すべての最終確認表も出してください。
+
+
+{
+"suffix": "ate",
+"video": [
+{
+"word": "create",
+"meaning": "創る",
+"parts": [{"t": "cre", "g": "生み出す"}, {"t": "-ate", "g": "〜にする"}],
+"how": "「生み出す状態にする」→「創る」",
+"example": {"en": "She likes to create new dishes.", "ja": "彼女は新しい料理を創るのが
+好きだ。"},
+"note": ""
+},
+{
+"word": "celebrate",
+"meaning": "祝う",
+"parts": [{"t": "celebr", "g": "称える・集まる"}, {"t": "-ate", "g": "〜にする"}],
+"how": "「称える行為をする」→「祝う」",
+"example": {"en": "We celebrate his birthday every year.", "ja": "私たちは毎年彼の誕生日を
+祝う。"},
+"note": ""
+},
+{
+"word": "decorate",
+"meaning": "飾る",
+"parts": [{"t": "decor", "g": "装飾・美"}, {"t": "-ate", "g": "〜にする"}],
+"how": "「美しくする」→「飾る」",
+"example": {"en": "They decorated the room with flowers.", "ja": "彼らは部屋を花で
+飾った。"},
+"note": ""
+}
+],
+
+"added": [
+{
+"word": "educate",
+"meaning": "教育する",
+"parts": [{"t": "educ", "g": "引き出す"}, {"t": "-ate", "g": "〜にする"}],
+"how": "「能力を引き出す」→「教育する」",
+"example": {"en": "Schools educate children.", "ja": "学校は子どもたちを教育する。"},
+"note": ""
+},
+{
+"word": "operate",
+"meaning": "操作する",
+"parts": [{"t": "oper", "g": "働く・作業"}, {"t": "-ate", "g": "〜にする"}],
+"how": "「作業させる」→「操作する」",
+"example": {"en": "He learned how to operate the machine.", "ja": "彼はその機械の操作方
+法を学んだ。"},
+"note": ""
+},
+{
+"word": "separate",
+"meaning": "分ける",
+"parts": [{"t": "se-par", "g": "離れて準備する"}, {"t": "-ate", "g": "〜にする"}],
+"how": "「離れさせる」→「分ける」",
+"example": {"en": "Please separate the glass and plastic.", "ja": "ガラスとプラスチックを
+分けてください。"},
+"note": ""
+},
+{
+"word": "graduate",
+"meaning": "卒業する",
+"parts": [{"t": "gradu", "g": "段階・歩み"}, {"t": "-ate", "g": "〜にする"}],
+"how": "「段階を上がる」→「卒業する」",
+"example": {"en": "She will graduate from high school next year.", "ja": "彼女は来年高校を
+卒業する。"},
+"note": ""
+},
+{
+
+"word": "locate",
+"meaning": "位置を突き止める",
+"parts": [{"t": "loc", "g": "場所"}, {"t": "-ate", "g": "〜にする"}],
+"how": "「場所を特定する」→「位置を突き止める」",
+"example": {"en": "We located the store on the map.", "ja": "私たちは地図上でその店の位置を
+見つけた。"},
+"note": ""
+},
+{
+"word": "donate",
+"meaning": "寄付する",
+"parts": [{"t": "don", "g": "与える"}, {"t": "-ate", "g": "〜にする"}],
+"how": "「与える行為をする」→「寄付する」",
+"example": {"en": "They donated books to the library.", "ja": "彼らは図書館に本を
+寄付した。"},
+"note": ""
+},
+{
+"word": "calculate",
+"meaning": "計算する",
+"parts": [{"t": "calcul", "g": "小石（計算用の石）"}, {"t": "-ate", "g": "〜にする"}],
+"how": "「小石で数える」→「計算する」",
+"example": {"en": "I calculated the total cost.", "ja": "私は合計費用を計算した。"},
+"note": ""
+},
+{
+"word": "translate",
+"meaning": "翻訳する",
+"parts": [{"t": "trans-lat", "g": "向こうへ運ぶ"}, {"t": "-ate", "g": "〜にする"}],
+"how": "「別の言語へ運ぶ」→「翻訳する」",
+"example": {"en": "Please translate this into English.", "ja": "これを英語に
+翻訳してください。"},
+"note": ""
+},
+{
+"word": "activate",
+"meaning": "起動する",
+
+"parts": [{"t": "activ(e)", "g": "活発な"}, {"t": "-ate", "g": "〜にする"}],
+"how": "「活発にする」→「起動する」",
+"example": {"en": "Press the button to activate the alarm.", "ja": "アラームを起動するには
+ボタンを押しなさい。"},
+"note": ""
+},
+{
+"word": "pollute",
+"meaning": "汚染する",
+"parts": [{"t": "pollut", "g": "汚す"}, {"t": "-e", "g": "動詞化"}],
+"how": null,
+"example": {"en": "Factories pollute the river.", "ja": "工場が川を汚染する。"},
+"note": "語尾が -ate ではなく -ute（分解・接尾辞の一致に注意）"
+},
+{
+"word": "concentrate",
+"meaning": "集中する",
+"parts": [{"t": "con-centr", "g": "中心へ集める"}, {"t": "-ate", "g": "〜にする"}],
+"how": "「中心に集める」→「集中する」",
+"example": {"en": "I cannot concentrate on my homework.", "ja": "私は宿題に
+集中できない。"},
+"note": ""
+},
+{
+"word": "communicate",
+"meaning": "意思疎通する",
+"parts": [{"t": "communic", "g": "共有する"}, {"t": "-ate", "g": "〜にする"}],
+"how": "「共有する状態にする」→「意思疎通する」",
+"example": {"en": "We communicate by email.", "ja": "私たちはメールで連絡を取り合う。"},
+"note": ""
+},
+{
+"word": "navigate",
+"meaning": "航行する",
+"parts": [{"t": "navig", "g": "船を動かす"}, {"t": "-ate", "g": "〜にする"}],
+"how": "「船を操る」→「航行する」",
+"example": {"en": "The captain navigated the ship safely.", "ja": "船長は船を安全に
+
+航行させた。"},
+"note": ""
+},
+{
+"word": "rotate",
+"meaning": "回転する",
+"parts": [{"t": "rot", "g": "車輪"}, {"t": "-ate", "g": "〜にする"}],
+"how": "「車輪のように回す」→「回転する」",
+"example": {"en": "The Earth rotates once a day.", "ja": "地球は1日に1回自転する。"},
+"note": ""
+},
+{
+"word": "vibrate",
+"meaning": "振動する",
+"parts": [{"t": "vibr", "g": "震える"}, {"t": "-ate", "g": "〜にする"}],
+"how": "「震える状態にする」→「振動する」",
+"example": {"en": "My phone vibrated in my pocket.", "ja": "私のスマホがポケットの中で
+振動した。"},
+"note": ""
+},
+{
+"word": "investigate",
+"meaning": "調査する",
+"parts": [{"t": "in-vestig", "g": "足跡を追う"}, {"t": "-ate", "g": "〜にする"}],
+"how": "「足跡をたどる」→「調査する」",
+"example": {"en": "The police investigated the accident.", "ja": "警察はその事故を
+調査した。"},
+"note": ""
+},
+{
+"word": "eliminate",
+"meaning": "取り除く",
+"parts": [{"t": "e-limin", "g": "敷居の外へ出す"}, {"t": "-ate", "g": "〜にする"}],
+"how": "「外へ追い出す」→「取り除く」",
+"example": {"en": "We need to eliminate waste.", "ja": "私たちは無駄を取り除く必要が
+ある。"},
+"note": ""
+
+},
+{
+"word": "demonstrate",
+"meaning": "実演する",
+"parts": [{"t": "de-monstr", "g": "指し示す"}, {"t": "-ate", "g": "〜にする"}],
+"how": "「はっきりと示す」→「実演する」",
+"example": {"en": "The chef demonstrated how to cut the fish.", "ja": "シェフは魚の
+さばき方を実演した。"},
+"note": ""
+},
+{
+"word": "motivate",
+"meaning": "動機づける",
+"parts": [{"t": "motiv(e)", "g": "動機"}, {"t": "-ate", "g": "〜にする"}],
+"how": "「動機を与える」→「動機づける」",
+"example": {"en": "The coach motivates the players.", "ja": "コーチは選手たちのやる気を
+引き出す。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "hesitate",
+"meaning": "ためらう",
+"parts": [{"t": "hesit", "g": "くっついて止まる"}, {"t": "-ate", "g": "〜にする"}],
+"how": null,
+"example": {"en": "Do not hesitate to ask.", "ja": "ためらわずに尋ねてください。"},
+"note": "抽象的で絵にしにくい"
+}
+]
+}
+
+{
+"suffix": "ify",
+"video": [
+{
+"word": "identify",
+"meaning": "特定する",
+"parts": [{"t": "ident(ity)", "g": "同一・正体"}, {"t": "-ify", "g": "〜にする"}],
+"how": "「正体を明らかにする」→「特定する」",
+
+"example": {"en": "Can you identify the man in the photo?", "ja": "写真の男性を
+特定できますか。"},
+"note": ""
+},
+{
+"word": "satisfy",
+"meaning": "満足させる",
+"parts": [{"t": "satis", "g": "十分に"}, {"t": "-fy", "g": "〜にする"}],
+"how": "「十分にする」→「満足させる」",
+"example": {"en": "The meal satisfied my hunger.", "ja": "その食事は私の空腹を満たした。"},
+"note": ""
+},
+{
+"word": "simplify",
+"meaning": "簡単にする",
+"parts": [{"t": "simpl(e)", "g": "簡単な"}, {"t": "-ify", "g": "〜にする"}],
+"how": "「簡単な状態にする」→「簡単にする」",
+"example": {"en": "Please simplify the explanation.", "ja": "説明を簡単にしてください。"},
+"note": ""
+}
+],
+"added": [
+{
+"word": "purify",
+"meaning": "浄化する",
+"parts": [{"t": "pur(e)", "g": "純粋な"}, {"t": "-ify", "g": "〜にする"}],
+"how": "「純粋にする」→「浄化する」",
+"example": {"en": "This filter purifies the water.", "ja": "このフィルターは水を浄化する。"},
+"note": ""
+},
+{
+"word": "beautify",
+"meaning": "美しくする",
+"parts": [{"t": "beaut(y)", "g": "美しさ"}, {"t": "-ify", "g": "〜にする"}],
+"how": "「美しくする」→「美化する」",
+"example": {"en": "Flowers beautify the garden.", "ja": "花は庭を美しくする。"},
+"note": ""
+
+},
+{
+"word": "classify",
+"meaning": "分類する",
+"parts": [{"t": "class", "g": "分類・組"}, {"t": "-ify", "g": "〜にする"}],
+"how": "「組に分ける」→「分類する」",
+"example": {"en": "We classify books by topic.", "ja": "私たちは本をテーマ別に分類する。"},
+"note": ""
+},
+{
+"word": "clarify",
+"meaning": "明確にする",
+"parts": [{"t": "clar(e)", "g": "はっきりした"}, {"t": "-ify", "g": "〜にする"}],
+"how": "「はっきりさせる」→「明確にする」",
+"example": {"en": "Please clarify your point.", "ja": "あなたの要点を明確にしてください。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "solidify",
+"meaning": "固める",
+"parts": [{"t": "solid", "g": "固体の"}, {"t": "-ify", "g": "〜にする"}],
+"how": "「固体にする」→「固める」",
+"example": {"en": "The water solidified into ice.", "ja": "水は固まって氷になった。"},
+"note": ""
+},
+{
+"word": "liquefy",
+"meaning": "液化する",
+"parts": [{"t": "liqu(id)", "g": "液体"}, {"t": "-efy", "g": "〜にする"}],
+"how": "「液体にする」→「液化する」",
+"example": {"en": "Heat can liquefy the butter.", "ja": "熱はバターを溶かして液体に
+できる。"},
+"note": ""
+},
+{
+"word": "magnify",
+"meaning": "拡大する",
+
+"parts": [{"t": "magn(a)", "g": "大きい"}, {"t": "-ify", "g": "〜にする"}],
+"how": "「大きくする」→「拡大する」",
+"example": {"en": "This lens magnifies small text.", "ja": "このレンズは小さな文字を
+拡大する。"},
+"note": ""
+},
+{
+"word": "amplify",
+"meaning": "増幅する",
+"parts": [{"t": "ampl(e)", "g": "広い・大きい"}, {"t": "-ify", "g": "〜にする"}],
+"how": "「大きく広げる」→「増幅する」",
+"example": {"en": "The speaker amplifies the sound.", "ja": "スピーカーが音を増幅する。"},
+"note": ""
+},
+{
+"word": "terrify",
+"meaning": "恐怖させる",
+"parts": [{"t": "terr(or)", "g": "恐怖"}, {"t": "-ify", "g": "〜にする"}],
+"how": "「恐怖を与える」→「おびえさせる」",
+"example": {"en": "The loud thunder terrified the dog.", "ja": "大きな雷が犬を怖がらせた。"},
+"note": ""
+},
+{
+"word": "horrify",
+"meaning": "ぞっとさせる",
+"parts": [{"t": "horr(or)", "g": "戦慄・恐怖"}, {"t": "-ify", "g": "〜にする"}],
+"how": "「ぞっとする状態にする」→「ぞっとさせる」",
+"example": {"en": "The news horrified everyone.", "ja": "そのニュースは皆を
+ぞっとさせた。"},
+"note": "terrify と意味が近いためクイズの選択肢には注意"
+},
+{
+"word": "notify",
+"meaning": "通知する",
+"parts": [{"t": "not(e)", "g": "知る・知らせる"}, {"t": "-ify", "g": "〜にする"}],
+"how": "「知らせる状態にする」→「通知する」",
+"example": {"en": "We will notify you by email.", "ja": "メールで通知します。"},
+
+"note": ""
+},
+{
+"word": "verify",
+"meaning": "確認する",
+"parts": [{"t": "ver(y)", "g": "真実の"}, {"t": "-ify", "g": "〜にする"}],
+"how": "「真実か確かめる」→「確認する」",
+"example": {"en": "Please verify your password.", "ja": "パスワードを確認してください。"},
+"note": ""
+},
+{
+"word": "modify",
+"meaning": "修正する",
+"parts": [{"t": "mod(e)", "g": "方法・基準"}, {"t": "-ify", "g": "〜にする"}],
+"how": "「基準に合わせる」→「修正する」",
+"example": {"en": "We modified the plan slightly.", "ja": "私たちは計画を少し修正した。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "certify",
+"meaning": "証明する",
+"parts": [{"t": "cert(ain)", "g": "確かな"}, {"t": "-ify", "g": "〜にする"}],
+"how": "「確かであると示す」→「証明する」",
+"example": {"en": "This document certifies his age.", "ja": "この書類は彼の年齢を
+証明する。"},
+"note": ""
+},
+{
+"word": "justify",
+"meaning": "正当化する",
+"parts": [{"t": "just", "g": "正しい"}, {"t": "-ify", "g": "〜にする"}],
+"how": "「正しいとする」→「正当化する」",
+"example": {"en": "He tried to justify his mistake.", "ja": "彼は自分のミスを
+正当化しようとした。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+
+"word": "glorify",
+"meaning": "たたえる",
+"parts": [{"t": "glor(y)", "g": "栄光"}, {"t": "-ify", "g": "〜にする"}],
+"how": "「栄光を与える」→「たたえる」",
+"example": {"en": "The song glorifies the hero.", "ja": "その歌は英雄をたたえている。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "electrify",
+"meaning": "電化する",
+"parts": [{"t": "electr(ic)", "g": "電気の"}, {"t": "-ify", "g": "〜にする"}],
+"how": "「電気を通す・電気式にする」→「電化する」",
+"example": {"en": "They electrified the railway.", "ja": "彼らは鉄道を電化した。"},
+"note": ""
+},
+{
+"word": "humidify",
+"meaning": "加湿する",
+"parts": [{"t": "humid", "g": "湿った"}, {"t": "-ify", "g": "〜にする"}],
+"how": "「湿った状態にする」→「加湿する」",
+"example": {"en": "Use this machine to humidify the room.", "ja": "部屋を加湿するために
+この機械を使いなさい。"},
+"note": ""
+},
+{
+"word": "quantify",
+"meaning": "数値化する",
+"parts": [{"t": "quant(ity)", "g": "量"}, {"t": "-ify", "g": "〜にする"}],
+"how": "「量で表す」→「数値化する」",
+"example": {"en": "It is hard to quantify happiness.", "ja": "幸福を数値化するのは難しい。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "unify",
+"meaning": "統一する",
+"parts": [{"t": "uni", "g": "1つ"}, {"t": "-fy", "g": "〜にする"}],
+"how": "「1つにする」→「統一する」",
+
+"example": {"en": "The leader unified the two groups.", "ja": "そのリーダーは2つのグループを
+統一した。"},
+"note": ""
+}
+]
+}
+
+最終確認表（6接尾辞すべて）
+
+接        video 3語              追        video の「条            絵にしにくい追                     分解が不確かな語・注意
+尾                              加        件付き」                 加語                          点
+辞                              語
+                               数
+
+-ive     active,               20       なし                   offensive,                  なし（語幹短縮は表記上
+         creative,                                           positive, negative          明記）
+         expensive
+
+-ity     city, ability,        20       city（接尾辞             hospitality,                city（語源分解が不確か）
+/ -ty    activity                       学習用の例                beauty, equality,
+                                        としては不                possibility,
+                                        向き）                  priority
+
+-al      natural,              20       なし                   personal, cultural,         なし
+         national,                                           survival
+         musical
+
+-ic /    historic,             20       なし                   basic, classic,             plastic（-ic の意味との橋
+-ical    electric,                                           economic,                   渡しが直接的でない）、
+         scientific                                          logical, typical            magnetic / gigantic
+                                                                                         （JSON上の           "word"     キ
+                                                                                         ーのつづり修正が必要）
+
+-ate     create,               20       なし                   motivate,                   pollute（語尾が -ate では
+         celebrate,                                          hesitate                    なく -ute）
+
+接  video 3語追video の「条絵にしにくい追分解が不確かな語・注意
+
+尾         加  件付き」   加語       点

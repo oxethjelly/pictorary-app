@@ -1,11 +1,15 @@
 #!/usr/bin/env node
-/* Pictorary v1.4.0 — headless-Chromium E2E check via CDP (pure Node, no deps).
+/* Pictorary v1.5.0 — headless-Chromium E2E check via CDP (pure Node, no deps).
+ *
+ * v1.5.0 additions: 12 new 準2級 suffix packs (★2) — home now has a
+ * 「接頭辞」 section (27 packs) and a 「接尾辞」 section (22 packs:
+ * 10 ★1 + 12 ★2), 1053 words total. The suffix section now has two
+ * grade headings (★1 and ★2). New suffix packs are checked the same
+ * way as the 3級 suffixes (rows, video badges, stars, video card,
+ * no grade-label text), plus the suf-ous -> suf-ive chain link and
+ * the suf-ship chain end.
  *
  * v1.4.0 additions: 10 new 3級 suffix packs (★1) — home now has a
- * 「接頭辞」 section (27 packs) and a 「接尾辞」 section (10 packs),
- * 786 words total. Suffix packs are checked the same way as prefixes
- * (rows, video badges, stars, video card, no grade-label text).
- *
  * v1.3.0 additions: per-word frequency+level mark (CEFR-J + NGSL) on the
  * word page; Eiken grade labels replaced by 5-star difficulty display
  * (3級 ★1, 準2級 ★2) on every screen + a legend on home. No grade-label
@@ -15,11 +19,14 @@
  *         node tools/e2e_check.mjs [http://localhost:8000/]
  * Screenshots -> tools/e2e-shots/*.png ; exits non-zero on any failure.
  *
- * Flow: home (37 cards: 27 prefix + 10 suffix, 786 words) ->
+ * Flow: home (49 cards: 27 prefix + 22 suffix, 1053 words) ->
  * prefix page pre2-co (23 rows, 3 video badges, vocab-only video card)
  * + pre2-en (22 rows, 2 video badges) + inter (3級 video card has both
  * playlists) -> suffix page suf-ful (22 rows, 3 video badges) -> word page
- * (video word + added word, word.examples) -> quiz on pre2-co (6 questions,
+ * (video word + added word, word.examples) -> new suffix page suf-ive
+ * (23 rows, 3 video badges, ★2, next suf-ity) -> word page electricity
+ * (video word, promoted from added) -> suffix page suf-ship (chain end,
+ * no next button) -> quiz on pre2-co (6 questions,
  * 4 choices each, sampled from all words) -> progress save/restore ->
  * settings export/import -> mobile 390px overflow check.
  * Console errors fail the run.
@@ -101,6 +108,11 @@ async function main() {
     await send('Runtime.enable');
     await send('Page.enable');
     await send('Log.enable');
+    // Never serve a stale app.js/data.json from the previous run
+    // (python http.server sends no Cache-Control; Chrome's heuristic
+    // cache kept the pre-fix app.js across runs in v1.5.0).
+    await send('Network.enable');
+    await send('Network.setCacheDisabled', { cacheDisabled: true });
     await send('Emulation.setDeviceMetricsOverride', { width: 1280, height: 900, deviceScaleFactor: 1, mobile: false });
     await send('Page.navigate', { url: BASE });
     await sleep(1500);
@@ -110,27 +122,29 @@ async function main() {
     await sleep(1200);
 
     // ---- home ----
-    check(await evalJs(`document.querySelectorAll('.prefix-card').length === 37`), 'home: 37 pack cards (27 prefix + 10 suffix)');
-    check(await evalJs(`document.querySelectorAll('.p-thumb').length === 37`), 'home: 37 thumbnails');
+    check(await evalJs(`document.querySelectorAll('.prefix-card').length === 49`), 'home: 49 pack cards (27 prefix + 22 suffix)');
+    check(await evalJs(`document.querySelectorAll('.p-thumb').length === 49`), 'home: 49 thumbnails');
     check(await evalJs(`[...document.querySelectorAll('.p-thumb')].every(i => i.complete && i.naturalWidth > 0)`), 'home: all thumbnails loaded');
     check(await evalJs(`[...document.querySelectorAll('h2')].map(h => h.textContent).filter(t => t === '接頭辞' || t === '接尾辞').join(',') === '接頭辞,接尾辞'`), 'home: 接頭辞 + 接尾辞 sections');
-    check(await evalJs(`document.querySelectorAll('.grade-heading').length === 3`), 'home: exactly 3 grade headings');
-    check(await evalJs(`[...document.querySelectorAll('.grade-heading')].filter(h => h.textContent === '★☆☆☆☆').length === 2`), 'home: 2 headings ★☆☆☆☆ (3級 prefix + suffix)');
-    check(await evalJs(`[...document.querySelectorAll('.grade-heading')].filter(h => h.textContent === '★★☆☆☆').length === 1`), 'home: 1 heading ★★☆☆☆ (準2級 prefix)');
+    check(await evalJs(`document.querySelectorAll('.grade-heading').length === 4`), 'home: exactly 4 grade headings (prefix ★1/★2 + suffix ★1/★2)');
+    check(await evalJs(`[...document.querySelectorAll('.grade-heading')].filter(h => h.textContent === '★☆☆☆☆').length === 2`), 'home: 2 headings ★☆☆☆☆ (3級 prefix + 3級 suffix)');
+    check(await evalJs(`[...document.querySelectorAll('.grade-heading')].filter(h => h.textContent === '★★☆☆☆').length === 2`), 'home: 2 headings ★★☆☆☆ (準2級 prefix + 準2級 suffix)');
     check(await evalJs(`document.body.innerText.includes('★は難易度です。★1が一番やさしく、★5が一番むずかしいです。')`), 'home: star legend present');
-    check(await evalJs(`document.querySelectorAll('.p-stars').length === 37`), 'home: 37 pack cards show stars');
+    check(await evalJs(`document.querySelectorAll('.p-stars').length === 49`), 'home: 49 pack cards show stars');
     check(await evalJs(`[...document.querySelectorAll('.p-stars')].filter(s => s.textContent === '★☆☆☆☆').length === 17`), 'home: 17 cards ★1 (7 prefix + 10 suffix)');
-    check(await evalJs(`[...document.querySelectorAll('.p-stars')].filter(s => s.textContent === '★★☆☆☆').length === 20`), 'home: 20 cards ★2 (準2級 packs)');
+    check(await evalJs(`[...document.querySelectorAll('.p-stars')].filter(s => s.textContent === '★★☆☆☆').length === 32`), 'home: 32 cards ★2 (20 prefix + 12 suffix)');
     check(await evalJs(`!/(英検|3級|準2級)/.test(document.body.innerText)`), 'home: no grade-label text in UI');
     check(await evalJs(`document.title === 'Pictorary — ピクトグラムで覚える単語帳'`), 'home: title has no grade label');
-    check(await evalJs(`document.getElementById('footer-count')?.textContent.includes('接頭辞27つ・接尾辞10つ／786語')`), 'home: footer count, no grade label');
+    check(await evalJs(`document.getElementById('footer-count')?.textContent.includes('接頭辞27つ・接尾辞22つ／1053語')`), 'home: footer count, no grade label');
     check(await evalJs(`document.body.innerText.includes('今日の3分をはじめる')`), 'home: start button present');
-    check(await evalJs(`document.body.innerText.includes('覚えた単語 0/786')`), 'home: progress 0/786 initially');
+    check(await evalJs(`document.body.innerText.includes('覚えた単語 0/1053')`), 'home: progress 0/1053 initially');
     check(await evalJs(`document.body.innerText.includes('覚えた 0/23')`), 'home: inter card count 0/23');
     check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'pre2-co')?.textContent.includes('覚えた 0/23')`), 'home: pre2-co card count 0/23');
     check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'pre2-with')?.textContent.includes('覚えた 0/5')`), 'home: pre2-with card count 0/5');
     check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'suf-ful')?.textContent.includes('覚えた 0/22')`), 'home: suf-ful card count 0/22');
-    check(await evalJs(`document.getElementById('footer-count')?.textContent.includes('786語')`), 'home: footer count 786');
+    check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'suf-ive')?.textContent.includes('覚えた 0/23')`), 'home: suf-ive card count 0/23');
+    check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'suf-ship')?.textContent.includes('覚えた 0/23')`), 'home: suf-ship card count 0/23');
+    check(await evalJs(`document.getElementById('footer-count')?.textContent.includes('1053語')`), 'home: footer count 1053');
     await shot('01-home-desktop.png');
 
     // ---- prefix page (pre2-co, 23 words, 3 video badges) ----
@@ -200,6 +214,61 @@ async function main() {
     // The word page's back button goes to its pack page (not home).
     check((await click(`[data-act="prefix"][data-arg="suf-ful"]`)) === 'clicked', 'suffix word: back to suf-ful pack page');
     await sleep(300);
+
+    // ---- new suffix page (suf-ive, 23 words, 3 video badges, ★2) ----
+    check((await click(`[data-act="home"]`)) === 'clicked', 'back home before suf-ive');
+    await sleep(300);
+    check((await click(`[data-act="prefix"][data-arg="suf-ive"]`)) === 'clicked', 'click suf-ive card');
+    await sleep(300);
+    check(await evalJs(`document.querySelector('.tree-chip')?.textContent.includes('-ive')`), 'suffix suf-ive: tree chip -ive');
+    check(await evalJs(`document.querySelectorAll('.word-row').length === 23`), 'suffix suf-ive: 23 word rows');
+    check(await evalJs(`document.querySelectorAll('.video-badge').length === 3`), 'suffix suf-ive: exactly 3 video badges');
+    check(await evalJs(`document.body.innerText.includes('1つの語源で、23つの単語が覚えられます。')`), 'suffix suf-ive: closing line present');
+    check(await evalJs(`!document.body.innerText.includes('まとめ長編プレイリスト')`), 'suffix suf-ive: no 3級 compilation playlist link (★2 pack shows vocab-only card)');
+    check(await evalJs(`document.body.innerText.includes('英単語リスト（語源と接頭辞で覚える）')`), 'suffix suf-ive: vocab playlist link present');
+    check(await evalJs(`document.querySelector('.grade-stars')?.textContent === '★★☆☆☆'`), 'suffix suf-ive: stars ★★☆☆☆');
+    check(await evalJs(`!/(英検|3級|準2級)/.test(document.body.innerText)`), 'suffix suf-ive: no grade-label text in UI');
+    check(await evalJs(`document.querySelector('[data-act="prefix"][data-arg="suf-ity"]')?.textContent.includes('つぎ：-ity')`), 'suffix suf-ive: next button goes to suf-ity (suffix chain)');
+    await shot('02c-suffix-suf-ive.png');
+
+    // ---- new suffix page (suf-ity): electricity is a video word ----
+    check((await click(`[data-act="prefix"][data-arg="suf-ity"]`)) === 'clicked', 'suf-ive next button goes to suf-ity');
+    await sleep(300);
+    check(await evalJs(`document.querySelectorAll('.word-row').length === 21`), 'suffix suf-ity: 21 word rows');
+    check(await evalJs(`document.querySelectorAll('.video-badge').length === 3`), 'suffix suf-ity: exactly 3 video badges');
+    check(await evalJs(`document.querySelector('.grade-stars')?.textContent === '★★☆☆☆'`), 'suffix suf-ity: stars ★★☆☆☆');
+    check(await evalJs(`!document.querySelector('[data-act="word"][data-arg="suf-ity:city"]')`), 'suffix suf-ity: dropped city row is gone');
+    check((await click(`[data-act="word"][data-arg="suf-ity:electricity"]`)) === 'clicked', 'click electricity row (promoted video word)');
+    await sleep(300);
+    check(await evalJs(`document.querySelector('.word-hero .w-en')?.textContent === 'electricity'`), 'suffix word: hero word electricity');
+    check(await evalJs(`document.querySelector('.word-hero .w-ja')?.textContent === '電気'`), 'suffix word: hero meaning 電気');
+    check(await evalJs(`document.querySelector('.word-hero .video-badge')?.textContent === '動画で紹介'`), 'suffix word: video badge on hero (video word)');
+    check(await evalJs(`document.querySelector('.word-hero .corpus-mark')?.textContent === '頻度 中 · B1'`), 'suffix word electricity: mark 頻度 中 · B1');
+    check(await evalJs(`document.querySelector('.word-hero .grade-stars')?.textContent === '★★☆☆☆'`), 'suffix word electricity: stars ★★☆☆☆');
+    check(await evalJs(`!/(英検|3級|準2級)/.test(document.body.innerText)`), 'suffix word electricity: no grade-label text in UI');
+    check(await evalJs(`document.querySelectorAll('.example').length === 1`), 'suffix word: 1 example shown (word.examples)');
+    check(await evalJs(`document.body.innerText.includes('Electricity powers the lights.')`), 'suffix word: own example text present');
+    check(await evalJs(`document.body.innerText.includes('electric')`), 'suffix word: decomposition names the base electric');
+    await shot('03e-word-electricity.png');
+    check((await click(`[data-act="prefix"][data-arg="suf-ity"]`)) === 'clicked', 'suffix word: back to suf-ity pack page');
+    await sleep(300);
+
+    // ---- suffix chain end (suf-ship): no next button ----
+    check((await click(`[data-act="home"]`)) === 'clicked', 'back home before suf-ship');
+    await sleep(300);
+    check((await click(`[data-act="prefix"][data-arg="suf-ship"]`)) === 'clicked', 'click suf-ship card');
+    await sleep(300);
+    check(await evalJs(`document.querySelectorAll('.word-row').length === 23`), 'suffix suf-ship: 23 word rows');
+    check(await evalJs(`document.querySelectorAll('.video-badge').length === 3`), 'suffix suf-ship: exactly 3 video badges');
+    check(await evalJs(`document.querySelector('.grade-stars')?.textContent === '★★☆☆☆'`), 'suffix suf-ship: stars ★★☆☆☆');
+    check(await evalJs(`![...document.querySelectorAll('.btn')].some(b => b.textContent.startsWith('つぎ：'))`), 'suffix suf-ship: no next button (chain end)');
+
+    // ---- chain link suf-ous -> suf-ive ----
+    check((await click(`[data-act="home"]`)) === 'clicked', 'back home before suf-ous');
+    await sleep(300);
+    check((await click(`[data-act="prefix"][data-arg="suf-ous"]`)) === 'clicked', 'click suf-ous card');
+    await sleep(300);
+    check(await evalJs(`document.querySelector('[data-act="prefix"][data-arg="suf-ive"]')?.textContent.includes('つぎ：-ive')`), 'suffix suf-ous: next button goes to suf-ive (new chain link)');
 
     // ---- word page (coworker: pre2 video word, 1 example) ----
     check((await click(`[data-act="home"]`)) === 'clicked', 'back home');
@@ -326,14 +395,14 @@ async function main() {
     await sleep(1200);
     const learnedN = await evalJs(`Object.keys(JSON.parse(localStorage.getItem('pictorary.learned.v1') || '{}')).length`);
     check(learnedN === 5 || learnedN === 6, `reload: learned count persisted (${learnedN}, expected 5 or 6)`);
-    check(await evalJs(`document.body.innerText.includes('覚えた単語 ${learnedN}/786')`), 'reload: home shows persisted count');
+    check(await evalJs(`document.body.innerText.includes('覚えた単語 ${learnedN}/1053')`), 'reload: home shows persisted count');
     check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'pre2-co')?.textContent.includes('クイズ最高 5/6')`), 'reload: quiz best persisted on card');
 
     // ---- settings: export/import ----
     check((await click(`[data-act="settings"]`)) === 'clicked', 'open settings');
     await sleep(300);
     check(await evalJs(`!!document.querySelector('#import-file')`), 'settings: import input present');
-    check(await evalJs(`document.body.innerText.includes('786語')`), 'settings: dynamic word count');
+    check(await evalJs(`document.body.innerText.includes('1053語')`), 'settings: dynamic word count');
     check(await evalJs(`document.body.innerText.includes('CEFR-J Wordlist v1.5')`), 'settings: corpus sources shown');
     check(await evalJs(`!/(英検|3級|準2級)/.test(document.body.innerText)`), 'settings: no grade-label text in UI');
     const imported = await evalJs(`(async () => {
@@ -388,6 +457,14 @@ async function main() {
     check(await evalJs(`document.documentElement.scrollWidth <= 391`), 'mobile suffix page (22 rows): no horizontal overflow');
     check(await evalJs(`document.querySelectorAll('.word-row').length === 22`), 'mobile suffix page: 22 word rows');
     await shot('10-suffix-mobile.png');
+    check((await click(`[data-act="home"]`)) === 'clicked', 'mobile: back home from suf-ful');
+    await sleep(300);
+    check((await click(`[data-act="prefix"][data-arg="suf-ive"]`)) === 'clicked', 'mobile: open suf-ive suffix page (new ★2 pack)');
+    await sleep(300);
+    check(await evalJs(`document.documentElement.scrollWidth <= 391`), 'mobile new suffix page (23 rows): no horizontal overflow');
+    check(await evalJs(`document.querySelectorAll('.word-row').length === 23`), 'mobile new suffix page: 23 word rows');
+    check(await evalJs(`document.querySelector('.grade-stars')?.textContent === '★★☆☆☆'`), 'mobile new suffix page: stars ★★☆☆☆');
+    await shot('10b-suffix-ive-mobile.png');
 
     // ---- console errors ----
     check(errors.length === 0, `no console/page errors (${errors.length})`);

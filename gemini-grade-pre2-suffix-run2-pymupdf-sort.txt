@@ -1,0 +1,1296 @@
+                                    あなたは英単語リストを作るアシスタントです。
+                                    ピクトグラム単語帳アプリ「Pictorary」のために、英検準
+                                    2級の接尾辞6つについて、各接尾辞の単語リストを
+                                    作ります。                                                                             e
+
+
+{
+"suffix": "ize",
+"video": [
+{
+"word": "realize",
+"meaning": "気づく",
+"parts": [{"t": "real", "g": "現実の"}, {"t": "-ize", "g": "〜にする"}],
+"how": "「現実のものにする」→「気づく」",
+"example": {"en": "I suddenly realized my mistake.", "ja": "私は自分の間違いに急に
+気づいた。"},
+"note": ""
+},
+{
+"word": "organize",
+"meaning": "整理する",
+"parts": [{"t": "organ", "g": "器官・道具"}, {"t": "-ize", "g": "〜にする"}],
+"how": "「器官のように整える」→「整理する」",
+"example": {"en": "Please organize your desk.", "ja": "机の上を整理してください。"},
+"note": ""
+},
+{
+"word": "apologize",
+"meaning": "謝る",
+"parts": [{"t": "apology", "g": "謝罪"}, {"t": "-ize", "g": "〜にする"}],
+"how": "「謝罪する状態にする」→「謝る」",
+"example": {"en": "He apologized for being late.", "ja": "彼は遅れたことを謝った。"},
+"note": ""
+
+}
+],
+"added": [
+{
+"word": "recognize",
+"meaning": "見分ける",
+"parts": [{"t": "recogn-", "g": "再び知る"}, {"t": "-ize", "g": "〜にする"}],
+"how": null,
+"example": {"en": "I could not recognize her.", "ja": "彼女だと見分けられなかった。"},
+"note": "基部と接尾辞の切り分けがやや不確か"
+},
+{
+"word": "memorize",
+"meaning": "暗記する",
+"parts": [{"t": "memory", "g": "記憶"}, {"t": "-ize", "g": "〜にする"}],
+"how": "「記憶の中に入れる」→「暗記する」",
+"example": {"en": "She memorized the new words.", "ja": "彼女は新しい単語を暗記した。"},
+"note": ""
+},
+{
+"word": "modernize",
+"meaning": "近代化する",
+"parts": [{"t": "modern", "g": "現代の"}, {"t": "-ize", "g": "〜にする"}],
+"how": "「現代風にする」→「近代化する」",
+"example": {"en": "They modernized the old station.", "ja": "彼らは古い駅を近代化した。"},
+"note": ""
+},
+{
+"word": "specialize",
+"meaning": "専門にする",
+"parts": [{"t": "special", "g": "特別な"}, {"t": "-ize", "g": "〜にする"}],
+"how": "「特別な分野に絞る」→「専門にする」",
+"example": {"en": "He specializes in history.", "ja": "彼は歴史を専門にしている。"},
+"note": ""
+},
+{
+"word": "criticize",
+
+"meaning": "批判する",
+"parts": [{"t": "critic", "g": "批評家"}, {"t": "-ize", "g": "〜にする"}],
+"how": "「批評の立場をとる」→「批判する」",
+"example": {"en": "Do not criticize others easily.", "ja": "他人を簡単に批判してはいけない。"},
+"note": "抽象的でピクトグラム化しにくい"
+},
+{
+"word": "summarize",
+"meaning": "要約する",
+"parts": [{"t": "summary", "g": "要約"}, {"t": "-ize", "g": "〜にする"}],
+"how": "「要約の形にする」→「要約する」",
+"example": {"en": "Please summarize the story.", "ja": "その話を要約してください。"},
+"note": ""
+},
+{
+"word": "visualize",
+"meaning": "思い浮かべる",
+"parts": [{"t": "visual", "g": "視覚の"}, {"t": "-ize", "g": "〜にする"}],
+"how": "「目に見える形にする」→「思い浮かべる」",
+"example": {"en": "Try to visualize the goal.", "ja": "目標を思い浮かべてみよう。"},
+"note": ""
+},
+{
+"word": "equalize",
+"meaning": "均等にする",
+"parts": [{"t": "equal", "g": "等しい"}, {"t": "-ize", "g": "〜にする"}],
+"how": "「等しくする」→「均等にする」",
+"example": {"en": "The team equalized late in the match.", "ja": "そのチームは試合終盤に
+同点にした。"},
+"note": ""
+},
+{
+"word": "finalized",
+"meaning": "確定した",
+"parts": [{"t": "final", "g": "最後の"}, {"t": "-ize", "g": "〜にする"}],
+"how": null,
+"example": {"en": "The plan is not finalized yet.", "ja": "その計画はまだ確定していない。"},
+
+"note": "過去分詞形で追加。抽象的で絵にしにくい"
+},
+{
+"word": "authorize",
+"meaning": "許可する",
+"parts": [{"t": "author", "g": "権威・作成者"}, {"t": "-ize", "g": "〜にする"}],
+"how": "「権限を与える」→「許可する」",
+"example": {"en": "The manager authorized the payment.", "ja": "店長がその支払いを
+許可した。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "maximize",
+"meaning": "最大化する",
+"parts": [{"t": "maximum", "g": "最大"}, {"t": "-ize", "g": "〜にする"}],
+"how": "「最大にする」→「最大化する」",
+"example": {"en": "We want to maximize space.", "ja": "私たちはスペースを最大化したい。"},
+"note": ""
+},
+{
+"word": "minimize",
+"meaning": "最小化する",
+"parts": [{"t": "minimum", "g": "最小"}, {"t": "-ize", "g": "〜にする"}],
+"how": "「最小にする」→「最小化する」",
+"example": {"en": "Wear a mask to minimize risk.", "ja": "リスクを減らすためにマスクを
+つけよう。"},
+"note": ""
+},
+{
+"word": "privatize",
+"meaning": "民営化する",
+"parts": [{"t": "private", "g": "私的な"}, {"t": "-ize", "g": "〜にする"}],
+"how": "「私営の形にする」→「民営化する」",
+"example": {"en": "The government plans to privatize the line.", "ja": "政府はその路線を
+民営化する予定だ。"},
+"note": "制度・政策の概念で絵にしにくい"
+},
+
+{
+"word": "civilize",
+"meaning": "開化する",
+"parts": [{"t": "civil", "g": "市民の"}, {"t": "-ize", "g": "〜にする"}],
+"how": "「文明の状態にする」→「開化する」",
+"example": {"en": "Trade helped civilize the region.", "ja": "交易はその地域を開化する助けに
+なった。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "fertilize",
+"meaning": "肥沃にする",
+"parts": [{"t": "fertile", "g": "肥沃な"}, {"t": "-ize", "g": "〜にする"}],
+"how": "「肥沃にする」→「肥料をやる」",
+"example": {"en": "Farmers fertilize the soil in spring.", "ja": "農家は春に土へ肥料をまく。"},
+"note": ""
+},
+{
+"word": "sterilize",
+"meaning": "殺菌する",
+"parts": [{"t": "sterile", "g": "無菌の"}, {"t": "-ize", "g": "〜にする"}],
+"how": "「無菌にする」→「殺菌する」",
+"example": {"en": "Boil the tools to sterilize them.", "ja": "殺菌するために器具を
+煮沸しよう。"},
+"note": ""
+},
+{
+"word": "sympathize",
+"meaning": "同情する",
+"parts": [{"t": "sympathy", "g": "同情"}, {"t": "-ize", "g": "〜にする"}],
+"how": "「同情の気持ちを持つ」→「同情する」",
+"example": {"en": "I sympathize with your situation.", "ja": "あなたの状況に同情します。"},
+"note": "感情が抽象的で絵にしにくい"
+},
+{
+"word": "emphasize",
+"meaning": "強調する",
+
+"parts": [{"t": "emphasis", "g": "強調"}, {"t": "-ize", "g": "〜にする"}],
+"how": "「強調する」→「力を入れて言う」",
+"example": {"en": "The teacher emphasized safety.", "ja": "先生は安全を強調した。"},
+"note": ""
+},
+{
+"word": "advertise",
+"meaning": "宣伝する",
+"parts": [{"t": "advert-", "g": "向ける"}, {"t": "-ise", "g": "〜にする"}],
+"how": null,
+"example": {"en": "They advertise on TV.", "ja": "彼らはテレビで宣伝する。"},
+"note": "語源分解がやや不確か"
+},
+{
+"word": "surmise",
+"meaning": "推測する",
+"parts": [{"t": "sur-", "g": "上に"}, {"t": "-mise", "g": "置く"}],
+"how": null,
+"example": {"en": "We can surmise the cause.", "ja": "私たちは原因を推測できる。"},
+"note": "接尾辞 -ise とは別系統の語源で不確か"
+}
+]
+}
+
+{
+"suffix": "ance",
+"video": [
+{
+"word": "chance",
+"meaning": "機会",
+"parts": [{"t": "cadere", "g": "落ちる"}, {"t": "-ance", "g": "〜であること"}],
+"how": null,
+"example": {"en": "I had a chance to visit Kyoto.", "ja": "京都を訪れる機会があった。"},
+"note": "条件付き（語源分解が歴史的で不確か）"
+},
+{
+"word": "distance",
+"meaning": "距離",
+
+"parts": [{"t": "distant", "g": "遠い"}, {"t": "-ance", "g": "〜であること"}],
+"how": "「遠いこと」→「距離」",
+"example": {"en": "What is the distance to the station?", "ja": "駅までの距離は
+どれくらいですか。"},
+"note": ""
+},
+{
+"word": "difference",
+"meaning": "違い",
+"parts": [{"t": "different", "g": "異なる"}, {"t": "-ence", "g": "〜であること"}],
+"how": "「異なること」→「違い」",
+"example": {"en": "There is a big difference between them.", "ja": "それらの間には大きな
+違いがある。"},
+"note": ""
+}
+],
+"added": [
+{
+"word": "importance",
+"meaning": "重要性",
+"parts": [{"t": "important", "g": "重要な"}, {"t": "-ance", "g": "〜であること"}],
+"how": "「重要であること」→「重要性」",
+"example": {"en": "I understand the importance of sleep.", "ja": "睡眠の重要性を
+理解している。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "appearance",
+"meaning": "外見",
+"parts": [{"t": "appear", "g": "現れる"}, {"t": "-ance", "g": "〜であること"}],
+"how": "「現れること」→「外見」",
+"example": {"en": "Do not judge by appearance.", "ja": "外見で判断してはいけない。"},
+"note": ""
+},
+{
+"word": "entrance",
+"meaning": "入り口",
+
+"parts": [{"t": "enter", "g": "入る"}, {"t": "-ance", "g": "〜すること"}],
+"how": "「入ること」→「入り口」",
+"example": {"en": "Meet me at the entrance.", "ja": "入り口で会おう。"},
+"note": ""
+},
+{
+"word": "balance",
+"meaning": "つり合い",
+"parts": [{"t": "bilanx", "g": "はかり"}, {"t": "-ance", "g": "〜であること"}],
+"how": null,
+"example": {"en": "Keep your balance on the bike.", "ja": "自転車でバランスを保とう。"},
+"note": "語源分解がやや不確か"
+},
+{
+"word": "performance",
+"meaning": "演技",
+"parts": [{"t": "perform", "g": "演じる"}, {"t": "-ance", "g": "〜すること"}],
+"how": "「演じること」→「演技」",
+"example": {"en": "Her performance was wonderful.", "ja": "彼女の演技は素晴らしかった。"},
+"note": ""
+},
+{
+"word": "assistance",
+"meaning": "援助",
+"parts": [{"t": "assist", "g": "助ける"}, {"t": "-ance", "g": "〜すること"}],
+"how": "「助けること」→「援助」",
+"example": {"en": "Thank you for your assistance.", "ja": "ご援助ありがとうございます。"},
+"note": ""
+},
+{
+"word": "attendance",
+"meaning": "出席",
+"parts": [{"t": "attend", "g": "出席する"}, {"t": "-ance", "g": "〜すること"}],
+"how": "「出席すること」→「出席」",
+"example": {"en": "Attendance is required today.", "ja": "今日は出席が必要だ。"},
+"note": ""
+},
+
+{
+"word": "guidance",
+"meaning": "指導",
+"parts": [{"t": "guide", "g": "案内する"}, {"t": "-ance", "g": "〜すること"}],
+"how": "「案内すること」→「指導」",
+"example": {"en": "Follow the teacher's guidance.", "ja": "先生の指導に従おう。"},
+"note": ""
+},
+{
+"word": "insurance",
+"meaning": "保険",
+"parts": [{"t": "insure", "g": "保証する"}, {"t": "-ance", "g": "〜すること"}],
+"how": "「保証すること」→「保険」",
+"example": {"en": "Travel insurance is useful.", "ja": "旅行保険は役に立つ。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "acceptance",
+"meaning": "受け入れ",
+"parts": [{"t": "accept", "g": "受け入れる"}, {"t": "-ance", "g": "〜すること"}],
+"how": "「受け入れること」→「受け入れ」",
+"example": {"en": "She waited for acceptance.", "ja": "彼女は受け入れられるのを待った。"},
+"note": ""
+},
+{
+"word": "existence",
+"meaning": "存在",
+"parts": [{"t": "exist", "g": "存在する"}, {"t": "-ence", "g": "〜であること"}],
+"how": "「存在すること」→「存在」",
+"example": {"en": "Few people doubt its existence.", "ja": "その存在を疑う人は少ない。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "silence",
+"meaning": "静けさ",
+"parts": [{"t": "silent", "g": "静かな"}, {"t": "-ence", "g": "〜であること"}],
+"how": "「静かであること」→「静けさ」",
+
+"example": {"en": "Silence filled the room.", "ja": "部屋に静けさが満ちた。"},
+"note": ""
+},
+{
+"word": "patience",
+"meaning": "忍耐",
+"parts": [{"t": "patient", "g": "辛抱強い"}, {"t": "-ence", "g": "〜であること"}],
+"how": "「辛抱強いこと」→「忍耐」",
+"example": {"en": "Teaching takes patience.", "ja": "教えることには忍耐がいる。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "confidence",
+"meaning": "自信",
+"parts": [{"t": "confident", "g": "自信がある"}, {"t": "-ence", "g": "〜であること"}],
+"how": "「自信があること」→「自信」",
+"example": {"en": "She spoke with confidence.", "ja": "彼女は自信を持って話した。"},
+"note": ""
+},
+{
+"word": "independence",
+"meaning": "独立",
+"parts": [{"t": "independent", "g": "独立した"}, {"t": "-ence", "g": "〜であること"}],
+"how": "「独立していること」→「独立」",
+"example": {"en": "They celebrated independence.", "ja": "彼らは独立を祝った。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "reference",
+"meaning": "言及",
+"parts": [{"t": "refer", "g": "言及する"}, {"t": "-ence", "g": "〜すること"}],
+"how": "「言及すること」→「言及」",
+"example": {"en": "Keep this book for reference.", "ja": "参考のためにこの本を
+取っておこう。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+
+"word": "preference",
+"meaning": "好み",
+"parts": [{"t": "prefer", "g": "好む"}, {"t": "-ence", "g": "〜すること"}],
+"how": "「好むこと」→「好み」",
+"example": {"en": "Do you have a color preference?", "ja": "色の好みはありますか。"},
+"note": ""
+},
+{
+"word": "evidence",
+"meaning": "証拠",
+"parts": [{"t": "evident", "g": "明白な"}, {"t": "-ence", "g": "〜であること"}],
+"how": "「明白であること」→「証拠」",
+"example": {"en": "There is no clear evidence.", "ja": "明確な証拠はない。"},
+"note": ""
+},
+{
+"word": "audience",
+"meaning": "観客",
+"parts": [{"t": "audire", "g": "聞く"}, {"t": "-ence", "g": "〜すること"}],
+"how": null,
+"example": {"en": "The audience clapped loudly.", "ja": "観客は大きく拍手した。"},
+"note": "語源分解がやや不確か"
+},
+{
+"word": "science",
+"meaning": "科学",
+"parts": [{"t": "scire", "g": "知る"}, {"t": "-ence", "g": "〜すること"}],
+"how": null,
+"example": {"en": "Science helps us understand nature.", "ja": "科学は自然を理解するのに
+役立つ。"},
+"note": "語源分解がやや不確か"
+}
+]
+}
+
+
+確認表（-ize / -ance）
+
+接尾辞           video 3語                 追         video の条件             絵にしにくい追加語                                分解が不確か
+                                       加         付き                                                             な語
+                                       語
+                                       数
+
+-ize/-        realize,                 20        なし                    criticize, finalized,                    recognize,
+ise           organize,                                                authorize, privatize,                    finalized,
+              apologize                                                civilize, sympathize                     advertise,
+
+
+
+                                    続けてください。次の接尾辞（-ant/-ent、-ery/-ry）を同じ
+                                    形式のプレーンテキストJSONで出してください。
+                                    各接尾辞につき video 3語と追加語20語以上、最後にその
+                                    2接尾辞分の確認表もつけてください。
+
+
+{
+"suffix": "ant",
+"video": [
+{
+"word": "student",
+"meaning": "学生",
+"parts": [{"t": "study", "g": "学ぶ"}, {"t": "-ent", "g": "〜する人"}],
+"how": "「学ぶ人」→「学生」",
+"example": {"en": "She is a high school student.", "ja": "彼女は高校生だ。"},
+"note": ""
+},
+{
+"word": "assistant",
+"meaning": "助手",
+"parts": [{"t": "assist", "g": "助ける"}, {"t": "-ant", "g": "〜する人"}],
+"how": "「助ける人」→「助手」",
+"example": {"en": "The shop assistant helped me.", "ja": "店員が私を手伝ってくれた。"},
+"note": ""
+
+},
+{
+"word": "patient",
+"meaning": "患者",
+"parts": [{"t": "pati", "g": "耐える"}, {"t": "-ent", "g": "〜する人"}],
+"how": null,
+"example": {"en": "The doctor talked to the patient.", "ja": "医者は患者と話した。"},
+"note": "語源分解がやや不確か"
+}
+],
+"added": [
+{
+"word": "accountant",
+"meaning": "会計士",
+"parts": [{"t": "account", "g": "会計"}, {"t": "-ant", "g": "〜する人"}],
+"how": "「会計をする人」→「会計士」",
+"example": {"en": "My aunt works as an accountant.", "ja": "私のおばは会計士として
+働いている。"},
+"note": ""
+},
+{
+"word": "servant",
+"meaning": "使用人",
+"parts": [{"t": "serve", "g": "仕える"}, {"t": "-ant", "g": "〜する人"}],
+"how": "「仕える人」→「使用人」",
+"example": {"en": "The servant opened the gate.", "ja": "使用人が門を開けた。"},
+"note": ""
+},
+{
+"word": "immigrant",
+"meaning": "移民",
+"parts": [{"t": "immigrate", "g": "移住する"}, {"t": "-ant", "g": "〜する人"}],
+"how": "「移住して来る人」→「移民」",
+"example": {"en": "Many immigrants live in the city.", "ja": "多くの移民がその街に
+住んでいる。"},
+"note": ""
+},
+
+{
+"word": "participant",
+"meaning": "参加者",
+"parts": [{"t": "participate", "g": "参加する"}, {"t": "-ant", "g": "〜する人"}],
+"how": "「参加する人」→「参加者」",
+"example": {"en": "Each participant got a badge.", "ja": "各参加者はバッジを受け取った。"},
+"note": ""
+},
+{
+"word": "applicant",
+"meaning": "応募者",
+"parts": [{"t": "apply", "g": "応募する"}, {"t": "-ant", "g": "〜する人"}],
+"how": "「応募する人」→「応募者」",
+"example": {"en": "There were fifty applicants.", "ja": "50人の応募者がいた。"},
+"note": ""
+},
+{
+"word": "consultant",
+"meaning": "相談員",
+"parts": [{"t": "consult", "g": "相談する"}, {"t": "-ant", "g": "〜する人"}],
+"how": "「相談に乗る人」→「相談員」",
+"example": {"en": "They hired a business consultant.", "ja": "彼らは経営コンサルタントを
+雇った。"},
+"note": ""
+},
+{
+"word": "merchant",
+"meaning": "商人",
+"parts": [{"t": "merc-", "g": "商う"}, {"t": "-ant", "g": "〜する人"}],
+"how": null,
+"example": {"en": "The merchant sold silk.", "ja": "その商人は絹を売っていた。"},
+"note": "語源分解がやや不確か"
+},
+{
+"word": "resident",
+"meaning": "住民",
+"parts": [{"t": "reside", "g": "住む"}, {"t": "-ent", "g": "〜する人"}],
+
+"how": "「住む人」→「住民」",
+"example": {"en": "Local residents love the park.", "ja": "地元の住民はその公園を
+愛している。"},
+"note": ""
+},
+{
+"word": "president",
+"meaning": "大統領",
+"parts": [{"t": "preside", "g": "統括する"}, {"t": "-ent", "g": "〜する人"}],
+"how": "「統括する人」→「大統領」",
+"example": {"en": "The president gave a speech.", "ja": "大統領が演説をした。"},
+"note": ""
+},
+{
+"word": "agent",
+"meaning": "代理人",
+"parts": [{"t": "ag-", "g": "行う"}, {"t": "-ent", "g": "〜する人"}],
+"how": null,
+"example": {"en": "Talk to our travel agent.", "ja": "私たちの旅行代理人に相談して。"},
+"note": "語源分解がやや不確か"
+},
+{
+"word": "client",
+"meaning": "依頼人",
+"parts": [{"t": "cli-", "g": "傾く・従う"}, {"t": "-ent", "g": "〜する人"}],
+"how": null,
+"example": {"en": "He met a new client today.", "ja": "彼は今日新しい依頼人に会った。"},
+"note": "語源分解がやや不確か"
+},
+{
+"word": "opponent",
+"meaning": "対戦相手",
+"parts": [{"t": "oppose", "g": "反対する・対抗する"}, {"t": "-ent", "g": "〜する人"}],
+"how": "「対抗する人」→「対戦相手」",
+"example": {"en": "She respected her opponent.", "ja": "彼女は対戦相手に敬意を表した。"},
+"note": ""
+},
+
+{
+"word": "correspondent",
+"meaning": "特派員",
+"parts": [{"t": "correspond", "g": "通信する"}, {"t": "-ent", "g": "〜する人"}],
+"how": "「通信する人」→「特派員」",
+"example": {"en": "A news correspondent reported live.", "ja": "ニュースの特派員が生中継で
+報じた。"},
+"note": ""
+},
+{
+"word": "attendant",
+"meaning": "係員",
+"parts": [{"t": "attend", "g": "世話をする・付き添う"}, {"t": "-ant", "g": "〜する人"}],
+"how": "「付き添う人」→「係員」",
+"example": {"en": "Ask the flight attendant for water.", "ja": "客室乗務員に水を
+お願いしよう。"},
+"note": ""
+},
+{
+"word": "inhabitant",
+"meaning": "居住者",
+"parts": [{"t": "inhabit", "g": "住む"}, {"t": "-ant", "g": "〜する人"}],
+"how": "「住む人」→「居住者」",
+"example": {"en": "The island has few inhabitants.", "ja": "その島には居住者が
+ほとんどいない。"},
+"note": ""
+},
+{
+"word": "detergent",
+"meaning": "洗剤",
+"parts": [{"t": "deterg-", "g": "洗い落とす"}, {"t": "-ent", "g": "〜するもの"}],
+"how": null,
+"example": {"en": "Add some laundry detergent.", "ja": "洗濯洗剤を少し入れてください。"},
+"note": "語源分解がやや不確か"
+},
+{
+"word": "deodorant",
+
+"meaning": "消臭剤",
+"parts": [{"t": "deodor-", "g": "臭いを取る"}, {"t": "-ant", "g": "〜するもの"}],
+"how": null,
+"example": {"en": "She put deodorant in her bag.", "ja": "彼女はかばんに消臭剤を入れた。"},
+"note": "語源分解がやや不確か"
+},
+{
+"word": "coolant",
+"meaning": "冷却材",
+"parts": [{"t": "cool", "g": "冷やす"}, {"t": "-ant", "g": "〜するもの"}],
+"how": "「冷やすもの」→「冷却材」",
+"example": {"en": "Check the engine coolant level.", "ja": "エンジンの冷却水の量を
+確認して。"},
+"note": ""
+},
+{
+"word": "pollutant",
+"meaning": "汚染物質",
+"parts": [{"t": "pollute", "g": "汚染する"}, {"t": "-ant", "g": "〜するもの"}],
+"how": "「汚染するもの」→「汚染物質」",
+"example": {"en": "Cars release air pollutants.", "ja": "車は大気汚染物質を出す。"},
+"note": ""
+},
+{
+"word": "solvent",
+"meaning": "溶剤",
+"parts": [{"t": "solve", "g": "溶かす"}, {"t": "-ent", "g": "〜するもの"}],
+"how": "「溶かすもの」→「溶剤」",
+"example": {"en": "Use a mild solvent to clean it.", "ja": "それをきれいにするために弱い
+溶剤を使おう。"},
+"note": ""
+}
+]
+}
+
+{
+"suffix": "ery",
+"video": [
+
+{
+"word": "bakery",
+"meaning": "パン屋",
+"parts": [{"t": "bake", "g": "焼く"}, {"t": "-ery", "g": "〜する場所"}],
+"how": "「パンを焼く場所」→「パン屋」",
+"example": {"en": "I bought bread at the bakery.", "ja": "私はパン屋でパンを買った。"},
+"note": ""
+},
+{
+"word": "library",
+"meaning": "図書館",
+"parts": [{"t": "liber", "g": "本"}, {"t": "-ary", "g": "〜の場所"}],
+"how": null,
+"example": {"en": "He studies at the library.", "ja": "彼は図書館で勉強する。"},
+"note": "条件付き（厳密には -ary だが準2級の代表語として候補）"
+},
+{
+"word": "factory",
+"meaning": "工場",
+"parts": [{"t": "fact-", "g": "作る"}, {"t": "-ory", "g": "〜する場所"}],
+"how": null,
+"example": {"en": "They work in a car factory.", "ja": "彼らは自動車工場で働いている。"},
+"note": "条件付き（厳密には -ory だが準2級の代表語として候補）"
+}
+],
+"added": [
+{
+"word": "jewelry",
+"meaning": "宝石類",
+"parts": [{"t": "jewel", "g": "宝石"}, {"t": "-ry", "g": "〜の集合・もの"}],
+"how": "「宝石の集まり」→「宝石類」",
+"example": {"en": "She keeps her jewelry in a box.", "ja": "彼女は宝石類を箱に入れている。"},
+"note": ""
+},
+{
+"word": "machinery",
+"meaning": "機械類",
+
+"parts": [{"t": "machine", "g": "機械"}, {"t": "-ery", "g": "〜の集合"}],
+"how": "「機械の集まり」→「機械類」",
+"example": {"en": "The plant uses heavy machinery.", "ja": "その工場は重機を使っている。"},
+"note": ""
+},
+{
+"word": "scenery",
+"meaning": "景色",
+"parts": [{"t": "scene", "g": "場面・光景"}, {"t": "-ery", "g": "〜の集合・こと"}],
+"how": "「光景の集まり」→「景色」",
+"example": {"en": "We enjoyed the mountain scenery.", "ja": "私たちは山の景色を
+楽しんだ。"},
+"note": ""
+},
+{
+"word": "poetry",
+"meaning": "詩（全体）",
+"parts": [{"t": "poet", "g": "詩人"}, {"t": "-ry", "g": "〜のこと"}],
+"how": "「詩人の作品」→「詩」",
+"example": {"en": "He likes reading poetry.", "ja": "彼は詩を読むのが好きだ。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "pottery",
+"meaning": "陶器",
+"parts": [{"t": "pot", "g": "つぼ・鉢"}, {"t": "-ery", "g": "〜を作る場所・もの"}],
+"how": "「つぼなどの焼き物」→「陶器」",
+"example": {"en": "She learned to make pottery.", "ja": "彼女は陶器作りを学んだ。"},
+"note": ""
+},
+{
+"word": "nursery",
+"meaning": "保育園",
+"parts": [{"t": "nurse", "g": "育てる"}, {"t": "-ery", "g": "〜する場所"}],
+"how": "「育てる場所」→「保育園」",
+"example": {"en": "He takes his son to the nursery.", "ja": "彼は息子を保育園に連れて行く。"},
+"note": ""
+
+},
+{
+"word": "gallery",
+"meaning": "画廊",
+"parts": [{"t": "galer-", "g": "廊下・屋根付き空間"}, {"t": "-ery", "g": "〜の場所"}],
+"how": null,
+"example": {"en": "We visited an art gallery.", "ja": "私たちは画廊を訪れた。"},
+"note": "語源分解がやや不確か"
+},
+{
+"word": "grocery",
+"meaning": "食料品店",
+"parts": [{"t": "grocer", "g": "食料品商"}, {"t": "-y", "g": "〜の場所"}],
+"how": "「食料品商の店」→「食料品店」",
+"example": {"en": "I stopped by the grocery store.", "ja": "私は食料品店に立ち寄った。"},
+"note": ""
+},
+{
+"word": "winery",
+"meaning": "ワイン醸造所",
+"parts": [{"t": "wine", "g": "ワイン"}, {"t": "-ery", "g": "〜を作る場所"}],
+"how": "「ワインを作る場所」→「ワイン醸造所」",
+"example": {"en": "They toured a local winery.", "ja": "彼らは地元のワイン醸造所を
+見学した。"},
+"note": ""
+},
+{
+"word": "brewery",
+"meaning": "ビール醸造所",
+"parts": [{"t": "brew", "g": "醸造する"}, {"t": "-ery", "g": "〜する場所"}],
+"how": "「醸造する場所」→「ビール醸造所」",
+"example": {"en": "The brewery offers free tours.", "ja": "その醸造所は無料見学を
+提供している。"},
+"note": ""
+},
+{
+"word": "fishery",
+
+"meaning": "漁業",
+"parts": [{"t": "fish", "g": "魚・漁をする"}, {"t": "-ery", "g": "〜する場所・こと"}],
+"how": "「漁をすること」→「漁業」",
+"example": {"en": "The town depends on its fishery.", "ja": "その町は漁業に依存している。"},
+"note": ""
+},
+{
+"word": "laundry",
+"meaning": "洗濯物",
+"parts": [{"t": "laund-", "g": "洗う"}, {"t": "-ry", "g": "〜すること・場所"}],
+"how": null,
+"example": {"en": "I have to do the laundry.", "ja": "洗濯をしなければならない。"},
+"note": "語源分解がやや不確か"
+},
+{
+"word": "pantry",
+"meaning": "食料庫",
+"parts": [{"t": "pan-", "g": "パン"}, {"t": "-ry", "g": "〜の場所"}],
+"how": null,
+"example": {"en": "The flour is in the pantry.", "ja": "小麦粉は食料庫にある。"},
+"note": "語源分解がやや不確か"
+},
+{
+"word": "entry",
+"meaning": "入り口",
+"parts": [{"t": "enter", "g": "入る"}, {"t": "-ry", "g": "〜すること・場所"}],
+"how": "「入ること」→「入り口」",
+"example": {"en": "Wait near the main entry.", "ja": "正面入り口の近くで待って。"},
+"note": ""
+},
+{
+"word": "delivery",
+"meaning": "配達",
+"parts": [{"t": "deliver", "g": "配達する"}, {"t": "-y", "g": "〜すること"}],
+"how": "「配達すること」→「配達」",
+"example": {"en": "Food delivery is very fast.", "ja": "食べ物の配達はとても速い。"},
+"note": ""
+
+},
+{
+"word": "discovery",
+"meaning": "発見",
+"parts": [{"t": "discover", "g": "発見する"}, {"t": "-y", "g": "〜すること"}],
+"how": "「発見すること」→「発見」",
+"example": {"en": "Scientists made a big discovery.", "ja": "科学者たちは大きな発見を
+した。"},
+"note": ""
+},
+{
+"word": "robbery",
+"meaning": "強盗",
+"parts": [{"t": "rob", "g": "奪う"}, {"t": "-ery", "g": "〜すること"}],
+"how": "「奪うこと」→「強盗」",
+"example": {"en": "Police investigated the robbery.", "ja": "警察はその強盗事件を調べた。"},
+"note": ""
+},
+{
+"word": "mystery",
+"meaning": "謎",
+"parts": [{"t": "myst-", "g": "秘密"}, {"t": "-ery", "g": "〜のこと"}],
+"how": null,
+"example": {"en": "The ending is a mystery.", "ja": "結末は謎だ。"},
+"note": "抽象的で絵にしにくい。語源分解がやや不確か"
+},
+{
+"word": "bravery",
+"meaning": "勇敢さ",
+"parts": [{"t": "brave", "g": "勇敢な"}, {"t": "-ery", "g": "〜であること"}],
+"how": "「勇敢であること」→「勇敢さ」",
+"example": {"en": "Everyone praised her bravery.", "ja": "みんな彼女の勇敢さをたたえた。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "slavery",
+"meaning": "奴隷制度",
+
+"parts": [{"t": "slave", "g": "奴隷"}, {"t": "-ery", "g": "〜であること・制度"}],
+"how": "「奴隷であること」→「奴隷制度」",
+"example": {"en": "We learned about slavery in history.", "ja": "私たちは歴史で奴隷制度に
+ついて学んだ。"},
+"note": "抽象的で絵にしにくい"
+}
+]
+}
+
+確認表（-ant/-ent、-ery/-ry）
+
+接尾         video 3語               追加         video の条件              絵にしにくい                   分解が不確かな語
+辞                                 語数         付き                     追加語
+
+-ant/-     student,               20         なし                     なし                       patient, merchant,
+
+
+
+                                  続けてください。最後の接尾辞（-hood、-ship）を同じ
+                                  形式のプレーンテキストJSONで出してください。
+                                  各接尾辞につき video 3語と追加語20語以上、最後にその
+                                  2接尾辞分の確認表もつけてください。
+
+
+{
+"suffix": "hood",
+"video": [
+{
+"word": "childhood",
+"meaning": "子ども時代",
+"parts": [{"t": "child", "g": "子ども"}, {"t": "-hood", "g": "〜であること・時期"}],
+"how": "「子どもである時期」→「子ども時代」",
+"example": {"en": "I spent my childhood in Osaka.", "ja": "私は子ども時代を大阪で
+過ごした。"},
+"note": ""
+
+},
+{
+"word": "neighborhood",
+"meaning": "近所",
+"parts": [{"t": "neighbor", "g": "隣人"}, {"t": "-hood", "g": "〜であること・地域"}],
+"how": "「隣人どうしの地域」→「近所」",
+"example": {"en": "This is a quiet neighborhood.", "ja": "ここは静かな近所だ。"},
+"note": ""
+},
+{
+"word": "brotherhood",
+"meaning": "兄弟愛",
+"parts": [{"t": "brother", "g": "兄弟"}, {"t": "-hood", "g": "〜であること"}],
+"how": "「兄弟であること」→「兄弟愛」",
+"example": {"en": "The team shares a strong brotherhood.", "ja": "そのチームは強い
+兄弟のような絆を持っている。"},
+"note": "条件付き（準2級語彙としての収録確認がやや不確か）。抽象的で絵にしにくい"
+}
+],
+"added": [
+{
+"word": "adulthood",
+"meaning": "成人期",
+"parts": [{"t": "adult", "g": "大人"}, {"t": "-hood", "g": "〜であること・時期"}],
+"how": "「大人である時期」→「成人期」",
+"example": {"en": "He entered adulthood at eighteen.", "ja": "彼は18歳で成人期に入った。"},
+"note": ""
+},
+{
+"word": "boyhood",
+"meaning": "少年時代",
+"parts": [{"t": "boy", "g": "少年"}, {"t": "-hood", "g": "〜であること・時期"}],
+"how": "「少年である時期」→「少年時代」",
+"example": {"en": "He wrote about his boyhood.", "ja": "彼は自分の少年時代について
+書いた。"},
+"note": ""
+},
+
+{
+"word": "girlhood",
+"meaning": "少女時代",
+"parts": [{"t": "girl", "g": "少女"}, {"t": "-hood", "g": "〜であること・時期"}],
+"how": "「少女である時期」→「少女時代」",
+"example": {"en": "She recalled her happy girlhood.", "ja": "彼女は幸せな少女時代を
+思い出した。"},
+"note": ""
+},
+{
+"word": "babyhood",
+"meaning": "赤ん坊の時期",
+"parts": [{"t": "baby", "g": "赤ん坊"}, {"t": "-hood", "g": "〜であること・時期"}],
+"how": "「赤ん坊である時期」→「赤ん坊の時期」",
+"example": {"en": "She has photos from her babyhood.", "ja": "彼女は赤ん坊の頃の写真を
+持っている。"},
+"note": ""
+},
+{
+"word": "motherhood",
+"meaning": "母性",
+"parts": [{"t": "mother", "g": "母"}, {"t": "-hood", "g": "〜であること・身分"}],
+"how": "「母であること」→「母性」",
+"example": {"en": "Motherhood changed her daily life.", "ja": "母になったことが彼女の日常を
+変えた。"},
+"note": ""
+},
+{
+"word": "fatherhood",
+"meaning": "父性",
+"parts": [{"t": "father", "g": "父"}, {"t": "-hood", "g": "〜であること・身分"}],
+"how": "「父であること」→「父性」",
+"example": {"en": "He enjoys the joys of fatherhood.", "ja": "彼は父親であることの喜びを
+楽しんでいる。"},
+"note": ""
+},
+{
+
+"word": "parenthood",
+"meaning": "親であること",
+"parts": [{"t": "parent", "g": "親"}, {"t": "-hood", "g": "〜であること・身分"}],
+"how": "「親であること」→「親であること・育児」",
+"example": {"en": "They prepared well for parenthood.", "ja": "彼らは親になる準備を
+しっかりした。"},
+"note": ""
+},
+{
+"word": "sisterhood",
+"meaning": "姉妹愛",
+"parts": [{"t": "sister", "g": "姉妹"}, {"t": "-hood", "g": "〜であること"}],
+"how": "「姉妹であること」→「姉妹愛」",
+"example": {"en": "There is a strong sisterhood among them.", "ja": "彼女たちの間には強い
+姉妹のような絆がある。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "womanhood",
+"meaning": "女性であること",
+"parts": [{"t": "woman", "g": "女性"}, {"t": "-hood", "g": "〜であること・時期"}],
+"how": "「女性であること」→「女性期・女性であること」",
+"example": {"en": "She stepped into womanhood with pride.", "ja": "彼女は誇りを持って
+大人の女性になった。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "manhood",
+"meaning": "男性であること",
+"parts": [{"t": "man", "g": "男性"}, {"t": "-hood", "g": "〜であること・時期"}],
+"how": "「男性であること」→「成人男性期」",
+"example": {"en": "He reached manhood in the village.", "ja": "彼はその村で大人になった。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "likelihood",
+"meaning": "可能性",
+
+"parts": [{"t": "likely", "g": "ありそうな"}, {"t": "-hood", "g": "〜であること"}],
+"how": "「ありそうであること」→「可能性」",
+"example": {"en": "There is a high likelihood of rain.", "ja": "雨の可能性が高い。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "falsehood",
+"meaning": "うそ",
+"parts": [{"t": "false", "g": "誤った"}, {"t": "-hood", "g": "〜であること"}],
+"how": "「誤ったこと」→「うそ」",
+"example": {"en": "The story turned out to be a falsehood.", "ja": "その話はうそだと
+分かった。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "livelihood",
+"meaning": "生計",
+"parts": [{"t": "lively", "g": "生きる"}, {"t": "-hood", "g": "〜であること"}],
+"how": null,
+"example": {"en": "Fishing is his livelihood.", "ja": "漁業が彼の生計だ。"},
+"note": "抽象的で絵にしにくい。語源分解がやや不確か"
+},
+{
+"word": "priesthood",
+"meaning": "聖職",
+"parts": [{"t": "priest", "g": "司祭"}, {"t": "-hood", "g": "〜であること・身分"}],
+"how": "「司祭の身分」→「聖職」",
+"example": {"en": "He entered the priesthood young.", "ja": "彼は若くして聖職に就いた。"},
+"note": ""
+},
+{
+"word": "knighthood",
+"meaning": "騎士の身分",
+"parts": [{"t": "knight", "g": "騎士"}, {"t": "-hood", "g": "〜であること・身分"}],
+"how": "「騎士の身分」→「騎士の位」",
+"example": {"en": "The actor received a knighthood.", "ja": "その俳優は騎士の称号を
+受けた。"},
+
+"note": ""
+},
+{
+"word": "statehood",
+"meaning": "州であること",
+"parts": [{"t": "state", "g": "州・国"}, {"t": "-hood", "g": "〜であること・地位"}],
+"how": "「州の地位」→「州であること」",
+"example": {"en": "Hawaii gained statehood in 1959.", "ja": "ハワイは1959年に州になった。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "nationhood",
+"meaning": "国家であること",
+"parts": [{"t": "nation", "g": "国家"}, {"t": "-hood", "g": "〜であること・地位"}],
+"how": "「国家の地位」→「国家であること」",
+"example": {"en": "They fought for nationhood.", "ja": "彼らは独立国家となるために
+戦った。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "widowhood",
+"meaning": "未亡人であること",
+"parts": [{"t": "widow", "g": "未亡人"}, {"t": "-hood", "g": "〜であること・時期"}],
+"how": "「未亡人である状態」→「未亡人であること」",
+"example": {"en": "She stayed active during her widowhood.", "ja": "彼女は夫を亡くした後も
+活動的だった。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "sainthood",
+"meaning": "聖人であること",
+"parts": [{"t": "saint", "g": "聖人"}, {"t": "-hood", "g": "〜であること・地位"}],
+"how": "「聖人の地位」→「聖人であること」",
+"example": {"en": "The monk was raised to sainthood.", "ja": "その修道士は聖人に
+列せられた。"},
+"note": ""
+},
+
+{
+"word": "personhood",
+"meaning": "人格",
+"parts": [{"t": "person", "g": "人"}, {"t": "-hood", "g": "〜であること・身分"}],
+"how": "「人であること」→「人格・個人であること」",
+"example": {"en": "The law respects human personhood.", "ja": "その法律は人間の人格を
+尊重する。"},
+"note": "抽象的で絵にしにくい"
+}
+]
+}
+
+{
+"suffix": "ship",
+"video": [
+{
+"word": "friendship",
+"meaning": "友情",
+"parts": [{"t": "friend", "g": "友だち"}, {"t": "-ship", "g": "〜であること"}],
+"how": "「友だちであること」→「友情」",
+"example": {"en": "Our friendship started in school.", "ja": "私たちの友情は学校で
+始まった。"},
+"note": ""
+},
+{
+"word": "relationship",
+"meaning": "関係",
+"parts": [{"t": "relation", "g": "関連・間柄"}, {"t": "-ship", "g": "〜であること"}],
+"how": "「間柄であること」→「関係」",
+"example": {"en": "They have a good relationship.", "ja": "彼らは良い関係を築いている。"},
+"note": ""
+},
+{
+"word": "membership",
+"meaning": "会員資格",
+"parts": [{"t": "member", "g": "会員"}, {"t": "-ship", "g": "〜であること・地位"}],
+"how": "「会員であること」→「会員資格」",
+"example": {"en": "The gym membership costs fifty dollars.", "ja": "そのジムの会員費は
+
+50ドルだ。"},
+"note": ""
+}
+],
+"added": [
+{
+"word": "leadership",
+"meaning": "指導力",
+"parts": [{"t": "leader", "g": "指導者"}, {"t": "-ship", "g": "〜であること・地位"}],
+"how": "「指導者であること」→「指導力」",
+"example": {"en": "She showed strong leadership.", "ja": "彼女は強い指導力を示した。"},
+"note": ""
+},
+{
+"word": "championship",
+"meaning": "選手権大会",
+"parts": [{"t": "champion", "g": "優勝者"}, {"t": "-ship", "g": "〜であること・地位"}],
+"how": "「優勝者の地位」→「選手権大会」",
+"example": {"en": "They won the world championship.", "ja": "彼らは世界選手権で
+優勝した。"},
+"note": ""
+},
+{
+"word": "scholarship",
+"meaning": "奨学金",
+"parts": [{"t": "scholar", "g": "学者・学生"}, {"t": "-ship", "g": "〜であること・地位"}],
+"how": "「学生の身分への支援」→「奨学金」",
+"example": {"en": "He got a college scholarship.", "ja": "彼は大学の奨学金を得た。"},
+"note": ""
+},
+{
+"word": "partnership",
+"meaning": "提携",
+"parts": [{"t": "partner", "g": "仲間・相手"}, {"t": "-ship", "g": "〜であること"}],
+"how": "「仲間であること」→「提携」",
+"example": {"en": "The two shops formed a partnership.", "ja": "その2つの店は提携を
+結んだ。"},
+
+"note": ""
+},
+{
+"word": "ownership",
+"meaning": "所有権",
+"parts": [{"t": "owner", "g": "持ち主"}, {"t": "-ship", "g": "〜であること・地位"}],
+"how": "「持ち主であること」→「所有権」",
+"example": {"en": "He took ownership of the cafe.", "ja": "彼はそのカフェのオーナーに
+なった。"},
+"note": ""
+},
+{
+"word": "citizenship",
+"meaning": "市民権",
+"parts": [{"t": "citizen", "g": "市民"}, {"t": "-ship", "g": "〜であること・地位"}],
+"how": "「市民であること」→「市民権」",
+"example": {"en": "She applied for citizenship.", "ja": "彼女は市民権を申請した。"},
+"note": ""
+},
+{
+"word": "hardship",
+"meaning": "困難",
+"parts": [{"t": "hard", "g": "つらい"}, {"t": "-ship", "g": "〜であること"}],
+"how": "「つらいこと」→「困難」",
+"example": {"en": "They faced great hardship.", "ja": "彼らは大きな困難に直面した。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "sportsmanship",
+"meaning": "スポーツマンシップ",
+"parts": [{"t": "sportsman", "g": "競技者"}, {"t": "-ship", "g": "〜であること"}],
+"how": "「競技者らしさ」→「スポーツマンシップ」",
+"example": {"en": "He played with good sportsmanship.", "ja": "彼は良い
+スポーツマンシップでプレーした。"},
+"note": ""
+},
+{
+
+"word": "companionship",
+"meaning": "親交",
+"parts": [{"t": "companion", "g": "仲間"}, {"t": "-ship", "g": "〜であること"}],
+"how": "「仲間と一緒にいること」→「親交」",
+"example": {"en": "Dogs give us warm companionship.", "ja": "犬は私たちに温かい結びつきを
+くれる。"},
+"note": ""
+},
+{
+"word": "apprenticeship",
+"meaning": "見習い期間",
+"parts": [{"t": "apprentice", "g": "見習い"}, {"t": "-ship", "g": "〜であること・地位"}],
+"how": "「見習いであること」→「見習い期間」",
+"example": {"en": "She started a bakery apprenticeship.", "ja": "彼女はパン屋で見習いを
+始めた。"},
+"note": ""
+},
+{
+"word": "internship",
+"meaning": "就業体験",
+"parts": [{"t": "intern", "g": "研修生"}, {"t": "-ship", "g": "〜であること・地位"}],
+"how": "「研修生であること」→「就業体験」",
+"example": {"en": "He did a summer internship.", "ja": "彼は夏のインターンシップをした。"},
+"note": ""
+},
+{
+"word": "sponsorship",
+"meaning": "後援",
+"parts": [{"t": "sponsor", "g": "後援者"}, {"t": "-ship", "g": "〜であること・地位"}],
+"how": "「後援者であること」→「後援」",
+"example": {"en": "The event got local sponsorship.", "ja": "その行事は地元の後援を得た。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "stewardship",
+"meaning": "管理責任",
+"parts": [{"t": "steward", "g": "管理人"}, {"t": "-ship", "g": "〜であること・地位"}],
+
+"how": "「管理人であること」→「管理責任」",
+"example": {"en": "Good stewardship protects the forest.", "ja": "適切な管理が森を守る。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "craftsmanship",
+"meaning": "職人技",
+"parts": [{"t": "craftsman", "g": "職人"}, {"t": "-ship", "g": "〜であること・技"}],
+"how": "「職人の仕事ぶり」→「職人技」",
+"example": {"en": "The chair shows fine craftsmanship.", "ja": "その椅子は見事な職人技を
+示している。"},
+"note": ""
+},
+{
+"word": "workmanship",
+"meaning": "出来栄え",
+"parts": [{"t": "workman", "g": "作業員"}, {"t": "-ship", "g": "〜であること・技"}],
+"how": "「作業員の技」→「出来栄え」",
+"example": {"en": "Customers praised the workmanship.", "ja": "客たちはその出来栄えを
+ほめた。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "worship",
+"meaning": "礼拝",
+"parts": [{"t": "worth", "g": "価値"}, {"t": "-ship", "g": "〜であること"}],
+"how": null,
+"example": {"en": "Many people gather for worship.", "ja": "多くの人が礼拝のために
+集まる。"},
+"note": "語源分解が歴史的でやや不確か"
+},
+{
+"word": "dictatorship",
+"meaning": "独裁政治",
+"parts": [{"t": "dictator", "g": "独裁者"}, {"t": "-ship", "g": "〜であること・地位"}],
+"how": "「独裁者の支配」→「独裁政治」",
+"example": {"en": "They lived under a dictatorship.", "ja": "彼らは独裁政治のもとで
+
+暮らした。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "fellowship",
+"meaning": "親善・研究奨励金",
+"parts": [{"t": "fellow", "g": "仲間"}, {"t": "-ship", "g": "〜であること"}],
+"how": "「仲間であること」→「親善」",
+"example": {"en": "The club promotes fellowship.", "ja": "そのクラブは親善を広めている。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "readership",
+"meaning": "読者層",
+"parts": [{"t": "reader", "g": "読者"}, {"t": "-ship", "g": "〜であること・集団"}],
+"how": "「読者の集まり」→「読者層」",
+"example": {"en": "The magazine has a wide readership.", "ja": "その雑誌には幅広い読者層が
+いる。"},
+"note": ""
+},
+{
+"word": "viewership",
+"meaning": "視聴者数",
+"parts": [{"t": "viewer", "g": "視聴者"}, {"t": "-ship", "g": "〜であること・集団"}],
+"how": "「視聴者の集まり」→「視聴者数」",
+"example": {"en": "The show gained high viewership.", "ja": "その番組は高い視聴者数を
+得た。"},
+"note": ""
+}
+]
+}
+
+
+確認表（-hood、-ship）
+
+接尾     video 3語          追     video の条件付       絵にしにくい追加語                分解が不
+辞                        加     き                                         確かな語
+                         語
+                         数
+
+-      childhood,        20    brotherhood      sisterhood,              livelihood
+hood   neighborhood,           （準2級収録確          womanhood, manhood,
+       brotherhood             認が条件付き）          likelihood, falsehood,
+                                                livelihood, statehood,
+                                                nationhood,
+                                                widowhood,
+                                                personhood
