@@ -1,0 +1,1824 @@
+あなたは英単語リストを作るアシスタントです。
+ピクトグラム単語帳アプリ「Pictorary」のために、英検
+3級の接尾辞5つについて、各接尾辞の単語を動画の語から
+大幅に増やします。
+{
+"suffix": "ful",
+"added": [
+{
+"word": "colorful",
+"meaning": "カラフルな",
+"parts": [{"t": "color", "g": "色"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「色に満ちた」→「カラフルな」",
+"example": {"en": "She wore a colorful dress to the party.", "ja": "彼女はパーティーに
+カラフルなドレスを着ていった。"},
+"note": ""
+},
+{
+"word": "powerful",
+"meaning": "強力な",
+"parts": [{"t": "power", "g": "力"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「力に満ちた」→「強力な」",
+"example": {"en": "This car has a very powerful engine.", "ja": "この車はとても強力な
+エンジンを積んでいる。"},
+"note": ""
+},
+{
+"word": "wonderful",
+"meaning": "素晴らしい",
+"parts": [{"t": "wonder", "g": "驚き・不思議"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「驚きに満ちた」→「素晴らしい」",
+"example": {"en": "We had a wonderful time at the beach.", "ja": "私たちはビーチで
+expand_more
+あなたは英単語リストを作るアシスタントです。
+ピクトグラム単語帳アプリ「Pictorary」のために、英検
+3級の接尾辞5つについて、各接尾辞の単語を動画の語から
+大幅に増やします。
+{
+"suffix": "ful",
+"added": [
+{
+"word": "colorful",
+"meaning": "カラフルな",
+"parts": [{"t": "color", "g": "色"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「色に満ちた」→「カラフルな」",
+"example": {"en": "She wore a colorful dress to the party.", "ja": "彼女はパーティーに
+カラフルなドレスを着ていった。"},
+"note": ""
+},
+{
+"word": "powerful",
+"meaning": "強力な",
+"parts": [{"t": "power", "g": "力"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「力に満ちた」→「強力な」",
+"example": {"en": "This car has a very powerful engine.", "ja": "この車はとても強力な
+エンジンを積んでいる。"},
+"note": ""
+},
+{
+"word": "wonderful",
+"meaning": "素晴らしい",
+"parts": [{"t": "wonder", "g": "驚き・不思議"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「驚きに満ちた」→「素晴らしい」",
+"example": {"en": "We had a wonderful time at the beach.", "ja": "私たちはビーチで
+expand_more
+
+素晴らしい時間を過ごした。"},
+"note": "抽象的な評価を表すため、絵にしにくい。笑顔や拍手などで表現する。"
+},
+{
+"word": "peaceful",
+"meaning": "平和な",
+"parts": [{"t": "peace", "g": "平和"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「平和に満ちた」→「平和な」",
+"example": {"en": "It was a peaceful afternoon in the park.", "ja": "公園の午後は
+穏やかだった。"},
+"note": "抽象的な状態。ハトや静かな風景で表現する必要がある。"
+},
+{
+"word": "hopeful",
+"meaning": "希望に満ちた",
+"parts": [{"t": "hope", "g": "希望"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「希望に満ちた」→「希望に満ちた」",
+"example": {"en": "We are hopeful about the future.", "ja": "私たちは将来に希望を
+持っている。"},
+"note": "内面的な感情のため絵にしにくい。光を見上げる人物などで表現する。"
+},
+{
+"word": "painful",
+"meaning": "痛い",
+"parts": [{"t": "pain", "g": "痛み"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「痛みに満ちた」→「痛い」",
+"example": {"en": "My ankle is still painful after the fall.", "ja": "転んだ後、足首がまだ痛い。"},
+"note": ""
+},
+{
+"word": "joyful",
+"meaning": "喜びに満ちた",
+"parts": [{"t": "joy", "g": "喜び"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「喜びに満ちた」→「喜びに満ちた」",
+"example": {"en": "It was a joyful moment for the whole family.", "ja": "家族全員にとって
+喜ばしい瞬間だった。"},
+"note": ""
+素晴らしい時間を過ごした。"},
+"note": "抽象的な評価を表すため、絵にしにくい。笑顔や拍手などで表現する。"
+},
+{
+"word": "peaceful",
+"meaning": "平和な",
+"parts": [{"t": "peace", "g": "平和"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「平和に満ちた」→「平和な」",
+"example": {"en": "It was a peaceful afternoon in the park.", "ja": "公園の午後は
+穏やかだった。"},
+"note": "抽象的な状態。ハトや静かな風景で表現する必要がある。"
+},
+{
+"word": "hopeful",
+"meaning": "希望に満ちた",
+"parts": [{"t": "hope", "g": "希望"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「希望に満ちた」→「希望に満ちた」",
+"example": {"en": "We are hopeful about the future.", "ja": "私たちは将来に希望を
+持っている。"},
+"note": "内面的な感情のため絵にしにくい。光を見上げる人物などで表現する。"
+},
+{
+"word": "painful",
+"meaning": "痛い",
+"parts": [{"t": "pain", "g": "痛み"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「痛みに満ちた」→「痛い」",
+"example": {"en": "My ankle is still painful after the fall.", "ja": "転んだ後、足首がまだ痛い。"},
+"note": ""
+},
+{
+"word": "joyful",
+"meaning": "喜びに満ちた",
+"parts": [{"t": "joy", "g": "喜び"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「喜びに満ちた」→「喜びに満ちた」",
+"example": {"en": "It was a joyful moment for the whole family.", "ja": "家族全員にとって
+喜ばしい瞬間だった。"},
+"note": ""
+
+},
+{
+"word": "thankful",
+"meaning": "感謝している",
+"parts": [{"t": "thank", "g": "感謝"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「感謝に満ちた」→「感謝している」",
+"example": {"en": "I am thankful for your help.", "ja": "あなたの助けに感謝しています。"},
+"note": ""
+},
+{
+"word": "playful",
+"meaning": "遊び好きな",
+"parts": [{"t": "play", "g": "遊び"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「遊びに満ちた」→「遊び好きな」",
+"example": {"en": "The kitten is very playful.", "ja": "その子猫はとても遊び好きだ。"},
+"note": ""
+},
+{
+"word": "cheerful",
+"meaning": "陽気な",
+"parts": [{"t": "cheer", "g": "元気・歓声"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「元気に満ちた」→「陽気な」",
+"example": {"en": "She is always cheerful in the morning.", "ja": "彼女は朝いつも陽気だ。"},
+"note": ""
+},
+{
+"word": "fearful",
+"meaning": "恐れている",
+"parts": [{"t": "fear", "g": "恐れ"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「恐れに満ちた」→「恐れている」",
+"example": {"en": "The dog looked fearful of the thunder.", "ja": "その犬は雷を
+怖がっているように見えた。"},
+"note": ""
+},
+{
+"word": "harmful",
+"meaning": "有害な",
+},
+{
+"word": "thankful",
+"meaning": "感謝している",
+"parts": [{"t": "thank", "g": "感謝"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「感謝に満ちた」→「感謝している」",
+"example": {"en": "I am thankful for your help.", "ja": "あなたの助けに感謝しています。"},
+"note": ""
+},
+{
+"word": "playful",
+"meaning": "遊び好きな",
+"parts": [{"t": "play", "g": "遊び"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「遊びに満ちた」→「遊び好きな」",
+"example": {"en": "The kitten is very playful.", "ja": "その子猫はとても遊び好きだ。"},
+"note": ""
+},
+{
+"word": "cheerful",
+"meaning": "陽気な",
+"parts": [{"t": "cheer", "g": "元気・歓声"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「元気に満ちた」→「陽気な」",
+"example": {"en": "She is always cheerful in the morning.", "ja": "彼女は朝いつも陽気だ。"},
+"note": ""
+},
+{
+"word": "fearful",
+"meaning": "恐れている",
+"parts": [{"t": "fear", "g": "恐れ"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「恐れに満ちた」→「恐れている」",
+"example": {"en": "The dog looked fearful of the thunder.", "ja": "その犬は雷を
+怖がっているように見えた。"},
+"note": ""
+},
+{
+"word": "harmful",
+"meaning": "有害な",
+
+"parts": [{"t": "harm", "g": "害"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「害に満ちた」→「有害な」",
+"example": {"en": "Smoking is harmful to your health.", "ja": "喫煙は健康に有害だ。"},
+"note": ""
+},
+{
+"word": "useful",
+"meaning": "役に立つ",
+"parts": [{"t": "use", "g": "使用・役に立つこと"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「使い道に満ちた」→「役に立つ」",
+"example": {"en": "This dictionary is very useful.", "ja": "この辞書はとても役に立つ。"},
+"note": "動画の語 helpful と意味が近いが、モノに対して使う点で区別する。"
+},
+{
+"word": "successful",
+"meaning": "成功した",
+"parts": [{"t": "success", "g": "成功"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「成功に満ちた」→「成功した」",
+"example": {"en": "The event was very successful.", "ja": "そのイベントは大成功だった。"},
+"note": ""
+},
+{
+"word": "stressful",
+"meaning": "ストレスの多い",
+"parts": [{"t": "stress", "g": "ストレス"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「ストレスに満ちた」→「ストレスの多い」",
+"example": {"en": "Moving to a new city can be stressful.", "ja": "新しい街に引っ越すのは
+ストレスがたまることがある。"},
+"note": ""
+},
+{
+"word": "thoughtful",
+"meaning": "思いやりのある",
+"parts": [{"t": "thought", "g": "考え・配慮"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「配慮に満ちた」→「思いやりのある」",
+"example": {"en": "It was very thoughtful of you to call.", "ja": "電話をくれるなんてとても
+思いやりがありますね。"},
+"parts": [{"t": "harm", "g": "害"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「害に満ちた」→「有害な」",
+"example": {"en": "Smoking is harmful to your health.", "ja": "喫煙は健康に有害だ。"},
+"note": ""
+},
+{
+"word": "useful",
+"meaning": "役に立つ",
+"parts": [{"t": "use", "g": "使用・役に立つこと"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「使い道に満ちた」→「役に立つ」",
+"example": {"en": "This dictionary is very useful.", "ja": "この辞書はとても役に立つ。"},
+"note": "動画の語 helpful と意味が近いが、モノに対して使う点で区別する。"
+},
+{
+"word": "successful",
+"meaning": "成功した",
+"parts": [{"t": "success", "g": "成功"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「成功に満ちた」→「成功した」",
+"example": {"en": "The event was very successful.", "ja": "そのイベントは大成功だった。"},
+"note": ""
+},
+{
+"word": "stressful",
+"meaning": "ストレスの多い",
+"parts": [{"t": "stress", "g": "ストレス"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「ストレスに満ちた」→「ストレスの多い」",
+"example": {"en": "Moving to a new city can be stressful.", "ja": "新しい街に引っ越すのは
+ストレスがたまることがある。"},
+"note": ""
+},
+{
+"word": "thoughtful",
+"meaning": "思いやりのある",
+"parts": [{"t": "thought", "g": "考え・配慮"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「配慮に満ちた」→「思いやりのある」",
+"example": {"en": "It was very thoughtful of you to call.", "ja": "電話をくれるなんてとても
+思いやりがありますね。"},
+
+"note": "内面的な性質のため絵にしにくい。相手に傘を差し出すなどの行動で表現する。"
+},
+{
+"word": "forgetful",
+"meaning": "忘れっぽい",
+"parts": [{"t": "forget", "g": "忘れる"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「忘れることに満ちた」→「忘れっぽい」",
+"example": {"en": "My grandfather is getting a bit forgetful.", "ja": "祖父は少し
+忘れっぽくなってきている。"},
+"note": ""
+},
+{
+"word": "grateful",
+"meaning": "感謝している",
+"parts": [{"t": "grate", "g": "感謝（語幹）"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": null,
+"example": {"en": "I am grateful for your kindness.", "ja": "あなたの親切に感謝しています。"},
+"note": "thankful と意味が近い。分解の grate は現代英語で単独では使われない語幹
+（ラテン語 gratus 由来）。"
+},
+{
+"word": "respectful",
+"meaning": "敬意を表す",
+"parts": [{"t": "respect", "g": "敬意"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「敬意に満ちた」→「敬意を表す」",
+"example": {"en": "He is always respectful to his elders.", "ja": "彼はいつも目上の人に敬意を
+払っている。"},
+"note": ""
+},
+{
+"word": "skillful",
+"meaning": "熟練した",
+"parts": [{"t": "skill", "g": "技術"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「技術に満ちた」→「熟練した」",
+"example": {"en": "She is a skillful pianist.", "ja": "彼女は熟練したピアニストだ。"},
+"note": ""
+}
+"note": "内面的な性質のため絵にしにくい。相手に傘を差し出すなどの行動で表現する。"
+},
+{
+"word": "forgetful",
+"meaning": "忘れっぽい",
+"parts": [{"t": "forget", "g": "忘れる"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「忘れることに満ちた」→「忘れっぽい」",
+"example": {"en": "My grandfather is getting a bit forgetful.", "ja": "祖父は少し
+忘れっぽくなってきている。"},
+"note": ""
+},
+{
+"word": "grateful",
+"meaning": "感謝している",
+"parts": [{"t": "grate", "g": "感謝（語幹）"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": null,
+"example": {"en": "I am grateful for your kindness.", "ja": "あなたの親切に感謝しています。"},
+"note": "thankful と意味が近い。分解の grate は現代英語で単独では使われない語幹
+（ラテン語 gratus 由来）。"
+},
+{
+"word": "respectful",
+"meaning": "敬意を表す",
+"parts": [{"t": "respect", "g": "敬意"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「敬意に満ちた」→「敬意を表す」",
+"example": {"en": "He is always respectful to his elders.", "ja": "彼はいつも目上の人に敬意を
+払っている。"},
+"note": ""
+},
+{
+"word": "skillful",
+"meaning": "熟練した",
+"parts": [{"t": "skill", "g": "技術"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「技術に満ちた」→「熟練した」",
+"example": {"en": "She is a skillful pianist.", "ja": "彼女は熟練したピアニストだ。"},
+"note": ""
+}
+
+]
+}
+{
+"suffix": "less",
+"added": [
+{
+"word": "helpless",
+"meaning": "無力な",
+"parts": [{"t": "help", "g": "助け"}, {"t": "-less", "g": "〜がない"}],
+"how": "「助けがない」→「無力な」",
+"example": {"en": "The baby bird looked helpless.", "ja": "そのひな鳥は無力に見えた。"},
+"note": "英検2級レベルのため動画では未使用。アプリは級に合わせないため追加。"
+},
+{
+"word": "homeless",
+"meaning": "家のない",
+"parts": [{"t": "home", "g": "家"}, {"t": "-less", "g": "〜がない"}],
+"how": "「家がない」→「家のない」",
+"example": {"en": "They help homeless dogs find families.", "ja": "彼らは飼い主のいない犬が
+家族を見つけるのを助けている。"},
+"note": ""
+},
+{
+"word": "endless",
+"meaning": "終わりのない",
+"parts": [{"t": "end", "g": "終わり"}, {"t": "-less", "g": "〜がない"}],
+"how": "「終わりがない」→「終わりのない」",
+"example": {"en": "The road seemed endless.", "ja": "その道は終わりのないように見えた。"},
+"note": ""
+},
+{
+"word": "harmless",
+"meaning": "無害な",
+"parts": [{"t": "harm", "g": "害"}, {"t": "-less", "g": "〜がない"}],
+"how": "「害がない」→「無害な」",
+"example": {"en": "Don't worry, that spider is harmless.", "ja": "心配しないで、そのクモは
+無害だ。"},
+]
+}
+{
+"suffix": "less",
+"added": [
+{
+"word": "helpless",
+"meaning": "無力な",
+"parts": [{"t": "help", "g": "助け"}, {"t": "-less", "g": "〜がない"}],
+"how": "「助けがない」→「無力な」",
+"example": {"en": "The baby bird looked helpless.", "ja": "そのひな鳥は無力に見えた。"},
+"note": "英検2級レベルのため動画では未使用。アプリは級に合わせないため追加。"
+},
+{
+"word": "homeless",
+"meaning": "家のない",
+"parts": [{"t": "home", "g": "家"}, {"t": "-less", "g": "〜がない"}],
+"how": "「家がない」→「家のない」",
+"example": {"en": "They help homeless dogs find families.", "ja": "彼らは飼い主のいない犬が
+家族を見つけるのを助けている。"},
+"note": ""
+},
+{
+"word": "endless",
+"meaning": "終わりのない",
+"parts": [{"t": "end", "g": "終わり"}, {"t": "-less", "g": "〜がない"}],
+"how": "「終わりがない」→「終わりのない」",
+"example": {"en": "The road seemed endless.", "ja": "その道は終わりのないように見えた。"},
+"note": ""
+},
+{
+"word": "harmless",
+"meaning": "無害な",
+"parts": [{"t": "harm", "g": "害"}, {"t": "-less", "g": "〜がない"}],
+"how": "「害がない」→「無害な」",
+"example": {"en": "Don't worry, that spider is harmless.", "ja": "心配しないで、そのクモは
+無害だ。"},
+
+"note": ""
+},
+{
+"word": "hopeless",
+"meaning": "絶望的な",
+"parts": [{"t": "hope", "g": "希望"}, {"t": "-less", "g": "〜がない"}],
+"how": "「希望がない」→「絶望的な」",
+"example": {"en": "The situation looked hopeless.", "ja": "状況は絶望的に見えた。"},
+"note": "内面的な状態のため絵にしにくい。うなだれる人物などで表現する。"
+},
+{
+"word": "fearless",
+"meaning": "恐れを知らない",
+"parts": [{"t": "fear", "g": "恐れ"}, {"t": "-less", "g": "〜がない"}],
+"how": "「恐れがない」→「恐れを知らない」",
+"example": {"en": "She is a fearless climber.", "ja": "彼女は恐れを知らない登山家だ。"},
+"note": ""
+},
+{
+"word": "wireless",
+"meaning": "無線の",
+"parts": [{"t": "wire", "g": "電線"}, {"t": "-less", "g": "〜がない"}],
+"how": "「電線がない」→「無線の」",
+"example": {"en": "I bought a wireless mouse.", "ja": "私はワイヤレスマウスを買った。"},
+"note": ""
+},
+{
+"word": "cloudless",
+"meaning": "雲のない",
+"parts": [{"t": "cloud", "g": "雲"}, {"t": "-less", "g": "〜がない"}],
+"how": "「雲がない」→「雲のない」",
+"example": {"en": "The sky was completely cloudless.", "ja": "空は完全に
+雲ひとつなかった。"},
+"note": ""
+},
+{
+"word": "sleepless",
+"note": ""
+},
+{
+"word": "hopeless",
+"meaning": "絶望的な",
+"parts": [{"t": "hope", "g": "希望"}, {"t": "-less", "g": "〜がない"}],
+"how": "「希望がない」→「絶望的な」",
+"example": {"en": "The situation looked hopeless.", "ja": "状況は絶望的に見えた。"},
+"note": "内面的な状態のため絵にしにくい。うなだれる人物などで表現する。"
+},
+{
+"word": "fearless",
+"meaning": "恐れを知らない",
+"parts": [{"t": "fear", "g": "恐れ"}, {"t": "-less", "g": "〜がない"}],
+"how": "「恐れがない」→「恐れを知らない」",
+"example": {"en": "She is a fearless climber.", "ja": "彼女は恐れを知らない登山家だ。"},
+"note": ""
+},
+{
+"word": "wireless",
+"meaning": "無線の",
+"parts": [{"t": "wire", "g": "電線"}, {"t": "-less", "g": "〜がない"}],
+"how": "「電線がない」→「無線の」",
+"example": {"en": "I bought a wireless mouse.", "ja": "私はワイヤレスマウスを買った。"},
+"note": ""
+},
+{
+"word": "cloudless",
+"meaning": "雲のない",
+"parts": [{"t": "cloud", "g": "雲"}, {"t": "-less", "g": "〜がない"}],
+"how": "「雲がない」→「雲のない」",
+"example": {"en": "The sky was completely cloudless.", "ja": "空は完全に
+雲ひとつなかった。"},
+"note": ""
+},
+{
+"word": "sleepless",
+
+"meaning": "眠れない",
+"parts": [{"t": "sleep", "g": "睡眠"}, {"t": "-less", "g": "〜がない"}],
+"how": "「睡眠がない」→「眠れない」",
+"example": {"en": "I had a sleepless night before the exam.", "ja": "試験の前夜は眠れない夜を
+過ごした。"},
+"note": ""
+},
+{
+"word": "worthless",
+"meaning": "価値のない",
+"parts": [{"t": "worth", "g": "価値"}, {"t": "-less", "g": "〜がない"}],
+"how": "「価値がない」→「価値のない」",
+"example": {"en": "This old coin is worthless now.", "ja": "この古い硬貨は今では価値が
+ない。"},
+"note": "抽象的。0円の値札などで表現する。"
+},
+{
+"word": "meaningless",
+"meaning": "意味のない",
+"parts": [{"t": "meaning", "g": "意味"}, {"t": "-less", "g": "〜がない"}],
+"how": "「意味がない」→「意味のない」",
+"example": {"en": "Without the key, this map is meaningless.", "ja": "鍵がなければ、この
+地図は意味がない。"},
+"note": "抽象的で絵にしにくい。"
+},
+{
+"word": "speechless",
+"meaning": "言葉が出ない",
+"parts": [{"t": "speech", "g": "言葉・話すこと"}, {"t": "-less", "g": "〜がない"}],
+"how": "「言葉がない」→「言葉が出ない」",
+"example": {"en": "I was speechless when I saw the surprise.", "ja": "サプライズを見たとき、
+言葉が出なかった。"},
+"note": ""
+},
+{
+"word": "breathless",
+"meaning": "息切れした",
+"meaning": "眠れない",
+"parts": [{"t": "sleep", "g": "睡眠"}, {"t": "-less", "g": "〜がない"}],
+"how": "「睡眠がない」→「眠れない」",
+"example": {"en": "I had a sleepless night before the exam.", "ja": "試験の前夜は眠れない夜を
+過ごした。"},
+"note": ""
+},
+{
+"word": "worthless",
+"meaning": "価値のない",
+"parts": [{"t": "worth", "g": "価値"}, {"t": "-less", "g": "〜がない"}],
+"how": "「価値がない」→「価値のない」",
+"example": {"en": "This old coin is worthless now.", "ja": "この古い硬貨は今では価値が
+ない。"},
+"note": "抽象的。0円の値札などで表現する。"
+},
+{
+"word": "meaningless",
+"meaning": "意味のない",
+"parts": [{"t": "meaning", "g": "意味"}, {"t": "-less", "g": "〜がない"}],
+"how": "「意味がない」→「意味のない」",
+"example": {"en": "Without the key, this map is meaningless.", "ja": "鍵がなければ、この
+地図は意味がない。"},
+"note": "抽象的で絵にしにくい。"
+},
+{
+"word": "speechless",
+"meaning": "言葉が出ない",
+"parts": [{"t": "speech", "g": "言葉・話すこと"}, {"t": "-less", "g": "〜がない"}],
+"how": "「言葉がない」→「言葉が出ない」",
+"example": {"en": "I was speechless when I saw the surprise.", "ja": "サプライズを見たとき、
+言葉が出なかった。"},
+"note": ""
+},
+{
+"word": "breathless",
+"meaning": "息切れした",
+
+"parts": [{"t": "breath", "g": "息"}, {"t": "-less", "g": "〜がない"}],
+"how": "「息がない」→「息切れした」",
+"example": {"en": "I was breathless after running up the stairs.", "ja": "階段を駆け
+上がって息が切れた。"},
+"note": ""
+},
+{
+"word": "countless",
+"meaning": "数え切れないほどの",
+"parts": [{"t": "count", "g": "数える"}, {"t": "-less", "g": "〜がない"}],
+"how": "「数えられない」→「数え切れないほどの」",
+"example": {"en": "There are countless stars in the sky.", "ja": "空には数え切れないほどの星が
+ある。"},
+"note": ""
+},
+{
+"word": "painless",
+"meaning": "痛みのない",
+"parts": [{"t": "pain", "g": "痛み"}, {"t": "-less", "g": "〜がない"}],
+"how": "「痛みがない」→「痛みのない」",
+"example": {"en": "The injection was almost painless.", "ja": "注射はほとんど
+痛くなかった。"},
+"note": ""
+},
+{
+"word": "powerless",
+"meaning": "無力な",
+"parts": [{"t": "power", "g": "力"}, {"t": "-less", "g": "〜がない"}],
+"how": "「力がない」→「無力な」",
+"example": {"en": "They felt powerless to stop the storm.", "ja": "彼らは嵐を止めるには
+無力だと感じた。"},
+"note": "helpless と意味が近いが、こちらは権力・物理的な力がないニュアンス。"
+},
+{
+"word": "priceless",
+"meaning": "値段がつけられないほど貴重な",
+"parts": [{"t": "price", "g": "値段"}, {"t": "-less", "g": "〜がない"}],
+"parts": [{"t": "breath", "g": "息"}, {"t": "-less", "g": "〜がない"}],
+"how": "「息がない」→「息切れした」",
+"example": {"en": "I was breathless after running up the stairs.", "ja": "階段を駆け
+上がって息が切れた。"},
+"note": ""
+},
+{
+"word": "countless",
+"meaning": "数え切れないほどの",
+"parts": [{"t": "count", "g": "数える"}, {"t": "-less", "g": "〜がない"}],
+"how": "「数えられない」→「数え切れないほどの」",
+"example": {"en": "There are countless stars in the sky.", "ja": "空には数え切れないほどの星が
+ある。"},
+"note": ""
+},
+{
+"word": "painless",
+"meaning": "痛みのない",
+"parts": [{"t": "pain", "g": "痛み"}, {"t": "-less", "g": "〜がない"}],
+"how": "「痛みがない」→「痛みのない」",
+"example": {"en": "The injection was almost painless.", "ja": "注射はほとんど
+痛くなかった。"},
+"note": ""
+},
+{
+"word": "powerless",
+"meaning": "無力な",
+"parts": [{"t": "power", "g": "力"}, {"t": "-less", "g": "〜がない"}],
+"how": "「力がない」→「無力な」",
+"example": {"en": "They felt powerless to stop the storm.", "ja": "彼らは嵐を止めるには
+無力だと感じた。"},
+"note": "helpless と意味が近いが、こちらは権力・物理的な力がないニュアンス。"
+},
+{
+"word": "priceless",
+"meaning": "値段がつけられないほど貴重な",
+"parts": [{"t": "price", "g": "値段"}, {"t": "-less", "g": "〜がない"}],
+
+"how": "「値段がない」→「値段がつけられないほど貴重な」",
+"example": {"en": "The museum holds priceless paintings.", "ja": "その美術館には非常に
+貴重な絵画が収蔵されている。"},
+"note": "worthless（価値がない）と正反対の意味になる点に注意。"
+},
+{
+"word": "restless",
+"meaning": "落ち着かない",
+"parts": [{"t": "rest", "g": "休息"}, {"t": "-less", "g": "〜がない"}],
+"how": "「休息がない」→「落ち着かない」",
+"example": {"en": "The children grew restless during the long trip.", "ja": "長い旅行中、子ども
+たちは落ち着きがなくなった。"},
+"note": ""
+},
+{
+"word": "spotless",
+"meaning": "汚れひとつない",
+"parts": [{"t": "spot", "g": "しみ・汚れ"}, {"t": "-less", "g": "〜がない"}],
+"how": "「汚れがない」→「汚れひとつない」",
+"example": {"en": "The kitchen was spotless.", "ja": "キッチンは汚れひとつなく
+ピカピカだった。"},
+"note": ""
+},
+{
+"word": "tasteless",
+"meaning": "味のない",
+"parts": [{"t": "taste", "g": "味"}, {"t": "-less", "g": "〜がない"}],
+"how": "「味がない」→「味のない」",
+"example": {"en": "The soup was rather tasteless.", "ja": "そのスープはかなり味が
+薄かった。"},
+"note": ""
+}
+]
+}
+{
+"suffix": "er-or",
+"added": [
+"how": "「値段がない」→「値段がつけられないほど貴重な」",
+"example": {"en": "The museum holds priceless paintings.", "ja": "その美術館には非常に
+貴重な絵画が収蔵されている。"},
+"note": "worthless（価値がない）と正反対の意味になる点に注意。"
+},
+{
+"word": "restless",
+"meaning": "落ち着かない",
+"parts": [{"t": "rest", "g": "休息"}, {"t": "-less", "g": "〜がない"}],
+"how": "「休息がない」→「落ち着かない」",
+"example": {"en": "The children grew restless during the long trip.", "ja": "長い旅行中、子ども
+たちは落ち着きがなくなった。"},
+"note": ""
+},
+{
+"word": "spotless",
+"meaning": "汚れひとつない",
+"parts": [{"t": "spot", "g": "しみ・汚れ"}, {"t": "-less", "g": "〜がない"}],
+"how": "「汚れがない」→「汚れひとつない」",
+"example": {"en": "The kitchen was spotless.", "ja": "キッチンは汚れひとつなく
+ピカピカだった。"},
+"note": ""
+},
+{
+"word": "tasteless",
+"meaning": "味のない",
+"parts": [{"t": "taste", "g": "味"}, {"t": "-less", "g": "〜がない"}],
+"how": "「味がない」→「味のない」",
+"example": {"en": "The soup was rather tasteless.", "ja": "そのスープはかなり味が
+薄かった。"},
+"note": ""
+}
+]
+}
+{
+"suffix": "er-or",
+"added": [
+
+{
+"word": "actor",
+"meaning": "俳優",
+"parts": [{"t": "act", "g": "演じる"}, {"t": "-or", "g": "〜する人"}],
+"how": "「演じる人」→「俳優」",
+"example": {"en": "He wants to become an actor.", "ja": "彼は俳優になりたいと
+思っている。"},
+"note": "動画では未使用。"
+},
+{
+"word": "player",
+"meaning": "選手",
+"parts": [{"t": "play", "g": "遊ぶ・試合をする"}, {"t": "-er", "g": "〜する人"}],
+"how": "「試合をする人」→「選手」",
+"example": {"en": "She is a great tennis player.", "ja": "彼女は素晴らしいテニス選手だ。"},
+"note": ""
+},
+{
+"word": "runner",
+"meaning": "走者",
+"parts": [{"t": "run", "g": "走る"}, {"t": "-er", "g": "〜する人"}],
+"how": "「走る人」→「走者」",
+"example": {"en": "He is the fastest runner on the team.", "ja": "彼はチームで一番速い
+走者だ。"},
+"note": "n を重ねる。"
+},
+{
+"word": "swimmer",
+"meaning": "泳ぐ人",
+"parts": [{"t": "swim", "g": "泳ぐ"}, {"t": "-er", "g": "〜する人"}],
+"how": "「泳ぐ人」→「泳ぐ人」",
+"example": {"en": "My sister is a strong swimmer.", "ja": "妹は泳ぎが得意だ。"},
+"note": "m を重ねる。"
+},
+{
+"word": "driver",
+"meaning": "運転手",
+{
+"word": "actor",
+"meaning": "俳優",
+"parts": [{"t": "act", "g": "演じる"}, {"t": "-or", "g": "〜する人"}],
+"how": "「演じる人」→「俳優」",
+"example": {"en": "He wants to become an actor.", "ja": "彼は俳優になりたいと
+思っている。"},
+"note": "動画では未使用。"
+},
+{
+"word": "player",
+"meaning": "選手",
+"parts": [{"t": "play", "g": "遊ぶ・試合をする"}, {"t": "-er", "g": "〜する人"}],
+"how": "「試合をする人」→「選手」",
+"example": {"en": "She is a great tennis player.", "ja": "彼女は素晴らしいテニス選手だ。"},
+"note": ""
+},
+{
+"word": "runner",
+"meaning": "走者",
+"parts": [{"t": "run", "g": "走る"}, {"t": "-er", "g": "〜する人"}],
+"how": "「走る人」→「走者」",
+"example": {"en": "He is the fastest runner on the team.", "ja": "彼はチームで一番速い
+走者だ。"},
+"note": "n を重ねる。"
+},
+{
+"word": "swimmer",
+"meaning": "泳ぐ人",
+"parts": [{"t": "swim", "g": "泳ぐ"}, {"t": "-er", "g": "〜する人"}],
+"how": "「泳ぐ人」→「泳ぐ人」",
+"example": {"en": "My sister is a strong swimmer.", "ja": "妹は泳ぎが得意だ。"},
+"note": "m を重ねる。"
+},
+{
+"word": "driver",
+"meaning": "運転手",
+
+"parts": [{"t": "drive", "g": "運転する"}, {"t": "-er", "g": "〜する人"}],
+"how": "「運転する人」→「運転手」",
+"example": {"en": "The bus driver smiled at us.", "ja": "バスの運転手は私たちに
+微笑みかけた。"},
+"note": "語尾の e を落として -er を付ける（実質 -r）。"
+},
+{
+"word": "writer",
+"meaning": "作家",
+"parts": [{"t": "write", "g": "書く"}, {"t": "-er", "g": "〜する人"}],
+"how": "「書く人」→「作家」",
+"example": {"en": "She is a famous writer of children's books.", "ja": "彼女は有名な
+児童書作家だ。"},
+"note": "語尾の e を落として -er を付ける。"
+},
+{
+"word": "painter",
+"meaning": "画家",
+"parts": [{"t": "paint", "g": "描く"}, {"t": "-er", "g": "〜する人"}],
+"how": "「描く人」→「画家」",
+"example": {"en": "He is a talented painter.", "ja": "彼は才能のある画家だ。"},
+"note": ""
+},
+{
+"word": "baker",
+"meaning": "パン屋",
+"parts": [{"t": "bake", "g": "焼く"}, {"t": "-er", "g": "〜する人"}],
+"how": "「焼く人」→「パン屋」",
+"example": {"en": "The baker gets up very early.", "ja": "パン屋はとても早く起きる。"},
+"note": "語尾の e を落として -er を付ける。"
+},
+{
+"word": "farmer",
+"meaning": "農家",
+"parts": [{"t": "farm", "g": "農場・耕作する"}, {"t": "-er", "g": "〜する人"}],
+"how": "「耕作する人」→「農家」",
+"example": {"en": "The farmer grows apples and pears.", "ja": "その農家はリンゴとナシを
+"parts": [{"t": "drive", "g": "運転する"}, {"t": "-er", "g": "〜する人"}],
+"how": "「運転する人」→「運転手」",
+"example": {"en": "The bus driver smiled at us.", "ja": "バスの運転手は私たちに
+微笑みかけた。"},
+"note": "語尾の e を落として -er を付ける（実質 -r）。"
+},
+{
+"word": "writer",
+"meaning": "作家",
+"parts": [{"t": "write", "g": "書く"}, {"t": "-er", "g": "〜する人"}],
+"how": "「書く人」→「作家」",
+"example": {"en": "She is a famous writer of children's books.", "ja": "彼女は有名な
+児童書作家だ。"},
+"note": "語尾の e を落として -er を付ける。"
+},
+{
+"word": "painter",
+"meaning": "画家",
+"parts": [{"t": "paint", "g": "描く"}, {"t": "-er", "g": "〜する人"}],
+"how": "「描く人」→「画家」",
+"example": {"en": "He is a talented painter.", "ja": "彼は才能のある画家だ。"},
+"note": ""
+},
+{
+"word": "baker",
+"meaning": "パン屋",
+"parts": [{"t": "bake", "g": "焼く"}, {"t": "-er", "g": "〜する人"}],
+"how": "「焼く人」→「パン屋」",
+"example": {"en": "The baker gets up very early.", "ja": "パン屋はとても早く起きる。"},
+"note": "語尾の e を落として -er を付ける。"
+},
+{
+"word": "farmer",
+"meaning": "農家",
+"parts": [{"t": "farm", "g": "農場・耕作する"}, {"t": "-er", "g": "〜する人"}],
+"how": "「耕作する人」→「農家」",
+"example": {"en": "The farmer grows apples and pears.", "ja": "その農家はリンゴとナシを
+
+育てている。"},
+"note": ""
+},
+{
+"word": "dancer",
+"meaning": "ダンサー",
+"parts": [{"t": "dance", "g": "踊る"}, {"t": "-er", "g": "〜する人"}],
+"how": "「踊る人」→「ダンサー」",
+"example": {"en": "She is a graceful dancer.", "ja": "彼女は優雅なダンサーだ。"},
+"note": "語尾の e を落として -er を付ける。"
+},
+{
+"word": "worker",
+"meaning": "労働者",
+"parts": [{"t": "work", "g": "働く"}, {"t": "-er", "g": "〜する人"}],
+"how": "「働く人」→「労働者」",
+"example": {"en": "He is an office worker.", "ja": "彼は会社員だ。"},
+"note": ""
+},
+{
+"word": "reader",
+"meaning": "読者",
+"parts": [{"t": "read", "g": "読む"}, {"t": "-er", "g": "〜する人"}],
+"how": "「読む人」→「読者」",
+"example": {"en": "She is an avid reader.", "ja": "彼女は熱心な読書家だ。"},
+"note": ""
+},
+{
+"word": "winner",
+"meaning": "勝者",
+"parts": [{"t": "win", "g": "勝つ"}, {"t": "-er", "g": "〜する人"}],
+"how": "「勝つ人」→「勝者」",
+"example": {"en": "The winner received a gold medal.", "ja": "勝者は金メダルを
+受け取った。"},
+"note": "n を重ねる。"
+},
+{
+育てている。"},
+"note": ""
+},
+{
+"word": "dancer",
+"meaning": "ダンサー",
+"parts": [{"t": "dance", "g": "踊る"}, {"t": "-er", "g": "〜する人"}],
+"how": "「踊る人」→「ダンサー」",
+"example": {"en": "She is a graceful dancer.", "ja": "彼女は優雅なダンサーだ。"},
+"note": "語尾の e を落として -er を付ける。"
+},
+{
+"word": "worker",
+"meaning": "労働者",
+"parts": [{"t": "work", "g": "働く"}, {"t": "-er", "g": "〜する人"}],
+"how": "「働く人」→「労働者」",
+"example": {"en": "He is an office worker.", "ja": "彼は会社員だ。"},
+"note": ""
+},
+{
+"word": "reader",
+"meaning": "読者",
+"parts": [{"t": "read", "g": "読む"}, {"t": "-er", "g": "〜する人"}],
+"how": "「読む人」→「読者」",
+"example": {"en": "She is an avid reader.", "ja": "彼女は熱心な読書家だ。"},
+"note": ""
+},
+{
+"word": "winner",
+"meaning": "勝者",
+"parts": [{"t": "win", "g": "勝つ"}, {"t": "-er", "g": "〜する人"}],
+"how": "「勝つ人」→「勝者」",
+"example": {"en": "The winner received a gold medal.", "ja": "勝者は金メダルを
+受け取った。"},
+"note": "n を重ねる。"
+},
+{
+
+"word": "speaker",
+"meaning": "話し手",
+"parts": [{"t": "speak", "g": "話す"}, {"t": "-er", "g": "〜する人"}],
+"how": "「話す人」→「話し手」",
+"example": {"en": "The next speaker is a scientist.", "ja": "次の講演者は科学者だ。"},
+"note": "音響機器のスピーカーの意味もあるが、ここでは「人」を優先。"
+},
+{
+"word": "climber",
+"meaning": "登山家",
+"parts": [{"t": "climb", "g": "登る"}, {"t": "-er", "g": "〜する人"}],
+"how": "「登る人」→「登山家」",
+"example": {"en": "The climber reached the top of the mountain.", "ja": "登山家は山頂に
+到達した。"},
+"note": ""
+},
+{
+"word": "inventor",
+"meaning": "発明家",
+"parts": [{"t": "invent", "g": "発明する"}, {"t": "-or", "g": "〜する人"}],
+"how": "「発明する人」→「発明家」",
+"example": {"en": "Edison was a great inventor.", "ja": "エジソンは偉大な発明家だった。"},
+"note": ""
+},
+{
+"word": "director",
+"meaning": "監督",
+"parts": [{"t": "direct", "g": "指示する・演出する"}, {"t": "-or", "g": "〜する人"}],
+"how": "「演出する人」→「監督」",
+"example": {"en": "The film director won an award.", "ja": "その映画監督は賞を受賞した。"},
+"note": ""
+},
+{
+"word": "sailor",
+"meaning": "船員",
+"parts": [{"t": "sail", "g": "航海する"}, {"t": "-or", "g": "〜する人"}],
+"how": "「航海する人」→「船員」",
+"word": "speaker",
+"meaning": "話し手",
+"parts": [{"t": "speak", "g": "話す"}, {"t": "-er", "g": "〜する人"}],
+"how": "「話す人」→「話し手」",
+"example": {"en": "The next speaker is a scientist.", "ja": "次の講演者は科学者だ。"},
+"note": "音響機器のスピーカーの意味もあるが、ここでは「人」を優先。"
+},
+{
+"word": "climber",
+"meaning": "登山家",
+"parts": [{"t": "climb", "g": "登る"}, {"t": "-er", "g": "〜する人"}],
+"how": "「登る人」→「登山家」",
+"example": {"en": "The climber reached the top of the mountain.", "ja": "登山家は山頂に
+到達した。"},
+"note": ""
+},
+{
+"word": "inventor",
+"meaning": "発明家",
+"parts": [{"t": "invent", "g": "発明する"}, {"t": "-or", "g": "〜する人"}],
+"how": "「発明する人」→「発明家」",
+"example": {"en": "Edison was a great inventor.", "ja": "エジソンは偉大な発明家だった。"},
+"note": ""
+},
+{
+"word": "director",
+"meaning": "監督",
+"parts": [{"t": "direct", "g": "指示する・演出する"}, {"t": "-or", "g": "〜する人"}],
+"how": "「演出する人」→「監督」",
+"example": {"en": "The film director won an award.", "ja": "その映画監督は賞を受賞した。"},
+"note": ""
+},
+{
+"word": "sailor",
+"meaning": "船員",
+"parts": [{"t": "sail", "g": "航海する"}, {"t": "-or", "g": "〜する人"}],
+"how": "「航海する人」→「船員」",
+
+"example": {"en": "His grandfather was a sailor.", "ja": "彼の祖父は船員だった。"},
+"note": ""
+},
+{
+"word": "creator",
+"meaning": "創造者",
+"parts": [{"t": "create", "g": "創造する"}, {"t": "-or", "g": "〜する人"}],
+"how": "「創造する人」→「創造者」",
+"example": {"en": "She is the creator of this app.", "ja": "彼女はこのアプリの制作者だ。"},
+"note": "語尾の e を落として -or を付ける。"
+},
+{
+"word": "conductor",
+"meaning": "指揮者",
+"parts": [{"t": "conduct", "g": "指揮する"}, {"t": "-or", "g": "〜する人"}],
+"how": "「指揮する人」→「指揮者」",
+"example": {"en": "The conductor raised his baton.", "ja": "指揮者は指揮棒を上げた。"},
+"note": "「車掌」の意味もあるが、オーケストラの指揮者が絵にしやすい。"
+}
+]
+}
+{
+"suffix": "ly",
+"added": [
+{
+"word": "loudly",
+"meaning": "大声で",
+"parts": [{"t": "loud", "g": "大きな音の"}, {"t": "-ly", "g": "〜のように"}],
+"how": "「大きな音のように」→「大声で」",
+"example": {"en": "He laughed loudly at the joke.", "ja": "彼はその冗談に大声で笑った。"},
+"note": ""
+},
+{
+"word": "quietly",
+"meaning": "静かに",
+"parts": [{"t": "quiet", "g": "静かな"}, {"t": "-ly", "g": "〜のように"}],
+"how": "「静かなように」→「静かに」",
+"example": {"en": "His grandfather was a sailor.", "ja": "彼の祖父は船員だった。"},
+"note": ""
+},
+{
+"word": "creator",
+"meaning": "創造者",
+"parts": [{"t": "create", "g": "創造する"}, {"t": "-or", "g": "〜する人"}],
+"how": "「創造する人」→「創造者」",
+"example": {"en": "She is the creator of this app.", "ja": "彼女はこのアプリの制作者だ。"},
+"note": "語尾の e を落として -or を付ける。"
+},
+{
+"word": "conductor",
+"meaning": "指揮者",
+"parts": [{"t": "conduct", "g": "指揮する"}, {"t": "-or", "g": "〜する人"}],
+"how": "「指揮する人」→「指揮者」",
+"example": {"en": "The conductor raised his baton.", "ja": "指揮者は指揮棒を上げた。"},
+"note": "「車掌」の意味もあるが、オーケストラの指揮者が絵にしやすい。"
+}
+]
+}
+{
+"suffix": "ly",
+"added": [
+{
+"word": "loudly",
+"meaning": "大声で",
+"parts": [{"t": "loud", "g": "大きな音の"}, {"t": "-ly", "g": "〜のように"}],
+"how": "「大きな音のように」→「大声で」",
+"example": {"en": "He laughed loudly at the joke.", "ja": "彼はその冗談に大声で笑った。"},
+"note": ""
+},
+{
+"word": "quietly",
+"meaning": "静かに",
+"parts": [{"t": "quiet", "g": "静かな"}, {"t": "-ly", "g": "〜のように"}],
+"how": "「静かなように」→「静かに」",
+
+"example": {"en": "Please speak quietly in the library.", "ja": "図書館では静かに
+話してください。"},
+"note": ""
+},
+{
+"word": "happily",
+"meaning": "幸せに",
+"parts": [{"t": "happy", "g": "幸せな"}, {"t": "-ly", "g": "〜のように"}],
+"how": "「幸せなように」→「幸せに」",
+"example": {"en": "They lived happily ever after.", "ja": "彼らはその後ずっと幸せに
+暮らした。"},
+"note": "y が i に変わる。"
+},
+{
+"word": "sadly",
+"meaning": "悲しそうに",
+"parts": [{"t": "sad", "g": "悲しい"}, {"t": "-ly", "g": "〜のように"}],
+"how": "「悲しいように」→「悲しそうに」",
+"example": {"en": "She looked sadly out the window.", "ja": "彼女は悲しそうに窓の外を
+見た。"},
+"note": ""
+},
+{
+"word": "easily",
+"meaning": "簡単に",
+"parts": [{"t": "easy", "g": "簡単な"}, {"t": "-ly", "g": "〜のように"}],
+"how": "「簡単なように」→「簡単に」",
+"example": {"en": "I solved the puzzle easily.", "ja": "私はそのパズルを簡単に解いた。"},
+"note": "y が i に変わる。"
+},
+{
+"word": "carefully",
+"meaning": "注意深く",
+"parts": [{"t": "careful", "g": "注意深い"}, {"t": "-ly", "g": "〜のように"}],
+"how": "「注意深いように」→「注意深く」",
+"example": {"en": "Drive carefully on the wet road.", "ja": "濡れた道では注意深く
+運転してください。"},
+"example": {"en": "Please speak quietly in the library.", "ja": "図書館では静かに
+話してください。"},
+"note": ""
+},
+{
+"word": "happily",
+"meaning": "幸せに",
+"parts": [{"t": "happy", "g": "幸せな"}, {"t": "-ly", "g": "〜のように"}],
+"how": "「幸せなように」→「幸せに」",
+"example": {"en": "They lived happily ever after.", "ja": "彼らはその後ずっと幸せに
+暮らした。"},
+"note": "y が i に変わる。"
+},
+{
+"word": "sadly",
+"meaning": "悲しそうに",
+"parts": [{"t": "sad", "g": "悲しい"}, {"t": "-ly", "g": "〜のように"}],
+"how": "「悲しいように」→「悲しそうに」",
+"example": {"en": "She looked sadly out the window.", "ja": "彼女は悲しそうに窓の外を
+見た。"},
+"note": ""
+},
+{
+"word": "easily",
+"meaning": "簡単に",
+"parts": [{"t": "easy", "g": "簡単な"}, {"t": "-ly", "g": "〜のように"}],
+"how": "「簡単なように」→「簡単に」",
+"example": {"en": "I solved the puzzle easily.", "ja": "私はそのパズルを簡単に解いた。"},
+"note": "y が i に変わる。"
+},
+{
+"word": "carefully",
+"meaning": "注意深く",
+"parts": [{"t": "careful", "g": "注意深い"}, {"t": "-ly", "g": "〜のように"}],
+"how": "「注意深いように」→「注意深く」",
+"example": {"en": "Drive carefully on the wet road.", "ja": "濡れた道では注意深く
+運転してください。"},
+
+"note": ""
+},
+{
+"word": "safely",
+"meaning": "安全に",
+"parts": [{"t": "safe", "g": "安全な"}, {"t": "-ly", "g": "〜のように"}],
+"how": "「安全なように」→「安全に」",
+"example": {"en": "We arrived home safely.", "ja": "私たちは無事に家に着いた。"},
+"note": ""
+},
+{
+"word": "suddenly",
+"meaning": "突然",
+"parts": [{"t": "sudden", "g": "突然の"}, {"t": "-ly", "g": "〜のように"}],
+"how": "「突然のように」→「突然」",
+"example": {"en": "Suddenly, it started to rain.", "ja": "突然、雨が降り始めた。"},
+"note": ""
+},
+{
+"word": "angrily",
+"meaning": "怒って",
+"parts": [{"t": "angry", "g": "怒った"}, {"t": "-ly", "g": "〜のように"}],
+"how": "「怒ったように」→「怒って」",
+"example": {"en": "He slammed the door angrily.", "ja": "彼は怒ってドアをバタンと
+閉めた。"},
+"note": "y が i に変わる。"
+},
+{
+"word": "softly",
+"meaning": "柔らかく",
+"parts": [{"t": "soft", "g": "柔らかい"}, {"t": "-ly", "g": "〜のように"}],
+"how": "「柔らかいように」→「柔らかく」",
+"example": {"en": "She spoke softly to the baby.", "ja": "彼女は赤ちゃんに優しく
+話しかけた。"},
+"note": ""
+},
+{
+"note": ""
+},
+{
+"word": "safely",
+"meaning": "安全に",
+"parts": [{"t": "safe", "g": "安全な"}, {"t": "-ly", "g": "〜のように"}],
+"how": "「安全なように」→「安全に」",
+"example": {"en": "We arrived home safely.", "ja": "私たちは無事に家に着いた。"},
+"note": ""
+},
+{
+"word": "suddenly",
+"meaning": "突然",
+"parts": [{"t": "sudden", "g": "突然の"}, {"t": "-ly", "g": "〜のように"}],
+"how": "「突然のように」→「突然」",
+"example": {"en": "Suddenly, it started to rain.", "ja": "突然、雨が降り始めた。"},
+"note": ""
+},
+{
+"word": "angrily",
+"meaning": "怒って",
+"parts": [{"t": "angry", "g": "怒った"}, {"t": "-ly", "g": "〜のように"}],
+"how": "「怒ったように」→「怒って」",
+"example": {"en": "He slammed the door angrily.", "ja": "彼は怒ってドアをバタンと
+閉めた。"},
+"note": "y が i に変わる。"
+},
+{
+"word": "softly",
+"meaning": "柔らかく",
+"parts": [{"t": "soft", "g": "柔らかい"}, {"t": "-ly", "g": "〜のように"}],
+"how": "「柔らかいように」→「柔らかく」",
+"example": {"en": "She spoke softly to the baby.", "ja": "彼女は赤ちゃんに優しく
+話しかけた。"},
+"note": ""
+},
+{
+
+"word": "brightly",
+"meaning": "明るく",
+"parts": [{"t": "bright", "g": "明るい"}, {"t": "-ly", "g": "〜のように"}],
+"how": "「明るいように」→「明るく」",
+"example": {"en": "The sun was shining brightly.", "ja": "太陽が明るく輝いていた。"},
+"note": ""
+},
+{
+"word": "clearly",
+"meaning": "はっきりと",
+"parts": [{"t": "clear", "g": "明確な"}, {"t": "-ly", "g": "〜のように"}],
+"how": "「明確なように」→「はっきりと」",
+"example": {"en": "I can see the mountain clearly today.", "ja": "今日は山がはっきり
+見える。"},
+"note": ""
+},
+{
+"word": "heavily",
+"meaning": "激しく",
+"parts": [{"t": "heavy", "g": "重い・激しい"}, {"t": "-ly", "g": "〜のように"}],
+"how": "「激しいように」→「激しく」",
+"example": {"en": "It is raining heavily outside.", "ja": "外は激しく雨が降っている。"},
+"note": "y が i に変わる。"
+},
+{
+"word": "lightly",
+"meaning": "軽く",
+"parts": [{"t": "light", "g": "軽い"}, {"t": "-ly", "g": "〜のように"}],
+"how": "「軽いように」→「軽く」",
+"example": {"en": "She tapped him lightly on the shoulder.", "ja": "彼女は彼の肩を軽く
+たたいた。"},
+"note": ""
+},
+{
+"word": "tightly",
+"meaning": "きつく",
+"parts": [{"t": "tight", "g": "きつい"}, {"t": "-ly", "g": "〜のように"}],
+"word": "brightly",
+"meaning": "明るく",
+"parts": [{"t": "bright", "g": "明るい"}, {"t": "-ly", "g": "〜のように"}],
+"how": "「明るいように」→「明るく」",
+"example": {"en": "The sun was shining brightly.", "ja": "太陽が明るく輝いていた。"},
+"note": ""
+},
+{
+"word": "clearly",
+"meaning": "はっきりと",
+"parts": [{"t": "clear", "g": "明確な"}, {"t": "-ly", "g": "〜のように"}],
+"how": "「明確なように」→「はっきりと」",
+"example": {"en": "I can see the mountain clearly today.", "ja": "今日は山がはっきり
+見える。"},
+"note": ""
+},
+{
+"word": "heavily",
+"meaning": "激しく",
+"parts": [{"t": "heavy", "g": "重い・激しい"}, {"t": "-ly", "g": "〜のように"}],
+"how": "「激しいように」→「激しく」",
+"example": {"en": "It is raining heavily outside.", "ja": "外は激しく雨が降っている。"},
+"note": "y が i に変わる。"
+},
+{
+"word": "lightly",
+"meaning": "軽く",
+"parts": [{"t": "light", "g": "軽い"}, {"t": "-ly", "g": "〜のように"}],
+"how": "「軽いように」→「軽く」",
+"example": {"en": "She tapped him lightly on the shoulder.", "ja": "彼女は彼の肩を軽く
+たたいた。"},
+"note": ""
+},
+{
+"word": "tightly",
+"meaning": "きつく",
+"parts": [{"t": "tight", "g": "きつい"}, {"t": "-ly", "g": "〜のように"}],
+
+"how": "「きついように」→「きつく」",
+"example": {"en": "Hold the rope tightly.", "ja": "ロープをしっかり握って。"},
+"note": ""
+},
+{
+"word": "politely",
+"meaning": "丁寧に",
+"parts": [{"t": "polite", "g": "丁寧な"}, {"t": "-ly", "g": "〜のように"}],
+"how": "「丁寧なように」→「丁寧に」",
+"example": {"en": "He asked for directions politely.", "ja": "彼は丁寧に道を尋ねた。"},
+"note": ""
+},
+{
+"word": "lovely",
+"meaning": "可愛らしい",
+"parts": [{"t": "love", "g": "愛"}, {"t": "-ly", "g": "〜のような"}],
+"how": "「愛のような」→「可愛らしい」",
+"example": {"en": "What a lovely dress!", "ja": "なんて可愛らしいドレスなんでしょう！"},
+"note": "-ly が付いても形容詞のまま（副詞ではない）。"
+},
+{
+"word": "lonely",
+"meaning": "寂しい",
+"parts": [{"t": "lone", "g": "一人の"}, {"t": "-ly", "g": "〜のような"}],
+"how": "「一人のような」→「寂しい」",
+"example": {"en": "He felt lonely in the big city.", "ja": "彼は大きな街で寂しさを感じた。"},
+"note": "-ly が付いても形容詞のまま（副詞ではない）。"
+},
+{
+"word": "lively",
+"meaning": "活気のある",
+"parts": [{"t": "live", "g": "生きている"}, {"t": "-ly", "g": "〜のような"}],
+"how": "「生きているような」→「活気のある」",
+"example": {"en": "The market is very lively on Sundays.", "ja": "日曜日の市場はとても活気が
+ある。"},
+"note": "-ly が付いても形容詞のまま（副詞ではない）。"
+},
+"how": "「きついように」→「きつく」",
+"example": {"en": "Hold the rope tightly.", "ja": "ロープをしっかり握って。"},
+"note": ""
+},
+{
+"word": "politely",
+"meaning": "丁寧に",
+"parts": [{"t": "polite", "g": "丁寧な"}, {"t": "-ly", "g": "〜のように"}],
+"how": "「丁寧なように」→「丁寧に」",
+"example": {"en": "He asked for directions politely.", "ja": "彼は丁寧に道を尋ねた。"},
+"note": ""
+},
+{
+"word": "lovely",
+"meaning": "可愛らしい",
+"parts": [{"t": "love", "g": "愛"}, {"t": "-ly", "g": "〜のような"}],
+"how": "「愛のような」→「可愛らしい」",
+"example": {"en": "What a lovely dress!", "ja": "なんて可愛らしいドレスなんでしょう！"},
+"note": "-ly が付いても形容詞のまま（副詞ではない）。"
+},
+{
+"word": "lonely",
+"meaning": "寂しい",
+"parts": [{"t": "lone", "g": "一人の"}, {"t": "-ly", "g": "〜のような"}],
+"how": "「一人のような」→「寂しい」",
+"example": {"en": "He felt lonely in the big city.", "ja": "彼は大きな街で寂しさを感じた。"},
+"note": "-ly が付いても形容詞のまま（副詞ではない）。"
+},
+{
+"word": "lively",
+"meaning": "活気のある",
+"parts": [{"t": "live", "g": "生きている"}, {"t": "-ly", "g": "〜のような"}],
+"how": "「生きているような」→「活気のある」",
+"example": {"en": "The market is very lively on Sundays.", "ja": "日曜日の市場はとても活気が
+ある。"},
+"note": "-ly が付いても形容詞のまま（副詞ではない）。"
+},
+
+{
+"word": "weekly",
+"meaning": "毎週の",
+"parts": [{"t": "week", "g": "週"}, {"t": "-ly", "g": "〜ごとの"}],
+"how": "「週ごとの」→「毎週の」",
+"example": {"en": "We have a weekly meeting on Monday.", "ja": "私たちは月曜日に週例の
+会議がある。"},
+"note": "-ly が付いても形容詞のまま（副詞の用法もある）。"
+}
+]
+}
+{
+"suffix": "y",
+"added": [
+{
+"word": "windy",
+"meaning": "風の強い",
+"parts": [{"t": "wind", "g": "風"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「風の多い」→「風の強い」",
+"example": {"en": "It is very windy today.", "ja": "今日はとても風が強い。"},
+"note": ""
+},
+{
+"word": "snowy",
+"meaning": "雪の降る",
+"parts": [{"t": "snow", "g": "雪"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「雪の多い」→「雪の降る」",
+"example": {"en": "We had a snowy winter last year.", "ja": "昨年は雪の多い冬だった。"},
+"note": ""
+},
+{
+"word": "foggy",
+"meaning": "霧の濃い",
+"parts": [{"t": "fog", "g": "霧"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「霧の多い」→「霧の濃い」",
+"example": {"en": "It was a foggy morning.", "ja": "霧の濃い朝だった。"},
+"note": "g を重ねる。"
+{
+"word": "weekly",
+"meaning": "毎週の",
+"parts": [{"t": "week", "g": "週"}, {"t": "-ly", "g": "〜ごとの"}],
+"how": "「週ごとの」→「毎週の」",
+"example": {"en": "We have a weekly meeting on Monday.", "ja": "私たちは月曜日に週例の
+会議がある。"},
+"note": "-ly が付いても形容詞のまま（副詞の用法もある）。"
+}
+]
+}
+{
+"suffix": "y",
+"added": [
+{
+"word": "windy",
+"meaning": "風の強い",
+"parts": [{"t": "wind", "g": "風"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「風の多い」→「風の強い」",
+"example": {"en": "It is very windy today.", "ja": "今日はとても風が強い。"},
+"note": ""
+},
+{
+"word": "snowy",
+"meaning": "雪の降る",
+"parts": [{"t": "snow", "g": "雪"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「雪の多い」→「雪の降る」",
+"example": {"en": "We had a snowy winter last year.", "ja": "昨年は雪の多い冬だった。"},
+"note": ""
+},
+{
+"word": "foggy",
+"meaning": "霧の濃い",
+"parts": [{"t": "fog", "g": "霧"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「霧の多い」→「霧の濃い」",
+"example": {"en": "It was a foggy morning.", "ja": "霧の濃い朝だった。"},
+"note": "g を重ねる。"
+
+},
+{
+"word": "stormy",
+"meaning": "嵐の",
+"parts": [{"t": "storm", "g": "嵐"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「嵐の多い」→「嵐の」",
+"example": {"en": "The sea became stormy.", "ja": "海は嵐になった。"},
+"note": ""
+},
+{
+"word": "icy",
+"meaning": "氷で覆われた",
+"parts": [{"t": "ice", "g": "氷"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「氷の多い」→「氷で覆われた」",
+"example": {"en": "Be careful, the road is icy.", "ja": "気をつけて、道が凍結しているよ。"},
+"note": "語尾の e を落として -y を付ける。"
+},
+{
+"word": "dirty",
+"meaning": "汚れた",
+"parts": [{"t": "dirt", "g": "汚れ・土"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「汚れの多い」→「汚れた」",
+"example": {"en": "Your shoes are very dirty.", "ja": "あなたの靴はとても汚れている。"},
+"note": ""
+},
+{
+"word": "dusty",
+"meaning": "ほこりっぽい",
+"parts": [{"t": "dust", "g": "ほこり"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「ほこりの多い」→「ほこりっぽい」",
+"example": {"en": "The old books were very dusty.", "ja": "古い本はとても
+ほこりっぽかった。"},
+"note": ""
+},
+{
+"word": "messy",
+"meaning": "散らかった",
+},
+{
+"word": "stormy",
+"meaning": "嵐の",
+"parts": [{"t": "storm", "g": "嵐"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「嵐の多い」→「嵐の」",
+"example": {"en": "The sea became stormy.", "ja": "海は嵐になった。"},
+"note": ""
+},
+{
+"word": "icy",
+"meaning": "氷で覆われた",
+"parts": [{"t": "ice", "g": "氷"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「氷の多い」→「氷で覆われた」",
+"example": {"en": "Be careful, the road is icy.", "ja": "気をつけて、道が凍結しているよ。"},
+"note": "語尾の e を落として -y を付ける。"
+},
+{
+"word": "dirty",
+"meaning": "汚れた",
+"parts": [{"t": "dirt", "g": "汚れ・土"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「汚れの多い」→「汚れた」",
+"example": {"en": "Your shoes are very dirty.", "ja": "あなたの靴はとても汚れている。"},
+"note": ""
+},
+{
+"word": "dusty",
+"meaning": "ほこりっぽい",
+"parts": [{"t": "dust", "g": "ほこり"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「ほこりの多い」→「ほこりっぽい」",
+"example": {"en": "The old books were very dusty.", "ja": "古い本はとても
+ほこりっぽかった。"},
+"note": ""
+},
+{
+"word": "messy",
+"meaning": "散らかった",
+
+"parts": [{"t": "mess", "g": "混乱・散らかり"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「散らかりの多い」→「散らかった」",
+"example": {"en": "My room is a bit messy.", "ja": "私の部屋は少し散らかっている。"},
+"note": ""
+},
+{
+"word": "noisy",
+"meaning": "うるさい",
+"parts": [{"t": "noise", "g": "騒音"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「騒音の多い」→「うるさい」",
+"example": {"en": "The restaurant was too noisy.", "ja": "そのレストランはうるさすぎた。"},
+"note": "語尾の e を落として -y を付ける。"
+},
+{
+"word": "spicy",
+"meaning": "辛い",
+"parts": [{"t": "spice", "g": "香辛料"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「香辛料の多い」→「辛い」",
+"example": {"en": "I love spicy curry.", "ja": "私は辛いカレーが大好きだ。"},
+"note": "語尾の e を落として -y を付ける。"
+},
+{
+"word": "salty",
+"meaning": "塩辛い",
+"parts": [{"t": "salt", "g": "塩"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「塩の多い」→「塩辛い」",
+"example": {"en": "This soup is too salty.", "ja": "このスープは塩辛すぎる。"},
+"note": ""
+},
+{
+"word": "juicy",
+"meaning": "汁気の多い",
+"parts": [{"t": "juice", "g": "果汁"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「果汁の多い」→「汁気の多い」",
+"example": {"en": "This orange is very juicy.", "ja": "このオレンジはとてもジューシーだ。"},
+"note": "語尾の e を落として -y を付ける。"
+},
+"parts": [{"t": "mess", "g": "混乱・散らかり"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「散らかりの多い」→「散らかった」",
+"example": {"en": "My room is a bit messy.", "ja": "私の部屋は少し散らかっている。"},
+"note": ""
+},
+{
+"word": "noisy",
+"meaning": "うるさい",
+"parts": [{"t": "noise", "g": "騒音"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「騒音の多い」→「うるさい」",
+"example": {"en": "The restaurant was too noisy.", "ja": "そのレストランはうるさすぎた。"},
+"note": "語尾の e を落として -y を付ける。"
+},
+{
+"word": "spicy",
+"meaning": "辛い",
+"parts": [{"t": "spice", "g": "香辛料"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「香辛料の多い」→「辛い」",
+"example": {"en": "I love spicy curry.", "ja": "私は辛いカレーが大好きだ。"},
+"note": "語尾の e を落として -y を付ける。"
+},
+{
+"word": "salty",
+"meaning": "塩辛い",
+"parts": [{"t": "salt", "g": "塩"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「塩の多い」→「塩辛い」",
+"example": {"en": "This soup is too salty.", "ja": "このスープは塩辛すぎる。"},
+"note": ""
+},
+{
+"word": "juicy",
+"meaning": "汁気の多い",
+"parts": [{"t": "juice", "g": "果汁"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「果汁の多い」→「汁気の多い」",
+"example": {"en": "This orange is very juicy.", "ja": "このオレンジはとてもジューシーだ。"},
+"note": "語尾の e を落として -y を付ける。"
+},
+
+{
+"word": "healthy",
+"meaning": "健康な",
+"parts": [{"t": "health", "g": "健康"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「健康に満ちた」→「健康な」",
+"example": {"en": "Eating vegetables keeps you healthy.", "ja": "野菜を食べると健康を
+保てる。"},
+"note": ""
+},
+{
+"word": "sleepy",
+"meaning": "眠い",
+"parts": [{"t": "sleep", "g": "眠り"}, {"t": "-y", "g": "〜らしい"}],
+"how": "「眠りらしい」→「眠い」",
+"example": {"en": "I feel sleepy after lunch.", "ja": "昼食の後、眠くなる。"},
+"note": ""
+},
+{
+"word": "lucky",
+"meaning": "幸運な",
+"parts": [{"t": "luck", "g": "運"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「運の多い」→「幸運な」",
+"example": {"en": "You are very lucky to find it.", "ja": "それを見つけられてとても
+幸運だね。"},
+"note": ""
+},
+{
+"word": "funny",
+"meaning": "面白い",
+"parts": [{"t": "fun", "g": "楽しみ"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「楽しみの多い」→「面白い」",
+"example": {"en": "That movie was really funny.", "ja": "その映画は本当に面白かった。"},
+"note": "n を重ねる。"
+},
+{
+"word": "muddy",
+"meaning": "泥だらけの",
+{
+"word": "healthy",
+"meaning": "健康な",
+"parts": [{"t": "health", "g": "健康"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「健康に満ちた」→「健康な」",
+"example": {"en": "Eating vegetables keeps you healthy.", "ja": "野菜を食べると健康を
+保てる。"},
+"note": ""
+},
+{
+"word": "sleepy",
+"meaning": "眠い",
+"parts": [{"t": "sleep", "g": "眠り"}, {"t": "-y", "g": "〜らしい"}],
+"how": "「眠りらしい」→「眠い」",
+"example": {"en": "I feel sleepy after lunch.", "ja": "昼食の後、眠くなる。"},
+"note": ""
+},
+{
+"word": "lucky",
+"meaning": "幸運な",
+"parts": [{"t": "luck", "g": "運"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「運の多い」→「幸運な」",
+"example": {"en": "You are very lucky to find it.", "ja": "それを見つけられてとても
+幸運だね。"},
+"note": ""
+},
+{
+"word": "funny",
+"meaning": "面白い",
+"parts": [{"t": "fun", "g": "楽しみ"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「楽しみの多い」→「面白い」",
+"example": {"en": "That movie was really funny.", "ja": "その映画は本当に面白かった。"},
+"note": "n を重ねる。"
+},
+{
+"word": "muddy",
+"meaning": "泥だらけの",
+
+"parts": [{"t": "mud", "g": "泥"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「泥の多い」→「泥だらけの」",
+"example": {"en": "The dog came back with muddy paws.", "ja": "犬は泥だらけの足で
+戻ってきた。"},
+"note": "d を重ねる。"
+},
+{
+"word": "rusty",
+"meaning": "さびた",
+"parts": [{"t": "rust", "g": "さび"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「さびの多い」→「さびた」",
+"example": {"en": "The old bicycle is rusty.", "ja": "その古い自転車はさびている。"},
+"note": ""
+},
+{
+"word": "hairy",
+"meaning": "毛深い",
+"parts": [{"t": "hair", "g": "毛"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「毛の多い」→「毛深い」",
+"example": {"en": "It was a big hairy spider.", "ja": "それは大きく毛深いクモだった。"},
+"note": ""
+},
+{
+"word": "rocky",
+"meaning": "岩だらけの",
+"parts": [{"t": "rock", "g": "岩"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「岩の多い」→「岩だらけの」",
+"example": {"en": "We walked along the rocky coast.", "ja": "私たちは岩だらけの海岸を
+歩いた。"},
+"note": ""
+}
+]
+}
+確認表
+"parts": [{"t": "mud", "g": "泥"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「泥の多い」→「泥だらけの」",
+"example": {"en": "The dog came back with muddy paws.", "ja": "犬は泥だらけの足で
+戻ってきた。"},
+"note": "d を重ねる。"
+},
+{
+"word": "rusty",
+"meaning": "さびた",
+"parts": [{"t": "rust", "g": "さび"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「さびの多い」→「さびた」",
+"example": {"en": "The old bicycle is rusty.", "ja": "その古い自転車はさびている。"},
+"note": ""
+},
+{
+"word": "hairy",
+"meaning": "毛深い",
+"parts": [{"t": "hair", "g": "毛"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「毛の多い」→「毛深い」",
+"example": {"en": "It was a big hairy spider.", "ja": "それは大きく毛深いクモだった。"},
+"note": ""
+},
+{
+"word": "rocky",
+"meaning": "岩だらけの",
+"parts": [{"t": "rock", "g": "岩"}, {"t": "-y", "g": "〜の多い"}],
+"how": "「岩の多い」→「岩だらけの」",
+"example": {"en": "We walked along the rocky coast.", "ja": "私たちは岩だらけの海岸を
+歩いた。"},
+"note": ""
+}
+]
+}
+確認表
+
+接尾
+辞
+追加
+語数
+絵にしにくい単語と理由
+分解が不確かな単語と理由
+-ful
+20語
+・wonderful（抽象的な評価）
+・peaceful（抽象的な状態）
+・hopeful（内面的な感情）
+・thoughtful（内面的な性質）
+・grateful（基部 grate が現代英語で単独で
+は使われないラテン語由来の語幹のため）
+-less
+20語
+・hopeless（内面的な状態）
+・worthless（抽象的な価値）
+・meaningless（抽象的な概
+なし
+接尾
+辞
+追加
+語数
+絵にしにくい単語と理由
+分解が不確かな単語と理由
+-ful
+20語
+・wonderful（抽象的な評価）
+・peaceful（抽象的な状態）
+・hopeful（内面的な感情）
+・thoughtful（内面的な性質）
+・grateful（基部 grate が現代英語で単独で
+は使われないラテン語由来の語幹のため）
+-less
+20語
+・hopeless（内面的な状態）
+・worthless（抽象的な価値）
+・meaningless（抽象的な概
+なし

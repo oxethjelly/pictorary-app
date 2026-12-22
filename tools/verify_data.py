@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Verify pictogram-vocab-app data.json.
 
-v1.3.0 (3級 7 prefixes, 148 words + 準2級 20 prefixes, 413 words;
-total 27 prefixes, 561 words: 78 video + 483 added).
-New in v1.3.0: per-word corpus fields level / freqRank / freqBand
-(CEFR-J Wordlist v1.5 + NGSL 1.2; see tools/enrich_corpus.py) and
-meta.corpusNote. Every other word field is byte-identical to
-tools/data-v1.2.0.json; meta is identical except version + corpusNote.
+v1.4.0 (3級 7 prefixes, 148 words + 準2級 20 prefixes, 413 words +
+10 3級 suffixes, 225 words; total 37 packs, 786 words: 107 video +
+679 added).
+New in v1.4.0: the `suffixes` array (kind 'suffix', stars 1) with its
+own next chain; per-word corpus fields on the new words (same CEFR-J +
+NGSL join as v1.3.0). The 27 prefixes are byte-identical to
+tools/data-v1.3.0.json.
 
 3級 part (unchanged from v1.1.0):
   * 7 prefixes byte-identical to tools/data-v1.1.0.json
@@ -33,6 +34,23 @@ tools/data-v1.2.0.json; meta is identical except version + corpusNote.
     exist yet); structural checks only, plus the poster/train
     replacements (post video == postpone/postgame/postwar; trans video
     == transfer/translate/transport).
+
+3級 suffix part (new in v1.4.0):
+  * per-suffix word counts == expected (see EXPECTED_COUNTS_SUF)
+  * video words first: exactly 3 per suffix, except suf-less which has 2
+  * every word has >= 1 example; every picto file and every
+    prefix-suf-*.png exists; kind == 'suffix', stars == 1
+  * no word / meaning duplicates within a suffix
+  * next chain: ful→less→er-or→ly→y→ish→en→ness→ment→ous→null
+  * run1A video words (5 suffixes WITH videos): Method A'' — v3a suffix
+    scripts (gemini-roadmaps/grade3/v3a-suffix-5/*-script-v2.md):
+    each word + meaning appears in the S3/S4/S5 introduction lines;
+    each decomposition base text appears in the diagram notes.
+    Example sentences are app-written standard examples (the suffix
+    videos contain no example cards) — structural check only.
+  * run1B video words: dictionary-only verification (no scripts/ASR
+    exist yet); structural checks only, plus the ish replacement
+    (ish video == childish/foolish/selfish; English/Spanish dropped).
 
 Known exception: mislead's example "Don't be misled by appearances."
 contains 'misled', not the substring 'mislead'.
@@ -70,6 +88,27 @@ PRE2_CHAIN = ['pre2-co', 'pre2-de', 'pre2-en', 'pre2-ex', 'pre2-extra',
               'pre2-mono', 'pre2-multi', 'pre2-non', 'pre2-post',
               'pre2-pro', 'pre2-semi', 'pre2-sub', 'pre2-tele',
               'pre2-trans', 'pre2-tri', 'pre2-uni']
+# --- v1.4.0: 3級 suffixes ---
+EXPECTED_COUNTS_SUF = {
+    'suf-ful': 22, 'suf-less': 22, 'suf-er-or': 23, 'suf-ly': 23,
+    'suf-y': 23, 'suf-ish': 21, 'suf-en': 23, 'suf-ness': 23,
+    'suf-ment': 23, 'suf-ous': 22,
+}
+VIDEO_COUNTS_SUF = {k: (2 if k == 'suf-less' else 3)
+                    for k in EXPECTED_COUNTS_SUF}
+SUF_CHAIN = ['suf-ful', 'suf-less', 'suf-er-or', 'suf-ly', 'suf-y',
+             'suf-ish', 'suf-en', 'suf-ness', 'suf-ment', 'suf-ous']
+# run1A video words (fixed from the v3a suffix scripts + brief).
+RUN1A_SUF_VIDEO = {
+    'suf-ful': ['helpful', 'careful', 'beautiful'],
+    'suf-less': ['careless', 'useless'],
+    'suf-er-or': ['teacher', 'singer', 'visitor'],
+    'suf-ly': ['quickly', 'slowly', 'friendly'],
+    'suf-y': ['rainy', 'sunny', 'cloudy'],
+}
+# v3a suffix script file slug per suffix (for the Method A'' check).
+V3A_SUF = {'suf-ful': 'ful', 'suf-less': 'less', 'suf-er-or': 'er-or',
+           'suf-ly': 'ly', 'suf-y': 'y'}
 RUN1 = {'pre2-co': 'co-con', 'pre2-de': 'de', 'pre2-en': 'en-em',
         'pre2-ex': 'ex', 'pre2-extra': 'extra', 'pre2-mis': 'mis',
         'pre2-with': 'with'}
@@ -264,11 +303,15 @@ def structural_checks(p, expected_count, expected_video, tag):
 
 def main():
     prefixes = DATA['prefixes']
+    suffixes = DATA.get('suffixes', [])
     by_id = {p['id']: p for p in prefixes}
+    by_id.update({p['id']: p for p in suffixes})
     check(len(prefixes) == 27, f'prefix count == 27 (got {len(prefixes)})')
-    check(len(set(by_id)) == len(prefixes), 'prefix ids unique')
-    check(DATA.get('meta', {}).get('version') == '1.3.0',
-          f"meta.version == 1.3.0 (got {DATA.get('meta', {}).get('version')!r})")
+    check(len(suffixes) == 10, f'suffix count == 10 (got {len(suffixes)})')
+    check(len(set(by_id)) == len(prefixes) + len(suffixes),
+          'pack ids unique across prefixes + suffixes')
+    check(DATA.get('meta', {}).get('version') == '1.4.0',
+          f"meta.version == 1.4.0 (got {DATA.get('meta', {}).get('version')!r})")
     check(DATA.get('meta', {}).get('gradeLabel') == '英検3級・準2級',
           f"meta.gradeLabel == 英検3級・準2級 (got {DATA.get('meta', {}).get('gradeLabel')!r})")
 
@@ -286,8 +329,11 @@ def main():
     check(walk('inter') == ['inter', 'down', 'a', 'under', 'pro', 'cent', 'up'],
           '3級 next chain == inter→down→a→under→pro→cent→up')
     check(walk('pre2-co') == PRE2_CHAIN, 'pre2 next chain == co→…→uni')
+    check(walk('suf-ful') == SUF_CHAIN,
+          'suffix next chain == ful→less→er-or→ly→y→ish→en→ness→ment→ous')
     check(by_id['up']['next'] is None, '3級 chain end: up.next is null')
     check(by_id['pre2-uni']['next'] is None, 'pre2 chain end: uni.next is null')
+    check(by_id['suf-ous']['next'] is None, 'suffix chain end: ous.next is null')
 
     # --- 3級: byte-identical to v1.1.0 + structure + Method A/B ---
     print('== 3級 (v1.1.0) ==')
@@ -410,6 +456,34 @@ def main():
     check(total_video + total_pre2_video == 78,
           f'grand total video words == 78 (got {total_video + total_pre2_video})')
 
+    # --- 3級 suffix structure (new in v1.4.0) ---
+    print('== 3級 suffix structure ==')
+    total_suf = 0
+    total_suf_video = 0
+    for pid in SUF_CHAIN:
+        p = by_id[pid]
+        check(p.get('kind') == 'suffix',
+              f'{pid}: kind == suffix (got {p.get("kind")!r})')
+        check(p.get('stars') == 1,
+              f'{pid}: stars == 1 (got {p.get("stars")!r})')
+        check(p.get('picto') == f'prefix-{pid}',
+              f'{pid}: picto == prefix-{pid} (got {p.get("picto")!r})')
+        check(picto_ok(p.get('picto', '')),
+              f'{pid}: suffix thumbnail prefix-{pid}.png exists')
+        check('examples' not in p, f'{pid}: prefix.examples removed')
+        n, v = structural_checks(p, EXPECTED_COUNTS_SUF[pid],
+                                 VIDEO_COUNTS_SUF[pid], 'suf')
+        total_suf += n
+        total_suf_video += v
+    check(total_suf == 225, f'suffix total words == 225 (got {total_suf})')
+    check(total_suf_video == 29,
+          f'suffix total video words == 29 (got {total_suf_video})')
+    check(total_words + total_pre2 + total_suf == 786,
+          f'grand total words == 786 (got {total_words + total_pre2 + total_suf})')
+    check(total_video + total_pre2_video + total_suf_video == 107,
+          f'grand total video words == 107 '
+          f'(got {total_video + total_pre2_video + total_suf_video})')
+
     # --- v1.3.0 corpus fields: types, CSV join, coverage, byte-identity ---
     print('== v1.3.0 corpus (CEFR-J + NGSL) ==')
     note = DATA.get('meta', {}).get('corpusNote', '')
@@ -422,7 +496,7 @@ def main():
     levels, ranks = load_corpus()
     check(len(levels) == 6863, f'CEFR-J lowest-level headwords == 6863 (got {len(levels)})')
     check(len(ranks) == 2809, f'NGSL words == 2809 (got {len(ranks)})')
-    all_words = [w for p in prefixes for w in p['words']]
+    all_words = [w for p in prefixes + suffixes for w in p['words']]
     n_cefr = n_ngsl = n_both = n_neither = 0
     n_v_cefr = n_v_ngsl = n_v_both = n_v_neither = 0
     for w in all_words:
@@ -452,11 +526,11 @@ def main():
         if w.get('video'):
             n_v_cefr += has_c; n_v_ngsl += has_n
             n_v_both += has_c and has_n; n_v_neither += not has_c and not has_n
-    check((n_cefr, n_ngsl, n_both, n_neither) == (182, 101, 98, 376),
-          f'coverage all == CEFR 182 / NGSL 101 / both 98 / neither 376 '
+    check((n_cefr, n_ngsl, n_both, n_neither) == (342, 166, 163, 441),
+          f'coverage all == CEFR 342 / NGSL 166 / both 163 / neither 441 '
           f'(got {n_cefr} / {n_ngsl} / {n_both} / {n_neither})')
-    check((n_v_cefr, n_v_ngsl, n_v_both, n_v_neither) == (57, 31, 29, 19),
-          f'coverage video == CEFR 57 / NGSL 31 / both 29 / neither 19 '
+    check((n_v_cefr, n_v_ngsl, n_v_both, n_v_neither) == (84, 47, 45, 21),
+          f'coverage video == CEFR 84 / NGSL 47 / both 45 / neither 21 '
           f'(got {n_v_cefr} / {n_v_ngsl} / {n_v_both} / {n_v_neither})')
     check(f'CEFR {n_cefr}語' in note and f'NGSL {n_ngsl}語' in note
           and f'両方 {n_both}語' in note and f'どちらもなし {n_neither}語' in note,
@@ -465,18 +539,33 @@ def main():
     old120 = load_v120()
     if old120 is not None:
         old120_meta = dict(old120.get('meta', {}))
-        new_meta = dict(DATA.get('meta', {}))
         check(old120_meta.get('version') == '1.2.0',
               'reference data.json is v1.2.0')
-        check(new_meta.get('version') == '1.3.0'
-              and set(new_meta) == set(old120_meta) | {'corpusNote'}
-              and all(new_meta[k] == old120_meta[k]
-                      for k in old120_meta if k != 'version'),
-              'meta identical to v1.2.0 except version + corpusNote')
         old120_by_id = {p['id']: p for p in old120['prefixes']}
         for pid, op in old120_by_id.items():
             check(strip_corpus(by_id.get(pid)) == op,
                   f'{pid}: byte-identical to v1.2.0 (ignoring corpus fields)')
+    # v1.4.0: the 27 prefixes are byte-identical to v1.3.0 (exact,
+    # including corpus fields — the enrich join is deterministic).
+    ref130 = APP / 'tools' / 'data-v1.3.0.json'
+    if not ref130.exists():
+        check(False, 'v1.3.0 reference tools/data-v1.3.0.json missing')
+    else:
+        old130 = json.loads(ref130.read_text(encoding='utf-8'))
+        check(old130.get('meta', {}).get('version') == '1.3.0',
+              'reference data.json is v1.3.0')
+        old130_by_id = {p['id']: p for p in old130['prefixes']}
+        for pid, op in old130_by_id.items():
+            check(by_id.get(pid) == op,
+                  f'{pid}: byte-identical to v1.3.0')
+    # meta: version 1.4.0; source/verifyNote/corpusNote are the new
+    # v1.4.0 texts (corpusNote coverage numbers checked above).
+    check(DATA.get('meta', {}).get('version') == '1.4.0',
+          'meta.version == 1.4.0')
+    check('3級接尾辞拡張' in DATA.get('meta', {}).get('source', ''),
+          'meta.source mentions the 3級 suffix expansion')
+    check('3級接尾辞' in DATA.get('meta', {}).get('verifyNote', ''),
+          'meta.verifyNote mentions the 3級 suffix decisions')
 
     # poster/train replacements (run2/run3 video words)
     check([w['word'] for w in by_id['pre2-post']['words'][:3]]
@@ -593,6 +682,46 @@ def main():
         p = by_id[pid]
         video = [w for w in p['words'] if w.get('video') is True]
         check(len(video) == VIDEO_COUNTS_PRE2[pid],
+              f'{pid}: {len(video)} video words flagged')
+        check(all(w.get('picto') and picto_ok(w['picto']) for w in video),
+              f'{pid}: video pictograms exist')
+
+    # --- v1.4.0 run1A suffix video words: Method A'' (v3a scripts) ---
+    print('== run1A suffix video words (Method A\'\') ==')
+    notes.append('run1A suffix video example sentences are app-written '
+                 'standard examples (the v3a suffix videos contain no '
+                 'example cards); structural check only for examples.')
+    v3a_dir = Path.home() / 'workspace/goals/youtube/gemini-roadmaps/grade3/v3a-suffix-5'
+    for pid, slug in V3A_SUF.items():
+        p = by_id[pid]
+        script = (v3a_dir / f'bonus-short-scbt-grade3-{slug}-script-v2.md').read_text(encoding='utf-8')
+        video = [w for w in p['words'] if w.get('video') is True]
+        check([w['word'] for w in video] == RUN1A_SUF_VIDEO[pid],
+              f'{pid}: video words == {RUN1A_SUF_VIDEO[pid]}')
+        for w in video:
+            # S3/S4/S5 introduction lines name the word + meaning.
+            check(w['word'] in script and w['meaning'] in script,
+                  f'{pid}/{w["word"]}: word + meaning in the v3a script')
+            # Diagram notes name each decomposition base text.
+            for pt in w['parts']:
+                base = pt['t'].rstrip('-')
+                check(base in script,
+                      f'{pid}/{w["word"]}: part base {base!r} in the v3a script')
+
+    # --- v1.4.0 run1B suffix video words: dictionary-only + ish check ---
+    print('== run1B suffix video words (dictionary-only) ==')
+    notes.append('run1B suffix video words verified against dictionaries '
+                 'only (no scripts/ASR exist yet); Eiken-grade re-check is '
+                 'owed at future video production.')
+    check([w['word'] for w in by_id['suf-ish']['words'][:3]]
+          == ['childish', 'foolish', 'selfish'],
+          'suf-ish video == childish/foolish/selfish (English/Spanish replaced)')
+    for pid in SUF_CHAIN:
+        if pid in V3A_SUF:
+            continue
+        p = by_id[pid]
+        video = [w for w in p['words'] if w.get('video') is True]
+        check(len(video) == VIDEO_COUNTS_SUF[pid],
               f'{pid}: {len(video)} video words flagged')
         check(all(w.get('picto') and picto_ok(w['picto']) for w in video),
               f'{pid}: video pictograms exist')

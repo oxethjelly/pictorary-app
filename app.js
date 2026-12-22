@@ -41,13 +41,23 @@ function shuffle(arr) {
   }
   return a;
 }
-function prefixById(id) { return DATA.prefixes.find(p => p.id === id); }
+function packById(id) {
+  return DATA.prefixes.find(p => p.id === id)
+    || (DATA.suffixes || []).find(p => p.id === id);
+}
+function prefixById(id) { return packById(id); }
 function isPre2(prefix) { return prefix.id.startsWith('pre2-'); }
+function isSuffix(pack) { return pack.kind === 'suffix'; }
 /* 難易度（星5つ形式）：3級パック ★1、準2級パック ★2。
  * マッピング（将来の級も同じ形）：準2級プラス ★2、2級 ★3、準1級 ★4、1級 ★5。
- * 英検の級名は UI に出さない（ユーザー決定 2026-12-22 22:30）。 */
+ * 英検の級名は UI に出さない（ユーザー決定 2026-12-22 22:30）。
+ * stars フィールドがあるパックはそれを使い、ない接頭辞パックは
+ * 従来どおり id から判定する（v1.3.0 までのデータと互換）。 */
 function stars(n) { return '★'.repeat(n) + '☆'.repeat(5 - n); }
-function gradeStars(prefix) { return stars(isPre2(prefix) ? 2 : 1); }
+function packStars(pack) {
+  return pack.stars ?? (isPre2(pack) ? 2 : 1);
+}
+function gradeStars(pack) { return stars(packStars(pack)); }
 /* 頻度・レベル表示（v1.3.0）：ある部分だけを出す。
  * 頻度 高 · A2 / 頻度 中 / A2 / （どちらもなし → 何も出さない）。 */
 function corpusMark(w) {
@@ -59,11 +69,14 @@ function corpusMark(w) {
 function learnedCount(prefix) {
   return prefix.words.filter(w => learned[w.word]).length;
 }
+function allPacks() {
+  return DATA.prefixes.concat(DATA.suffixes || []);
+}
 function totalWords() {
-  return DATA.prefixes.reduce((n, p) => n + p.words.length, 0);
+  return allPacks().reduce((n, p) => n + p.words.length, 0);
 }
 function totalLearned() {
-  return DATA.prefixes.reduce((n, p) => n + learnedCount(p), 0);
+  return allPacks().reduce((n, p) => n + learnedCount(p), 0);
 }
 function speak(text) {
   if (!HAS_SPEECH) return;
@@ -88,17 +101,18 @@ function backBtn(label, act, arg) {
 /* ---------- home ---------- */
 function renderHome() {
   const total = totalLearned();
-  // 今日の3分：覚えた数が一番少ない接頭辞（同数ならチェーン順で先）。
-  // 全部覚えたらクイズ最高点が一番低い接頭辞。
-  let rec = DATA.prefixes[0];
+  // 今日の3分：覚えた数が一番少ないパック（同数ならチェーン順で先）。
+  // 全部覚えたらクイズ最高点が一番低いパック。
+  const packs = allPacks();
+  let rec = packs[0];
   let recKey = [learnedCount(rec), quizBest[rec.id] ?? 0];
-  for (const p of DATA.prefixes) {
+  for (const p of packs) {
     const key = [learnedCount(p), quizBest[p.id] ?? 0];
     if (key[0] < recKey[0] || (key[0] === recKey[0] && key[1] < recKey[1])) {
       rec = p; recKey = key;
     }
   }
-  // ホームのカードは級ごとに分ける（3級→準2級の順）。
+  // ホームのカードは種別（接頭辞／接尾辞）と星ごとに分ける。
   // 見出しは星表示（★☆☆☆☆ / ★★☆☆☆）。級名は UI に出さない。
   const cardFor = (p) => {
     const n = learnedCount(p);
@@ -111,31 +125,42 @@ function renderHome() {
       <span class="p-text">
         <span class="p-label" lang="en">${esc(p.label)}</span>
         <span class="p-meaning">${esc(p.meaning)}</span>
-        <span class="p-stars" aria-label="難易度${isPre2(p) ? 2 : 1}">${gradeStars(p)}</span>
+        <span class="p-stars" aria-label="難易度${packStars(p)}">${gradeStars(p)}</span>
         <span class="p-progress">覚えた ${n}/${p.words.length}${best !== undefined ? `<br>クイズ最高 ${best}/6` : ''}</span>
       </span>
     </button>`;
   };
-  const cards = [[stars(1), DATA.prefixes.filter(p => !isPre2(p))],
-                 [stars(2), DATA.prefixes.filter(isPre2)]]
-    .filter(([, list]) => list.length > 0)
-    .map(([starsText, list]) =>
-      `<h2 class="grade-heading">${starsText}</h2>${list.map(cardFor).join('')}`).join('');
+  // 星の値ごとにカードをまとめる（昇順）。
+  const grouped = (list) => {
+    const byStars = new Map();
+    for (const p of list) {
+      const s = packStars(p);
+      if (!byStars.has(s)) byStars.set(s, []);
+      byStars.get(s).push(p);
+    }
+    return [...byStars.entries()].sort((a, b) => a[0] - b[0])
+      .map(([s, ps]) =>
+        `<h2 class="grade-heading">${stars(s)}</h2>${ps.map(cardFor).join('')}`).join('');
+  };
+  const prefixSection = DATA.prefixes.length > 0
+    ? `<h2>接頭辞</h2>${grouped(DATA.prefixes)}` : '';
+  const suffixSection = (DATA.suffixes || []).length > 0
+    ? `<h2>接尾辞</h2>${grouped(DATA.suffixes)}` : '';
   screen.innerHTML = `
     <div class="card">
-      <h2>接頭辞</h2>
       <p class="progress-line">覚えた単語 ${total}/${totalWords()}</p>
       <p class="legend">★は難易度です。★1が一番やさしく、★5が一番むずかしいです。</p>
-      <p>絵を見れば意味が分かり、接頭辞の意味が分かればまとめて覚えられます。</p>
+      <p>絵を見れば意味が分かり、接頭辞・接尾辞の意味が分かればまとめて覚えられます。</p>
       <button type="button" class="btn btn-blue" data-act="quiz" data-arg="${rec.id}">今日の3分をはじめる：${esc(rec.label)}</button>
     </div>
-    ${cards}
+    ${prefixSection}
+    ${suffixSection}
     <p class="muted">出典：公開ソースで検証済み。新しい単語・意味は作っていません。</p>`;
 }
 
 /* ---------- prefix page (tree card; NO prefix picto card) ---------- */
 function renderPrefix() {
-  const p = prefixById(route.prefixId);
+  const p = packById(route.prefixId);
   if (!p) { go({ name: 'home' }); return; }
   const rows = p.words.map(w => `
     <button type="button" class="word-row" data-act="word" data-arg="${p.id}:${w.word}">
@@ -143,12 +168,12 @@ function renderPrefix() {
       <span><span class="w-en" lang="en">${esc(w.word)}</span>${w.video ? ' <span class="video-badge">動画で紹介</span>' : ''}<br><span class="w-ja">${esc(w.meaning)}</span></span>
       ${learned[w.word] ? '<span class="w-learned">覚えた ✓</span>' : ''}
     </button>`).join('');
-  const next = p.next ? prefixById(p.next) : null;
+  const next = p.next ? packById(p.next) : null;
   screen.innerHTML = `
     ${backBtn('ホームへ戻る', 'home')}
     <div class="card">
       <span class="tree-chip" lang="en">${esc(p.label)}</span> <span style="font-size:20px;font-weight:700">＝ ${esc(p.meaning)}</span>
-      <p class="grade-stars" aria-label="難易度${isPre2(p) ? 2 : 1}">${gradeStars(p)}</p>
+      <p class="grade-stars" aria-label="難易度${packStars(p)}">${gradeStars(p)}</p>
       <p>${esc(p.statement)}</p>
       ${rows}
       <p>1つの語源で、${p.words.length}つの単語が覚えられます。</p>
@@ -170,7 +195,7 @@ function renderPrefix() {
 
 /* ---------- word page ---------- */
 function renderWord() {
-  const p = prefixById(route.prefixId);
+  const p = packById(route.prefixId);
   const w = p && p.words.find(x => x.word === route.word);
   if (!w) { go({ name: 'home' }); return; }
   const decompParts = w.parts.map(pt =>
@@ -195,7 +220,7 @@ function renderWord() {
       <p class="w-en" lang="en">${esc(w.word)}</p>
       <p class="w-ja">${esc(w.meaning)}</p>
       ${mark ? `<p class="corpus-mark">${esc(mark)}</p>` : ''}
-      <p class="grade-stars" aria-label="難易度${isPre2(p) ? 2 : 1}">${gradeStars(p)}</p>
+      <p class="grade-stars" aria-label="難易度${packStars(p)}">${gradeStars(p)}</p>
       ${w.video ? '<p><span class="video-badge">動画で紹介</span></p>' : ''}
       ${HAS_SPEECH ? `<button type="button" class="speak-btn" data-act="speak" data-arg="${esc(w.word)}">🔊 単語を聞く</button>` : ''}
     </div>
@@ -214,7 +239,7 @@ function renderWord() {
 
 /* ---------- quiz ---------- */
 function startQuiz(prefixId) {
-  const p = prefixById(prefixId);
+  const p = packById(prefixId);
   if (!p) return;
   // 6問を全単語からサンプリング（絵→単語 3問＋単語→意味 3問、1語につき最大1問）。
   // 各問は4択（正解＋同じ接頭辞の他の単語からランダムに3つ）。
@@ -233,7 +258,7 @@ function startQuiz(prefixId) {
   go({ name: 'quiz' });
 }
 function renderQuiz() {
-  const p = prefixById(quiz.prefixId);
+  const p = packById(quiz.prefixId);
   if (!quiz || !p) { go({ name: 'home' }); return; }
   if (quiz.index >= quiz.questions.length) { renderQuizResult(p); return; }
   const q = quiz.questions[quiz.index];
@@ -308,7 +333,7 @@ function renderSettings() {
     </div>
     <div class="card">
       <h3>このアプリについて</h3>
-      <p>Pictorary — ピクトグラムで覚える単語帳。接頭辞${DATA.prefixes.length}つ／${totalWords()}語。</p>
+      <p>Pictorary — ピクトグラムで覚える単語帳。接頭辞${DATA.prefixes.length}つ・接尾辞${(DATA.suffixes || []).length}つ／${totalWords()}語。</p>
       <p class="muted">出典：公開ソースで検証済み。新しい単語・意味は作っていません。</p>
       <p class="muted">頻度・レベル：${esc(DATA.meta.corpusNote)}</p>
       <button type="button" class="btn btn-secondary" data-act="reset-progress">進捗をすべて消す</button>
@@ -330,8 +355,8 @@ function importProgress(file) {
     try {
       const data = JSON.parse(reader.result);
       if (!data || typeof data !== 'object') throw new Error('bad file');
-      const knownWords = new Set(DATA.prefixes.flatMap(p => p.words.map(w => w.word)));
-      const knownIds = new Set(DATA.prefixes.map(p => p.id));
+      const knownWords = new Set(allPacks().flatMap(p => p.words.map(w => w.word)));
+      const knownIds = new Set(allPacks().map(p => p.id));
       const newLearned = {};
       if (data.learned && typeof data.learned === 'object') {
         for (const [k, v] of Object.entries(data.learned)) {
@@ -421,7 +446,7 @@ fetch(DATA_URL)
   .then(json => {
     DATA = json;
     const f = document.getElementById('footer-count');
-    if (f) f.textContent = `接頭辞${DATA.prefixes.length}つ／${totalWords()}語。絵と接頭辞の意味で、まとめて覚えます。`;
+    if (f) f.textContent = `接頭辞${DATA.prefixes.length}つ・接尾辞${(DATA.suffixes || []).length}つ／${totalWords()}語。絵と接頭辞・接尾辞の意味で、まとめて覚えます。`;
     render();
   })
   .catch(() => {

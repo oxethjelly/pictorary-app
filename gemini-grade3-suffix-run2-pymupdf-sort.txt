@@ -1,0 +1,1027 @@
+                                    あなたは英単語リストを作るアシスタントです。
+                                    ピクトグラム単語帳アプリ「Pictorary」のために、英検
+                                    3級の接尾辞5つについて、各接尾辞の単語リストを
+                                    作ります。                                                                             e
+
+
+{
+"suffix": "ish",
+"video": [
+{
+"word": "English",
+"meaning": "英語の",
+"parts": [{"t": "Engl-", "g": "アングル族"}, {"t": "-ish", "g": "〜の"}],
+"how": "「アングル族の」→「英語の」",
+"example": {"en": "I study English every day.", "ja": "私は毎日英語を勉強します。"},
+"note": "条件付き: 接尾辞の「〜っぽい」より国籍・言語を表す語義が主"
+},
+{
+"word": "Spanish",
+"meaning": "スペインの",
+"parts": [{"t": "Span-", "g": "スペイン"}, {"t": "-ish", "g": "〜の"}],
+"how": "「スペインの」→「スペインの」",
+"example": {"en": "She speaks Spanish.", "ja": "彼女はスペイン語を話します。"},
+"note": "条件付き: 3級語彙としての位置づけは固有名詞・教科寄り"
+},
+{
+"word": "selfish",
+"meaning": "利己的な",
+"parts": [{"t": "self", "g": "自分"}, {"t": "-ish", "g": "〜っぽい"}],
+"how": "「自分っぽい」→「利己的な」",
+"example": {"en": "Don't be selfish.", "ja": "わがままにならないで。"},
+"note": "条件付き: 3級配当の厳密な確認は辞書により差がある"
+}
+
+],
+"added": [
+{
+"word": "childish",
+"meaning": "子供っぽい",
+"parts": [{"t": "child", "g": "子ども"}, {"t": "-ish", "g": "〜っぽい"}],
+"how": "「子どもっぽい」→「子供っぽい」",
+"example": {"en": "That is a childish joke.", "ja": "それは子供っぽい冗談だ。"},
+"note": ""
+},
+{
+"word": "bookish",
+"meaning": "本好きの",
+"parts": [{"t": "book", "g": "本"}, {"t": "-ish", "g": "〜っぽい"}],
+"how": "「本っぽい」→「本好きの」",
+"example": {"en": "He is a quiet, bookish boy.", "ja": "彼は静かで本好きな少年だ。"},
+"note": ""
+},
+{
+"word": "boyish",
+"meaning": "少年のような",
+"parts": [{"t": "boy", "g": "少年"}, {"t": "-ish", "g": "〜っぽい"}],
+"how": "「少年っぽい」→「少年のような」",
+"example": {"en": "She has a boyish smile.", "ja": "彼女は少年のような笑顔をする。"},
+"note": ""
+},
+{
+"word": "girlish",
+"meaning": "少女のような",
+"parts": [{"t": "girl", "g": "少女"}, {"t": "-ish", "g": "〜っぽい"}],
+"how": "「少女っぽい」→「少女のような」",
+"example": {"en": "She wore a girlish dress.", "ja": "彼女は少女のようなドレスを着ていた。"},
+"note": ""
+},
+{
+"word": "foolish",
+"meaning": "愚かな",
+
+"parts": [{"t": "fool", "g": "愚か者"}, {"t": "-ish", "g": "〜っぽい"}],
+"how": "「愚か者っぽい」→「愚かな」",
+"example": {"en": "It was a foolish mistake.", "ja": "それは愚かな間違いだった。"},
+"note": ""
+},
+{
+"word": "bluish",
+"meaning": "青みがかった",
+"parts": [{"t": "blue", "g": "青"}, {"t": "-ish", "g": "やや〜"}],
+"how": "「やや青」→「青みがかった」",
+"example": {"en": "The water has a bluish tint.", "ja": "その水は青みがかった色合いだ。"},
+"note": ""
+},
+{
+"word": "reddish",
+"meaning": "赤みがかった",
+"parts": [{"t": "red", "g": "赤"}, {"t": "-ish", "g": "やや〜"}],
+"how": "「やや赤」→「赤みがかった」",
+"example": {"en": "She has reddish hair.", "ja": "彼女は赤みがかった髪をしている。"},
+"note": ""
+},
+{
+"word": "greenish",
+"meaning": "緑がかった",
+"parts": [{"t": "green", "g": "緑"}, {"t": "-ish", "g": "やや〜"}],
+"how": "「やや緑」→「緑がかった」",
+"example": {"en": "The fruit is still greenish.", "ja": "その果物はまだ緑がかった色だ。"},
+"note": ""
+},
+{
+"word": "yellowish",
+"meaning": "黄色っぽい",
+"parts": [{"t": "yellow", "g": "黄色"}, {"t": "-ish", "g": "やや〜"}],
+"how": "「やや黄色」→「黄色っぽい」",
+"example": {"en": "The paper turned yellowish.", "ja": "その紙は黄色っぽくなった。"},
+"note": ""
+},
+
+{
+"word": "blackish",
+"meaning": "黒ずんだ",
+"parts": [{"t": "black", "g": "黒"}, {"t": "-ish", "g": "やや〜"}],
+"how": "「やや黒」→「黒ずんだ」",
+"example": {"en": "Dark, blackish clouds gathered.", "ja": "暗く黒ずんだ雲が集まった。"},
+"note": ""
+},
+{
+"word": "whitish",
+"meaning": "白っぽい",
+"parts": [{"t": "white", "g": "白"}, {"t": "-ish", "g": "やや〜"}],
+"how": "「やや白」→「白っぽい」",
+"example": {"en": "A whitish mist covered the valley.", "ja": "白っぽい霧が谷を覆った。"},
+"note": ""
+},
+{
+"word": "grayish",
+"meaning": "灰色がかった",
+"parts": [{"t": "gray", "g": "灰色"}, {"t": "-ish", "g": "やや〜"}],
+"how": "「やや灰色」→「灰色がかった」",
+"example": {"en": "The sky looked grayish.", "ja": "空は灰色がかっていた。"},
+"note": ""
+},
+{
+"word": "brownish",
+"meaning": "茶色がかった",
+"parts": [{"t": "brown", "g": "茶色"}, {"t": "-ish", "g": "やや〜"}],
+"how": "「やや茶色」→「茶色がかった」",
+"example": {"en": "The leaves turned brownish.", "ja": "葉は茶色がかった色に変わった。"},
+"note": ""
+},
+{
+"word": "pinkish",
+"meaning": "ピンクがかった",
+"parts": [{"t": "pink", "g": "ピンク"}, {"t": "-ish", "g": "やや〜"}],
+"how": "「ややピンク」→「ピンクがかった」",
+
+"example": {"en": "The clouds glowed pinkish.", "ja": "雲はピンクがかって輝いた。"},
+"note": ""
+},
+{
+"word": "smallish",
+"meaning": "やや小さめの",
+"parts": [{"t": "small", "g": "小さい"}, {"t": "-ish", "g": "やや〜"}],
+"how": "「やや小さい」→「やや小さめの」",
+"example": {"en": "We stayed in a smallish room.", "ja": "私たちはやや小さめの部屋に
+泊まった。"},
+"note": ""
+},
+{
+"word": "tallish",
+"meaning": "やや背の高い",
+"parts": [{"t": "tall", "g": "背が高い"}, {"t": "-ish", "g": "やや〜"}],
+"how": "「やや背が高い」→「やや背の高い」",
+"example": {"en": "A tallish man waited at the door.", "ja": "やや背の高い男がドアで
+待っていた。"},
+"note": ""
+},
+{
+"word": "oldish",
+"meaning": "やや古びた",
+"parts": [{"t": "old", "g": "古い"}, {"t": "-ish", "g": "やや〜"}],
+"how": "「やや古い」→「やや古びた」",
+"example": {"en": "They live in an oldish house.", "ja": "彼らはやや古びた家に住んでいる。"},
+"note": ""
+},
+{
+"word": "youngish",
+"meaning": "やや若々しい",
+"parts": [{"t": "young", "g": "若い"}, {"t": "-ish", "g": "やや〜"}],
+"how": "「やや若い」→「やや若々しい」",
+"example": {"en": "She looks quite youngish.", "ja": "彼女はとても若々しく見える。"},
+"note": ""
+},
+
+{
+"word": "feverish",
+"meaning": "熱っぽい",
+"parts": [{"t": "fever", "g": "熱"}, {"t": "-ish", "g": "〜っぽい"}],
+"how": "「熱っぽい」→「熱っぽい」",
+"example": {"en": "He felt feverish all night.", "ja": "彼は一晩中熱っぽかった。"},
+"note": ""
+},
+{
+"word": "snobbish",
+"meaning": "気取った",
+"parts": [{"t": "snob", "g": "気取り屋"}, {"t": "-ish", "g": "〜っぽい"}],
+"how": "「気取り屋っぽい」→「気取った」",
+"example": {"en": "Her tone sounded snobbish.", "ja": "彼女の口調は気取って聞こえた。"},
+"note": "抽象的で表情や吹き出し表現が必要"
+}
+]
+}
+
+{
+"suffix": "en",
+"video": [
+{
+"word": "widen",
+"meaning": "広げる",
+"parts": [{"t": "wide", "g": "広い"}, {"t": "-en", "g": "〜にする"}],
+"how": "「広くする」→「広げる」",
+"example": {"en": "They plan to widen the road.", "ja": "彼らは道路を広げる計画だ。"},
+"note": "条件付き: 3級配当の厳密な確認は辞書により差がある"
+},
+{
+"word": "shorten",
+"meaning": "短くする",
+"parts": [{"t": "short", "g": "短い"}, {"t": "-en", "g": "〜にする"}],
+"how": "「短くする」→「短くする」",
+"example": {"en": "Please shorten the speech.", "ja": "スピーチを短くしてください。"},
+"note": "条件付き: 3級配当の厳密な確認は辞書により差がある"
+},
+
+{
+"word": "darken",
+"meaning": "暗くする",
+"parts": [{"t": "dark", "g": "暗い"}, {"t": "-en", "g": "〜にする"}],
+"how": "「暗くする」→「暗くする」",
+"example": {"en": "Clouds began to darken the sky.", "ja": "雲が空を暗くし始めた。"},
+"note": "条件付き: 3級配当の厳密な確認は辞書により差がある"
+}
+],
+"added": [
+{
+"word": "brighten",
+"meaning": "明るくする",
+"parts": [{"t": "bright", "g": "明るい"}, {"t": "-en", "g": "〜にする"}],
+"how": "「明るくする」→「明るくする」",
+"example": {"en": "Flowers brighten the room.", "ja": "花が部屋を明るくする。"},
+"note": ""
+},
+{
+"word": "soften",
+"meaning": "柔らかくする",
+"parts": [{"t": "soft", "g": "柔らかい"}, {"t": "-en", "g": "〜にする"}],
+"how": "「柔らかくする」→「柔らかくする」",
+"example": {"en": "Warm water softens butter.", "ja": "ぬるま湯はバターを柔らかくする。"},
+"note": ""
+},
+{
+"word": "harden",
+"meaning": "硬くする",
+"parts": [{"t": "hard", "g": "硬い"}, {"t": "-en", "g": "〜にする"}],
+"how": "「硬くする」→「硬くする」",
+"example": {"en": "Cement hardens quickly.", "ja": "セメントはすぐに硬くなる。"},
+"note": ""
+},
+{
+"word": "tighten",
+"meaning": "締める",
+
+"parts": [{"t": "tight", "g": "きつい"}, {"t": "-en", "g": "〜にする"}],
+"how": "「きつくする」→「締める」",
+"example": {"en": "Tighten the lid before shaking.", "ja": "振る前にふたを締めてください。"},
+"note": ""
+},
+{
+"word": "loosen",
+"meaning": "緩める",
+"parts": [{"t": "loose", "g": "緩い"}, {"t": "-en", "g": "〜にする"}],
+"how": "「緩くする」→「緩める」",
+"example": {"en": "Loosen your tie a little.", "ja": "ネクタイを少し緩めて。"},
+"note": ""
+},
+{
+"word": "strengthen",
+"meaning": "強くする",
+"parts": [{"t": "strong", "g": "強い"}, {"t": "-en", "g": "〜にする"}],
+"how": "「強くする」→「強くする」",
+"example": {"en": "Exercise strengthens muscles.", "ja": "運動は筋肉を強くする。"},
+"note": ""
+},
+{
+"word": "weaken",
+"meaning": "弱める",
+"parts": [{"t": "weak", "g": "弱い"}, {"t": "-en", "g": "〜にする"}],
+"how": "「弱くする」→「弱める」",
+"example": {"en": "The storm weakened overnight.", "ja": "嵐は一晩で弱まった。"},
+"note": ""
+},
+{
+"word": "lengthen",
+"meaning": "長くする",
+"parts": [{"t": "long", "g": "長い"}, {"t": "-en", "g": "〜にする"}],
+"how": "「長くする」→「長くする」",
+"example": {"en": "Days lengthen in spring.", "ja": "春になると日が長くなる。"},
+"note": ""
+},
+
+{
+"word": "broaden",
+"meaning": "広げる",
+"parts": [{"t": "broad", "g": "幅広い"}, {"t": "-en", "g": "〜にする"}],
+"how": "「幅広くする」→「広げる」",
+"example": {"en": "Travel broadens your mind.", "ja": "旅は視野を広げる。"},
+"note": "抽象的（視野・知識）な文脈が多く、矢印や本の図解が必要"
+},
+{
+"word": "deepen",
+"meaning": "深める",
+"parts": [{"t": "deep", "g": "深い"}, {"t": "-en", "g": "〜にする"}],
+"how": "「深くする」→「深める」",
+"example": {"en": "Reading deepens understanding.", "ja": "読書は理解を深める。"},
+"note": "抽象的になりやすく、水深や対比表現で補う必要あり"
+},
+{
+"word": "flatten",
+"meaning": "平らにする",
+"parts": [{"t": "flat", "g": "平らな"}, {"t": "-en", "g": "〜にする"}],
+"how": "「平らにする」→「平らにする」",
+"example": {"en": "Flatten the dough with a pin.", "ja": "めん棒で生地を平らにして。"},
+"note": ""
+},
+{
+"word": "sharpen",
+"meaning": "研ぐ",
+"parts": [{"t": "sharp", "g": "鋭い"}, {"t": "-en", "g": "〜にする"}],
+"how": "「鋭くする」→「研ぐ」",
+"example": {"en": "Please sharpen your pencil.", "ja": "鉛筆を削ってください。"},
+"note": ""
+},
+{
+"word": "whiten",
+"meaning": "白くする",
+"parts": [{"t": "white", "g": "白い"}, {"t": "-en", "g": "〜にする"}],
+"how": "「白くする」→「白くする」",
+
+"example": {"en": "Snow whitened the rooftops.", "ja": "雪が屋根を白くした。"},
+"note": ""
+},
+{
+"word": "blacken",
+"meaning": "黒くする",
+"parts": [{"t": "black", "g": "黒い"}, {"t": "-en", "g": "〜にする"}],
+"how": "「黒くする」→「黒くする」",
+"example": {"en": "Smoke blackened the wall.", "ja": "煙が壁を黒くした。"},
+"note": ""
+},
+{
+"word": "redden",
+"meaning": "赤くする",
+"parts": [{"t": "red", "g": "赤い"}, {"t": "-en", "g": "〜にする"}],
+"how": "「赤くする」→「赤くする」",
+"example": {"en": "Her cheeks reddened.", "ja": "彼女の頬が赤くなった。"},
+"note": ""
+},
+{
+"word": "sweeten",
+"meaning": "甘くする",
+"parts": [{"t": "sweet", "g": "甘い"}, {"t": "-en", "g": "〜にする"}],
+"how": "「甘くする」→「甘くする」",
+"example": {"en": "Honey sweetens the tea.", "ja": "はちみつがお茶を甘くする。"},
+"note": ""
+},
+{
+"word": "dampen",
+"meaning": "湿らせる",
+"parts": [{"t": "damp", "g": "湿った"}, {"t": "-en", "g": "〜にする"}],
+"how": "「湿らせる」→「湿らせる」",
+"example": {"en": "Dampen the cloth first.", "ja": "まず布を湿らせてください。"},
+"note": ""
+},
+{
+"word": "roughen",
+
+"meaning": "ざらざらにする",
+"parts": [{"t": "rough", "g": "粗い"}, {"t": "-en", "g": "〜にする"}],
+"how": "「粗くする」→「ざらざらにする」",
+"example": {"en": "Sandpaper roughens the wood.", "ja": "紙やすりが木をざらざらに
+する。"},
+"note": ""
+},
+{
+"word": "quicken",
+"meaning": "速める",
+"parts": [{"t": "quick", "g": "速い"}, {"t": "-en", "g": "〜にする"}],
+"how": "「速くする」→「速める」",
+"example": {"en": "Her pulse quickened.", "ja": "彼女の脈が速まった。"},
+"note": "抽象的・動作変化の表現が必要"
+},
+{
+"word": "thicken",
+"meaning": "濃くする",
+"parts": [{"t": "thick", "g": "厚い"}, {"t": "-en", "g": "〜にする"}],
+"how": "「厚くする」→「濃くする」",
+"example": {"en": "Stir until the sauce thickens.", "ja": "ソースがとろみづくまで混ぜて。"},
+"note": ""
+}
+]
+}
+
+{
+"suffix": "ness",
+"video": [
+{
+"word": "kindness",
+"meaning": "親切",
+"parts": [{"t": "kind", "g": "親切な"}, {"t": "-ness", "g": "〜であること"}],
+"how": "「親切であること」→「親切」",
+"example": {"en": "Thank you for your kindness.", "ja": "ご親切ありがとうございます。"},
+"note": "条件付き: 3級配当の厳密な確認は辞書により差がある"
+},
+{
+
+"word": "happiness",
+"meaning": "幸福",
+"parts": [{"t": "happy", "g": "幸せな"}, {"t": "-ness", "g": "〜であること"}],
+"how": "「幸せであること」→「幸福」",
+"example": {"en": "Health brings happiness.", "ja": "健康は幸福をもたらす。"},
+"note": "条件付き: 3級配当の厳密な確認は辞書により差がある"
+},
+{
+"word": "darkness",
+"meaning": "暗闇",
+"parts": [{"t": "dark", "g": "暗い"}, {"t": "-ness", "g": "〜であること"}],
+"how": "「暗いこと」→「暗闇」",
+"example": {"en": "Stars shone in the darkness.", "ja": "暗闇の中で星が輝いた。"},
+"note": "条件付き: 3級配当の厳密な確認は辞書により差がある"
+}
+],
+"added": [
+{
+"word": "sadness",
+"meaning": "悲しみ",
+"parts": [{"t": "sad", "g": "悲しい"}, {"t": "-ness", "g": "〜であること"}],
+"how": "「悲しいこと」→「悲しみ」",
+"example": {"en": "There was sadness in her eyes.", "ja": "彼女の目には悲しみがあった。"},
+"note": ""
+},
+{
+"word": "illness",
+"meaning": "病気",
+"parts": [{"t": "ill", "g": "病気の"}, {"t": "-ness", "g": "〜であること"}],
+"how": "「病気であること」→「病気」",
+"example": {"en": "He missed school due to illness.", "ja": "彼は病気で学校を休んだ。"},
+"note": ""
+},
+{
+"word": "weakness",
+"meaning": "弱点",
+"parts": [{"t": "weak", "g": "弱い"}, {"t": "-ness", "g": "〜であること"}],
+
+"how": "「弱いこと」→「弱点」",
+"example": {"en": "Spelling is my weakness.", "ja": "つづりが私の弱点だ。"},
+"note": ""
+},
+{
+"word": "thickness",
+"meaning": "厚さ",
+"parts": [{"t": "thick", "g": "厚い"}, {"t": "-ness", "g": "〜であること"}],
+"how": "「厚いこと」→「厚さ」",
+"example": {"en": "Measure the thickness of the board.", "ja": "板の厚さを
+測ってください。"},
+"note": ""
+},
+{
+"word": "brightness",
+"meaning": "明るさ",
+"parts": [{"t": "bright", "g": "明るい"}, {"t": "-ness", "g": "〜であること"}],
+"how": "「明るいこと」→「明るさ」",
+"example": {"en": "Adjust the screen brightness.", "ja": "画面の明るさを調整して。"},
+"note": ""
+},
+{
+"word": "softness",
+"meaning": "柔らかさ",
+"parts": [{"t": "soft", "g": "柔らかい"}, {"t": "-ness", "g": "〜であること"}],
+"how": "「柔らかいこと」→「柔らかさ」",
+"example": {"en": "I love the softness of wool.", "ja": "私はウールの柔らかさが好きだ。"},
+"note": ""
+},
+{
+"word": "hardness",
+"meaning": "硬さ",
+"parts": [{"t": "hard", "g": "硬い"}, {"t": "-ness", "g": "〜であること"}],
+"how": "「硬いこと」→「硬さ」",
+"example": {"en": "Diamond has great hardness.", "ja": "ダイヤモンドは非常に高い硬さを
+持つ。"},
+"note": ""
+
+},
+{
+"word": "sweetness",
+"meaning": "甘さ",
+"parts": [{"t": "sweet", "g": "甘い"}, {"t": "-ness", "g": "〜であること"}],
+"how": "「甘いこと」→「甘さ」",
+"example": {"en": "The fruit has natural sweetness.", "ja": "その果物は自然な甘さがある。"},
+"note": ""
+},
+{
+"word": "sharpness",
+"meaning": "鋭さ",
+"parts": [{"t": "sharp", "g": "鋭い"}, {"t": "-ness", "g": "〜であること"}],
+"how": "「鋭いこと」→「鋭さ」",
+"example": {"en": "Check the sharpness of the knife.", "ja": "包丁の切れ味を確認して。"},
+"note": ""
+},
+{
+"word": "dryness",
+"meaning": "乾燥",
+"parts": [{"t": "dry", "g": "乾いた"}, {"t": "-ness", "g": "〜であること"}],
+"how": "「乾いていること」→「乾燥」",
+"example": {"en": "Winter air causes dryness.", "ja": "冬の空気は乾燥を引き起こす。"},
+"note": ""
+},
+{
+"word": "wetness",
+"meaning": "ぬれ具合",
+"parts": [{"t": "wet", "g": "ぬれた"}, {"t": "-ness", "g": "〜であること"}],
+"how": "「ぬれていること」→「ぬれ具合」",
+"example": {"en": "The wetness of the paint showed.", "ja": "絵の具のぬれ具合が見えた。"},
+"note": ""
+},
+{
+"word": "loudness",
+"meaning": "音の大きさ",
+"parts": [{"t": "loud", "g": "うるさい"}, {"t": "-ness", "g": "〜であること"}],
+
+"how": "「うるさいこと」→「音の大きさ」",
+"example": {"en": "The loudness surprised us.", "ja": "その音の大きさに私たちは驚いた。"},
+"note": ""
+},
+{
+"word": "coldness",
+"meaning": "冷たさ",
+"parts": [{"t": "cold", "g": "冷たい"}, {"t": "-ness", "g": "〜であること"}],
+"how": "「冷たいこと」→「冷たさ」",
+"example": {"en": "I felt the coldness of the water.", "ja": "私は水の冷たさを感じた。"},
+"note": ""
+},
+{
+"word": "warmth",
+"meaning": "暖かさ",
+"parts": [{"t": "warm", "g": "暖かい"}, {"t": "-th", "g": "〜こと"}],
+"how": "「暖かいこと」→「暖かさ」",
+"example": {"en": "We enjoyed the warmth of the sun.", "ja": "私たちは太陽の暖かさを
+楽しんだ。"},
+"note": "接尾辞は -ness ではなく -th（例外として参考扱い）"
+},
+{
+"word": "freshness",
+"meaning": "新鮮さ",
+"parts": [{"t": "fresh", "g": "新鮮な"}, {"t": "-ness", "g": "〜であること"}],
+"how": "「新鮮であること」→「新鮮さ」",
+"example": {"en": "Keep the freshness of the bread.", "ja": "パンの新鮮さを
+保ってください。"},
+"note": ""
+},
+{
+"word": "readiness",
+"meaning": "準備ができていること",
+"parts": [{"t": "ready", "g": "準備ができた"}, {"t": "-ness", "g": "〜であること"}],
+"how": "「準備ができていること」→「準備ができていること」",
+"example": {"en": "They waited in readiness.", "ja": "彼らは準備万端で待った。"},
+"note": "抽象的で状態記号が必要"
+
+},
+{
+"word": "politeness",
+"meaning": "礼儀正しさ",
+"parts": [{"t": "polite", "g": "礼儀正しい"}, {"t": "-ness", "g": "〜であること"}],
+"how": "「礼儀正しいこと」→「礼儀正しさ」",
+"example": {"en": "Politeness matters in interviews.", "ja": "面接では礼儀正しさが大切だ。"},
+"note": "抽象的で挨拶や会釈の図解が必要"
+},
+{
+"word": "loneliness",
+"meaning": "孤独",
+"parts": [{"t": "lonely", "g": "孤独な"}, {"t": "-ness", "g": "〜であること"}],
+"how": "「孤独であること」→「孤独」",
+"example": {"en": "Music eased her loneliness.", "ja": "音楽が彼女の孤独を和らげた。"},
+"note": "抽象的で表情や背景表現が必要"
+},
+{
+"word": "fulness",
+"meaning": "満ちていること",
+"parts": [{"t": "full", "g": "満ちた"}, {"t": "-ness", "g": "〜であること"}],
+"how": "「満ちていること」→「満ちていること」",
+"example": {"en": "The fullness of the moon amazed us.", "ja": "満月の満ちた姿に私たちは
+驚いた。"},
+"note": "やや抽象的・使用頻度は低め"
+},
+{
+"word": "baldness",
+"meaning": "はげていること",
+"parts": [{"t": "bald", "g": "はげた"}, {"t": "-ness", "g": "〜であること"}],
+"how": "「はげていること」→「はげていること」",
+"example": {"en": "He hid his baldness with a cap.", "ja": "彼は帽子ではげを隠した。"},
+"note": ""
+}
+]
+}
+
+{
+"suffix": "ment",
+"video": [
+{
+"word": "enjoyment",
+"meaning": "楽しみ",
+"parts": [{"t": "enjoy", "g": "楽しむ"}, {"t": "-ment", "g": "〜すること"}],
+"how": "「楽しむこと」→「楽しみ」",
+"example": {"en": "Music brings great enjoyment.", "ja": "音楽は大きな楽しみをもたらす。"},
+"note": "条件付き: 3級配当の厳密な確認は辞書により差がある"
+},
+{
+"word": "payment",
+"meaning": "支払い",
+"parts": [{"t": "pay", "g": "払う"}, {"t": "-ment", "g": "〜すること"}],
+"how": "「払うこと」→「支払い」",
+"example": {"en": "Cash payment is accepted.", "ja": "現金払いが利用できます。"},
+"note": "条件付き: 3級配当の厳密な確認は辞書により差がある"
+},
+{
+"word": "movement",
+"meaning": "動き",
+"parts": [{"t": "move", "g": "動く"}, {"t": "-ment", "g": "〜すること"}],
+"how": "「動くこと」→「動き」",
+"example": {"en": "Watch the movement of the stars.", "ja": "星の動きを観察しよう。"},
+"note": "条件付き: 3級配当の厳密な確認は辞書により差がある"
+}
+],
+"added": [
+{
+"word": "agreement",
+"meaning": "合意",
+"parts": [{"t": "agree", "g": "賛成する"}, {"t": "-ment", "g": "〜すること"}],
+"how": "「賛成すること」→「合意」",
+"example": {"en": "They reached an agreement.", "ja": "彼らは合意に達した。"},
+"note": "抽象的で握手などの記号表現が必要"
+},
+
+{
+"word": "development",
+"meaning": "発達",
+"parts": [{"t": "develop", "g": "発達する"}, {"t": "-ment", "g": "〜すること"}],
+"how": "「発達すること」→「発達」",
+"example": {"en": "Technology supports development.", "ja": "技術は発展を支える。"},
+"note": "抽象的で成長グラフや芽の図解が必要"
+},
+{
+"word": "government",
+"meaning": "政府",
+"parts": [{"t": "govern", "g": "統治する"}, {"t": "-ment", "g": "〜する機関"}],
+"how": "「統治する機関」→「政府」",
+"example": {"en": "The government announced new rules.", "ja": "政府は新しい規則を
+発表した。"},
+"note": "抽象的で庁舎や旗のアイコンが必要"
+},
+{
+"word": "apartment",
+"meaning": "アパート",
+"parts": [{"t": "apart", "g": "離れて"}, {"t": "-ment", "g": "〜もの"}],
+"how": "「区切られたもの」→「アパート」",
+"example": {"en": "She lives in a small apartment.", "ja": "彼女は小さなアパートに
+住んでいる。"},
+"note": "分解の語源的つながりはやや間接的"
+},
+{
+"word": "treatment",
+"meaning": "治療",
+"parts": [{"t": "treat", "g": "扱う"}, {"t": "-ment", "g": "〜すること"}],
+"how": "「扱うこと」→「治療」",
+"example": {"en": "Early treatment helps recovery.", "ja": "早期治療は回復を助ける。"},
+"note": ""
+},
+{
+"word": "punishment",
+"meaning": "罰",
+
+"parts": [{"t": "punish", "g": "罰する"}, {"t": "-ment", "g": "〜すること"}],
+"how": "「罰すること」→「罰」",
+"example": {"en": "Fair punishment is important.", "ja": "公平な罰は重要だ。"},
+"note": ""
+},
+{
+"word": "statement",
+"meaning": "声明",
+"parts": [{"t": "state", "g": "述べる"}, {"t": "-ment", "g": "〜したもの"}],
+"how": "「述べたもの」→「声明」",
+"example": {"en": "Read the official statement.", "ja": "公式声明を読んでください。"},
+"note": "抽象的でマイクや書類アイコンが必要"
+},
+{
+"word": "argument",
+"meaning": "議論",
+"parts": [{"t": "argue", "g": "議論する"}, {"t": "-ment", "g": "〜すること"}],
+"how": "「議論すること」→「議論」",
+"example": {"en": "They had a friendly argument.", "ja": "彼らは友好的に議論した。"},
+"note": ""
+},
+{
+"word": "investment",
+"meaning": "投資",
+"parts": [{"t": "invest", "g": "投資する"}, {"t": "-ment", "g": "〜すること"}],
+"how": "「投資すること」→「投資」",
+"example": {"en": "Education is a good investment.", "ja": "教育は良い投資だ。"},
+"note": ""
+},
+{
+"word": "improvement",
+"meaning": "改善",
+"parts": [{"t": "improve", "g": "改善する"}, {"t": "-ment", "g": "〜すること"}],
+"how": "「改善すること」→「改善」",
+"example": {"en": "There is steady improvement.", "ja": "着実な改善が見られる。"},
+"note": ""
+},
+
+{
+"word": "equipment",
+"meaning": "設備",
+"parts": [{"t": "equip", "g": "装備する"}, {"t": "-ment", "g": "〜するもの"}],
+"how": "「装備するもの」→「設備」",
+"example": {"en": "Check the camping equipment.", "ja": "キャンプ用品を確認しよう。"},
+"note": ""
+},
+{
+"word": "advertisement",
+"meaning": "広告",
+"parts": [{"t": "advertise", "g": "広告する"}, {"t": "-ment", "g": "〜すること"}],
+"how": "「広告すること」→「広告」",
+"example": {"en": "I saw an advertisement on TV.", "ja": "テレビで広告を見た。"},
+"note": ""
+},
+{
+"word": "announcement",
+"meaning": "発表",
+"parts": [{"t": "announce", "g": "発表する"}, {"t": "-ment", "g": "〜すること"}],
+"how": "「発表すること」→「発表」",
+"example": {"en": "Wait for the train announcement.", "ja": "電車のアナウンスを待って。"},
+"note": ""
+},
+{
+"word": "replacement",
+"meaning": "交換",
+"parts": [{"t": "replace", "g": "取り替える"}, {"t": "-ment", "g": "〜すること"}],
+"how": "「取り替えること」→「交換」",
+"example": {"en": "Battery replacement is easy.", "ja": "電池交換は簡単だ。"},
+"note": ""
+},
+{
+"word": "settlement",
+"meaning": "和解",
+"parts": [{"t": "settle", "g": "落ち着かせる"}, {"t": "-ment", "g": "〜すること"}],
+"how": "「落ち着かせること」→「和解」",
+
+"example": {"en": "They reached a peaceful settlement.", "ja": "彼らは平和的解決に
+至った。"},
+"note": "抽象的で文脈依存が高い"
+},
+{
+"word": "management",
+"meaning": "経営",
+"parts": [{"t": "manage", "g": "管理する"}, {"t": "-ment", "g": "〜すること"}],
+"how": "「管理すること」→「経営」",
+"example": {"en": "Time management is essential.", "ja": "時間管理は不可欠だ。"},
+"note": "抽象的で時計や歯車の図解が必要"
+},
+{
+"word": "measurement",
+"meaning": "測定",
+"parts": [{"t": "measure", "g": "測る"}, {"t": "-ment", "g": "〜すること"}],
+"how": "「測ること」→「測定」",
+"example": {"en": "Accurate measurement matters.", "ja": "正確な測定が重要だ。"},
+"note": ""
+},
+{
+"word": "excitement",
+"meaning": "興奮",
+"parts": [{"t": "excite", "g": "興奮させる"}, {"t": "-ment", "g": "〜すること"}],
+"how": "「興奮させること」→「興奮」",
+"example": {"en": "Children jumped with excitement.", "ja": "子どもたちは興奮して
+跳ねた。"},
+"note": ""
+},
+{
+"word": "disappointment",
+"meaning": "失望",
+"parts": [{"t": "disappoint", "g": "失望させる"}, {"t": "-ment", "g": "〜すること"}],
+"how": "「失望させること」→「失望」",
+"example": {"en": "Rain was a disappointment.", "ja": "雨はがっかりすることだった。"},
+"note": ""
+},
+
+{
+"word": "document",
+"meaning": "書類",
+"parts": [{"t": "docu-", "g": "教える"}, {"t": "-ment", "g": "〜するもの"}],
+"how": "「示すもの」→「書類」",
+"example": {"en": "Save the document as PDF.", "ja": "書類をPDFで保存してください。"},
+"note": "分解は語源寄り（語幹が独立語ではない）"
+}
+]
+}
+
+{
+"suffix": "ous",
+"video": [
+{
+"word": "famous",
+"meaning": "有名な",
+"parts": [{"t": "fam-", "g": "評判"}, {"t": "-ous", "g": "〜に満ちた"}],
+"how": "「評判に満ちた」→「有名な」",
+"example": {"en": "Mt. Fuji is famous.", "ja": "富士山は有名だ。"},
+"note": "条件付き: 3級配当の厳密な確認は辞書により差がある"
+},
+{
+"word": "dangerous",
+"meaning": "危険な",
+"parts": [{"t": "danger", "g": "危険"}, {"t": "-ous", "g": "〜に満ちた"}],
+"how": "「危険に満ちた」→「危険な」",
+"example": {"en": "That road is dangerous at night.", "ja": "その道は夜は危険だ。"},
+"note": ""
+},
+{
+"word": "nervous",
+"meaning": "緊張した",
+"parts": [{"t": "nerv-", "g": "神経"}, {"t": "-ous", "g": "〜に満ちた"}],
+"how": "「神経に満ちた」→「緊張した」",
+"example": {"en": "I feel nervous before speeches.", "ja": "スピーチの前に緊張する。"},
+"note": "条件付き: 3級配当の厳密な確認は辞書により差がある"
+}
+
+],
+"added": [
+{
+"word": "poisonous",
+"meaning": "有毒な",
+"parts": [{"t": "poison", "g": "毒"}, {"t": "-ous", "g": "〜に満ちた"}],
+"how": "「毒に満ちた」→「有毒な」",
+"example": {"en": "Do not eat poisonous mushrooms.", "ja": "毒キノコを
+食べてはいけない。"},
+"note": ""
+},
+{
+"word": "mountainous",
+"meaning": "山がちな",
+"parts": [{"t": "mountain", "g": "山"}, {"t": "-ous", "g": "〜に満ちた"}],
+"how": "「山に満ちた」→「山がちな」",
+"example": {"en": "Japan is a mountainous country.", "ja": "日本は山がちな国だ。"},
+"note": ""
+},
+{
+"word": "humorous",
+"meaning": "ユーモアのある",
+"parts": [{"t": "humor", "g": "ユーモア"}, {"t": "-ous", "g": "〜に満ちた"}],
+"how": "「ユーモアに満ちた」→「ユーモアのある」",
+"example": {"en": "He gave a humorous speech.", "ja": "彼はユーモアのあるスピーチを
+した。"},
+"note": ""
+},
+{
+"word": "generous",
+"meaning": "気前のよい",
+"parts": [{"t": "gener-", "g": "生まれ"}, {"t": "-ous", "g": "〜に満ちた"}],
+"how": "null",
+"example": {"en": "She is generous with her time.", "ja": "彼女は時間を惜しみなく使う。"},
+"note": "分解の語源はラテン語由来で直接的な橋渡しが弱い"
+},
+{
+
+"word": "curious",
+"meaning": "好奇心が強い",
+"parts": [{"t": "curi-", "g": "気にかける"}, {"t": "-ous", "g": "〜に満ちた"}],
+"how": "null",
+"example": {"en": "Cats are naturally curious.", "ja": "猫は生まれつき好奇心が強い。"},
+"note": "分解の語源は独立語ではなく橋渡しが弱い"
+},
+{
+"word": "jealous",
+"meaning": "ねたんでいる",
+"parts": [{"t": "jeal-", "g": "熱心な"}, {"t": "-ous", "g": "〜に満ちた"}],
+"how": "null",
+"example": {"en": "He felt jealous of her success.", "ja": "彼は彼女の成功をねたんだ。"},
+"note": "抽象的で表情表現が必要"
+},
+{
+"word": "anxious",
+"meaning": "心配して",
+"parts": [{"t": "anxi-", "g": "苦悩"}, {"t": "-ous", "g": "〜に満ちた"}],
+"how": "「苦悩に満ちた」→「心配して」",
+"example": {"en": "Parents are anxious about exams.", "ja": "親は試験を心配している。"},
+"note": "抽象的で表情表現が必要"
+},
+{
+"word": "cautious",
+"meaning": "用心深い",
+"parts": [{"t": "cauti-", "g": "注意"}, {"t": "-ous", "g": "〜に満ちた"}],
+"how": "「注意に満ちた」→「用心深い」",
+"example": {"en": "Be cautious on icy roads.", "ja": "凍結した道路では用心深く。"},
+"note": ""
+},
+{
+"word": "ambitious",
+"meaning": "野心的な",
+"parts": [{"t": "ambiti-", "g": "野心"}, {"t": "-ous", "g": "〜に満ちた"}],
+"how": "「野心に満ちた」→「野心的な」",
+"example": {"en": "She has an ambitious plan.", "ja": "彼女は野心的な計画を持っている。"},
+
+"note": "抽象的で階段や目標の図解が必要"
+},
+{
+"word": "delicious",
+"meaning": "おいしい",
+"parts": [{"t": "delici-", "g": "喜ばせる"}, {"t": "-ous", "g": "〜に満ちた"}],
+"how": "「喜びに満ちた」→「おいしい」",
+"example": {"en": "This soup is delicious.", "ja": "このスープはおいしい。"},
+"note": ""
+},
+{
+"word": "precious",
+"meaning": "貴重な",
+"parts": [{"t": "preci-", "g": "価値"}, {"t": "-ous", "g": "〜に満ちた"}],
+"how": "「価値に満ちた」→「貴重な」",
+"example": {"en": "Time is precious.", "ja": "時間は貴重だ。"},
+"note": ""
+},
+{
+"word": "enormous",
+"meaning": "莫大な",
+"parts": [{"t": "enorm-", "g": "規格外の"}, {"t": "-ous", "g": "〜に満ちた"}],
+"how": "「規格外の」→「莫大な」",
+"example": {"en": "They faced an enormous task.", "ja": "彼らは莫大な課題に直面した。"},
+"note": ""
+},
+{
+"word": "glorious",
+"meaning": "栄光ある",
+"parts": [{"t": "glori-", "g": "栄光"}, {"t": "-ous", "g": "〜に満ちた"}],
+"how": "「栄光に満ちた」→「栄光ある」",
+"example": {"en": "It was a glorious sunset.", "ja": "それは栄光ある夕日だった。"},
+"note": ""
+},
+{
+"word": "marvelous",
+"meaning": "素晴らしい",
+
+"parts": [{"t": "marvel", "g": "驚異"}, {"t": "-ous", "g": "〜に満ちた"}],
+"how": "「驚異に満ちた」→「素晴らしい」",
+"example": {"en": "We had a marvelous trip.", "ja": "私たちは素晴らしい旅をした。"},
+"note": ""
+},
+{
+"word": "victorious",
+"meaning": "勝利した",
+"parts": [{"t": "victori-", "g": "勝利"}, {"t": "-ous", "g": "〜に満ちた"}],
+"how": "「勝利に満ちた」→「勝利した」",
+"example": {"en": "The victorious team waved.", "ja": "勝利したチームが手を振った。"},
+"note": ""
+},
+{
+"word": "mysterious",
+"meaning": "不思議な",
+"parts": [{"t": "mysteri-", "g": "秘密"}, {"t": "-ous", "g": "〜に満ちた"}],
+"how": "「秘密に満ちた」→「不思議な」",
+"example": {"en": "A mysterious sound echoed.", "ja": "不思議な音が響いた。"},
+"note": ""
+},
+{
+"word": "ridiculous",
+"meaning": "ばかげた",
+"parts": [{"t": "ridicul-", "g": "笑い"}, {"t": "-ous", "g": "〜に満ちた"}],
+"how": "「笑いに満ちた」→「ばかげた」",
+"example": {"en": "That excuse is ridiculous.", "ja": "その言い訳はばかげている。"},
+"note": ""
+},
+{
+"word": "spacious",
+"meaning": "広々とした",
+"parts": [{"t": "spaci-", "g": "空間"}, {"t": "-ous", "g": "〜に満ちた"}],
+"how": "「空間に満ちた」→「広々とした」",
+"example": {"en": "The living room is spacious.", "ja": "リビングは広々としている。"},
+"note": ""
+},
+
+{
+"word": "fabulous",
+"meaning": "素晴らしい",
+"parts": [{"t": "fabul-", "g": "伝説"}, {"t": "-ous", "g": "〜に満ちた"}],
+"how": "「伝説的な」→「素晴らしい」",
+"example": {"en": "The concert was fabulous.", "ja": "そのコンサートは素晴らしかった。"},
+"note": ""
+},
+{
+"word": "hazardous",
+"meaning": "危険な",
+"parts": [{"t": "hazard", "g": "危険"}, {"t": "-ous", "g": "〜に満ちた"}],
+"how": "「危険に満ちた」→「危険な」",
+"example": {"en": "Handle chemicals as hazardous.", "ja": "化学薬品は危険物として
+扱って。"},
+"note": ""
+}
+]
+}
+
+
+確認表
+
+接尾          video        追        video の「条件付き」                      絵にしにくい追加語と                            分解が不確かな語
+辞           語数           加        語と理由                               理由                                    と理由
+                         語
+                         数
+
+-ish        3            20       English, Spanish,                  snobbish（抽象的で表                        English, Spanish
+                                  selfish（3級配当の厳                     情・吹き出しが必要）                            （固有名詞・語源
+                                  密な確認は辞書によ                                                                由来で一般の接尾
+                                  り差がある／国籍・                                                                辞分解と性質が異
+                                  言語語義が主）                                                                  なる）
+
+接尾    video   追    video の「条件付き」       絵にしにくい追加語と            分解が不確かな語
+辞     語数      加    語と理由                理由                    と理由
+              語
+              数
+
+-en   3       20   widen, shorten,     broaden, deepen,      なし（形容詞＋-
+                         （級配当                 （抽象的変              構成が比較的
