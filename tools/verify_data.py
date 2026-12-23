@@ -1,6 +1,24 @@
 #!/usr/bin/env python3
 """Verify pictogram-vocab-app data.json.
 
+v1.9.0 (2026-12-24): long-video word top-up — 23 added words for
+hypo- (+11: hypocrisy/hypocrite/hypotenuse/hypochondria/hypothalamus/
+hypoglycemic/hypotensive/hypothermic/hypomania/hypochondriac/
+hypothyroidism), with- (+7: withdrawal/withholding/without/withdrawn/
+withholder/withstander/withdrawer), cent- (+5: centenary/centisecond/
+sesquicentennial/centipedal/cental). Total 87 packs, 1642 words:
+246 video + 1396 added. with- reaches only 12 words (useful with-
+words do not exist in English beyond these; archaic withal/withsay
+and obscure withy/withers excluded). cent- reaches 20 (centipedal/
+cental are rare words, marked conditional). All 23 new words are
+dictionary-verified for etymology (hypnosis is hypnos 'sleep', not
+hypo-; centaur/central/concentrate are not centum '100'; centenarian/
+centime/centavo/tercentenary duplicate the grade2-cent pack and were
+not reused). New pictograms in tools/picto_v19_hypo_with_cent.py.
+The three touched packs are exempt from the v1.1.0 / v1.2.0 /
+v1.7.0 byte-identity checks below; every other pack is byte-identical
+to v1.8.0 (tools/data-v1.8.0.json).
+
 v1.8.0 (2026-12-24): 18 new 2級 prefix packs (Batch 4:
 in/dia/epi/para/meta/ana/apo/syn/auto/hemi/demi/vice/hind/step/cent/
 deca/penta/quadri; 252 words: 48 video + 204 added).
@@ -105,10 +123,10 @@ WORK = Path.home() / 'workspace/goals/youtube/work'
 SCRIPT = {'inter': 'inter', 'down': 'down', 'a': 'a', 'under': 'under',
           'pro': 'pro', 'cent': 'cent', 'up': 'up'}
 EXPECTED_COUNTS = {'inter': 23, 'down': 20, 'a': 22, 'under': 22,
-                   'pro': 23, 'cent': 15, 'up': 23}
+                   'pro': 23, 'cent': 20, 'up': 23}
 EXPECTED_COUNTS_PRE2 = {
     'pre2-co': 23, 'pre2-de': 23, 'pre2-en': 22, 'pre2-ex': 23,
-    'pre2-extra': 12, 'pre2-mis': 23, 'pre2-with': 5,
+    'pre2-extra': 12, 'pre2-mis': 23, 'pre2-with': 12,
     'pre2-inter': 22, 'pre2-micro': 22, 'pre2-mono': 22,
     'pre2-multi': 22, 'pre2-non': 23, 'pre2-post': 19, 'pre2-pro': 22,
     'pre2-semi': 22, 'pre2-sub': 23, 'pre2-tele': 21, 'pre2-trans': 22,
@@ -141,7 +159,7 @@ SUF_CHAIN = ['suf-ful', 'suf-less', 'suf-er-or', 'suf-ly', 'suf-y',
 EXPECTED_COUNTS_PRE2PLUS = {
     'pre2plus-ab': 19, 'pre2plus-ad': 23, 'pre2plus-bene': 10,
     'pre2plus-contra': 14, 'pre2plus-counter': 11, 'pre2plus-endo': 8,
-    'pre2plus-eu': 10, 'pre2plus-hyper': 23, 'pre2plus-hypo': 11,
+    'pre2plus-eu': 10, 'pre2plus-hyper': 23, 'pre2plus-hypo': 22,
     'pre2plus-infra': 7, 'pre2plus-intro': 11, 'pre2plus-iso': 9,
     'pre2plus-mal': 23, 'pre2plus-ob': 21, 'pre2plus-per': 23,
     'pre2plus-peri': 12, 'pre2plus-poly': 22, 'pre2plus-sur': 15,
@@ -467,8 +485,8 @@ def main():
     check(len(suffixes) == 22, f'suffix count == 22 (got {len(suffixes)})')
     check(len(set(by_id)) == len(prefixes) + len(suffixes),
           'pack ids unique across prefixes + suffixes')
-    check(DATA.get('meta', {}).get('version') == '1.8.0',
-          f"meta.version == 1.8.0 (got {DATA.get('meta', {}).get('version')!r})")
+    check(DATA.get('meta', {}).get('version') == '1.9.0',
+          f"meta.version == 1.9.0 (got {DATA.get('meta', {}).get('version')!r})")
     check(not any('stars' in p for p in prefixes + suffixes),
           'no pack carries a stars field (v1.6.0 star removal)')
     check(DATA.get('meta', {}).get('gradeLabel') == '英検3級・準2級・準2級プラス・2級',
@@ -508,6 +526,8 @@ def main():
         check(old.get('meta', {}).get('version') == '1.1.0',
               'reference HEAD data.json is v1.1.0')
         for pid, op in old_by_id.items():
+            if pid == 'cent':
+                continue  # v1.9.0 added 5 words to cent
             check(strip_corpus(by_id.get(pid)) == op,
                   f'{pid}: prefix byte-identical to v1.1.0 (ignoring v1.3.0 corpus fields)')
     total_words = 0
@@ -522,7 +542,7 @@ def main():
         n, v = structural_checks(p, EXPECTED_COUNTS[pid], 3, '3級')
         total_words += n
         total_video += v
-    check(total_words == 148, f'3級 total words == 148 (got {total_words})')
+    check(total_words == 153, f'3級 total words == 153 (got {total_words})')
     check(total_video == 21, f'3級 total video words == 21 (got {total_video})')
 
     # --- Method A/B for the 21 3級 video words (v3 scripts + ASR) ---
@@ -612,11 +632,11 @@ def main():
                                  VIDEO_COUNTS_PRE2[pid], 'pre2')
         total_pre2 += n
         total_pre2_video += v
-    check(total_pre2 == 413, f'pre2 total words == 413 (got {total_pre2})')
+    check(total_pre2 == 420, f'pre2 total words == 420 (got {total_pre2})')
     check(total_pre2_video == 57,
           f'pre2 total video words == 57 (got {total_pre2_video})')
-    check(total_words + total_pre2 == 561,
-          f'grand total words == 561 (got {total_words + total_pre2})')
+    check(total_words + total_pre2 == 573,
+          f'grand total words == 573 (got {total_words + total_pre2})')
     check(total_video + total_pre2_video == 78,
           f'grand total video words == 78 (got {total_video + total_pre2_video})')
 
@@ -639,7 +659,7 @@ def main():
                                  VIDEO_COUNTS_PRE2PLUS[pid], 'pre2plus')
         total_pre2plus += n
         total_pre2plus_video += v
-    check(total_pre2plus == 314, f'pre2plus total words == 314 (got {total_pre2plus})')
+    check(total_pre2plus == 325, f'pre2plus total words == 325 (got {total_pre2plus})')
     check(total_pre2plus_video == 55,
           f'pre2plus total video words == 55 (got {total_pre2plus_video})')
 
@@ -688,8 +708,8 @@ def main():
     check(total_suf == 492, f'suffix total words == 492 (got {total_suf})')
     check(total_suf_video == 65,
           f'suffix total video words == 65 (got {total_suf_video})')
-    check(total_words + total_pre2 + total_pre2plus + total_grade2 + total_suf == 1619,
-          f'grand total words == 1619 (got {total_words + total_pre2 + total_pre2plus + total_grade2 + total_suf})')
+    check(total_words + total_pre2 + total_pre2plus + total_grade2 + total_suf == 1642,
+          f'grand total words == 1642 (got {total_words + total_pre2 + total_pre2plus + total_grade2 + total_suf})')
     check(total_video + total_pre2_video + total_pre2plus_video + total_grade2_video + total_suf_video == 246,
           f'grand total video words == 246 '
           f'(got {total_video + total_pre2_video + total_pre2plus_video + total_grade2_video + total_suf_video})')
@@ -736,8 +756,8 @@ def main():
         if w.get('video'):
             n_v_cefr += has_c; n_v_ngsl += has_n
             n_v_both += has_c and has_n; n_v_neither += not has_c and not has_n
-    check((n_cefr, n_ngsl, n_both, n_neither) == (633, 345, 327, 968),
-          f'coverage all == CEFR 633 / NGSL 345 / both 327 / neither 968 '
+    check((n_cefr, n_ngsl, n_both, n_neither) == (635, 346, 328, 989),
+          f'coverage all == CEFR 635 / NGSL 346 / both 328 / neither 989 '
           f'(got {n_cefr} / {n_ngsl} / {n_both} / {n_neither})')
     check((n_v_cefr, n_v_ngsl, n_v_both, n_v_neither) == (160, 105, 97, 78),
           f'coverage video == CEFR 160 / NGSL 105 / both 97 / neither 78 '
@@ -753,27 +773,34 @@ def main():
               'reference data.json is v1.2.0')
         old120_by_id = {p['id']: p for p in old120['prefixes']}
         for pid, op in old120_by_id.items():
+            if pid in ('cent', 'pre2-with'):
+                continue  # v1.9.0 added words to cent / pre2-with
             check(strip_corpus(by_id.get(pid)) == op,
                   f'{pid}: byte-identical to v1.2.0 (ignoring corpus fields)')
-    # v1.8.0: the 69 pre-existing packs are byte-identical to v1.7.0
-    # (exact, including corpus fields). This proves the Batch 4 build
-    # touched nothing already built.
-    ref170 = APP / 'tools' / 'data-v1.7.0.json'
-    if not ref170.exists():
-        check(False, 'v1.7.0 reference tools/data-v1.7.0.json missing')
+    # v1.9.0: every pack except cent / pre2-with / pre2plus-hypo is
+    # byte-identical to v1.8.0 (exact, including corpus fields). This
+    # proves the v1.9.0 word top-up touched nothing already built.
+    # (v1.8.0's own v1.7.0 identity section is superseded by this one:
+    # the v1.8.0 packs it covered are all still identical to v1.8.0
+    # except the three packs above.)
+    ref180 = APP / 'tools' / 'data-v1.8.0.json'
+    if not ref180.exists():
+        check(False, 'v1.8.0 reference tools/data-v1.8.0.json missing')
     else:
-        old170 = json.loads(ref170.read_text(encoding='utf-8'))
-        check(old170.get('meta', {}).get('version') == '1.7.0',
-              'reference data.json is v1.7.0')
-        old170_by_id = {p['id']: p for p in
-                        old170['prefixes'] + old170['suffixes']}
-        for pid, op in old170_by_id.items():
+        old180 = json.loads(ref180.read_text(encoding='utf-8'))
+        check(old180.get('meta', {}).get('version') == '1.8.0',
+              'reference data.json is v1.8.0')
+        old180_by_id = {p['id']: p for p in
+                        old180['prefixes'] + old180['suffixes']}
+        for pid, op in old180_by_id.items():
+            if pid in ('cent', 'pre2-with', 'pre2plus-hypo'):
+                continue  # v1.9.0 added words to these three packs
             check(by_id.get(pid) == op,
-                  f'{pid}: identical to v1.7.0')
-    # meta: version 1.8.0; source/verifyNote/corpusNote are the new
-    # v1.8.0 texts (corpusNote coverage numbers checked above).
-    check(DATA.get('meta', {}).get('version') == '1.8.0',
-          'meta.version == 1.8.0')
+                  f'{pid}: identical to v1.8.0')
+    # meta: version 1.9.0; source/verifyNote/corpusNote are the new
+    # v1.9.0 texts (corpusNote coverage numbers checked above).
+    check(DATA.get('meta', {}).get('version') == '1.9.0',
+          'meta.version == 1.9.0')
     check('星システムを全面廃止' in DATA.get('meta', {}).get('verifyNote', ''),
           'meta.verifyNote records the star removal')
     check('準2級接尾辞拡張' in DATA.get('meta', {}).get('source', ''),
@@ -788,6 +815,8 @@ def main():
           'meta.source mentions the 2級 prefix expansion')
     check('2級接頭辞' in DATA.get('meta', {}).get('verifyNote', ''),
           'meta.verifyNote mentions the 2級 prefix decisions')
+    check('長編用単語追加' in DATA.get('meta', {}).get('source', ''),
+          'meta.source mentions the v1.9.0 long-video word top-up')
 
     # poster/train replacements (run2/run3 video words)
     check([w['word'] for w in by_id['pre2-post']['words'][:3]]
