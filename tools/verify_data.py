@@ -1,6 +1,21 @@
 #!/usr/bin/env python3
 """Verify pictogram-vocab-app data.json.
 
+v1.8.0 (2026-12-24): 18 new 2級 prefix packs (Batch 4:
+in/dia/epi/para/meta/ana/apo/syn/auto/hemi/demi/vice/hind/step/cent/
+deca/penta/quadri; 252 words: 48 video + 204 added).
+Total 87 packs, 1619 words: 246 video + 1373 added. gradeLabel now
+'英検3級・準2級・準2級プラス・2級'. The 69 pre-existing packs are
+byte-identical to tools/data-v1.7.0.json. New in v1.8.0: the 18
+grade2 prefix packs appended to the prefixes array as their own
+chain (pre2plus-photo.next stays null); per-word corpus fields on the
+new words (same CEFR-J + NGSL join as v1.3.0); all video words are
+Gemini-selected and dictionary-verified only (grade re-check owed at
+video production). cent- video is 1 word (centenarian, promoted from
+added: Gemini's 3 video words all duplicate the grade-3 cent pack).
+vice- headwords with spaces use hyphenated picto names
+(vice-president.png etc.).
+
 v1.7.0 (2026-12-23): 20 new 準2級プラス prefix packs (Batch 3:
 ab/ad/bene/contra/counter/endo/eu/hyper/hypo/infra/intro/iso/mal/ob/
 per/peri/poly/sur/ultra/photo; 314 words: 55 video + 259 added).
@@ -165,6 +180,46 @@ RUN_PRE2PLUS_VIDEO = {
     'pre2plus-sur': ['surface', 'survive', 'surpass'],
     'pre2plus-ultra': ['ultraviolet', 'ultrasonic', 'ultramodern'],
     'pre2plus-photo': ['photography', 'photocopy'],
+}
+# --- v1.8.0: 2級 prefixes ---
+EXPECTED_COUNTS_GRADE2 = {
+    'grade2-in': 23, 'grade2-dia': 22, 'grade2-epi': 11,
+    'grade2-para': 13, 'grade2-meta': 12, 'grade2-ana': 8,
+    'grade2-apo': 7, 'grade2-syn': 22, 'grade2-auto': 21,
+    'grade2-hemi': 9, 'grade2-demi': 6, 'grade2-vice': 10,
+    'grade2-hind': 7, 'grade2-step': 12, 'grade2-cent': 11,
+    'grade2-deca': 17, 'grade2-penta': 19, 'grade2-quadri': 22,
+}
+VIDEO_COUNTS_GRADE2 = {
+    k: (1 if k == 'grade2-cent' else
+        2 if k in ('grade2-apo', 'grade2-hemi', 'grade2-demi',
+                   'grade2-hind') else 3)
+    for k in EXPECTED_COUNTS_GRADE2}
+GRADE2_CHAIN = ['grade2-in', 'grade2-dia', 'grade2-epi', 'grade2-para',
+                'grade2-meta', 'grade2-ana', 'grade2-apo', 'grade2-syn',
+                'grade2-auto', 'grade2-hemi', 'grade2-demi', 'grade2-vice',
+                'grade2-hind', 'grade2-step', 'grade2-cent', 'grade2-deca',
+                'grade2-penta', 'grade2-quadri']
+# --- v1.8.0: 2級 prefix video words (per tools/batch4-decisions.md) ---
+RUN_GRADE2_VIDEO = {
+    'grade2-in': ['impossible', 'invisible', 'irregular'],
+    'grade2-dia': ['diagram', 'dialogue', 'diameter'],
+    'grade2-epi': ['epicenter', 'epidemic', 'episode'],
+    'grade2-para': ['parachute', 'paragraph', 'parallel'],
+    'grade2-meta': ['metabolism', 'metamorphosis', 'metaphor'],
+    'grade2-ana': ['analysis', 'analyze', 'anatomy'],
+    'grade2-apo': ['apology', 'apostle'],
+    'grade2-syn': ['symbol', 'sympathy', 'system'],
+    'grade2-auto': ['automatic', 'automobile', 'autograph'],
+    'grade2-hemi': ['hemisphere', 'hemicircle'],
+    'grade2-demi': ['demigod', 'demitasse'],
+    'grade2-vice': ['vice president', 'vice chairman', 'vice versa'],
+    'grade2-hind': ['hindsight', 'hindleg'],
+    'grade2-step': ['stepmother', 'stepfather', 'stepbrother'],
+    'grade2-cent': ['centenarian'],
+    'grade2-deca': ['decade', 'decathlon', 'decagon'],
+    'grade2-penta': ['pentagon', 'pentathlon', 'pentagram'],
+    'grade2-quadri': ['quadrilateral', 'quadruped', 'quadruple'],
 }
 # --- v1.5.0: 準2級 suffix video words (all Gemini-selected) ---
 RUN2_SUF_VIDEO = {
@@ -408,16 +463,16 @@ def main():
     suffixes = DATA.get('suffixes', [])
     by_id = {p['id']: p for p in prefixes}
     by_id.update({p['id']: p for p in suffixes})
-    check(len(prefixes) == 47, f'prefix count == 47 (got {len(prefixes)})')
+    check(len(prefixes) == 65, f'prefix count == 65 (got {len(prefixes)})')
     check(len(suffixes) == 22, f'suffix count == 22 (got {len(suffixes)})')
     check(len(set(by_id)) == len(prefixes) + len(suffixes),
           'pack ids unique across prefixes + suffixes')
-    check(DATA.get('meta', {}).get('version') == '1.7.0',
-          f"meta.version == 1.7.0 (got {DATA.get('meta', {}).get('version')!r})")
+    check(DATA.get('meta', {}).get('version') == '1.8.0',
+          f"meta.version == 1.8.0 (got {DATA.get('meta', {}).get('version')!r})")
     check(not any('stars' in p for p in prefixes + suffixes),
           'no pack carries a stars field (v1.6.0 star removal)')
-    check(DATA.get('meta', {}).get('gradeLabel') == '英検3級・準2級・準2級プラス',
-          f"meta.gradeLabel == 英検3級・準2級・準2級プラス (got {DATA.get('meta', {}).get('gradeLabel')!r})")
+    check(DATA.get('meta', {}).get('gradeLabel') == '英検3級・準2級・準2級プラス・2級',
+          f"meta.gradeLabel == 英検3級・準2級・準2級プラス・2級 (got {DATA.get('meta', {}).get('gradeLabel')!r})")
 
     # --- next chains ---
     def walk(start):
@@ -434,11 +489,13 @@ def main():
           '3級 next chain == inter→down→a→under→pro→cent→up')
     check(walk('pre2-co') == PRE2_CHAIN, 'pre2 next chain == co→…→uni')
     check(walk('pre2plus-ab') == PRE2PLUS_CHAIN, 'pre2plus next chain == ab→…→photo')
+    check(walk('grade2-in') == GRADE2_CHAIN, 'grade2 next chain == in→…→quadri')
     check(walk('suf-ful') == SUF_CHAIN,
           'suffix next chain == ful→less→er-or→ly→y→ish→en→ness→ment→ous→ive→ity→al→ic→ate→ify→ize→ance→ant→ery→hood→ship')
     check(by_id['up']['next'] is None, '3級 chain end: up.next is null')
     check(by_id['pre2-uni']['next'] is None, 'pre2 chain end: uni.next is null')
     check(by_id['pre2plus-photo']['next'] is None, 'pre2plus chain end: photo.next is null')
+    check(by_id['grade2-quadri']['next'] is None, 'grade2 chain end: quadri.next is null')
     check(by_id['suf-ous']['next'] == 'suf-ive', 'suffix chain continues: ous.next == suf-ive')
     check(by_id['suf-ship']['next'] is None, 'suffix chain end: ship.next is null')
 
@@ -586,6 +643,29 @@ def main():
     check(total_pre2plus_video == 55,
           f'pre2plus total video words == 55 (got {total_pre2plus_video})')
 
+    # --- 2級 structure (new in v1.8.0) ---
+    print('== 2級 structure ==')
+    total_grade2 = 0
+    total_grade2_video = 0
+    for pid in GRADE2_CHAIN:
+        p = by_id[pid]
+        check(p.get('kind') == 'prefix',
+              f'{pid}: kind == prefix (got {p.get("kind")!r})')
+        check('stars' not in p,
+              f'{pid}: no stars field (v1.6.0 star removal)')
+        check(p.get('picto') == f'prefix-{pid}',
+              f'{pid}: picto == prefix-{pid} (got {p.get("picto")!r})')
+        check(picto_ok(p.get('picto', '')),
+              f'{pid}: prefix thumbnail prefix-{pid}.png exists')
+        check('examples' not in p, f'{pid}: prefix.examples removed')
+        n, v = structural_checks(p, EXPECTED_COUNTS_GRADE2[pid],
+                                 VIDEO_COUNTS_GRADE2[pid], 'grade2')
+        total_grade2 += n
+        total_grade2_video += v
+    check(total_grade2 == 252, f'grade2 total words == 252 (got {total_grade2})')
+    check(total_grade2_video == 48,
+          f'grade2 total video words == 48 (got {total_grade2_video})')
+
     # --- 3級 suffix structure (new in v1.4.0) + 準2級 suffixes (v1.5.0) ---
     print('== suffix structure ==')
     total_suf = 0
@@ -608,11 +688,11 @@ def main():
     check(total_suf == 492, f'suffix total words == 492 (got {total_suf})')
     check(total_suf_video == 65,
           f'suffix total video words == 65 (got {total_suf_video})')
-    check(total_words + total_pre2 + total_pre2plus + total_suf == 1367,
-          f'grand total words == 1367 (got {total_words + total_pre2 + total_pre2plus + total_suf})')
-    check(total_video + total_pre2_video + total_pre2plus_video + total_suf_video == 198,
-          f'grand total video words == 198 '
-          f'(got {total_video + total_pre2_video + total_pre2plus_video + total_suf_video})')
+    check(total_words + total_pre2 + total_pre2plus + total_grade2 + total_suf == 1619,
+          f'grand total words == 1619 (got {total_words + total_pre2 + total_pre2plus + total_grade2 + total_suf})')
+    check(total_video + total_pre2_video + total_pre2plus_video + total_grade2_video + total_suf_video == 246,
+          f'grand total video words == 246 '
+          f'(got {total_video + total_pre2_video + total_pre2plus_video + total_grade2_video + total_suf_video})')
 
     # --- v1.3.0 corpus fields: types, CSV join, coverage, byte-identity ---
     print('== v1.3.0 corpus (CEFR-J + NGSL) ==')
@@ -656,11 +736,11 @@ def main():
         if w.get('video'):
             n_v_cefr += has_c; n_v_ngsl += has_n
             n_v_both += has_c and has_n; n_v_neither += not has_c and not has_n
-    check((n_cefr, n_ngsl, n_both, n_neither) == (593, 333, 317, 758),
-          f'coverage all == CEFR 593 / NGSL 333 / both 317 / neither 758 '
+    check((n_cefr, n_ngsl, n_both, n_neither) == (633, 345, 327, 968),
+          f'coverage all == CEFR 633 / NGSL 345 / both 327 / neither 968 '
           f'(got {n_cefr} / {n_ngsl} / {n_both} / {n_neither})')
-    check((n_v_cefr, n_v_ngsl, n_v_both, n_v_neither) == (140, 96, 90, 52),
-          f'coverage video == CEFR 140 / NGSL 96 / both 90 / neither 52 '
+    check((n_v_cefr, n_v_ngsl, n_v_both, n_v_neither) == (160, 105, 97, 78),
+          f'coverage video == CEFR 160 / NGSL 105 / both 97 / neither 78 '
           f'(got {n_v_cefr} / {n_v_ngsl} / {n_v_both} / {n_v_neither})')
     check(f'CEFR {n_cefr}語' in note and f'NGSL {n_ngsl}語' in note
           and f'両方 {n_both}語' in note and f'どちらもなし {n_neither}語' in note,
@@ -675,25 +755,25 @@ def main():
         for pid, op in old120_by_id.items():
             check(strip_corpus(by_id.get(pid)) == op,
                   f'{pid}: byte-identical to v1.2.0 (ignoring corpus fields)')
-    # v1.7.0: the 49 pre-existing packs are byte-identical to v1.6.0
-    # (exact, including corpus fields). This proves the Batch 3 build
+    # v1.8.0: the 69 pre-existing packs are byte-identical to v1.7.0
+    # (exact, including corpus fields). This proves the Batch 4 build
     # touched nothing already built.
-    ref160 = APP / 'tools' / 'data-v1.6.0.json'
-    if not ref160.exists():
-        check(False, 'v1.6.0 reference tools/data-v1.6.0.json missing')
+    ref170 = APP / 'tools' / 'data-v1.7.0.json'
+    if not ref170.exists():
+        check(False, 'v1.7.0 reference tools/data-v1.7.0.json missing')
     else:
-        old160 = json.loads(ref160.read_text(encoding='utf-8'))
-        check(old160.get('meta', {}).get('version') == '1.6.0',
-              'reference data.json is v1.6.0')
-        old160_by_id = {p['id']: p for p in
-                        old160['prefixes'] + old160['suffixes']}
-        for pid, op in old160_by_id.items():
+        old170 = json.loads(ref170.read_text(encoding='utf-8'))
+        check(old170.get('meta', {}).get('version') == '1.7.0',
+              'reference data.json is v1.7.0')
+        old170_by_id = {p['id']: p for p in
+                        old170['prefixes'] + old170['suffixes']}
+        for pid, op in old170_by_id.items():
             check(by_id.get(pid) == op,
-                  f'{pid}: identical to v1.6.0')
-    # meta: version 1.7.0; source/verifyNote/corpusNote are the new
-    # v1.7.0 texts (corpusNote coverage numbers checked above).
-    check(DATA.get('meta', {}).get('version') == '1.7.0',
-          'meta.version == 1.7.0')
+                  f'{pid}: identical to v1.7.0')
+    # meta: version 1.8.0; source/verifyNote/corpusNote are the new
+    # v1.8.0 texts (corpusNote coverage numbers checked above).
+    check(DATA.get('meta', {}).get('version') == '1.8.0',
+          'meta.version == 1.8.0')
     check('星システムを全面廃止' in DATA.get('meta', {}).get('verifyNote', ''),
           'meta.verifyNote records the star removal')
     check('準2級接尾辞拡張' in DATA.get('meta', {}).get('source', ''),
@@ -704,6 +784,10 @@ def main():
           'meta.source mentions the 準2級プラス prefix expansion')
     check('準2級プラス接頭辞' in DATA.get('meta', {}).get('verifyNote', ''),
           'meta.verifyNote mentions the 準2級プラス prefix decisions')
+    check('2級接頭辞拡張' in DATA.get('meta', {}).get('source', ''),
+          'meta.source mentions the 2級 prefix expansion')
+    check('2級接頭辞' in DATA.get('meta', {}).get('verifyNote', ''),
+          'meta.verifyNote mentions the 2級 prefix decisions')
 
     # poster/train replacements (run2/run3 video words)
     check([w['word'] for w in by_id['pre2-post']['words'][:3]]
@@ -901,6 +985,32 @@ def main():
           == ['photography', 'photocopy'],
           'pre2plus-photo video == photography/photocopy (v3 script, fixed)')
     for pid, words in RUN_PRE2PLUS_VIDEO.items():
+        p = by_id[pid]
+        video = [w for w in p['words'] if w.get('video') is True]
+        check([w['word'] for w in video] == words,
+              f'{pid}: video words == {words}')
+        check(len(video) == len(words), f'{pid}: {len(words)} video words flagged')
+        check(all(w.get('picto') and picto_ok(w['picto']) for w in video),
+              f'{pid}: video pictograms exist')
+
+    # --- v1.8.0 2級 prefix video words: dictionary-only ---
+    print('== 2級 prefix video words (dictionary-only) ==')
+    notes.append('2級 prefix video words verified against dictionaries '
+                 'only (no scripts/ASR exist yet); Eiken-grade re-check is '
+                 'owed at future video production.')
+    check([w['word'] for w in by_id['grade2-cent']['words'][:1]]
+          == ['centenarian'],
+          'grade2-cent video == centenarian (promoted from added; '
+          'Gemini 3 video words duplicate the grade-3 cent pack)')
+    check([w['word'] for w in by_id['grade2-deca']['words'][:3]]
+          == ['decade', 'decathlon', 'decagon'],
+          'grade2-deca video == decade/decathlon/decagon (decimal is not '
+          'in this run)')
+    check([w['word'] for w in by_id['grade2-quadri']['words'][:3]]
+          == ['quadrilateral', 'quadruped', 'quadruple'],
+          'grade2-quadri video == quadrilateral/quadruped/quadruple '
+          '(quadrant is not in this run)')
+    for pid, words in RUN_GRADE2_VIDEO.items():
         p = by_id[pid]
         video = [w for w in p['words'] if w.get('video') is True]
         check([w['word'] for w in video] == words,

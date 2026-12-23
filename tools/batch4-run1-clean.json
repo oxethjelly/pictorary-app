@@ -1,0 +1,2103 @@
+[
+ {
+  "prefix": "in",
+  "video": [
+   {
+    "word": "impossible",
+    "meaning": "不可能な",
+    "parts": [
+     {
+      "t": "im-",
+      "g": "〜でない"
+     },
+     {
+      "t": "poss",
+      "g": "できる"
+     },
+     {
+      "t": "ible",
+      "g": "〜できる"
+     }
+    ],
+    "how": "「できない」→「不可能な」",
+    "example": {
+     "en": "Nothing is impossible.",
+     "ja": "不可能なことはない。"
+    },
+    "note": ""
+   },
+   {
+    "word": "invisible",
+    "meaning": "見えない",
+    "parts": [
+     {
+      "t": "in-",
+      "g": "〜でない"
+     },
+     {
+      "t": "vis",
+      "g": "見る"
+     },
+     {
+      "t": "ible",
+      "g": "〜できる"
+     }
+    ],
+    "how": "「見えない」→「見えない」",
+    "example": {
+     "en": "The ink is invisible.",
+     "ja": "そのインクは見えない。"
+    },
+    "note": "条件付き（CEFR-J B2：2級≒B1より上のレベル。実在し分解は透明で基部は基本語のため採用。級の再確認は動画制作時に行う）。"
+   },
+   {
+    "word": "irregular",
+    "meaning": "不規則な",
+    "parts": [
+     {
+      "t": "ir-",
+      "g": "〜でない"
+     },
+     {
+      "t": "regul",
+      "g": "規則"
+     },
+     {
+      "t": "ar",
+      "g": "〜の"
+     }
+    ],
+    "how": "「規則的でない」→「不規則な」",
+    "example": {
+     "en": "He has an irregular heartbeat.",
+     "ja": "彼は不規則な心拍がある。"
+    },
+    "note": ""
+   }
+  ],
+  "added": [
+   {
+    "word": "illegal",
+    "meaning": "違法の",
+    "parts": [
+     {
+      "t": "il-",
+      "g": "〜でない"
+     },
+     {
+      "t": "legal",
+      "g": "合法の"
+     }
+    ],
+    "how": "「合法でない」→「違法の」",
+    "example": {
+     "en": "Parking here is illegal.",
+     "ja": "ここに駐車するのは違法だ。"
+    },
+    "note": ""
+   },
+   {
+    "word": "illiterate",
+    "meaning": "読み書きができない",
+    "parts": [
+     {
+      "t": "il-",
+      "g": "〜でない"
+     },
+     {
+      "t": "liter",
+      "g": "文字"
+     },
+     {
+      "t": "ate",
+      "g": "〜する"
+     }
+    ],
+    "how": "「文字が読めない」→「読み書きができない」",
+    "example": {
+     "en": "Many adults remain illiterate.",
+     "ja": "多くの大人が読み書きできないままだ。"
+    },
+    "note": ""
+   },
+   {
+    "word": "illogical",
+    "meaning": "非論理的な",
+    "parts": [
+     {
+      "t": "il-",
+      "g": "〜でない"
+     },
+     {
+      "t": "logic",
+      "g": "論理"
+     },
+     {
+      "t": "al",
+      "g": "〜の"
+     }
+    ],
+    "how": "「論理的でない」→「非論理的な」",
+    "example": {
+     "en": "His excuse sounded illogical.",
+     "ja": "彼の言い訳は非論理的に聞こえた。"
+    },
+    "note": "抽象的で絵にしにくい"
+   },
+   {
+    "word": "immature",
+    "meaning": "未熟な",
+    "parts": [
+     {
+      "t": "im-",
+      "g": "〜でない"
+     },
+     {
+      "t": "mature",
+      "g": "成熟した"
+     }
+    ],
+    "how": "「成熟していない」→「未熟な」",
+    "example": {
+     "en": "The fruit is still immature.",
+     "ja": "その果実はまだ未熟だ。"
+    },
+    "note": ""
+   },
+   {
+    "word": "immortal",
+    "meaning": "不死の",
+    "parts": [
+     {
+      "t": "im-",
+      "g": "〜でない"
+     },
+     {
+      "t": "mort",
+      "g": "死"
+     },
+     {
+      "t": "al",
+      "g": "〜の"
+     }
+    ],
+    "how": "「死なない」→「不死の」",
+    "example": {
+     "en": "Legends tell of immortal gods.",
+     "ja": "伝説は不死の神々を語る。"
+    },
+    "note": "抽象的で絵にしにくい"
+   },
+   {
+    "word": "impatient",
+    "meaning": "せっかちな",
+    "parts": [
+     {
+      "t": "im-",
+      "g": "〜でない"
+     },
+     {
+      "t": "patient",
+      "g": "忍耐強い"
+     }
+    ],
+    "how": "「忍耐強くない」→「せっかちな」",
+    "example": {
+     "en": "Don't be impatient.",
+     "ja": "せっかちにならないで。"
+    },
+    "note": ""
+   },
+   {
+    "word": "impolite",
+    "meaning": "失礼な",
+    "parts": [
+     {
+      "t": "im-",
+      "g": "〜でない"
+     },
+     {
+      "t": "polite",
+      "g": "礼儀正しい"
+     }
+    ],
+    "how": "「礼儀正しくない」→「失礼な」",
+    "example": {
+     "en": "It is impolite to stare.",
+     "ja": "じろじろ見るのは失礼だ。"
+    },
+    "note": ""
+   },
+   {
+    "word": "inaccurate",
+    "meaning": "不正確な",
+    "parts": [
+     {
+      "t": "in-",
+      "g": "〜でない"
+     },
+     {
+      "t": "accur",
+      "g": "正確な"
+     },
+     {
+      "t": "ate",
+      "g": "〜する"
+     }
+    ],
+    "how": "「正確でない」→「不正確な」",
+    "example": {
+     "en": "The map is inaccurate.",
+     "ja": "その地図は不正確だ。"
+    },
+    "note": ""
+   },
+   {
+    "word": "inactive",
+    "meaning": "活動していない",
+    "parts": [
+     {
+      "t": "in-",
+      "g": "〜でない"
+     },
+     {
+      "t": "active",
+      "g": "活動的な"
+     }
+    ],
+    "how": "「活動的でない」→「活動していない」",
+    "example": {
+     "en": "The volcano is inactive.",
+     "ja": "その火山は休火山だ。"
+    },
+    "note": ""
+   },
+   {
+    "word": "inadequate",
+    "meaning": "不十分な",
+    "parts": [
+     {
+      "t": "in-",
+      "g": "〜でない"
+     },
+     {
+      "t": "adequ",
+      "g": "十分な"
+     },
+     {
+      "t": "ate",
+      "g": "〜する"
+     }
+    ],
+    "how": "「十分でない」→「不十分な」",
+    "example": {
+     "en": "Supplies are inadequate.",
+     "ja": "物資が不十分だ。"
+    },
+    "note": ""
+   },
+   {
+    "word": "incomplete",
+    "meaning": "不完全な",
+    "parts": [
+     {
+      "t": "in-",
+      "g": "〜でない"
+     },
+     {
+      "t": "complete",
+      "g": "完全な"
+     }
+    ],
+    "how": "「完全でない」→「不完全な」",
+    "example": {
+     "en": "The report is incomplete.",
+     "ja": "その報告書は不完全だ。"
+    },
+    "note": ""
+   },
+   {
+    "word": "incorrect",
+    "meaning": "間違った",
+    "parts": [
+     {
+      "t": "in-",
+      "g": "〜でない"
+     },
+     {
+      "t": "correct",
+      "g": "正しい"
+     }
+    ],
+    "how": "「正しくない」→「間違った」",
+    "example": {
+     "en": "Your answer is incorrect.",
+     "ja": "あなたの答えは間違っている。"
+    },
+    "note": ""
+   },
+   {
+    "word": "independent",
+    "meaning": "独立した",
+    "parts": [
+     {
+      "t": "in-",
+      "g": "〜でない"
+     },
+     {
+      "t": "depend",
+      "g": "頼る"
+     },
+     {
+      "t": "ent",
+      "g": "〜の"
+     }
+    ],
+    "how": "「頼らない」→「独立した」",
+    "example": {
+     "en": "She is financially independent.",
+     "ja": "彼女は経済的に自立している。"
+    },
+    "note": ""
+   },
+   {
+    "word": "indirect",
+    "meaning": "間接的な",
+    "parts": [
+     {
+      "t": "in-",
+      "g": "〜でない"
+     },
+     {
+      "t": "direct",
+      "g": "直接の"
+     }
+    ],
+    "how": "「直接的でない」→「間接的な」",
+    "example": {
+     "en": "They took an indirect route.",
+     "ja": "彼らは遠回りの経路をとった。"
+    },
+    "note": ""
+   },
+   {
+    "word": "inefficient",
+    "meaning": "非効率的な",
+    "parts": [
+     {
+      "t": "in-",
+      "g": "〜でない"
+     },
+     {
+      "t": "effic",
+      "g": "効果を出す"
+     },
+     {
+      "t": "ient",
+      "g": "〜の"
+     }
+    ],
+    "how": "「効果的でない」→「非効率的な」",
+    "example": {
+     "en": "Old heaters are inefficient.",
+     "ja": "古い暖房器具は非効率だ。"
+    },
+    "note": ""
+   },
+   {
+    "word": "informal",
+    "meaning": "略式の",
+    "parts": [
+     {
+      "t": "in-",
+      "g": "〜でない"
+     },
+     {
+      "t": "formal",
+      "g": "正式な"
+     }
+    ],
+    "how": "「正式でない」→「略式の」",
+    "example": {
+     "en": "Wear informal clothes.",
+     "ja": "略式の服を着てください。"
+    },
+    "note": ""
+   },
+   {
+    "word": "insane",
+    "meaning": "正気でない",
+    "parts": [
+     {
+      "t": "in-",
+      "g": "〜でない"
+     },
+     {
+      "t": "sane",
+      "g": "正気の"
+     }
+    ],
+    "how": "「正気でない」→「正気でない」",
+    "example": {
+     "en": "That sounds like an insane plan.",
+     "ja": "それは正気の沙汰とは思えない計画だ。"
+    },
+    "note": "抽象的で絵にしにくい"
+   },
+   {
+    "word": "insecure",
+    "meaning": "不安定な",
+    "parts": [
+     {
+      "t": "in-",
+      "g": "〜でない"
+     },
+     {
+      "t": "secure",
+      "g": "安全な"
+     }
+    ],
+    "how": "「安全でない」→「不安定な」",
+    "example": {
+     "en": "The ladder feels insecure.",
+     "ja": "そのはしごは不安定に感じる。"
+    },
+    "note": ""
+   },
+   {
+    "word": "irrelevant",
+    "meaning": "無関係な",
+    "parts": [
+     {
+      "t": "ir-",
+      "g": "〜でない"
+     },
+     {
+      "t": "relev",
+      "g": "関係する"
+     },
+     {
+      "t": "ant",
+      "g": "〜の"
+     }
+    ],
+    "how": "「関係がない」→「無関係な」",
+    "example": {
+     "en": "That detail is irrelevant.",
+     "ja": "その詳細は無関係だ。"
+    },
+    "note": "抽象的で絵にしにくい"
+   },
+   {
+    "word": "irresponsible",
+    "meaning": "無責任な",
+    "parts": [
+     {
+      "t": "ir-",
+      "g": "〜でない"
+     },
+     {
+      "t": "respons",
+      "g": "答える"
+     },
+     {
+      "t": "ible",
+      "g": "〜できる"
+     }
+    ],
+    "how": "「責任がない」→「無責任な」",
+    "example": {
+     "en": "It was an irresponsible act.",
+     "ja": "それは無責任な行為だった。"
+    },
+    "note": ""
+   }
+  ]
+ },
+ {
+  "prefix": "dia",
+  "video": [
+   {
+    "word": "diagram",
+    "meaning": "図表",
+    "parts": [
+     {
+      "t": "dia-",
+      "g": "横切って／通して"
+     },
+     {
+      "t": "gram",
+      "g": "書いたもの"
+     }
+    ],
+    "how": "「線を引いて示した図」→「図表」",
+    "example": {
+     "en": "Draw a diagram of the cell.",
+     "ja": "細胞の図を描きなさい。"
+    },
+    "note": ""
+   },
+   {
+    "word": "dialogue",
+    "meaning": "対話",
+    "parts": [
+     {
+      "t": "dia-",
+      "g": "通して"
+     },
+     {
+      "t": "logue",
+      "g": "言葉"
+     }
+    ],
+    "how": "「言葉を通し合うこと」→「対話」",
+    "example": {
+     "en": "Practice the dialogue in pairs.",
+     "ja": "ペアで対話を練習しなさい。"
+    },
+    "note": "Oxford 3000 A1（CEFR-J・NGSL は米綴り dialog で A1 収録）。"
+   },
+   {
+    "word": "diameter",
+    "meaning": "直径",
+    "parts": [
+     {
+      "t": "dia-",
+      "g": "横切って"
+     },
+     {
+      "t": "meter",
+      "g": "測るもの"
+     }
+    ],
+    "how": "「中心を横切って測る長さ」→「直径」",
+    "example": {
+     "en": "The circle has a diameter of 10 cm.",
+     "ja": "その円の直径は10cmだ。"
+    },
+    "note": ""
+   }
+  ],
+  "added": [
+   {
+    "word": "diachronic",
+    "meaning": "通時的な",
+    "parts": [
+     {
+      "t": "dia-",
+      "g": "通して"
+     },
+     {
+      "t": "chron",
+      "g": "時間"
+     },
+     {
+      "t": "ic",
+      "g": "〜の"
+     }
+    ],
+    "how": "「時間を通して見る」→「通時的な」",
+    "example": {
+     "en": "They studied language from a diachronic view.",
+     "ja": "彼らは通時的視点で言語を研究した。"
+    },
+    "note": "専門的で絵にしにくい"
+   },
+   {
+    "word": "diacritic",
+    "meaning": "発音区別符号",
+    "parts": [
+     {
+      "t": "dia-",
+      "g": "通して"
+     },
+     {
+      "t": "critic",
+      "g": "分ける"
+     }
+    ],
+    "how": "「区別するために付ける記号」→「発音区別符号」",
+    "example": {
+     "en": "French uses diacritic marks.",
+     "ja": "フランス語は発音区別符号を使う。"
+    },
+    "note": ""
+   },
+   {
+    "word": "diadem",
+    "meaning": "王冠",
+    "parts": [
+     {
+      "t": "dia-",
+      "g": "周りに／通して"
+     },
+     {
+      "t": "dem",
+      "g": "結ぶ"
+     }
+    ],
+    "how": "「頭に巻き付けた帯」→「王冠」",
+    "example": {
+     "en": "A silver diadem rested on her brow.",
+     "ja": "銀の王冠が彼女の額に乗っていた。"
+    },
+    "note": ""
+   },
+   {
+    "word": "diagnosis",
+    "meaning": "診断",
+    "parts": [
+     {
+      "t": "dia-",
+      "g": "通して"
+     },
+     {
+      "t": "gnosis",
+      "g": "知ること"
+     }
+    ],
+    "how": "「見抜いて知ること」→「診断」",
+    "example": {
+     "en": "The doctor gave a quick diagnosis.",
+     "ja": "医師は素早く診断を下した。"
+    },
+    "note": "抽象的で絵にしにくい"
+   },
+   {
+    "word": "diagonal",
+    "meaning": "対角線の",
+    "parts": [
+     {
+      "t": "dia-",
+      "g": "横切って"
+     },
+     {
+      "t": "gon",
+      "g": "角"
+     },
+     {
+      "t": "al",
+      "g": "〜の"
+     }
+    ],
+    "how": "「角から角へ横切る」→「対角線の」",
+    "example": {
+     "en": "Fold the paper along the diagonal.",
+     "ja": "対角線に沿って紙を折りなさい。"
+    },
+    "note": ""
+   },
+   {
+    "word": "diagonally",
+    "meaning": "斜めに",
+    "parts": [
+     {
+      "t": "dia-",
+      "g": "横切って"
+     },
+     {
+      "t": "gon",
+      "g": "角"
+     },
+     {
+      "t": "al",
+      "g": "〜の"
+     },
+     {
+      "t": "ly",
+      "g": "〜に"
+     }
+    ],
+    "how": "「角を横切るように」→「斜めに」",
+    "example": {
+     "en": "Cut the sandwich diagonally.",
+     "ja": "サンドイッチを斜めに切りなさい。"
+    },
+    "note": ""
+   },
+   {
+    "word": "dialect",
+    "meaning": "方言",
+    "parts": [
+     {
+      "t": "dia-",
+      "g": "通して"
+     },
+     {
+      "t": "lect",
+      "g": "話す"
+     }
+    ],
+    "how": "「地域を通して話される言葉」→「方言」",
+    "example": {
+     "en": "She speaks a local dialect.",
+     "ja": "彼女は地元の方言を話す。"
+    },
+    "note": "抽象的で絵にしにくい"
+   },
+   {
+    "word": "diapason",
+    "meaning": "基準音",
+    "parts": [
+     {
+      "t": "dia-",
+      "g": "通して"
+     },
+     {
+      "t": "pason",
+      "g": "すべて"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "The choir tuned to the diapason.",
+     "ja": "合唱団は基準音に合わせた。"
+    },
+    "note": "まれな語。dia pasōn「すべての音を通して」由来は Etymonline・OED で確認済み。"
+   },
+   {
+    "word": "diaphanous",
+    "meaning": "透き通った",
+    "parts": [
+     {
+      "t": "dia-",
+      "g": "通して"
+     },
+     {
+      "t": "phan",
+      "g": "見せる"
+     },
+     {
+      "t": "ous",
+      "g": "〜の性質の"
+     }
+    ],
+    "how": "「光を通して見せる」→「透き通った」",
+    "example": {
+     "en": "She wore a diaphanous scarf.",
+     "ja": "彼女は透き通ったスカーフを着けていた。"
+    },
+    "note": ""
+   },
+   {
+    "word": "diaphragm",
+    "meaning": "横隔膜",
+    "parts": [
+     {
+      "t": "dia-",
+      "g": "横切って"
+     },
+     {
+      "t": "phragm",
+      "g": "仕切り"
+     }
+    ],
+    "how": "「内部を横切る仕切り」→「横隔膜」",
+    "example": {
+     "en": "Breathing uses the diaphragm.",
+     "ja": "呼吸は横隔膜を使う。"
+    },
+    "note": ""
+   },
+   {
+    "word": "diarrhea",
+    "meaning": "下痢",
+    "parts": [
+     {
+      "t": "dia-",
+      "g": "通して"
+     },
+     {
+      "t": "rrhea",
+      "g": "流れること"
+     }
+    ],
+    "how": "「流れ通ること」→「下痢」",
+    "example": {
+     "en": "Drink water if you have diarrhea.",
+     "ja": "下痢をしたら水を飲みなさい。"
+    },
+    "note": "絵にしにくい"
+   },
+   {
+    "word": "diastole",
+    "meaning": "拡張期",
+    "parts": [
+     {
+      "t": "dia-",
+      "g": "離れて"
+     },
+     {
+      "t": "stole",
+      "g": "置く"
+     }
+    ],
+    "how": "「広がること」→「拡張期」",
+    "example": {
+     "en": "Blood pressure drops during diastole.",
+     "ja": "拡張期に血圧は下がる。"
+    },
+    "note": "専門的で絵にしにくい"
+   },
+   {
+    "word": "diathermy",
+    "meaning": "ジアテルミー",
+    "parts": [
+     {
+      "t": "dia-",
+      "g": "通して"
+     },
+     {
+      "t": "therm",
+      "g": "熱"
+     },
+     {
+      "t": "y",
+      "g": "〜すること"
+     }
+    ],
+    "how": "「組織を通して温めること」→「ジアテルミー」",
+    "example": {
+     "en": "Physical therapy included diathermy.",
+     "ja": "理学療法にジアテルミーが含まれた。"
+    },
+    "note": "専門的で絵にしにくい"
+   },
+   {
+    "word": "diatom",
+    "meaning": "ケイソウ",
+    "parts": [
+     {
+      "t": "dia-",
+      "g": "通して"
+     },
+     {
+      "t": "tom",
+      "g": "切る"
+     }
+    ],
+    "how": "「二つに分かれた殻」→「ケイソウ」",
+    "example": {
+     "en": "Diatoms live in oceans and lakes.",
+     "ja": "ケイソウは海や湖に住む。"
+    },
+    "note": ""
+   },
+   {
+    "word": "diatonic",
+    "meaning": "全音階の",
+    "parts": [
+     {
+      "t": "dia-",
+      "g": "通して"
+     },
+     {
+      "t": "tonic",
+      "g": "音"
+     }
+    ],
+    "how": "「音階を通した」→「全音階の」",
+    "example": {
+     "en": "The melody is diatonic.",
+     "ja": "その旋律は全音階的だ。"
+    },
+    "note": "抽象的で絵にしにくい"
+   },
+   {
+    "word": "diatribe",
+    "meaning": "痛烈な非難",
+    "parts": [
+     {
+      "t": "dia-",
+      "g": "通して"
+     },
+     {
+      "t": "tribe",
+      "g": "こする"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "He launched a diatribe against critics.",
+     "ja": "彼は批判者へ痛烈な非難を浴びせた。"
+    },
+    "note": "抽象的で絵にしにくい。dia-＋tribein「こする」は Etymonline で確認済み（dia- はここでは「離れて／徹底的に」の意）。"
+   },
+   {
+    "word": "diocesan",
+    "meaning": "教区の",
+    "parts": [
+     {
+      "t": "dia-",
+      "g": "通して"
+     },
+     {
+      "t": "oik",
+      "g": "家"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "The diocesan office sent a notice.",
+     "ja": "教区事務所が通知を送った。"
+    },
+    "note": "抽象的で絵にしにくい。語源は dia-＋oikein「家を管理する」によるもので、表層では dia-＋oik と読めない（Etymonline 確認済み）。"
+   },
+   {
+    "word": "dioptic",
+    "meaning": "屈折の",
+    "parts": [
+     {
+      "t": "dia-",
+      "g": "通して"
+     },
+     {
+      "t": "opt",
+      "g": "見る"
+     },
+     {
+      "t": "ic",
+      "g": "〜の"
+     }
+    ],
+    "how": "「光を通して見る」→「屈折の」",
+    "example": {
+     "en": "Dioptic lenses focus light.",
+     "ja": "屈折レンズは光を集める。"
+    },
+    "note": "専門的で絵にしにくい"
+   },
+   {
+    "word": "diuretic",
+    "meaning": "利尿剤",
+    "parts": [
+     {
+      "t": "dia-",
+      "g": "通して"
+     },
+     {
+      "t": "uret",
+      "g": "尿"
+     },
+     {
+      "t": "ic",
+      "g": "〜の"
+     }
+    ],
+    "how": "「尿を通す」→「利尿剤」",
+    "example": {
+     "en": "Coffee acts as a mild diuretic.",
+     "ja": "コーヒーは軽い利尿剤として働く。"
+    },
+    "note": "絵にしにくい"
+   }
+  ]
+ },
+ {
+  "prefix": "epi",
+  "video": [
+   {
+    "word": "epicenter",
+    "meaning": "震源地",
+    "parts": [
+     {
+      "t": "epi-",
+      "g": "上に"
+     },
+     {
+      "t": "center",
+      "g": "中心"
+     }
+    ],
+    "how": "「震源の真上にある中心」→「震源地」",
+    "example": {
+     "en": "The city was near the epicenter.",
+     "ja": "その街は震源地の近くだった。"
+    },
+    "note": "条件付き（2級レベルとして辞書で確認できない場合あり）"
+   },
+   {
+    "word": "epidemic",
+    "meaning": "伝染病の流行",
+    "parts": [
+     {
+      "t": "epi-",
+      "g": "上に／〜の間に"
+     },
+     {
+      "t": "dem",
+      "g": "人々"
+     },
+     {
+      "t": "ic",
+      "g": "〜の"
+     }
+    ],
+    "how": "「人々の間に広がるもの」→「伝染病の流行」",
+    "example": {
+     "en": "The flu epidemic spread quickly.",
+     "ja": "インフルエンザの流行が急速に広がった。"
+    },
+    "note": "条件付き（Oxford 5000 B2：2級≒B1より上のレベル。実在し分解は透明で基部は基本語のため採用。級の再確認は動画制作時に行う）。"
+   },
+   {
+    "word": "episode",
+    "meaning": "出来事",
+    "parts": [
+     {
+      "t": "epi-",
+      "g": "上に／加えて"
+     },
+     {
+      "t": "sode",
+      "g": "道／入り込むこと"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "That was a funny episode.",
+     "ja": "それは面白い出来事だった。"
+    },
+    "note": "分解は語源的（epi- + eis- + hodos）で直感的でないため null"
+   }
+  ],
+  "added": [
+   {
+    "word": "epidermis",
+    "meaning": "表皮",
+    "parts": [
+     {
+      "t": "epi-",
+      "g": "上に"
+     },
+     {
+      "t": "derm",
+      "g": "皮膚"
+     },
+     {
+      "t": "is",
+      "g": "〜のこと"
+     }
+    ],
+    "how": "「皮膚の一番上」→「表皮」",
+    "example": {
+     "en": "The epidermis protects the body.",
+     "ja": "表皮は体を守る。"
+    },
+    "note": ""
+   },
+   {
+    "word": "epigram",
+    "meaning": "警句",
+    "parts": [
+     {
+      "t": "epi-",
+      "g": "上に"
+     },
+     {
+      "t": "gram",
+      "g": "書いたもの"
+     }
+    ],
+    "how": "「刻み書きされた短い言葉」→「警句」",
+    "example": {
+     "en": "He quoted a famous epigram.",
+     "ja": "彼は有名な警句を引用した。"
+    },
+    "note": "抽象的で絵にしにくい"
+   },
+   {
+    "word": "epigraph",
+    "meaning": "碑文",
+    "parts": [
+     {
+      "t": "epi-",
+      "g": "上に"
+     },
+     {
+      "t": "graph",
+      "g": "書く"
+     }
+    ],
+    "how": "「上に書かれた文字」→「碑文」",
+    "example": {
+     "en": "The novel begins with an epigraph.",
+     "ja": "その小説は碑文（題辞）で始まる。"
+    },
+    "note": ""
+   },
+   {
+    "word": "epilepsy",
+    "meaning": "てんかん",
+    "parts": [
+     {
+      "t": "epi-",
+      "g": "上に"
+     },
+     {
+      "t": "lepsy",
+      "g": "つかむこと"
+     }
+    ],
+    "how": "「発作につかまれること」→「てんかん」",
+    "example": {
+     "en": "He takes medicine for epilepsy.",
+     "ja": "彼はてんかんの薬を飲んでいる。"
+    },
+    "note": "絵にしにくい"
+   },
+   {
+    "word": "epilogue",
+    "meaning": "結びの言葉",
+    "parts": [
+     {
+      "t": "epi-",
+      "g": "上に／後に"
+     },
+     {
+      "t": "logue",
+      "g": "言葉"
+     }
+    ],
+    "how": "「最後に付け加える言葉」→「結びの言葉」",
+    "example": {
+     "en": "The book ends with a short epilogue.",
+     "ja": "その本は短い結びの言葉で終わる。"
+    },
+    "note": "抽象的で絵にしにくい"
+   },
+   {
+    "word": "epiphany",
+    "meaning": "ひらめき",
+    "parts": [
+     {
+      "t": "epi-",
+      "g": "上に"
+     },
+     {
+      "t": "phan",
+      "g": "現れる"
+     },
+     {
+      "t": "y",
+      "g": "〜すること"
+     }
+    ],
+    "how": "「突然現れること」→「ひらめき」",
+    "example": {
+     "en": "She had a sudden epiphany.",
+     "ja": "彼女に突然ひらめきが訪れた。"
+    },
+    "note": ""
+   },
+   {
+    "word": "epitaph",
+    "meaning": "墓碑銘",
+    "parts": [
+     {
+      "t": "epi-",
+      "g": "上に"
+     },
+     {
+      "t": "taph",
+      "g": "墓"
+     }
+    ],
+    "how": "「墓の上に刻まれた文字」→「墓碑銘」",
+    "example": {
+     "en": "We read the epitaph on the stone.",
+     "ja": "私たちは石に刻まれた墓碑銘を読んだ。"
+    },
+    "note": ""
+   },
+   {
+    "word": "epitome",
+    "meaning": "典型",
+    "parts": [
+     {
+      "t": "epi-",
+      "g": "上に"
+     },
+     {
+      "t": "tome",
+      "g": "切ること"
+     }
+    ],
+    "how": "「切り取ってまとめた要約」→「典型」",
+    "example": {
+     "en": "She is the epitome of kindness.",
+     "ja": "彼女は親切の典型だ。"
+    },
+    "note": "抽象的で絵にしにくい"
+   }
+  ]
+ },
+ {
+  "prefix": "para",
+  "video": [
+   {
+    "word": "parachute",
+    "meaning": "落下傘",
+    "parts": [
+     {
+      "t": "para-",
+      "g": "防ぐ（守る）"
+     },
+     {
+      "t": "chute",
+      "g": "落ちること"
+     }
+    ],
+    "how": "「落下を防ぐもの」→「落下傘」",
+    "example": {
+     "en": "His parachute opened safely.",
+     "ja": "彼のパラシュートは無事に開いた。"
+    },
+    "note": "フランス語由来の「防ぐ」の意味の para-"
+   },
+   {
+    "word": "paragraph",
+    "meaning": "段落",
+    "parts": [
+     {
+      "t": "para-",
+      "g": "そばに"
+     },
+     {
+      "t": "graph",
+      "g": "書く"
+     }
+    ],
+    "how": "「文章のそばに付けた印」→「段落」",
+    "example": {
+     "en": "Start a new paragraph here.",
+     "ja": "ここから新しい段落を始めなさい。"
+    },
+    "note": ""
+   },
+   {
+    "word": "parallel",
+    "meaning": "平行な",
+    "parts": [
+     {
+      "t": "para-",
+      "g": "並んで"
+     },
+     {
+      "t": "allel",
+      "g": "互いに"
+     }
+    ],
+    "how": "「互いに並んで走る」→「平行な」",
+    "example": {
+     "en": "Draw two parallel lines.",
+     "ja": "2本の平行な線を引きなさい。"
+    },
+    "note": "条件付き（Oxford 5000 B2・NGSL B2。para-＋allel は語源的分解で、a の重なりが1つにまとまる。級の再確認は動画制作時に行う）。"
+   }
+  ],
+  "added": [
+   {
+    "word": "paradigm",
+    "meaning": "模範／枠組み",
+    "parts": [
+     {
+      "t": "para-",
+      "g": "そばに"
+     },
+     {
+      "t": "digm",
+      "g": "示す"
+     }
+    ],
+    "how": "「そばに並べて示す見本」→「模範／枠組み」",
+    "example": {
+     "en": "The discovery created a new paradigm.",
+     "ja": "その発見は新しい枠組みを生んだ。"
+    },
+    "note": "抽象的で絵にしにくい"
+   },
+   {
+    "word": "paradox",
+    "meaning": "逆説",
+    "parts": [
+     {
+      "t": "para-",
+      "g": "反対に"
+     },
+     {
+      "t": "dox",
+      "g": "意見／考え"
+     }
+    ],
+    "how": "「常識に反する考え」→「逆説」",
+    "example": {
+     "en": "It is a strange paradox.",
+     "ja": "それは奇妙な逆説だ。"
+    },
+    "note": "「反対に／はずれて」の意味の para-・抽象的で絵にしにくい"
+   },
+   {
+    "word": "paralegal",
+    "meaning": "法律事務員",
+    "parts": [
+     {
+      "t": "para-",
+      "g": "そばで"
+     },
+     {
+      "t": "legal",
+      "g": "法律の"
+     }
+    ],
+    "how": "「弁護士のそばで働く人」→「法律事務員」",
+    "example": {
+     "en": "She works as a paralegal.",
+     "ja": "彼女は法律事務員として働いている。"
+    },
+    "note": ""
+   },
+   {
+    "word": "paralyze",
+    "meaning": "まひさせる",
+    "parts": [
+     {
+      "t": "para-",
+      "g": "そばで／はずれて"
+     },
+     {
+      "t": "lyze",
+      "g": "緩める／解く"
+     }
+    ],
+    "how": "「体の動きをほどくこと」→「まひさせる」",
+    "example": {
+     "en": "The accident paralyzed his legs.",
+     "ja": "その事故は彼の脚をまひさせた。"
+    },
+    "note": ""
+   },
+   {
+    "word": "paramedic",
+    "meaning": "救急救命士",
+    "parts": [
+     {
+      "t": "para-",
+      "g": "そばで"
+     },
+     {
+      "t": "medic",
+      "g": "医師／医療"
+     }
+    ],
+    "how": "「医師のそばで働く人」→「救急救命士」",
+    "example": {
+     "en": "The paramedic checked his pulse.",
+     "ja": "救急救命士は彼の脈を調べた。"
+    },
+    "note": ""
+   },
+   {
+    "word": "paranormal",
+    "meaning": "超常的な",
+    "parts": [
+     {
+      "t": "para-",
+      "g": "はずれて／超えて"
+     },
+     {
+      "t": "normal",
+      "g": "普通の"
+     }
+    ],
+    "how": "「普通からはずれた」→「超常的な」",
+    "example": {
+     "en": "They investigate paranormal events.",
+     "ja": "彼らは超常現象を調査する。"
+    },
+    "note": "「はずれて／超えて」の意味の para-"
+   },
+   {
+    "word": "parapet",
+    "meaning": "手すり／欄干",
+    "parts": [
+     {
+      "t": "para-",
+      "g": "防ぐ（守る）"
+     },
+     {
+      "t": "pet",
+      "g": "胸"
+     }
+    ],
+    "how": "「胸を守る壁」→「手すり／欄干」",
+    "example": {
+     "en": "He leaned over the parapet.",
+     "ja": "彼は手すりから身を乗り出した。"
+    },
+    "note": "「防ぐ」の意味の para-"
+   },
+   {
+    "word": "paraphrase",
+    "meaning": "言い換える",
+    "parts": [
+     {
+      "t": "para-",
+      "g": "並んで"
+     },
+     {
+      "t": "phrase",
+      "g": "言い回し"
+     }
+    ],
+    "how": "「並べて別の言い回しにする」→「言い換える」",
+    "example": {
+     "en": "Paraphrase the sentence in your own words.",
+     "ja": "その文を自分の言葉で言い換えなさい。"
+    },
+    "note": "抽象的で絵にしにくい"
+   },
+   {
+    "word": "parasite",
+    "meaning": "寄生生物",
+    "parts": [
+     {
+      "t": "para-",
+      "g": "そばに"
+     },
+     {
+      "t": "site",
+      "g": "食べ物"
+     }
+    ],
+    "how": "「他人の食べ物のそばにいる者」→「寄生生物」",
+    "example": {
+     "en": "Fleas are common parasites.",
+     "ja": "ノミはよくある寄生生物だ。"
+    },
+    "note": ""
+   },
+   {
+    "word": "parasol",
+    "meaning": "日傘",
+    "parts": [
+     {
+      "t": "para-",
+      "g": "防ぐ（守る）"
+     },
+     {
+      "t": "sol",
+      "g": "太陽"
+     }
+    ],
+    "how": "「太陽を防ぐもの」→「日傘」",
+    "example": {
+     "en": "She carried a lace parasol.",
+     "ja": "彼女はレースの日傘をさしていた。"
+    },
+    "note": "「防ぐ」の意味の para-"
+   }
+  ]
+ },
+ {
+  "prefix": "meta",
+  "video": [
+   {
+    "word": "metabolism",
+    "meaning": "新陳代謝",
+    "parts": [
+     {
+      "t": "meta-",
+      "g": "変化"
+     },
+     {
+      "t": "bol",
+      "g": "投げる／変える"
+     },
+     {
+      "t": "ism",
+      "g": "〜すること"
+     }
+    ],
+    "how": "「体内で物質を作り変えること」→「新陳代謝」",
+    "example": {
+     "en": "Exercise speeds up your metabolism.",
+     "ja": "運動は新陳代謝を速める。"
+    },
+    "note": "「変化」の意味の meta-・条件付き（2級レベルとして辞書で確認できない場合あり）"
+   },
+   {
+    "word": "metamorphosis",
+    "meaning": "変態／大変身",
+    "parts": [
+     {
+      "t": "meta-",
+      "g": "変化"
+     },
+     {
+      "t": "morph",
+      "g": "形"
+     },
+     {
+      "t": "osis",
+      "g": "〜すること"
+     }
+    ],
+    "how": "「形が変わること」→「変態／大変身」",
+    "example": {
+     "en": "A caterpillar undergoes metamorphosis into a butterfly.",
+     "ja": "イモムシは変態してチョウになる。"
+    },
+    "note": "「変化」の意味の meta-・条件付き（2級レベルとして辞書で確認できない場合あり）"
+   },
+   {
+    "word": "metaphor",
+    "meaning": "隠喩",
+    "parts": [
+     {
+      "t": "meta-",
+      "g": "超えて／移して"
+     },
+     {
+      "t": "phor",
+      "g": "運ぶ"
+     }
+    ],
+    "how": "「別の意味へ移して運ぶこと」→「隠喩」",
+    "example": {
+     "en": "\"Life is a journey\" is a common metaphor.",
+     "ja": "「人生は旅だ」はよくある隠喩だ。"
+    },
+    "note": "「変化／移動」の意味の meta-・抽象的で絵にしにくい。条件付き（CEFR-J B2：2級≒B1より上のレベル。実在し分解は透明で基部は基本語のため採用。級の再確認は動画制作時に行う）。"
+   }
+  ],
+  "added": [
+   {
+    "word": "metabolic",
+    "meaning": "代謝の",
+    "parts": [
+     {
+      "t": "meta-",
+      "g": "変化"
+     },
+     {
+      "t": "bol",
+      "g": "変える"
+     },
+     {
+      "t": "ic",
+      "g": "〜の"
+     }
+    ],
+    "how": "「代謝に関する」→「代謝の」",
+    "example": {
+     "en": "He has a fast metabolic rate.",
+     "ja": "彼は基礎代謝率が高い。"
+    },
+    "note": "「変化」の意味の meta-・抽象的で絵にしにくい"
+   },
+   {
+    "word": "metacognition",
+    "meaning": "メタ認知",
+    "parts": [
+     {
+      "t": "meta-",
+      "g": "超えて／上位の"
+     },
+     {
+      "t": "cognition",
+      "g": "認知"
+     }
+    ],
+    "how": "「自分の認知を上から見ること」→「メタ認知」",
+    "example": {
+     "en": "Metacognition helps students learn better.",
+     "ja": "メタ認知は生徒がよりよく学ぶのに役立つ。"
+    },
+    "note": "「超えて／上位の」の意味の meta-・抽象的で絵にしにくい"
+   },
+   {
+    "word": "metadata",
+    "meaning": "メタデータ",
+    "parts": [
+     {
+      "t": "meta-",
+      "g": "超えて／上位の"
+     },
+     {
+      "t": "data",
+      "g": "データ"
+     }
+    ],
+    "how": "「データについてのデータ」→「メタデータ」",
+    "example": {
+     "en": "The photo file contains metadata.",
+     "ja": "その写真ファイルにはメタデータが含まれている。"
+    },
+    "note": "「超えて／上位の」の意味の meta-・抽象的で絵にしにくい"
+   },
+   {
+    "word": "metalanguage",
+    "meaning": "メタ言語",
+    "parts": [
+     {
+      "t": "meta-",
+      "g": "超えて／上位の"
+     },
+     {
+      "t": "language",
+      "g": "言語"
+     }
+    ],
+    "how": "「言語を説明するための言語」→「メタ言語」",
+    "example": {
+     "en": "Dictionaries use metalanguage to define words.",
+     "ja": "辞書は語を定義するためにメタ言語を使う。"
+    },
+    "note": "「超えて／上位の」の意味の meta-・抽象的で絵にしにくい"
+   },
+   {
+    "word": "metamorphose",
+    "meaning": "変形する",
+    "parts": [
+     {
+      "t": "meta-",
+      "g": "変化"
+     },
+     {
+      "t": "morph",
+      "g": "形"
+     },
+     {
+      "t": "ose",
+      "g": "〜する"
+     }
+    ],
+    "how": "「形を大きく変える」→「変形する」",
+    "example": {
+     "en": "Tadpoles metamorphose into frogs.",
+     "ja": "オタマジャクシはカエルに変態する。"
+    },
+    "note": "「変化」の意味の meta-"
+   },
+   {
+    "word": "metaphorical",
+    "meaning": "比喩的な",
+    "parts": [
+     {
+      "t": "meta-",
+      "g": "超えて／移して"
+     },
+     {
+      "t": "phor",
+      "g": "運ぶ"
+     },
+     {
+      "t": "ical",
+      "g": "〜の"
+     }
+    ],
+    "how": "「比喩による」→「比喩的な」",
+    "example": {
+     "en": "The expression is purely metaphorical.",
+     "ja": "その表現は純粋に比喩的だ。"
+    },
+    "note": "「移動／変化」の意味の meta-・抽象的で絵にしにくい"
+   },
+   {
+    "word": "metaphysics",
+    "meaning": "形而上学",
+    "parts": [
+     {
+      "t": "meta-",
+      "g": "後に／超えて"
+     },
+     {
+      "t": "physics",
+      "g": "自然学／物理学"
+     }
+    ],
+    "how": "「自然学の後に扱う学問」→「形而上学」",
+    "example": {
+     "en": "He studies philosophy and metaphysics.",
+     "ja": "彼は哲学と形而上学を学んでいる。"
+    },
+    "note": "「後に／超えて」の意味の meta-・抽象的で絵にしにくい"
+   },
+   {
+    "word": "metastasis",
+    "meaning": "転移",
+    "parts": [
+     {
+      "t": "meta-",
+      "g": "変化／移動"
+     },
+     {
+      "t": "stasis",
+      "g": "置くこと／状態"
+     }
+    ],
+    "how": "「別の場所へ移ること」→「転移」",
+    "example": {
+     "en": "Doctors checked for metastasis.",
+     "ja": "医師たちは転移がないか調べた。"
+    },
+    "note": "「移動／変化」の意味の meta-・専門的で絵にしにくい"
+   },
+   {
+    "word": "metaverse",
+    "meaning": "メタバース",
+    "parts": [
+     {
+      "t": "meta-",
+      "g": "超えて"
+     },
+     {
+      "t": "verse",
+      "g": "宇宙"
+     }
+    ],
+    "how": "「現実世界を超えた仮想空間」→「メタバース」",
+    "example": {
+     "en": "People meet in the metaverse.",
+     "ja": "人々はメタバースの中で集まる。"
+    },
+    "note": "「超えて」の意味の meta-"
+   }
+  ]
+ },
+ {
+  "prefix": "ana",
+  "video": [
+   {
+    "word": "analysis",
+    "meaning": "分析",
+    "parts": [
+     {
+      "t": "ana-",
+      "g": "上に／解きほぐす"
+     },
+     {
+      "t": "lysis",
+      "g": "解くこと"
+     }
+    ],
+    "how": "「解きほぐして調べること」→「分析」",
+    "example": {
+     "en": "Her analysis of the problem was clear.",
+     "ja": "彼女の問題分析は明確だった。"
+    },
+    "note": ""
+   },
+   {
+    "word": "analyze",
+    "meaning": "分析する",
+    "parts": [
+     {
+      "t": "ana-",
+      "g": "上に／解きほぐす"
+     },
+     {
+      "t": "lyze",
+      "g": "解く"
+     }
+    ],
+    "how": "「全体をばらして解きほぐす」→「分析する」",
+    "example": {
+     "en": "Scientists analyze the data carefully.",
+     "ja": "科学者たちはデータを注意深く分析する。"
+    },
+    "note": "Oxford 3000 B1・NGSL B1。"
+   },
+   {
+    "word": "anatomy",
+    "meaning": "解剖学／人体構造",
+    "parts": [
+     {
+      "t": "ana-",
+      "g": "上に／切り分ける"
+     },
+     {
+      "t": "tomy",
+      "g": "切ること"
+     }
+    ],
+    "how": "「切り開いて調べること」→「解剖学／人体構造」",
+    "example": {
+     "en": "Medical students study human anatomy.",
+     "ja": "医学生は人体解剖学を学ぶ。"
+    },
+    "note": "条件付き（2級レベルとして辞書で確認できない場合あり）"
+   }
+  ],
+  "added": [
+   {
+    "word": "anabasis",
+    "meaning": "進軍／上昇",
+    "parts": [
+     {
+      "t": "ana-",
+      "g": "上に"
+     },
+     {
+      "t": "basis",
+      "g": "行くこと"
+     }
+    ],
+    "how": "「上へ進むこと」→「進軍／上昇」",
+    "example": {
+     "en": "The army began its long anabasis.",
+     "ja": "軍隊は長い進軍を始めた。"
+    },
+    "note": "まれな語・絵にしにくい"
+   },
+   {
+    "word": "anachronism",
+    "meaning": "時代錯誤",
+    "parts": [
+     {
+      "t": "ana-",
+      "g": "逆に"
+     },
+     {
+      "t": "chron",
+      "g": "時間"
+     },
+     {
+      "t": "ism",
+      "g": "〜すること"
+     }
+    ],
+    "how": "「時間に逆らっているもの」→「時代錯誤」",
+    "example": {
+     "en": "A smartphone in a medieval movie is an anachronism.",
+     "ja": "中世の映画にスマホが出るのは時代錯誤だ。"
+    },
+    "note": ""
+   },
+   {
+    "word": "anagram",
+    "meaning": "アナグラム",
+    "parts": [
+     {
+      "t": "ana-",
+      "g": "再び／逆に"
+     },
+     {
+      "t": "gram",
+      "g": "文字"
+     }
+    ],
+    "how": "「文字を並べ替えること」→「アナグラム」",
+    "example": {
+     "en": "Listen is an anagram of silent.",
+     "ja": "listenはsilentのアナグラムだ。"
+    },
+    "note": ""
+   },
+   {
+    "word": "analog",
+    "meaning": "アナログの",
+    "parts": [
+     {
+      "t": "ana-",
+      "g": "〜に従って"
+     },
+     {
+      "t": "log",
+      "g": "比率"
+     }
+    ],
+    "how": "「連続的な変化に対応する」→「アナログの」",
+    "example": {
+     "en": "She prefers an analog watch.",
+     "ja": "彼女はアナログ時計を好む。"
+    },
+    "note": ""
+   },
+   {
+    "word": "analogy",
+    "meaning": "類推／たとえ",
+    "parts": [
+     {
+      "t": "ana-",
+      "g": "〜に従って"
+     },
+     {
+      "t": "log",
+      "g": "比率／言葉"
+     },
+     {
+      "t": "y",
+      "g": "〜すること"
+     }
+    ],
+    "how": "「同じ比率で比べること」→「類推／たとえ」",
+    "example": {
+     "en": "He drew an analogy between the heart and a pump.",
+     "ja": "彼は心臓をポンプにたとえた。"
+    },
+    "note": "抽象的で絵にしにくい"
+   }
+  ]
+ },
+ {
+  "prefix": "apo",
+  "video": [
+   {
+    "word": "apology",
+    "meaning": "謝罪",
+    "parts": [
+     {
+      "t": "apo-",
+      "g": "離れて／〜から"
+     },
+     {
+      "t": "log",
+      "g": "言葉"
+     },
+     {
+      "t": "y",
+      "g": "〜すること"
+     }
+    ],
+    "how": "「非難から離れるための言葉（弁明）」→「謝罪」",
+    "example": {
+     "en": "Please accept my sincere apology.",
+     "ja": "私の心からの謝罪を受け入れてください。"
+    },
+    "note": ""
+   },
+   {
+    "word": "apostle",
+    "meaning": "使徒／熱心な唱道者",
+    "parts": [
+     {
+      "t": "apo-",
+      "g": "離れて"
+     },
+     {
+      "t": "stle",
+      "g": "送る"
+     }
+    ],
+    "how": "「遠くへ送り出された人」→「使徒」",
+    "example": {
+     "en": "He was an apostle of peace.",
+     "ja": "彼は平和の唱道者だった。"
+    },
+    "note": "条件付き（2級レベルとして辞書で確認できない場合あり）"
+   }
+  ],
+  "added": [
+   {
+    "word": "apocalypse",
+    "meaning": "黙示／大惨事",
+    "parts": [
+     {
+      "t": "apo-",
+      "g": "離れて／取り去る"
+     },
+     {
+      "t": "calypse",
+      "g": "覆うこと"
+     }
+    ],
+    "how": "「覆いを取り去ること（啓示）」→「黙示／大惨事」",
+    "example": {
+     "en": "The movie is about a zombie apocalypse.",
+     "ja": "その映画はゾンビによる大惨事を描いている。"
+    },
+    "note": ""
+   },
+   {
+    "word": "apocryphal",
+    "meaning": "真偽の疑わしい",
+    "parts": [
+     {
+      "t": "apo-",
+      "g": "離れて／隠れて"
+     },
+     {
+      "t": "cryph",
+      "g": "隠す"
+     },
+     {
+      "t": "al",
+      "g": "〜の"
+     }
+    ],
+    "how": "「隠されて出所が怪しい」→「真偽の疑わしい」",
+    "example": {
+     "en": "Most stories about him are apocryphal.",
+     "ja": "彼に関する話の多くは真偽が疑わしい。"
+    },
+    "note": "抽象的で絵にしにくい"
+   },
+   {
+    "word": "apogee",
+    "meaning": "遠地点／最高点",
+    "parts": [
+     {
+      "t": "apo-",
+      "g": "離れて"
+     },
+     {
+      "t": "gee",
+      "g": "地球"
+     }
+    ],
+    "how": "「地球から最も離れた点」→「遠地点／最高点」",
+    "example": {
+     "en": "The moon reached its apogee.",
+     "ja": "月は遠地点に達した。"
+    },
+    "note": ""
+   },
+   {
+    "word": "apostrophe",
+    "meaning": "アポストロフィ（’）",
+    "parts": [
+     {
+      "t": "apo-",
+      "g": "離れて"
+     },
+     {
+      "t": "strophe",
+      "g": "向ける／省く"
+     }
+    ],
+    "how": "「文字を省いてそらす印」→「アポストロフィ」",
+    "example": {
+     "en": "Don't forget the apostrophe in 'it's'.",
+     "ja": "「it's」のアポストロフィを忘れないで。"
+    },
+    "note": ""
+   },
+   {
+    "word": "apotheosis",
+    "meaning": "神格化／絶頂",
+    "parts": [
+     {
+      "t": "apo-",
+      "g": "〜から／完全に"
+     },
+     {
+      "t": "theo",
+      "g": "神"
+     },
+     {
+      "t": "sis",
+      "g": "〜すること"
+     }
+    ],
+    "how": "「神の域にまで高めること」→「神格化／絶頂」",
+    "example": {
+     "en": "That victory was the apotheosis of his career.",
+     "ja": "その勝利は彼の経歴の絶頂だった。"
+    },
+    "note": "抽象的で絵にしにくい"
+   }
+  ]
+ }
+]

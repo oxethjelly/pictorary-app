@@ -1,0 +1,1012 @@
+あなたは英単語リストを作るアシスタントです。
+ピクトグラム単語帳アプリ「Pictorary」のために、英検
+2級の接頭辞4つについて、各接頭辞の単語リストを
+作ります。
+{
+"prefix": "cent",
+"video": [
+{
+"word": "centipede",
+"meaning": "ムカデ",
+"parts": [{"t": "centi-", "g": "100"}, {"t": "ped", "g": "足"}],
+"how": "「100の足」→「ムカデ」",
+"example": {"en": "A centipede ran across the floor.", "ja": "ムカデが床を横切って走った。"},
+"note": "条件付き：2級レベル確認は要再照合（3級の century・centimeter・percent と
+重複しない候補）"
+},
+{
+"word": "centennial",
+"meaning": "100年記念",
+"parts": [{"t": "cent", "g": "100"}, {"t": "enni", "g": "年"}],
+"how": "「100年」→「100年記念」",
+"example": {"en": "The town celebrated its centennial.", "ja": "町は100年記念を祝った。"},
+"note": "条件付き：2級レベル確認は要再照合"
+},
+{
+"word": "centurion",
+"meaning": "百人隊長",
+"parts": [{"t": "cent", "g": "100"}, {"t": "-urion", "g": "役職"}],
+"how": "「100人の長」→「百人隊長」",
+"example": {"en": "The Roman centurion gave the order.", "ja": "ローマの百人隊長が命令を
+出した。"},
+expand_more
+あなたは英単語リストを作るアシスタントです。
+ピクトグラム単語帳アプリ「Pictorary」のために、英検
+2級の接頭辞4つについて、各接頭辞の単語リストを
+作ります。
+{
+"prefix": "cent",
+"video": [
+{
+"word": "centipede",
+"meaning": "ムカデ",
+"parts": [{"t": "centi-", "g": "100"}, {"t": "ped", "g": "足"}],
+"how": "「100の足」→「ムカデ」",
+"example": {"en": "A centipede ran across the floor.", "ja": "ムカデが床を横切って走った。"},
+"note": "条件付き：2級レベル確認は要再照合（3級の century・centimeter・percent と
+重複しない候補）"
+},
+{
+"word": "centennial",
+"meaning": "100年記念",
+"parts": [{"t": "cent", "g": "100"}, {"t": "enni", "g": "年"}],
+"how": "「100年」→「100年記念」",
+"example": {"en": "The town celebrated its centennial.", "ja": "町は100年記念を祝った。"},
+"note": "条件付き：2級レベル確認は要再照合"
+},
+{
+"word": "centurion",
+"meaning": "百人隊長",
+"parts": [{"t": "cent", "g": "100"}, {"t": "-urion", "g": "役職"}],
+"how": "「100人の長」→「百人隊長」",
+"example": {"en": "The Roman centurion gave the order.", "ja": "ローマの百人隊長が命令を
+出した。"},
+expand_more
+
+"note": "条件付き：2級レベル確認は要再照合"
+}
+],
+"added": [
+{"word": "centigrade", "meaning": "摂氏", "parts": [{"t": "centi-", "g": "100"}, {"t": "grade", "g": "
+度"}], "how": "「100度の目盛り」→「摂氏」", "example": {"en": "Water boils at 100 degrees
+centigrade.", "ja": "水は摂氏100度で沸騰する。"}, "note": ""},
+{"word": "centime", "meaning": "サンチーム", "parts": [{"t": "cent", "g": "100"}], "how":
+"「100分の1」→「サンチーム」", "example": {"en": "It cost fifty centimes.", "ja": "それは
+50サンチームだった。"}, "note": ""},
+{"word": "centavo", "meaning": "センターボ", "parts": [{"t": "cent", "g": "100"}], "how":
+"「100分の1」→「センターボ」", "example": {"en": "He found a centavo on the street.", "ja":
+"彼は通りでセンターボ硬貨を見つけた。"}, "note": ""},
+{"word": "centuple", "meaning": "100倍にする", "parts": [{"t": "cent", "g": "100"}, {"t": "-uple",
+"g": "倍"}], "how": "「100倍」→「100倍にする」", "example": {"en": "Their profits
+centupled.", "ja": "彼らの利益は100倍になった。"}, "note": "抽象的・動作変化で
+ピクトグラム化がやや難しい"},
+{"word": "centenarian", "meaning": "100歳以上の人", "parts": [{"t": "cent", "g": "100"}, {"t":
+"enni", "g": "年"}], "how": "「100年生きた人」→「100歳以上の人」", "example": {"en": "She
+is a proud centenarian.", "ja": "彼女は誇り高き100歳以上の人だ。"}, "note": ""},
+{"word": "centillion", "meaning": "10の303乗", "parts": [{"t": "cent", "g": "100"}, {"t": "-illion",
+"g": "数"}], "how": null, "example": {"en": "A centillion is a huge number.", "ja": "
+センチリオンは途方もない数だ。"}, "note": "抽象的で絵にしにくい"},
+{"word": "centifold", "meaning": "100倍の", "parts": [{"t": "centi-", "g": "100"}, {"t": "fold", "g": "
+倍"}], "how": "「100重」→「100倍の」", "example": {"en": "We saw a centifold increase.",
+"ja": "100倍の増加が見られた。"}, "note": "抽象的で絵にしにくい"},
+{"word": "bicentennial", "meaning": "200年祭", "parts": [{"t": "bi-", "g": "2"}, {"t": "cent", "g":
+"100"}], "how": "「2×100年」→「200年祭」", "example": {"en": "The museum held a
+bicentennial show.", "ja": "博物館は200年祭の展示を開いた。"}, "note": ""},
+{"word": "tercentenary", "meaning": "300年祭", "parts": [{"t": "ter-", "g": "3"}, {"t": "cent", "g":
+"100"}], "how": "「3×100年」→「300年祭」", "example": {"en": "They marked the
+tercentenary.", "ja": "彼らは300年祭を記念した。"}, "note": ""},
+{"word": "centigram", "meaning": "センチグラム", "parts": [{"t": "centi-", "g": "100"}, {"t":
+"gram", "g": "グラム"}], "how": "「100分の1グラム」→「センチグラム」", "example": {"en":
+"Measure the powder in centigrams.", "ja": "粉末をセンチグラム単位で量る。"}, "note": ""},
+{"word": "centiliter", "meaning": "センチリットル", "parts": [{"t": "centi-", "g": "100"}, {"t":
+"liter", "g": "リットル"}], "how": "「100分の1リットル」→「センチリットル」", "example":
+"note": "条件付き：2級レベル確認は要再照合"
+}
+],
+"added": [
+{"word": "centigrade", "meaning": "摂氏", "parts": [{"t": "centi-", "g": "100"}, {"t": "grade", "g": "
+度"}], "how": "「100度の目盛り」→「摂氏」", "example": {"en": "Water boils at 100 degrees
+centigrade.", "ja": "水は摂氏100度で沸騰する。"}, "note": ""},
+{"word": "centime", "meaning": "サンチーム", "parts": [{"t": "cent", "g": "100"}], "how":
+"「100分の1」→「サンチーム」", "example": {"en": "It cost fifty centimes.", "ja": "それは
+50サンチームだった。"}, "note": ""},
+{"word": "centavo", "meaning": "センターボ", "parts": [{"t": "cent", "g": "100"}], "how":
+"「100分の1」→「センターボ」", "example": {"en": "He found a centavo on the street.", "ja":
+"彼は通りでセンターボ硬貨を見つけた。"}, "note": ""},
+{"word": "centuple", "meaning": "100倍にする", "parts": [{"t": "cent", "g": "100"}, {"t": "-uple",
+"g": "倍"}], "how": "「100倍」→「100倍にする」", "example": {"en": "Their profits
+centupled.", "ja": "彼らの利益は100倍になった。"}, "note": "抽象的・動作変化で
+ピクトグラム化がやや難しい"},
+{"word": "centenarian", "meaning": "100歳以上の人", "parts": [{"t": "cent", "g": "100"}, {"t":
+"enni", "g": "年"}], "how": "「100年生きた人」→「100歳以上の人」", "example": {"en": "She
+is a proud centenarian.", "ja": "彼女は誇り高き100歳以上の人だ。"}, "note": ""},
+{"word": "centillion", "meaning": "10の303乗", "parts": [{"t": "cent", "g": "100"}, {"t": "-illion",
+"g": "数"}], "how": null, "example": {"en": "A centillion is a huge number.", "ja": "
+センチリオンは途方もない数だ。"}, "note": "抽象的で絵にしにくい"},
+{"word": "centifold", "meaning": "100倍の", "parts": [{"t": "centi-", "g": "100"}, {"t": "fold", "g": "
+倍"}], "how": "「100重」→「100倍の」", "example": {"en": "We saw a centifold increase.",
+"ja": "100倍の増加が見られた。"}, "note": "抽象的で絵にしにくい"},
+{"word": "bicentennial", "meaning": "200年祭", "parts": [{"t": "bi-", "g": "2"}, {"t": "cent", "g":
+"100"}], "how": "「2×100年」→「200年祭」", "example": {"en": "The museum held a
+bicentennial show.", "ja": "博物館は200年祭の展示を開いた。"}, "note": ""},
+{"word": "tercentenary", "meaning": "300年祭", "parts": [{"t": "ter-", "g": "3"}, {"t": "cent", "g":
+"100"}], "how": "「3×100年」→「300年祭」", "example": {"en": "They marked the
+tercentenary.", "ja": "彼らは300年祭を記念した。"}, "note": ""},
+{"word": "centigram", "meaning": "センチグラム", "parts": [{"t": "centi-", "g": "100"}, {"t":
+"gram", "g": "グラム"}], "how": "「100分の1グラム」→「センチグラム」", "example": {"en":
+"Measure the powder in centigrams.", "ja": "粉末をセンチグラム単位で量る。"}, "note": ""},
+{"word": "centiliter", "meaning": "センチリットル", "parts": [{"t": "centi-", "g": "100"}, {"t":
+"liter", "g": "リットル"}], "how": "「100分の1リットル」→「センチリットル」", "example":
+
+{"en": "Add ten centiliters of water.", "ja": "水を10センチリットル加える。"}, "note": ""},
+{"word": "centimo", "meaning": "センティモ", "parts": [{"t": "cent", "g": "100"}], "how":
+"「100分の1」→「センティモ」", "example": {"en": "The coin is worth one centimo.", "ja": "
+その硬貨は1センティモの価値がある。"}, "note": ""},
+{"word": "centumvir", "meaning": "百人委員", "parts": [{"t": "centum", "g": "100"}, {"t": "vir",
+"g": "男"}], "how": "「100人の男」→「百人委員」", "example": {"en": "History texts mention
+the centumvir.", "ja": "歴史書に百人委員が記されている。"}, "note": "歴史用語で
+絵にしにくい；分解はやや専門的"},
+{"word": "centenarianism", "meaning": "100歳長寿", "parts": [{"t": "cent", "g": "100"}], "how":
+null, "example": {"en": "Centenarianism is studied in gerontology.", "ja": "100歳長寿は
+老年学で研究される。"}, "note": "抽象概念で絵にしにくい"},
+{"word": "centum", "meaning": "100", "parts": [{"t": "centum", "g": "100"}], "how": "「100」→
+「100」", "example": {"en": "The Latin phrase uses centum.", "ja": "そのラテン語句は
+セントゥムを使う。"}, "note": ""},
+{"word": "centifolious", "meaning": "100枚の葉がある", "parts": [{"t": "centi-", "g": "100"}, {"t":
+"foli", "g": "葉"}], "how": "「100枚の葉」→「100枚の葉がある」", "example": {"en":
+"Centifolious roses bloom in June.", "ja": "百葉バラは6月に咲く。"}, "note": ""},
+{"word": "centenier", "meaning": "百人隊長", "parts": [{"t": "cent", "g": "100"}], "how":
+"「100の長」→「百人隊長」", "example": {"en": "The centenier led the guard.", "ja": "
+百人隊長が守備隊を率いた。"}, "note": "分解はやや不確か（地域・歴史語源）"},
+{"word": "centuple-fold", "meaning": "100重の", "parts": [{"t": "cent", "g": "100"}, {"t": "fold",
+"g": "倍"}], "how": null, "example": {"en": "The yield grew centuple-fold.", "ja": "収穫は100重に
+増えた。"}, "note": "抽象的で絵にしにくい"},
+{"word": "centurion-ship", "meaning": "百人隊長の地位", "parts": [{"t": "cent", "g": "100"}],
+"how": null, "example": {"en": "He earned his centurionship.", "ja": "彼は百人隊長の地位を
+得た。"}, "note": "抽象的で絵にしにくい"},
+{"word": "centigramme", "meaning": "センチグラム", "parts": [{"t": "centi-", "g": "100"}, {"t":
+"gramme", "g": "グラム"}], "how": "「100分の1グラム」→「センチグラム」", "example":
+{"en": "Use a centigramme scale.", "ja": "センチグラムはかりを使う。"}, "note": ""}
+]
+}
+{
+"prefix": "deca",
+"video": [
+{
+"word": "decade",
+"meaning": "10年間",
+{"en": "Add ten centiliters of water.", "ja": "水を10センチリットル加える。"}, "note": ""},
+{"word": "centimo", "meaning": "センティモ", "parts": [{"t": "cent", "g": "100"}], "how":
+"「100分の1」→「センティモ」", "example": {"en": "The coin is worth one centimo.", "ja": "
+その硬貨は1センティモの価値がある。"}, "note": ""},
+{"word": "centumvir", "meaning": "百人委員", "parts": [{"t": "centum", "g": "100"}, {"t": "vir",
+"g": "男"}], "how": "「100人の男」→「百人委員」", "example": {"en": "History texts mention
+the centumvir.", "ja": "歴史書に百人委員が記されている。"}, "note": "歴史用語で
+絵にしにくい；分解はやや専門的"},
+{"word": "centenarianism", "meaning": "100歳長寿", "parts": [{"t": "cent", "g": "100"}], "how":
+null, "example": {"en": "Centenarianism is studied in gerontology.", "ja": "100歳長寿は
+老年学で研究される。"}, "note": "抽象概念で絵にしにくい"},
+{"word": "centum", "meaning": "100", "parts": [{"t": "centum", "g": "100"}], "how": "「100」→
+「100」", "example": {"en": "The Latin phrase uses centum.", "ja": "そのラテン語句は
+セントゥムを使う。"}, "note": ""},
+{"word": "centifolious", "meaning": "100枚の葉がある", "parts": [{"t": "centi-", "g": "100"}, {"t":
+"foli", "g": "葉"}], "how": "「100枚の葉」→「100枚の葉がある」", "example": {"en":
+"Centifolious roses bloom in June.", "ja": "百葉バラは6月に咲く。"}, "note": ""},
+{"word": "centenier", "meaning": "百人隊長", "parts": [{"t": "cent", "g": "100"}], "how":
+"「100の長」→「百人隊長」", "example": {"en": "The centenier led the guard.", "ja": "
+百人隊長が守備隊を率いた。"}, "note": "分解はやや不確か（地域・歴史語源）"},
+{"word": "centuple-fold", "meaning": "100重の", "parts": [{"t": "cent", "g": "100"}, {"t": "fold",
+"g": "倍"}], "how": null, "example": {"en": "The yield grew centuple-fold.", "ja": "収穫は100重に
+増えた。"}, "note": "抽象的で絵にしにくい"},
+{"word": "centurion-ship", "meaning": "百人隊長の地位", "parts": [{"t": "cent", "g": "100"}],
+"how": null, "example": {"en": "He earned his centurionship.", "ja": "彼は百人隊長の地位を
+得た。"}, "note": "抽象的で絵にしにくい"},
+{"word": "centigramme", "meaning": "センチグラム", "parts": [{"t": "centi-", "g": "100"}, {"t":
+"gramme", "g": "グラム"}], "how": "「100分の1グラム」→「センチグラム」", "example":
+{"en": "Use a centigramme scale.", "ja": "センチグラムはかりを使う。"}, "note": ""}
+]
+}
+{
+"prefix": "deca",
+"video": [
+{
+"word": "decade",
+"meaning": "10年間",
+
+"parts": [{"t": "deca-", "g": "10"}],
+"how": "「10のまとまり」→「10年間」",
+"example": {"en": "A decade passed quickly.", "ja": "10年があっという間に過ぎた。"},
+"note": "条件付き：2級レベル確認は要再照合"
+},
+{
+"word": "decathlon",
+"meaning": "十種競技",
+"parts": [{"t": "deca-", "g": "10"}, {"t": "athlon", "g": "競技"}],
+"how": "「10の競技」→「十種競技」",
+"example": {"en": "He trains for the decathlon.", "ja": "彼は十種競技の練習をしている。"},
+"note": "条件付き：2級レベル確認は要再照合"
+},
+{
+"word": "decagon",
+"meaning": "十角形",
+"parts": [{"t": "deca-", "g": "10"}, {"t": "gon", "g": "角"}],
+"how": "「10の角」→「十角形」",
+"example": {"en": "Draw a regular decagon.", "ja": "正十角形を描きなさい。"},
+"note": "条件付き：2級レベル確認は要再照合"
+}
+],
+"added": [
+{"word": "decameter", "meaning": "デカメートル", "parts": [{"t": "deca-", "g": "10"}, {"t":
+"meter", "g": "メートル"}], "how": "「10メートル」→「デカメートル」", "example": {"en":
+"The rope is one decameter long.", "ja": "そのロープは1デカメートルの長さだ。"}, "note":
+""},
+{"word": "decaliter", "meaning": "デカリットル", "parts": [{"t": "deca-", "g": "10"}, {"t": "liter",
+"g": "リットル"}], "how": "「10リットル」→「デカリットル」", "example": {"en": "The tank
+holds ten decaliters.", "ja": "そのタンクは10デカリットル入る。"}, "note": ""},
+{"word": "decagram", "meaning": "デカグラム", "parts": [{"t": "deca-", "g": "10"}, {"t": "gram",
+"g": "グラム"}], "how": "「10グラム」→「デカグラム」", "example": {"en": "Weigh it in
+decagrams.", "ja": "デカグラム単位で量る。"}, "note": ""},
+{"word": "decahedron", "meaning": "十面体", "parts": [{"t": "deca-", "g": "10"}, {"t": "hedron",
+"g": "面"}], "how": "「10の面」→「十面体」", "example": {"en": "A decahedron has ten
+faces.", "ja": "十面体は10の面を持つ。"}, "note": ""},
+{"word": "decapod", "meaning": "十脚類", "parts": [{"t": "deca-", "g": "10"}, {"t": "pod", "g": "
+"parts": [{"t": "deca-", "g": "10"}],
+"how": "「10のまとまり」→「10年間」",
+"example": {"en": "A decade passed quickly.", "ja": "10年があっという間に過ぎた。"},
+"note": "条件付き：2級レベル確認は要再照合"
+},
+{
+"word": "decathlon",
+"meaning": "十種競技",
+"parts": [{"t": "deca-", "g": "10"}, {"t": "athlon", "g": "競技"}],
+"how": "「10の競技」→「十種競技」",
+"example": {"en": "He trains for the decathlon.", "ja": "彼は十種競技の練習をしている。"},
+"note": "条件付き：2級レベル確認は要再照合"
+},
+{
+"word": "decagon",
+"meaning": "十角形",
+"parts": [{"t": "deca-", "g": "10"}, {"t": "gon", "g": "角"}],
+"how": "「10の角」→「十角形」",
+"example": {"en": "Draw a regular decagon.", "ja": "正十角形を描きなさい。"},
+"note": "条件付き：2級レベル確認は要再照合"
+}
+],
+"added": [
+{"word": "decameter", "meaning": "デカメートル", "parts": [{"t": "deca-", "g": "10"}, {"t":
+"meter", "g": "メートル"}], "how": "「10メートル」→「デカメートル」", "example": {"en":
+"The rope is one decameter long.", "ja": "そのロープは1デカメートルの長さだ。"}, "note":
+""},
+{"word": "decaliter", "meaning": "デカリットル", "parts": [{"t": "deca-", "g": "10"}, {"t": "liter",
+"g": "リットル"}], "how": "「10リットル」→「デカリットル」", "example": {"en": "The tank
+holds ten decaliters.", "ja": "そのタンクは10デカリットル入る。"}, "note": ""},
+{"word": "decagram", "meaning": "デカグラム", "parts": [{"t": "deca-", "g": "10"}, {"t": "gram",
+"g": "グラム"}], "how": "「10グラム」→「デカグラム」", "example": {"en": "Weigh it in
+decagrams.", "ja": "デカグラム単位で量る。"}, "note": ""},
+{"word": "decahedron", "meaning": "十面体", "parts": [{"t": "deca-", "g": "10"}, {"t": "hedron",
+"g": "面"}], "how": "「10の面」→「十面体」", "example": {"en": "A decahedron has ten
+faces.", "ja": "十面体は10の面を持つ。"}, "note": ""},
+{"word": "decapod", "meaning": "十脚類", "parts": [{"t": "deca-", "g": "10"}, {"t": "pod", "g": "
+
+足"}], "how": "「10本の足」→「十脚類」", "example": {"en": "Crabs and lobsters are
+decapods.", "ja": "カニやロブスターは十脚類だ。"}, "note": ""},
+{"word": "decalogue", "meaning": "十戒", "parts": [{"t": "deca-", "g": "10"}, {"t": "logue", "g": "
+言葉"}], "how": "「10の言葉」→「十戒」", "example": {"en": "They studied the Decalogue.",
+"ja": "彼らは十戒を学んだ。"}, "note": "抽象的・宗教概念で絵にしにくい"},
+{"word": "decasyllable", "meaning": "十音節の詩行", "parts": [{"t": "deca-", "g": "10"}, {"t":
+"syllable", "g": "音節"}], "how": "「10音節」→「十音節の詩行」", "example": {"en": "The
+poem uses decasyllables.", "ja": "その詩は十音節の行を使っている。"}, "note": "音声・
+詩学用語で絵にしにくい"},
+{"word": "decarchy", "meaning": "十人政治", "parts": [{"t": "deca-", "g": "10"}, {"t": "archy", "g":
+"支配"}], "how": "「10人による支配」→「十人政治」", "example": {"en": "The city had a
+brief decarchy.", "ja": "その都市は短い十人政治を経験した。"}, "note": "抽象的で
+絵にしにくい"},
+{"word": "decastyle", "meaning": "十柱式の", "parts": [{"t": "deca-", "g": "10"}, {"t": "style", "g":
+"柱"}], "how": "「10本の柱」→「十柱式の」", "example": {"en": "The temple has a decastyle
+front.", "ja": "その神殿は十柱式の正面を持つ。"}, "note": ""},
+{"word": "decametre", "meaning": "デカメートルの綴り", "parts": [{"t": "deca-", "g": "10"},
+{"t": "metre", "g": "メートル"}], "how": "「10メートル」→「デカメートルの綴り」",
+"example": {"en": "British texts write decametre.", "ja": "イギリス英語の文献では
+decametreと書く。"}, "note": ""},
+{"word": "decalitre", "meaning": "デカリットルの綴り", "parts": [{"t": "deca-", "g": "10"}, {"t":
+"litre", "g": "リットル"}], "how": "「10リットル」→「デカリットルの綴り」", "example":
+{"en": "One decalitre equals ten litres.", "ja": "1デカリットルは10リットルに等しい。"},
+"note": ""},
+{"word": "decagramme", "meaning": "デカグラムの綴り", "parts": [{"t": "deca-", "g": "10"},
+{"t": "gramme", "g": "グラム"}], "how": "「10グラム」→「デカグラムの綴り」", "example":
+{"en": "Check the decagramme mark.", "ja": "デカグラムの表記を確認する。"}, "note": ""},
+{"word": "decennial", "meaning": "10年ごとの", "parts": [{"t": "dec-", "g": "10"}, {"t": "enni", "g":
+"年"}], "how": "「10年ごと」→「10年ごとの」", "example": {"en": "The census is decennial.",
+"ja": "国勢調査は10年ごとに行われる。"}, "note": "抽象的で絵にしにくい"},
+{"word": "decarchy-rule", "meaning": "十頭政治", "parts": [{"t": "deca-", "g": "10"}], "how": null,
+"example": {"en": "Historians debated decarchy rule.", "ja": "歴史家たちは十頭政治について
+議論した。"}, "note": "分解・語形が不確か"},
+{"word": "decahedral", "meaning": "十面体の", "parts": [{"t": "deca-", "g": "10"}, {"t": "hedral",
+"g": "面"}], "how": "「10面の」→「十面体の」", "example": {"en": "They built a decahedral
+model.", "ja": "彼らは十面体の模型を作った。"}, "note": ""},
+{"word": "decagonal", "meaning": "十角形の", "parts": [{"t": "deca-", "g": "10"}, {"t": "gonal",
+足"}], "how": "「10本の足」→「十脚類」", "example": {"en": "Crabs and lobsters are
+decapods.", "ja": "カニやロブスターは十脚類だ。"}, "note": ""},
+{"word": "decalogue", "meaning": "十戒", "parts": [{"t": "deca-", "g": "10"}, {"t": "logue", "g": "
+言葉"}], "how": "「10の言葉」→「十戒」", "example": {"en": "They studied the Decalogue.",
+"ja": "彼らは十戒を学んだ。"}, "note": "抽象的・宗教概念で絵にしにくい"},
+{"word": "decasyllable", "meaning": "十音節の詩行", "parts": [{"t": "deca-", "g": "10"}, {"t":
+"syllable", "g": "音節"}], "how": "「10音節」→「十音節の詩行」", "example": {"en": "The
+poem uses decasyllables.", "ja": "その詩は十音節の行を使っている。"}, "note": "音声・
+詩学用語で絵にしにくい"},
+{"word": "decarchy", "meaning": "十人政治", "parts": [{"t": "deca-", "g": "10"}, {"t": "archy", "g":
+"支配"}], "how": "「10人による支配」→「十人政治」", "example": {"en": "The city had a
+brief decarchy.", "ja": "その都市は短い十人政治を経験した。"}, "note": "抽象的で
+絵にしにくい"},
+{"word": "decastyle", "meaning": "十柱式の", "parts": [{"t": "deca-", "g": "10"}, {"t": "style", "g":
+"柱"}], "how": "「10本の柱」→「十柱式の」", "example": {"en": "The temple has a decastyle
+front.", "ja": "その神殿は十柱式の正面を持つ。"}, "note": ""},
+{"word": "decametre", "meaning": "デカメートルの綴り", "parts": [{"t": "deca-", "g": "10"},
+{"t": "metre", "g": "メートル"}], "how": "「10メートル」→「デカメートルの綴り」",
+"example": {"en": "British texts write decametre.", "ja": "イギリス英語の文献では
+decametreと書く。"}, "note": ""},
+{"word": "decalitre", "meaning": "デカリットルの綴り", "parts": [{"t": "deca-", "g": "10"}, {"t":
+"litre", "g": "リットル"}], "how": "「10リットル」→「デカリットルの綴り」", "example":
+{"en": "One decalitre equals ten litres.", "ja": "1デカリットルは10リットルに等しい。"},
+"note": ""},
+{"word": "decagramme", "meaning": "デカグラムの綴り", "parts": [{"t": "deca-", "g": "10"},
+{"t": "gramme", "g": "グラム"}], "how": "「10グラム」→「デカグラムの綴り」", "example":
+{"en": "Check the decagramme mark.", "ja": "デカグラムの表記を確認する。"}, "note": ""},
+{"word": "decennial", "meaning": "10年ごとの", "parts": [{"t": "dec-", "g": "10"}, {"t": "enni", "g":
+"年"}], "how": "「10年ごと」→「10年ごとの」", "example": {"en": "The census is decennial.",
+"ja": "国勢調査は10年ごとに行われる。"}, "note": "抽象的で絵にしにくい"},
+{"word": "decarchy-rule", "meaning": "十頭政治", "parts": [{"t": "deca-", "g": "10"}], "how": null,
+"example": {"en": "Historians debated decarchy rule.", "ja": "歴史家たちは十頭政治について
+議論した。"}, "note": "分解・語形が不確か"},
+{"word": "decahedral", "meaning": "十面体の", "parts": [{"t": "deca-", "g": "10"}, {"t": "hedral",
+"g": "面"}], "how": "「10面の」→「十面体の」", "example": {"en": "They built a decahedral
+model.", "ja": "彼らは十面体の模型を作った。"}, "note": ""},
+{"word": "decagonal", "meaning": "十角形の", "parts": [{"t": "deca-", "g": "10"}, {"t": "gonal",
+
+"g": "角"}], "how": "「10角の」→「十角形の」", "example": {"en": "The fountain has a
+decagonal base.", "ja": "その噴水は十角形の土台を持つ。"}, "note": ""},
+{"word": "decapetalous", "meaning": "10枚の花弁がある", "parts": [{"t": "deca-", "g": "10"},
+{"t": "petal", "g": "花弁"}], "how": "「10枚の花弁」→「10枚の花弁がある」", "example":
+{"en": "A decapetalous flower is rare.", "ja": "10枚花弁の花は珍しい。"}, "note": ""},
+{"word": "decatyl", "meaning": "十番目の指", "parts": [{"t": "deca-", "g": "10"}], "how": null,
+"example": {"en": "Anatomy notes mention decatyl.", "ja": "解剖学のノートにデカティルが
+載っている。"}, "note": "まれな専門語で分解が不確か"},
+{"word": "decad", "meaning": "10個の組", "parts": [{"t": "dec", "g": "10"}], "how": "「10の組」
+→「10個の組」", "example": {"en": "Group the beads in decads.", "ja": "ビーズを10個ずつに
+まとめる。"}, "note": ""},
+{"word": "decachord", "meaning": "十弦楽器", "parts": [{"t": "deca-", "g": "10"}, {"t": "chord",
+"g": "弦"}], "how": "「10本の弦」→「十弦楽器」", "example": {"en": "He plucked the
+decachord.", "ja": "彼は十弦楽器を弾いた。"}, "note": ""}
+]
+}
+{
+"prefix": "penta",
+"video": [
+{
+"word": "pentagon",
+"meaning": "五角形",
+"parts": [{"t": "penta-", "g": "5"}, {"t": "gon", "g": "角"}],
+"how": "「5つの角」→「五角形」",
+"example": {"en": "A pentagon has five sides.", "ja": "五角形は5つの辺を持つ。"},
+"note": "条件付き：2級レベル確認は要再照合"
+},
+{
+"word": "pentathlon",
+"meaning": "五種競技",
+"parts": [{"t": "penta-", "g": "5"}, {"t": "athlon", "g": "競技"}],
+"how": "「5つの競技」→「五種競技」",
+"example": {"en": "She won gold in the pentathlon.", "ja": "彼女は五種競技で金メダルを
+取った。"},
+"note": "条件付き：2級レベル確認は要再照合"
+},
+{
+"g": "角"}], "how": "「10角の」→「十角形の」", "example": {"en": "The fountain has a
+decagonal base.", "ja": "その噴水は十角形の土台を持つ。"}, "note": ""},
+{"word": "decapetalous", "meaning": "10枚の花弁がある", "parts": [{"t": "deca-", "g": "10"},
+{"t": "petal", "g": "花弁"}], "how": "「10枚の花弁」→「10枚の花弁がある」", "example":
+{"en": "A decapetalous flower is rare.", "ja": "10枚花弁の花は珍しい。"}, "note": ""},
+{"word": "decatyl", "meaning": "十番目の指", "parts": [{"t": "deca-", "g": "10"}], "how": null,
+"example": {"en": "Anatomy notes mention decatyl.", "ja": "解剖学のノートにデカティルが
+載っている。"}, "note": "まれな専門語で分解が不確か"},
+{"word": "decad", "meaning": "10個の組", "parts": [{"t": "dec", "g": "10"}], "how": "「10の組」
+→「10個の組」", "example": {"en": "Group the beads in decads.", "ja": "ビーズを10個ずつに
+まとめる。"}, "note": ""},
+{"word": "decachord", "meaning": "十弦楽器", "parts": [{"t": "deca-", "g": "10"}, {"t": "chord",
+"g": "弦"}], "how": "「10本の弦」→「十弦楽器」", "example": {"en": "He plucked the
+decachord.", "ja": "彼は十弦楽器を弾いた。"}, "note": ""}
+]
+}
+{
+"prefix": "penta",
+"video": [
+{
+"word": "pentagon",
+"meaning": "五角形",
+"parts": [{"t": "penta-", "g": "5"}, {"t": "gon", "g": "角"}],
+"how": "「5つの角」→「五角形」",
+"example": {"en": "A pentagon has five sides.", "ja": "五角形は5つの辺を持つ。"},
+"note": "条件付き：2級レベル確認は要再照合"
+},
+{
+"word": "pentathlon",
+"meaning": "五種競技",
+"parts": [{"t": "penta-", "g": "5"}, {"t": "athlon", "g": "競技"}],
+"how": "「5つの競技」→「五種競技」",
+"example": {"en": "She won gold in the pentathlon.", "ja": "彼女は五種競技で金メダルを
+取った。"},
+"note": "条件付き：2級レベル確認は要再照合"
+},
+{
+
+"word": "pentagram",
+"meaning": "五芒星",
+"parts": [{"t": "penta-", "g": "5"}, {"t": "gram", "g": "図形"}],
+"how": "「5本線の星形」→「五芒星」",
+"example": {"en": "He sketched a pentagram.", "ja": "彼は五芒星をスケッチした。"},
+"note": "条件付き：2級レベル確認は要再照合"
+}
+],
+"added": [
+{"word": "pentameter", "meaning": "五歩格", "parts": [{"t": "penta-", "g": "5"}, {"t": "meter", "g":
+"韻律"}], "how": "「5つの韻律」→「五歩格」", "example": {"en": "Shakespeare used iambic
+pentameter.", "ja": "シェイクスピアは弱強五歩格を使った。"}, "note": "詩学用語で
+絵にしにくい"},
+{"word": "pentahedron", "meaning": "五面体", "parts": [{"t": "penta-", "g": "5"}, {"t": "hedron",
+"g": "面"}], "how": "「5つの面」→「五面体」", "example": {"en": "A pyramid is a
+pentahedron.", "ja": "ピラミッドは五面体だ。"}, "note": ""},
+{"word": "pentachord", "meaning": "五弦楽器", "parts": [{"t": "penta-", "g": "5"}, {"t": "chord",
+"g": "弦"}], "how": "「5本の弦」→「五弦楽器」", "example": {"en": "The museum displayed a
+pentachord.", "ja": "博物館は五弦楽器を展示した。"}, "note": ""},
+{"word": "pentacle", "meaning": "五芒星形", "parts": [{"t": "penta-", "g": "5"}], "how": "「5つの
+頂点」→「五芒星形」", "example": {"en": "The pendant showed a pentacle.", "ja": "その
+ペンダントには五芒星が描かれていた。"}, "note": ""},
+{"word": "pentatonic", "meaning": "五音階の", "parts": [{"t": "penta-", "g": "5"}, {"t": "tonic",
+"g": "音"}], "how": "「5つの音」→「五音階の」", "example": {"en": "Folk songs often use a
+pentatonic scale.", "ja": "民謡は五音階を使うことが多い。"}, "note": "聴覚概念で
+絵にしにくい"},
+{"word": "pentarchy", "meaning": "五頭政治", "parts": [{"t": "penta-", "g": "5"}, {"t": "archy", "g":
+"支配"}], "how": "「5人による支配」→「五頭政治」", "example": {"en": "The council formed
+a pentarchy.", "ja": "評議会は五頭政治を作った。"}, "note": "抽象的で絵にしにくい"},
+{"word": "pentaptych", "meaning": "五連祭壇画", "parts": [{"t": "penta-", "g": "5"}, {"t": "ptych",
+"g": "折り畳み"}], "how": "「5枚折りの絵」→「五連祭壇画」", "example": {"en": "The chapel
+owns a pentaptych.", "ja": "その礼拝堂は五連祭壇画を所蔵している。"}, "note": ""},
+{"word": "pentad", "meaning": "5個の組", "parts": [{"t": "penta-", "g": "5"}], "how": "「5つの
+組」→「5個の組」", "example": {"en": "Count the items in pentads.", "ja": "品物を5個ずつ
+数える。"}, "note": ""},
+{"word": "pentagonal", "meaning": "五角形の", "parts": [{"t": "penta-", "g": "5"}, {"t": "gonal",
+"g": "角"}], "how": "「5角の」→「五角形の」", "example": {"en": "They laid hexagonal and
+"word": "pentagram",
+"meaning": "五芒星",
+"parts": [{"t": "penta-", "g": "5"}, {"t": "gram", "g": "図形"}],
+"how": "「5本線の星形」→「五芒星」",
+"example": {"en": "He sketched a pentagram.", "ja": "彼は五芒星をスケッチした。"},
+"note": "条件付き：2級レベル確認は要再照合"
+}
+],
+"added": [
+{"word": "pentameter", "meaning": "五歩格", "parts": [{"t": "penta-", "g": "5"}, {"t": "meter", "g":
+"韻律"}], "how": "「5つの韻律」→「五歩格」", "example": {"en": "Shakespeare used iambic
+pentameter.", "ja": "シェイクスピアは弱強五歩格を使った。"}, "note": "詩学用語で
+絵にしにくい"},
+{"word": "pentahedron", "meaning": "五面体", "parts": [{"t": "penta-", "g": "5"}, {"t": "hedron",
+"g": "面"}], "how": "「5つの面」→「五面体」", "example": {"en": "A pyramid is a
+pentahedron.", "ja": "ピラミッドは五面体だ。"}, "note": ""},
+{"word": "pentachord", "meaning": "五弦楽器", "parts": [{"t": "penta-", "g": "5"}, {"t": "chord",
+"g": "弦"}], "how": "「5本の弦」→「五弦楽器」", "example": {"en": "The museum displayed a
+pentachord.", "ja": "博物館は五弦楽器を展示した。"}, "note": ""},
+{"word": "pentacle", "meaning": "五芒星形", "parts": [{"t": "penta-", "g": "5"}], "how": "「5つの
+頂点」→「五芒星形」", "example": {"en": "The pendant showed a pentacle.", "ja": "その
+ペンダントには五芒星が描かれていた。"}, "note": ""},
+{"word": "pentatonic", "meaning": "五音階の", "parts": [{"t": "penta-", "g": "5"}, {"t": "tonic",
+"g": "音"}], "how": "「5つの音」→「五音階の」", "example": {"en": "Folk songs often use a
+pentatonic scale.", "ja": "民謡は五音階を使うことが多い。"}, "note": "聴覚概念で
+絵にしにくい"},
+{"word": "pentarchy", "meaning": "五頭政治", "parts": [{"t": "penta-", "g": "5"}, {"t": "archy", "g":
+"支配"}], "how": "「5人による支配」→「五頭政治」", "example": {"en": "The council formed
+a pentarchy.", "ja": "評議会は五頭政治を作った。"}, "note": "抽象的で絵にしにくい"},
+{"word": "pentaptych", "meaning": "五連祭壇画", "parts": [{"t": "penta-", "g": "5"}, {"t": "ptych",
+"g": "折り畳み"}], "how": "「5枚折りの絵」→「五連祭壇画」", "example": {"en": "The chapel
+owns a pentaptych.", "ja": "その礼拝堂は五連祭壇画を所蔵している。"}, "note": ""},
+{"word": "pentad", "meaning": "5個の組", "parts": [{"t": "penta-", "g": "5"}], "how": "「5つの
+組」→「5個の組」", "example": {"en": "Count the items in pentads.", "ja": "品物を5個ずつ
+数える。"}, "note": ""},
+{"word": "pentagonal", "meaning": "五角形の", "parts": [{"t": "penta-", "g": "5"}, {"t": "gonal",
+"g": "角"}], "how": "「5角の」→「五角形の」", "example": {"en": "They laid hexagonal and
+
+pentagonal tiles.", "ja": "彼らは六角形と五角形のタイルを敷いた。"}, "note": ""},
+{"word": "pentamerous", "meaning": "5数性の", "parts": [{"t": "penta-", "g": "5"}, {"t": "mer",
+"g": "部分"}], "how": "「5つの部分からなる」→「5数性の」", "example": {"en": "Many
+flowers are pentamerous.", "ja": "多くの花は5数性だ。"}, "note": "植物学用語で
+絵にしにくい"},
+{"word": "pentathlete", "meaning": "五種競技選手", "parts": [{"t": "penta-", "g": "5"}, {"t":
+"athlete", "g": "競技者"}], "how": "「5種競技の選手」→「五種競技選手」", "example": {"en":
+"The pentathlete rested after the run.", "ja": "五種競技選手は走った後に休んだ。"}, "note":
+""},
+{"word": "pentapody", "meaning": "五歩格", "parts": [{"t": "penta-", "g": "5"}, {"t": "pody", "g": "
+歩"}], "how": "「5歩」→「五歩格」", "example": {"en": "Meter guides define pentapody.",
+"ja": "韻律解説書は五歩格を定義している。"}, "note": "分解・専門性がやや高い"},
+{"word": "pentoxide", "meaning": "五酸化物", "parts": [{"t": "penta-", "g": "5"}, {"t": "oxide", "g":
+"酸化物"}], "how": "「5つの酸素を含む酸化物」→「五酸化物」", "example": {"en":
+"Phosphorus pentoxide absorbs moisture.", "ja": "五酸化リンは水分を吸収する。"}, "note": "
+化学用語で絵にしにくい"},
+{"word": "pentasphere", "meaning": "五次元球面", "parts": [{"t": "penta-", "g": "5"}, {"t":
+"sphere", "g": "球"}], "how": null, "example": {"en": "Math papers study the pentasphere.", "ja":
+"数学論文は五次元球面を扱う。"}, "note": "抽象的で絵にしにくい"},
+{"word": "pentastyle", "meaning": "五柱式の", "parts": [{"t": "penta-", "g": "5"}, {"t": "style", "g":
+"柱"}], "how": "「5本の柱」→「五柱式の」", "example": {"en": "The porch had a pentastyle
+row.", "ja": "ポーチには五柱式の列があった。"}, "note": ""},
+{"word": "pentagonal-prism", "meaning": "五角柱", "parts": [{"t": "penta-", "g": "5"}, {"t":
+"prism", "g": "柱"}], "how": "「五角形の柱」→「五角柱」", "example": {"en": "Light refracted
+through the pentagonal prism.", "ja": "光が五角柱を通り抜けて屈折した。"}, "note": ""},
+{"word": "pentacost", "meaning": "五旬節", "parts": [{"t": "penta-", "g": "5"}], "how": null,
+"example": {"en": "Pentacost falls in spring.", "ja": "五旬節は春に訪れる。"}, "note": "綴り・
+分解が要確認"},
+{"word": "pentaphyllous", "meaning": "五葉の", "parts": [{"t": "penta-", "g": "5"}, {"t": "phyll",
+"g": "葉"}], "how": "「5枚の葉」→「五葉の」", "example": {"en": "A pentaphyllous leaf
+spread out.", "ja": "5枚の葉が広がった。"}, "note": ""},
+{"word": "pentadactyl", "meaning": "五指の", "parts": [{"t": "penta-", "g": "5"}, {"t": "dactyl",
+"g": "指"}], "how": "「5本指の」→「五指の」", "example": {"en": "Humans have pentadactyl
+limbs.", "ja": "人間は五指の四肢を持つ。"}, "note": ""},
+{"word": "pentaglot", "meaning": "五か国語辞典", "parts": [{"t": "penta-", "g": "5"}, {"t": "glot",
+"g": "言語"}], "how": "「5つの言語」→「五か国語辞典」", "example": {"en": "She consulted
+a pentaglot dictionary.", "ja": "彼女は五か国語辞典を引いた。"}, "note": ""}
+pentagonal tiles.", "ja": "彼らは六角形と五角形のタイルを敷いた。"}, "note": ""},
+{"word": "pentamerous", "meaning": "5数性の", "parts": [{"t": "penta-", "g": "5"}, {"t": "mer",
+"g": "部分"}], "how": "「5つの部分からなる」→「5数性の」", "example": {"en": "Many
+flowers are pentamerous.", "ja": "多くの花は5数性だ。"}, "note": "植物学用語で
+絵にしにくい"},
+{"word": "pentathlete", "meaning": "五種競技選手", "parts": [{"t": "penta-", "g": "5"}, {"t":
+"athlete", "g": "競技者"}], "how": "「5種競技の選手」→「五種競技選手」", "example": {"en":
+"The pentathlete rested after the run.", "ja": "五種競技選手は走った後に休んだ。"}, "note":
+""},
+{"word": "pentapody", "meaning": "五歩格", "parts": [{"t": "penta-", "g": "5"}, {"t": "pody", "g": "
+歩"}], "how": "「5歩」→「五歩格」", "example": {"en": "Meter guides define pentapody.",
+"ja": "韻律解説書は五歩格を定義している。"}, "note": "分解・専門性がやや高い"},
+{"word": "pentoxide", "meaning": "五酸化物", "parts": [{"t": "penta-", "g": "5"}, {"t": "oxide", "g":
+"酸化物"}], "how": "「5つの酸素を含む酸化物」→「五酸化物」", "example": {"en":
+"Phosphorus pentoxide absorbs moisture.", "ja": "五酸化リンは水分を吸収する。"}, "note": "
+化学用語で絵にしにくい"},
+{"word": "pentasphere", "meaning": "五次元球面", "parts": [{"t": "penta-", "g": "5"}, {"t":
+"sphere", "g": "球"}], "how": null, "example": {"en": "Math papers study the pentasphere.", "ja":
+"数学論文は五次元球面を扱う。"}, "note": "抽象的で絵にしにくい"},
+{"word": "pentastyle", "meaning": "五柱式の", "parts": [{"t": "penta-", "g": "5"}, {"t": "style", "g":
+"柱"}], "how": "「5本の柱」→「五柱式の」", "example": {"en": "The porch had a pentastyle
+row.", "ja": "ポーチには五柱式の列があった。"}, "note": ""},
+{"word": "pentagonal-prism", "meaning": "五角柱", "parts": [{"t": "penta-", "g": "5"}, {"t":
+"prism", "g": "柱"}], "how": "「五角形の柱」→「五角柱」", "example": {"en": "Light refracted
+through the pentagonal prism.", "ja": "光が五角柱を通り抜けて屈折した。"}, "note": ""},
+{"word": "pentacost", "meaning": "五旬節", "parts": [{"t": "penta-", "g": "5"}], "how": null,
+"example": {"en": "Pentacost falls in spring.", "ja": "五旬節は春に訪れる。"}, "note": "綴り・
+分解が要確認"},
+{"word": "pentaphyllous", "meaning": "五葉の", "parts": [{"t": "penta-", "g": "5"}, {"t": "phyll",
+"g": "葉"}], "how": "「5枚の葉」→「五葉の」", "example": {"en": "A pentaphyllous leaf
+spread out.", "ja": "5枚の葉が広がった。"}, "note": ""},
+{"word": "pentadactyl", "meaning": "五指の", "parts": [{"t": "penta-", "g": "5"}, {"t": "dactyl",
+"g": "指"}], "how": "「5本指の」→「五指の」", "example": {"en": "Humans have pentadactyl
+limbs.", "ja": "人間は五指の四肢を持つ。"}, "note": ""},
+{"word": "pentaglot", "meaning": "五か国語辞典", "parts": [{"t": "penta-", "g": "5"}, {"t": "glot",
+"g": "言語"}], "how": "「5つの言語」→「五か国語辞典」", "example": {"en": "She consulted
+a pentaglot dictionary.", "ja": "彼女は五か国語辞典を引いた。"}, "note": ""}
+
+]
+}
+{
+"prefix": "quadri",
+"video": [
+{
+"word": "quadrilateral",
+"meaning": "四角形",
+"parts": [{"t": "quadri-", "g": "4"}, {"t": "lateral", "g": "辺"}],
+"how": "「4つの辺を持つ図形」→「四角形」",
+"example": {"en": "A square is a quadrilateral.", "ja": "正方形は四角形だ。"},
+"note": "条件付き：2級レベル確認は要再照合"
+},
+{
+"word": "quadruped",
+"meaning": "四足動物",
+"parts": [{"t": "quadri-", "g": "4"}, {"t": "ped", "g": "足"}],
+"how": "「4本の足」→「四足動物」",
+"example": {"en": "Horses are quadrupeds.", "ja": "馬は四足動物だ。"},
+"note": "条件付き：2級レベル確認は要再照合"
+},
+{
+"word": "quadruple",
+"meaning": "4倍にする",
+"parts": [{"t": "quadri-", "g": "4"}],
+"how": "「4倍」→「4倍にする」",
+"example": {"en": "Sales quadrupled this year.", "ja": "今年の売り上げは4倍になった。"},
+"note": "条件付き：2級レベル確認は要再照合"
+}
+],
+"added": [
+{"word": "quadriceps", "meaning": "大腿四頭筋", "parts": [{"t": "quadri-", "g": "4"}, {"t": "ceps",
+"g": "頭"}], "how": "「4つの頭を持つ筋肉」→「大腿四頭筋」", "example": {"en": "Squats
+strengthen the quadriceps.", "ja": "スクワットは大腿四頭筋を鍛える。"}, "note": ""},
+{"word": "quadrillion", "meaning": "10の15乗", "parts": [{"t": "quadri-", "g": "4"}], "how": null,
+"example": {"en": "A quadrillion is a massive figure.", "ja": "クアドリリオンは莫大な数だ。"},
+"note": "抽象的で絵にしにくい"},
+]
+}
+{
+"prefix": "quadri",
+"video": [
+{
+"word": "quadrilateral",
+"meaning": "四角形",
+"parts": [{"t": "quadri-", "g": "4"}, {"t": "lateral", "g": "辺"}],
+"how": "「4つの辺を持つ図形」→「四角形」",
+"example": {"en": "A square is a quadrilateral.", "ja": "正方形は四角形だ。"},
+"note": "条件付き：2級レベル確認は要再照合"
+},
+{
+"word": "quadruped",
+"meaning": "四足動物",
+"parts": [{"t": "quadri-", "g": "4"}, {"t": "ped", "g": "足"}],
+"how": "「4本の足」→「四足動物」",
+"example": {"en": "Horses are quadrupeds.", "ja": "馬は四足動物だ。"},
+"note": "条件付き：2級レベル確認は要再照合"
+},
+{
+"word": "quadruple",
+"meaning": "4倍にする",
+"parts": [{"t": "quadri-", "g": "4"}],
+"how": "「4倍」→「4倍にする」",
+"example": {"en": "Sales quadrupled this year.", "ja": "今年の売り上げは4倍になった。"},
+"note": "条件付き：2級レベル確認は要再照合"
+}
+],
+"added": [
+{"word": "quadriceps", "meaning": "大腿四頭筋", "parts": [{"t": "quadri-", "g": "4"}, {"t": "ceps",
+"g": "頭"}], "how": "「4つの頭を持つ筋肉」→「大腿四頭筋」", "example": {"en": "Squats
+strengthen the quadriceps.", "ja": "スクワットは大腿四頭筋を鍛える。"}, "note": ""},
+{"word": "quadrillion", "meaning": "10の15乗", "parts": [{"t": "quadri-", "g": "4"}], "how": null,
+"example": {"en": "A quadrillion is a massive figure.", "ja": "クアドリリオンは莫大な数だ。"},
+"note": "抽象的で絵にしにくい"},
+
+{"word": "quadrille", "meaning": "カドリーユ", "parts": [{"t": "quadri-", "g": "4"}], "how": null,
+"example": {"en": "They danced a quadrille.", "ja": "彼らはカドリーユを踊った。"}, "note": "
+分解が不確か"},
+{"word": "quadripartite", "meaning": "四者間の", "parts": [{"t": "quadri-", "g": "4"}, {"t": "part",
+"g": "部分"}], "how": "「4つの部分に分かれた」→「四者間の」", "example": {"en": "They
+signed a quadripartite pact.", "ja": "彼らは四者協定に署名した。"}, "note": "抽象的で
+絵にしにくい"},
+{"word": "quadriennial", "meaning": "4年ごとの", "parts": [{"t": "quadri-", "g": "4"}, {"t": "enni",
+"g": "年"}], "how": "「4年ごと」→「4年ごとの」", "example": {"en": "The festival is
+quadriennial.", "ja": "その祭りは4年ごとに行われる。"}, "note": "抽象的で絵にしにくい"},
+{"word": "quadrivalent", "meaning": "四価の", "parts": [{"t": "quadri-", "g": "4"}, {"t": "valent",
+"g": "価"}], "how": "「4つの結合価」→「四価の」", "example": {"en": "Carbon is
+quadrivalent.", "ja": "炭素は四価だ。"}, "note": "化学用語で絵にしにくい"},
+{"word": "quadriliteral", "meaning": "4文字の", "parts": [{"t": "quadri-", "g": "4"}, {"t": "literal",
+"g": "文字"}], "how": "「4文字」→「4文字の」", "example": {"en": "Semitic roots can be
+quadrililteral.", "ja": "セム語派の語根は4文字になることがある。"}, "note": "言語学用語で
+絵にしにくい"},
+{"word": "quadriplegic", "meaning": "四肢麻痺の人", "parts": [{"t": "quadri-", "g": "4"}], "how":
+null, "example": {"en": "The clinic supports quadriplegic patients.", "ja": "そのクリニックは
+四肢麻痺の患者を支援している。"}, "note": "分解・語根の扱いが要確認"},
+{"word": "quadrisyllable", "meaning": "四音節語", "parts": [{"t": "quadri-", "g": "4"}, {"t":
+"syllable", "g": "音節"}], "how": "「4音節」→「四音節語」", "example": {"en": "Identify the
+quadrisyllable in the list.", "ja": "リストから四音節語を見つけなさい。"}, "note": "音声・
+文法用語で絵にしにくい"},
+{"word": "quadrangular", "meaning": "四角形の", "parts": [{"t": "quadr-", "g": "4"}, {"t":
+"angular", "g": "角"}], "how": "「4つの角がある」→「四角形の」", "example": {"en":
+"Students met in the quadrangular courtyard.", "ja": "生徒たちは四角形の中庭に
+集まった。"}, "note": ""},
+{"word": "quadricycle", "meaning": "四輪車", "parts": [{"t": "quadri-", "g": "4"}, {"t": "cycle", "g":
+"輪"}], "how": "「4つの車輪」→「四輪車」", "example": {"en": "They rode a quadricycle on
+the path.", "ja": "彼らは小道で四輪車に乗った。"}, "note": ""},
+{"word": "quadrivium", "meaning": "四科", "parts": [{"t": "quadri-", "g": "4"}, {"t": "via", "g": "
+道"}], "how": "「4つの道」→「四科」", "example": {"en": "Astronomy belonged to the
+quadrivium.", "ja": "天文学は四科に属していた。"}, "note": "歴史・教育用語で
+絵にしにくい"},
+{"word": "quadriphonic", "meaning": "四チャンネル立体の", "parts": [{"t": "quadri-", "g": "4"},
+{"t": "phonic", "g": "音"}], "how": "「4つの音」→「四チャンネル立体の」", "example": {"en":
+{"word": "quadrille", "meaning": "カドリーユ", "parts": [{"t": "quadri-", "g": "4"}], "how": null,
+"example": {"en": "They danced a quadrille.", "ja": "彼らはカドリーユを踊った。"}, "note": "
+分解が不確か"},
+{"word": "quadripartite", "meaning": "四者間の", "parts": [{"t": "quadri-", "g": "4"}, {"t": "part",
+"g": "部分"}], "how": "「4つの部分に分かれた」→「四者間の」", "example": {"en": "They
+signed a quadripartite pact.", "ja": "彼らは四者協定に署名した。"}, "note": "抽象的で
+絵にしにくい"},
+{"word": "quadriennial", "meaning": "4年ごとの", "parts": [{"t": "quadri-", "g": "4"}, {"t": "enni",
+"g": "年"}], "how": "「4年ごと」→「4年ごとの」", "example": {"en": "The festival is
+quadriennial.", "ja": "その祭りは4年ごとに行われる。"}, "note": "抽象的で絵にしにくい"},
+{"word": "quadrivalent", "meaning": "四価の", "parts": [{"t": "quadri-", "g": "4"}, {"t": "valent",
+"g": "価"}], "how": "「4つの結合価」→「四価の」", "example": {"en": "Carbon is
+quadrivalent.", "ja": "炭素は四価だ。"}, "note": "化学用語で絵にしにくい"},
+{"word": "quadriliteral", "meaning": "4文字の", "parts": [{"t": "quadri-", "g": "4"}, {"t": "literal",
+"g": "文字"}], "how": "「4文字」→「4文字の」", "example": {"en": "Semitic roots can be
+quadrililteral.", "ja": "セム語派の語根は4文字になることがある。"}, "note": "言語学用語で
+絵にしにくい"},
+{"word": "quadriplegic", "meaning": "四肢麻痺の人", "parts": [{"t": "quadri-", "g": "4"}], "how":
+null, "example": {"en": "The clinic supports quadriplegic patients.", "ja": "そのクリニックは
+四肢麻痺の患者を支援している。"}, "note": "分解・語根の扱いが要確認"},
+{"word": "quadrisyllable", "meaning": "四音節語", "parts": [{"t": "quadri-", "g": "4"}, {"t":
+"syllable", "g": "音節"}], "how": "「4音節」→「四音節語」", "example": {"en": "Identify the
+quadrisyllable in the list.", "ja": "リストから四音節語を見つけなさい。"}, "note": "音声・
+文法用語で絵にしにくい"},
+{"word": "quadrangular", "meaning": "四角形の", "parts": [{"t": "quadr-", "g": "4"}, {"t":
+"angular", "g": "角"}], "how": "「4つの角がある」→「四角形の」", "example": {"en":
+"Students met in the quadrangular courtyard.", "ja": "生徒たちは四角形の中庭に
+集まった。"}, "note": ""},
+{"word": "quadricycle", "meaning": "四輪車", "parts": [{"t": "quadri-", "g": "4"}, {"t": "cycle", "g":
+"輪"}], "how": "「4つの車輪」→「四輪車」", "example": {"en": "They rode a quadricycle on
+the path.", "ja": "彼らは小道で四輪車に乗った。"}, "note": ""},
+{"word": "quadrivium", "meaning": "四科", "parts": [{"t": "quadri-", "g": "4"}, {"t": "via", "g": "
+道"}], "how": "「4つの道」→「四科」", "example": {"en": "Astronomy belonged to the
+quadrivium.", "ja": "天文学は四科に属していた。"}, "note": "歴史・教育用語で
+絵にしにくい"},
+{"word": "quadriphonic", "meaning": "四チャンネル立体の", "parts": [{"t": "quadri-", "g": "4"},
+{"t": "phonic", "g": "音"}], "how": "「4つの音」→「四チャンネル立体の」", "example": {"en":
+
+"They tested a quadriphonic speaker set.", "ja": "彼らは四チャンネル立体のスピーカーを
+テストした。"}, "note": "聴覚・音響概念で絵にしにくい"},
+{"word": "quadruplet", "meaning": "四つ子のひとり", "parts": [{"t": "quadru-", "g": "4"}],
+"how": "「4つ組の1人」→「四つ子のひとり」", "example": {"en": "Each quadruplet wore a
+different color.", "ja": "四つ子のひとりひとりが違う色を着ていた。"}, "note": ""},
+{"word": "quadripolar", "meaning": "四極の", "parts": [{"t": "quadri-", "g": "4"}, {"t": "polar", "g":
+"極"}], "how": "「4つの極」→「四極の」", "example": {"en": "The magnet has a quadripolar
+field.", "ja": "その磁石は四極の磁場を持つ。"}, "note": "物理概念で絵にしにくい"},
+{"word": "quadrisect", "meaning": "4等分する", "parts": [{"t": "quadri-", "g": "4"}, {"t": "sect",
+"g": "切る"}], "how": "「4つに切る」→「4等分する」", "example": {"en": "Quadrisect the
+circle with two lines.", "ja": "2本の線で円を4等分しなさい。"}, "note": ""},
+{"word": "quadriform", "meaning": "四重の形をした", "parts": [{"t": "quadri-", "g": "4"}, {"t":
+"form", "g": "形"}], "how": "「4つの形」→「四重の形をした」", "example": {"en": "The
+sculpture takes a quadriform shape.", "ja": "その彫刻は四重の形をとっている。"}, "note":
+""},
+{"word": "quadrienniality", "meaning": "四年周期性", "parts": [{"t": "quadri-", "g": "4"}], "how":
+null, "example": {"en": "Quadrienniality shapes the schedule.", "ja": "四年周期性が
+スケジュールを形作る。"}, "note": "抽象的で絵にしにくい"},
+{"word": "quadricentennial", "meaning": "400年祭", "parts": [{"t": "quadri-", "g": "4"}, {"t":
+"centennial", "g": "100年"}], "how": "「4×100年」→「400年祭」", "example": {"en": "The
+city planned a quadricentennial.", "ja": "市は400年祭を計画した。"}, "note": ""},
+{"word": "quadrumanous", "meaning": "四手類の", "parts": [{"t": "quadru-", "g": "4"}, {"t":
+"manus", "g": "手"}], "how": "「4つの手」→「四手類の」", "example": {"en": "Primates are
+often described as quadrumanous.", "ja": "霊長類はしばしば四手類と説明される。"},
+"note": ""}
+]
+}
+確認表
+"They tested a quadriphonic speaker set.", "ja": "彼らは四チャンネル立体のスピーカーを
+テストした。"}, "note": "聴覚・音響概念で絵にしにくい"},
+{"word": "quadruplet", "meaning": "四つ子のひとり", "parts": [{"t": "quadru-", "g": "4"}],
+"how": "「4つ組の1人」→「四つ子のひとり」", "example": {"en": "Each quadruplet wore a
+different color.", "ja": "四つ子のひとりひとりが違う色を着ていた。"}, "note": ""},
+{"word": "quadripolar", "meaning": "四極の", "parts": [{"t": "quadri-", "g": "4"}, {"t": "polar", "g":
+"極"}], "how": "「4つの極」→「四極の」", "example": {"en": "The magnet has a quadripolar
+field.", "ja": "その磁石は四極の磁場を持つ。"}, "note": "物理概念で絵にしにくい"},
+{"word": "quadrisect", "meaning": "4等分する", "parts": [{"t": "quadri-", "g": "4"}, {"t": "sect",
+"g": "切る"}], "how": "「4つに切る」→「4等分する」", "example": {"en": "Quadrisect the
+circle with two lines.", "ja": "2本の線で円を4等分しなさい。"}, "note": ""},
+{"word": "quadriform", "meaning": "四重の形をした", "parts": [{"t": "quadri-", "g": "4"}, {"t":
+"form", "g": "形"}], "how": "「4つの形」→「四重の形をした」", "example": {"en": "The
+sculpture takes a quadriform shape.", "ja": "その彫刻は四重の形をとっている。"}, "note":
+""},
+{"word": "quadrienniality", "meaning": "四年周期性", "parts": [{"t": "quadri-", "g": "4"}], "how":
+null, "example": {"en": "Quadrienniality shapes the schedule.", "ja": "四年周期性が
+スケジュールを形作る。"}, "note": "抽象的で絵にしにくい"},
+{"word": "quadricentennial", "meaning": "400年祭", "parts": [{"t": "quadri-", "g": "4"}, {"t":
+"centennial", "g": "100年"}], "how": "「4×100年」→「400年祭」", "example": {"en": "The
+city planned a quadricentennial.", "ja": "市は400年祭を計画した。"}, "note": ""},
+{"word": "quadrumanous", "meaning": "四手類の", "parts": [{"t": "quadru-", "g": "4"}, {"t":
+"manus", "g": "手"}], "how": "「4つの手」→「四手類の」", "example": {"en": "Primates are
+often described as quadrumanous.", "ja": "霊長類はしばしば四手類と説明される。"},
+"note": ""}
+]
+}
+確認表
+
+接頭
+辞
+video（3語）
+video の条件付
+き・理由
+追
+加
+語
+数
+絵にしにくい追加
+語・理由
+分解が不確か
+な語・理由
+cent
+centipede,
+centennial,
+centurion
+3語ともオフライ
+ン確認不可のため
+条件付き（3級の
+century・
+centimeter・
+percent は除外）
+20
+centuple, centillion,
+centifold, centumvir,
+centenarianism,
+centuple-fold,
+centurion-ship（抽
+象・概念・動作変
+化）
+centenier,
+centumvir（歴
+史・地域語源
+の要再照合）
+deca
+decade,
+decathlon,
+decagon
+3語ともオフライ
+ン確認不可のため
+条件付き
+20
+decalogue,
+decasyllable,
+decarchy, decennial
+（抽象・音声・制
+度）
+decarchy-rule,
+decatyl（語
+形・語源が要
+確認）
+penta
+pentagon,
+pentathlon,
+pentagram
+3語ともオフライ
+ン確認不可のため
+条件付き
+20
+pentameter,
+pentatonic,
+pentarchy,
+pentamerous,
+pentoxide,
+pentasphere（抽
+象・聴覚・化学）
+pentapody,
+pentacost（綴
+り・専門分解
+が要確認）
+quadri
+quadrilateral,
+quadruped,
+quadruple
+3語ともオフライ
+ン確認不可のため
+条件付き
+20
+quadrillion,
+quadripartite,
+quadriennial,
+quadrivalent,
+quadrilitteral,
+quadrisyllable,
+quadrivium,
+quadriphonic,
+quadripolar,
+quadrille,
+quadriplegic
+（語源・形態
+素境界が要確
+認）
+接頭
+辞
+video（3語）
+video の条件付
+き・理由
+追
+加
+語
+数
+絵にしにくい追加
+語・理由
+分解が不確か
+な語・理由
+cent
+centipede,
+centennial,
+centurion
+3語ともオフライ
+ン確認不可のため
+条件付き（3級の
+century・
+centimeter・
+percent は除外）
+20
+centuple, centillion,
+centifold, centumvir,
+centenarianism,
+centuple-fold,
+centurion-ship（抽
+象・概念・動作変
+化）
+centenier,
+centumvir（歴
+史・地域語源
+の要再照合）
+deca
+decade,
+decathlon,
+decagon
+3語ともオフライ
+ン確認不可のため
+条件付き
+20
+decalogue,
+decasyllable,
+decarchy, decennial
+（抽象・音声・制
+度）
+decarchy-rule,
+decatyl（語
+形・語源が要
+確認）
+penta
+pentagon,
+pentathlon,
+pentagram
+3語ともオフライ
+ン確認不可のため
+条件付き
+20
+pentameter,
+pentatonic,
+pentarchy,
+pentamerous,
+pentoxide,
+pentasphere（抽
+象・聴覚・化学）
+pentapody,
+pentacost（綴
+り・専門分解
+が要確認）
+quadri
+quadrilateral,
+quadruped,
+quadruple
+3語ともオフライ
+ン確認不可のため
+条件付き
+20
+quadrillion,
+quadripartite,
+quadriennial,
+quadrivalent,
+quadrilitteral,
+quadrisyllable,
+quadrivium,
+quadriphonic,
+quadripolar,
+quadrille,
+quadriplegic
+（語源・形態
+素境界が要確
+認）
+
+接頭
+辞
+video（3語）
+video の条件付
+き・理由
+追
+加
+語
+数
+絵にしにくい追加
+語・理由
+分解が不確か
+な語・理由
+quadrienniality（抽
+接頭
+辞
+video（3語）
+video の条件付
+き・理由
+追
+加
+語
+数
+絵にしにくい追加
+語・理由
+分解が不確か
+な語・理由
+quadrienniality（抽

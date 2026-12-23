@@ -1,0 +1,2817 @@
+あなたは英単語リストを作るアシスタントです。
+ピクトグラム単語帳アプリ「Pictorary」のために、英検
+2級の接頭辞7つについて、各接頭辞の単語リストを
+作ります。
+{
+"prefix": "syn",
+"video": [
+{
+"word": "symbol",
+"meaning": "象徴、記号",
+"parts": [{"t": "sym-", "g": "共に"}, {"t": "bol", "g": "投げる・置く"}],
+"how": "「一緒に合わせる」→「象徴・記号」",
+"example": {"en": "The dove is a symbol of peace.", "ja": "ハトは平和の象徴だ。"},
+"note": ""
+},
+{
+"word": "sympathy",
+"meaning": "同情、思いやり",
+"parts": [{"t": "sym-", "g": "共に"}, {"t": "pathy", "g": "感情・苦痛"}],
+"how": "「同じ感情を持つ」→「同情・思いやり」",
+"example": {"en": "I feel deep sympathy for them.", "ja": "彼らに深く同情している。"},
+"note": ""
+},
+{
+"word": "system",
+"meaning": "組織、制度、体系",
+"parts": [{"t": "sys-", "g": "共に"}, {"t": "tem", "g": "立てる・置く"}],
+"how": "「一緒に組み立てる」→「組織・体系」",
+"example": {"en": "We need a better filing system.", "ja": "もっと良い整理システムが
+必要だ。"},
+"note": ""
+expand_more
+あなたは英単語リストを作るアシスタントです。
+ピクトグラム単語帳アプリ「Pictorary」のために、英検
+2級の接頭辞7つについて、各接頭辞の単語リストを
+作ります。
+{
+"prefix": "syn",
+"video": [
+{
+"word": "symbol",
+"meaning": "象徴、記号",
+"parts": [{"t": "sym-", "g": "共に"}, {"t": "bol", "g": "投げる・置く"}],
+"how": "「一緒に合わせる」→「象徴・記号」",
+"example": {"en": "The dove is a symbol of peace.", "ja": "ハトは平和の象徴だ。"},
+"note": ""
+},
+{
+"word": "sympathy",
+"meaning": "同情、思いやり",
+"parts": [{"t": "sym-", "g": "共に"}, {"t": "pathy", "g": "感情・苦痛"}],
+"how": "「同じ感情を持つ」→「同情・思いやり」",
+"example": {"en": "I feel deep sympathy for them.", "ja": "彼らに深く同情している。"},
+"note": ""
+},
+{
+"word": "system",
+"meaning": "組織、制度、体系",
+"parts": [{"t": "sys-", "g": "共に"}, {"t": "tem", "g": "立てる・置く"}],
+"how": "「一緒に組み立てる」→「組織・体系」",
+"example": {"en": "We need a better filing system.", "ja": "もっと良い整理システムが
+必要だ。"},
+"note": ""
+expand_more
+
+}
+],
+"added": [
+{
+"word": "synchronize",
+"meaning": "同期させる、同時に合わせる",
+"parts": [{"t": "syn-", "g": "共に"}, {"t": "chron", "g": "時間"}],
+"how": "「時間を一緒にする」→「同期させる」",
+"example": {"en": "Please synchronize your watches.", "ja": "時計を合わせてください。"},
+"note": ""
+},
+{
+"word": "synonym",
+"meaning": "類義語、同義語",
+"parts": [{"t": "syn-", "g": "共に"}, {"t": "onym", "g": "名前"}],
+"how": "「同じ名前を持つ」→「類義語」",
+"example": {"en": "Big is a synonym for large.", "ja": "bigはlargeの類義語だ。"},
+"note": ""
+},
+{
+"word": "syntax",
+"meaning": "構文、統語論",
+"parts": [{"t": "syn-", "g": "共に"}, {"t": "tax", "g": "並べる・整える"}],
+"how": "「一緒に並べる」→「構文」",
+"example": {"en": "Check the syntax of the sentence.", "ja": "その文の構文を
+確認しなさい。"},
+"note": "抽象的・言語学寄りで絵にしにくい"
+},
+{
+"word": "synthesis",
+"meaning": "統合、総合、合成",
+"parts": [{"t": "syn-", "g": "共に"}, {"t": "thesis", "g": "置く・命題"}],
+"how": "「一緒に置く」→「統合・合成」",
+"example": {"en": "The report is a synthesis of ideas.", "ja": "その報告書はアイデアの
+統合だ。"},
+"note": "抽象的で絵にしにくい"
+},
+}
+],
+"added": [
+{
+"word": "synchronize",
+"meaning": "同期させる、同時に合わせる",
+"parts": [{"t": "syn-", "g": "共に"}, {"t": "chron", "g": "時間"}],
+"how": "「時間を一緒にする」→「同期させる」",
+"example": {"en": "Please synchronize your watches.", "ja": "時計を合わせてください。"},
+"note": ""
+},
+{
+"word": "synonym",
+"meaning": "類義語、同義語",
+"parts": [{"t": "syn-", "g": "共に"}, {"t": "onym", "g": "名前"}],
+"how": "「同じ名前を持つ」→「類義語」",
+"example": {"en": "Big is a synonym for large.", "ja": "bigはlargeの類義語だ。"},
+"note": ""
+},
+{
+"word": "syntax",
+"meaning": "構文、統語論",
+"parts": [{"t": "syn-", "g": "共に"}, {"t": "tax", "g": "並べる・整える"}],
+"how": "「一緒に並べる」→「構文」",
+"example": {"en": "Check the syntax of the sentence.", "ja": "その文の構文を
+確認しなさい。"},
+"note": "抽象的・言語学寄りで絵にしにくい"
+},
+{
+"word": "synthesis",
+"meaning": "統合、総合、合成",
+"parts": [{"t": "syn-", "g": "共に"}, {"t": "thesis", "g": "置く・命題"}],
+"how": "「一緒に置く」→「統合・合成」",
+"example": {"en": "The report is a synthesis of ideas.", "ja": "その報告書はアイデアの
+統合だ。"},
+"note": "抽象的で絵にしにくい"
+},
+
+{
+"word": "synthetic",
+"meaning": "合成の、人造の",
+"parts": [{"t": "syn-", "g": "共に"}, {"t": "thet", "g": "置く"}],
+"how": "「組み合わせて作る」→「合成の」",
+"example": {"en": "She wore a synthetic jacket.", "ja": "彼女は合成素材のジャケットを
+着ていた。"},
+"note": ""
+},
+{
+"word": "syndicate",
+"meaning": "組合、企業連合",
+"parts": [{"t": "syn-", "g": "共に"}, {"t": "dic", "g": "裁判・正義"}],
+"how": "null",
+"example": {"en": "A syndicate bought the building.", "ja": "企業連合がそのビルを買った。"},
+"note": "組織形態が抽象的で絵にしにくい"
+},
+{
+"word": "synergy",
+"meaning": "相乗効果",
+"parts": [{"t": "syn-", "g": "共に"}, {"t": "erg", "g": "働く・力"}],
+"how": "「力を合わせる」→「相乗効果」",
+"example": {"en": "Teamwork creates strong synergy.", "ja": "チームワークは強い相乗効果を
+生む。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "synagogue",
+"meaning": "ユダヤ教の会堂",
+"parts": [{"t": "syn-", "g": "共に"}, {"t": "agog", "g": "集める・導く"}],
+"how": "「一緒に集まる場所」→「会堂」",
+"example": {"en": "They met at the synagogue.", "ja": "彼らは会堂で落ち合った。"},
+"note": ""
+},
+{
+"word": "symphony",
+"meaning": "交響曲",
+{
+"word": "synthetic",
+"meaning": "合成の、人造の",
+"parts": [{"t": "syn-", "g": "共に"}, {"t": "thet", "g": "置く"}],
+"how": "「組み合わせて作る」→「合成の」",
+"example": {"en": "She wore a synthetic jacket.", "ja": "彼女は合成素材のジャケットを
+着ていた。"},
+"note": ""
+},
+{
+"word": "syndicate",
+"meaning": "組合、企業連合",
+"parts": [{"t": "syn-", "g": "共に"}, {"t": "dic", "g": "裁判・正義"}],
+"how": "null",
+"example": {"en": "A syndicate bought the building.", "ja": "企業連合がそのビルを買った。"},
+"note": "組織形態が抽象的で絵にしにくい"
+},
+{
+"word": "synergy",
+"meaning": "相乗効果",
+"parts": [{"t": "syn-", "g": "共に"}, {"t": "erg", "g": "働く・力"}],
+"how": "「力を合わせる」→「相乗効果」",
+"example": {"en": "Teamwork creates strong synergy.", "ja": "チームワークは強い相乗効果を
+生む。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "synagogue",
+"meaning": "ユダヤ教の会堂",
+"parts": [{"t": "syn-", "g": "共に"}, {"t": "agog", "g": "集める・導く"}],
+"how": "「一緒に集まる場所」→「会堂」",
+"example": {"en": "They met at the synagogue.", "ja": "彼らは会堂で落ち合った。"},
+"note": ""
+},
+{
+"word": "symphony",
+"meaning": "交響曲",
+
+"parts": [{"t": "sym-", "g": "共に"}, {"t": "phon", "g": "音"}],
+"how": "「音を合わせる」→「交響曲」",
+"example": {"en": "We listened to a symphony.", "ja": "私たちは交響曲を聴いた。"},
+"note": ""
+},
+{
+"word": "symmetry",
+"meaning": "対称、左右対称",
+"parts": [{"t": "sym-", "g": "共に"}, {"t": "metr", "g": "測る"}],
+"how": "「釣り合いを測る」→「対称」",
+"example": {"en": "The building has perfect symmetry.", "ja": "その建物は完璧な対称性を
+持つ。"},
+"note": ""
+},
+{
+"word": "symposium",
+"meaning": "シンポジウム、討論会",
+"parts": [{"t": "sym-", "g": "共に"}, {"t": "pos", "g": "飲む・置く"}],
+"how": "null",
+"example": {"en": "She spoke at the symposium.", "ja": "彼女はシンポジウムで講演した。"},
+"note": "会議風景になりやすく識別しにくい"
+},
+{
+"word": "symptom",
+"meaning": "症状、兆候",
+"parts": [{"t": "sym-", "g": "共に"}, {"t": "ptom", "g": "落ちる・当たる"}],
+"how": "「同時に起こる事象」→「症状」",
+"example": {"en": "Fever is a common symptom.", "ja": "発熱はよくある症状だ。"},
+"note": ""
+},
+{
+"word": "symbiosis",
+"meaning": "共生",
+"parts": [{"t": "sym-", "g": "共に"}, {"t": "bio", "g": "命・生きる"}],
+"how": "「一緒に生きる」→「共生」",
+"example": {"en": "Clownfish and anemones live in symbiosis.", "ja": "クマノミと
+イソギンチャクは共生する。"},
+"parts": [{"t": "sym-", "g": "共に"}, {"t": "phon", "g": "音"}],
+"how": "「音を合わせる」→「交響曲」",
+"example": {"en": "We listened to a symphony.", "ja": "私たちは交響曲を聴いた。"},
+"note": ""
+},
+{
+"word": "symmetry",
+"meaning": "対称、左右対称",
+"parts": [{"t": "sym-", "g": "共に"}, {"t": "metr", "g": "測る"}],
+"how": "「釣り合いを測る」→「対称」",
+"example": {"en": "The building has perfect symmetry.", "ja": "その建物は完璧な対称性を
+持つ。"},
+"note": ""
+},
+{
+"word": "symposium",
+"meaning": "シンポジウム、討論会",
+"parts": [{"t": "sym-", "g": "共に"}, {"t": "pos", "g": "飲む・置く"}],
+"how": "null",
+"example": {"en": "She spoke at the symposium.", "ja": "彼女はシンポジウムで講演した。"},
+"note": "会議風景になりやすく識別しにくい"
+},
+{
+"word": "symptom",
+"meaning": "症状、兆候",
+"parts": [{"t": "sym-", "g": "共に"}, {"t": "ptom", "g": "落ちる・当たる"}],
+"how": "「同時に起こる事象」→「症状」",
+"example": {"en": "Fever is a common symptom.", "ja": "発熱はよくある症状だ。"},
+"note": ""
+},
+{
+"word": "symbiosis",
+"meaning": "共生",
+"parts": [{"t": "sym-", "g": "共に"}, {"t": "bio", "g": "命・生きる"}],
+"how": "「一緒に生きる」→「共生」",
+"example": {"en": "Clownfish and anemones live in symbiosis.", "ja": "クマノミと
+イソギンチャクは共生する。"},
+
+"note": ""
+},
+{
+"word": "sympathize",
+"meaning": "同情する、共感する",
+"parts": [{"t": "sym-", "g": "共に"}, {"t": "path", "g": "感情"}],
+"how": "「同じ気持ちになる」→「共感する」",
+"example": {"en": "I sympathize with your situation.", "ja": "あなたの状況に同情します。"},
+"note": "感情表現で絵にしにくい"
+},
+{
+"word": "symmetrical",
+"meaning": "対称の、釣り合いのとれた",
+"parts": [{"t": "sym-", "g": "共に"}, {"t": "metr", "g": "測る"}],
+"how": "「釣り合いのとれた」→「対称の」",
+"example": {"en": "A butterfly has symmetrical wings.", "ja": "チョウは対称の羽を持つ。"},
+"note": ""
+},
+{
+"word": "synapse",
+"meaning": "シナプス",
+"parts": [{"t": "syn-", "g": "共に"}, {"t": "aps", "g": "結ぶ・つかむ"}],
+"how": "「つなぎ合わせる」→「シナプス」",
+"example": {"en": "Signals cross the synapse.", "ja": "信号がシナプスを渡る。"},
+"note": "やや専門的で絵にしにくい"
+},
+{
+"word": "sync",
+"meaning": "同期、一致",
+"parts": [{"t": "syn-", "g": "共に"}],
+"how": "「合わせる」→「同期」",
+"example": {"en": "My phone is in sync with my laptop.", "ja": "スマホとPCが
+同期している。"},
+"note": "短縮形で語根分解が薄い"
+},
+{
+"word": "syndrome",
+"note": ""
+},
+{
+"word": "sympathize",
+"meaning": "同情する、共感する",
+"parts": [{"t": "sym-", "g": "共に"}, {"t": "path", "g": "感情"}],
+"how": "「同じ気持ちになる」→「共感する」",
+"example": {"en": "I sympathize with your situation.", "ja": "あなたの状況に同情します。"},
+"note": "感情表現で絵にしにくい"
+},
+{
+"word": "symmetrical",
+"meaning": "対称の、釣り合いのとれた",
+"parts": [{"t": "sym-", "g": "共に"}, {"t": "metr", "g": "測る"}],
+"how": "「釣り合いのとれた」→「対称の」",
+"example": {"en": "A butterfly has symmetrical wings.", "ja": "チョウは対称の羽を持つ。"},
+"note": ""
+},
+{
+"word": "synapse",
+"meaning": "シナプス",
+"parts": [{"t": "syn-", "g": "共に"}, {"t": "aps", "g": "結ぶ・つかむ"}],
+"how": "「つなぎ合わせる」→「シナプス」",
+"example": {"en": "Signals cross the synapse.", "ja": "信号がシナプスを渡る。"},
+"note": "やや専門的で絵にしにくい"
+},
+{
+"word": "sync",
+"meaning": "同期、一致",
+"parts": [{"t": "syn-", "g": "共に"}],
+"how": "「合わせる」→「同期」",
+"example": {"en": "My phone is in sync with my laptop.", "ja": "スマホとPCが
+同期している。"},
+"note": "短縮形で語根分解が薄い"
+},
+{
+"word": "syndrome",
+
+"meaning": "症候群",
+"parts": [{"t": "syn-", "g": "共に"}, {"t": "drom", "g": "走る"}],
+"how": "「一緒に走る（集まる）」→「症候群」",
+"example": {"en": "Doctors studied the syndrome.", "ja": "医師たちはその症候群を
+調べた。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "synonymous",
+"meaning": "同義の、密接に関連した",
+"parts": [{"t": "syn-", "g": "共に"}, {"t": "onym", "g": "名前"}],
+"how": "「同じ名前を持つ」→「同義の」",
+"example": {"en": "His name is synonymous with jazz.", "ja": "彼の名前はジャズの
+代名詞だ。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "synchro",
+"meaning": "シンクロナイズドスイミング",
+"parts": [{"t": "syn-", "g": "共に"}, {"t": "chro", "g": "時間"}],
+"how": "「時間を合わせる」→「シンクロ」",
+"example": {"en": "She practiced synchro every day.", "ja": "彼女は毎日シンクロを
+練習した。"},
+"note": ""
+}
+]
+}
+{
+"prefix": "auto",
+"video": [
+{
+"word": "automatic",
+"meaning": "自動の",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "mat", "g": "動く・考える"}],
+"how": "「自分で動く」→「自動の」",
+"example": {"en": "The doors are automatic.", "ja": "そのドアは自動だ。"},
+"note": ""
+"meaning": "症候群",
+"parts": [{"t": "syn-", "g": "共に"}, {"t": "drom", "g": "走る"}],
+"how": "「一緒に走る（集まる）」→「症候群」",
+"example": {"en": "Doctors studied the syndrome.", "ja": "医師たちはその症候群を
+調べた。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "synonymous",
+"meaning": "同義の、密接に関連した",
+"parts": [{"t": "syn-", "g": "共に"}, {"t": "onym", "g": "名前"}],
+"how": "「同じ名前を持つ」→「同義の」",
+"example": {"en": "His name is synonymous with jazz.", "ja": "彼の名前はジャズの
+代名詞だ。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "synchro",
+"meaning": "シンクロナイズドスイミング",
+"parts": [{"t": "syn-", "g": "共に"}, {"t": "chro", "g": "時間"}],
+"how": "「時間を合わせる」→「シンクロ」",
+"example": {"en": "She practiced synchro every day.", "ja": "彼女は毎日シンクロを
+練習した。"},
+"note": ""
+}
+]
+}
+{
+"prefix": "auto",
+"video": [
+{
+"word": "automatic",
+"meaning": "自動の",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "mat", "g": "動く・考える"}],
+"how": "「自分で動く」→「自動の」",
+"example": {"en": "The doors are automatic.", "ja": "そのドアは自動だ。"},
+"note": ""
+
+},
+{
+"word": "automobile",
+"meaning": "自動車",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "mobil", "g": "動く"}],
+"how": "「自分で動くもの」→「自動車」",
+"example": {"en": "They travel by automobile.", "ja": "彼らは自動車で移動する。"},
+"note": ""
+},
+{
+"word": "autograph",
+"meaning": "サイン、自筆署名",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "graph", "g": "書く"}],
+"how": "「自分で書くもの」→「サイン」",
+"example": {"en": "Fans asked for her autograph.", "ja": "ファンは彼女にサインを求めた。"},
+"note": ""
+}
+],
+"added": [
+{
+"word": "autobiography",
+"meaning": "自叙伝",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "bio", "g": "命・人生"}, {"t": "graphy", "g": "書く
+こと"}],
+"how": "「自分の人生を書くこと」→「自叙伝」",
+"example": {"en": "He published his autobiography.", "ja": "彼は自叙伝を出版した。"},
+"note": ""
+},
+{
+"word": "autopilot",
+"meaning": "自動操縦",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "pilot", "g": "操縦士"}],
+"how": "「自動の操縦」→「自動操縦」",
+"example": {"en": "The plane flew on autopilot.", "ja": "飛行機は自動操縦で飛んだ。"},
+"note": ""
+},
+{
+},
+{
+"word": "automobile",
+"meaning": "自動車",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "mobil", "g": "動く"}],
+"how": "「自分で動くもの」→「自動車」",
+"example": {"en": "They travel by automobile.", "ja": "彼らは自動車で移動する。"},
+"note": ""
+},
+{
+"word": "autograph",
+"meaning": "サイン、自筆署名",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "graph", "g": "書く"}],
+"how": "「自分で書くもの」→「サイン」",
+"example": {"en": "Fans asked for her autograph.", "ja": "ファンは彼女にサインを求めた。"},
+"note": ""
+}
+],
+"added": [
+{
+"word": "autobiography",
+"meaning": "自叙伝",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "bio", "g": "命・人生"}, {"t": "graphy", "g": "書く
+こと"}],
+"how": "「自分の人生を書くこと」→「自叙伝」",
+"example": {"en": "He published his autobiography.", "ja": "彼は自叙伝を出版した。"},
+"note": ""
+},
+{
+"word": "autopilot",
+"meaning": "自動操縦",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "pilot", "g": "操縦士"}],
+"how": "「自動の操縦」→「自動操縦」",
+"example": {"en": "The plane flew on autopilot.", "ja": "飛行機は自動操縦で飛んだ。"},
+"note": ""
+},
+{
+
+"word": "automate",
+"meaning": "自動化する",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "mate", "g": "作る"}],
+"how": "「自分で動くようにする」→「自動化する」",
+"example": {"en": "They automated the factory line.", "ja": "彼らは工場のラインを
+自動化した。"},
+"note": ""
+},
+{
+"word": "automation",
+"meaning": "自動化",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "tion", "g": "こと"}],
+"how": "「自分で動く仕組みにすること」→「自動化」",
+"example": {"en": "Automation changed manufacturing.", "ja": "自動化が製造業を変えた。"},
+"note": ""
+},
+{
+"word": "autonomous",
+"meaning": "自治の、自律的な",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "nom", "g": "法・支配"}],
+"how": "「自分で治める」→「自律的な」",
+"example": {"en": "The region is autonomous.", "ja": "その地域は自治権を持つ。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "autonomy",
+"meaning": "自治、自律",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "nom", "g": "法・支配"}],
+"how": "「自分で決めること」→「自律」",
+"example": {"en": "Employees want more autonomy.", "ja": "社員はより大きな裁量を
+求めている。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "autofocus",
+"meaning": "オートフォーカス、自動焦点",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "focus", "g": "焦点"}],
+"word": "automate",
+"meaning": "自動化する",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "mate", "g": "作る"}],
+"how": "「自分で動くようにする」→「自動化する」",
+"example": {"en": "They automated the factory line.", "ja": "彼らは工場のラインを
+自動化した。"},
+"note": ""
+},
+{
+"word": "automation",
+"meaning": "自動化",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "tion", "g": "こと"}],
+"how": "「自分で動く仕組みにすること」→「自動化」",
+"example": {"en": "Automation changed manufacturing.", "ja": "自動化が製造業を変えた。"},
+"note": ""
+},
+{
+"word": "autonomous",
+"meaning": "自治の、自律的な",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "nom", "g": "法・支配"}],
+"how": "「自分で治める」→「自律的な」",
+"example": {"en": "The region is autonomous.", "ja": "その地域は自治権を持つ。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "autonomy",
+"meaning": "自治、自律",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "nom", "g": "法・支配"}],
+"how": "「自分で決めること」→「自律」",
+"example": {"en": "Employees want more autonomy.", "ja": "社員はより大きな裁量を
+求めている。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "autofocus",
+"meaning": "オートフォーカス、自動焦点",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "focus", "g": "焦点"}],
+
+"how": "「自動で焦点を合わせる」→「オートフォーカス」",
+"example": {"en": "Turn on autofocus on the camera.", "ja": "カメラのオートフォーカスを
+オンにして。"},
+"note": ""
+},
+{
+"word": "autosave",
+"meaning": "自動保存",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "save", "g": "保存する"}],
+"how": "「自動で保存する」→「自動保存」",
+"example": {"en": "Autosave protected my document.", "ja": "自動保存が書類を
+守ってくれた。"},
+"note": ""
+},
+{
+"word": "autopsy",
+"meaning": "検視、解剖",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "opsy", "g": "見る"}],
+"how": "「自分の目で直接見る」→「検視」",
+"example": {"en": "An autopsy determines the cause.", "ja": "解剖で原因を調べる。"},
+"note": ""
+},
+{
+"word": "autonomy-free",
+"meaning": " 分からない",
+"parts": [],
+"how": "null",
+"example": {"en": "", "ja": ""},
+"note": "一般的な辞書語として不採用（除外対象）"
+},
+{
+"word": "autorickshaw",
+"meaning": "オートリクシャー（三輪タクシー）",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "rickshaw", "g": "人力車"}],
+"how": "「自走式の人力車」→「オートリクシャー」",
+"example": {"en": "We rode an autorickshaw in town.", "ja": "街でオートリクシャーに
+乗った。"},
+"how": "「自動で焦点を合わせる」→「オートフォーカス」",
+"example": {"en": "Turn on autofocus on the camera.", "ja": "カメラのオートフォーカスを
+オンにして。"},
+"note": ""
+},
+{
+"word": "autosave",
+"meaning": "自動保存",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "save", "g": "保存する"}],
+"how": "「自動で保存する」→「自動保存」",
+"example": {"en": "Autosave protected my document.", "ja": "自動保存が書類を
+守ってくれた。"},
+"note": ""
+},
+{
+"word": "autopsy",
+"meaning": "検視、解剖",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "opsy", "g": "見る"}],
+"how": "「自分の目で直接見る」→「検視」",
+"example": {"en": "An autopsy determines the cause.", "ja": "解剖で原因を調べる。"},
+"note": ""
+},
+{
+"word": "autonomy-free",
+"meaning": " 分からない",
+"parts": [],
+"how": "null",
+"example": {"en": "", "ja": ""},
+"note": "一般的な辞書語として不採用（除外対象）"
+},
+{
+"word": "autorickshaw",
+"meaning": "オートリクシャー（三輪タクシー）",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "rickshaw", "g": "人力車"}],
+"how": "「自走式の人力車」→「オートリクシャー」",
+"example": {"en": "We rode an autorickshaw in town.", "ja": "街でオートリクシャーに
+乗った。"},
+
+"note": ""
+},
+{
+"word": "autotroph",
+"meaning": "独立栄養生物",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "troph", "g": "栄養"}],
+"how": "「自分で栄養を作るもの」→「独立栄養生物」",
+"example": {"en": "Green plants are autotrophs.", "ja": "緑色植物は独立栄養生物だ。"},
+"note": "やや専門的で絵にしにくい"
+},
+{
+"word": "autoimmune",
+"meaning": "自己免疫の",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "immune", "g": "免疫"}],
+"how": "「自分自身に対する免疫」→「自己免疫の」",
+"example": {"en": "It is an autoimmune disorder.", "ja": "それは自己免疫疾患だ。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "autoreply",
+"meaning": "自動返信",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "reply", "g": "返信"}],
+"how": "「自動で返信する」→「自動返信」",
+"example": {"en": "I set an autoreply for vacation.", "ja": "休暇用に自動返信を設定した。"},
+"note": ""
+},
+{
+"word": "autostart",
+"meaning": "自動起動",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "start", "g": "開始"}],
+"how": "「自動で始まる」→「自動起動」",
+"example": {"en": "Disable autostart for that app.", "ja": "そのアプリの自動起動を無効に
+して。"},
+"note": ""
+},
+{
+"word": "autocorrect",
+"note": ""
+},
+{
+"word": "autotroph",
+"meaning": "独立栄養生物",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "troph", "g": "栄養"}],
+"how": "「自分で栄養を作るもの」→「独立栄養生物」",
+"example": {"en": "Green plants are autotrophs.", "ja": "緑色植物は独立栄養生物だ。"},
+"note": "やや専門的で絵にしにくい"
+},
+{
+"word": "autoimmune",
+"meaning": "自己免疫の",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "immune", "g": "免疫"}],
+"how": "「自分自身に対する免疫」→「自己免疫の」",
+"example": {"en": "It is an autoimmune disorder.", "ja": "それは自己免疫疾患だ。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "autoreply",
+"meaning": "自動返信",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "reply", "g": "返信"}],
+"how": "「自動で返信する」→「自動返信」",
+"example": {"en": "I set an autoreply for vacation.", "ja": "休暇用に自動返信を設定した。"},
+"note": ""
+},
+{
+"word": "autostart",
+"meaning": "自動起動",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "start", "g": "開始"}],
+"how": "「自動で始まる」→「自動起動」",
+"example": {"en": "Disable autostart for that app.", "ja": "そのアプリの自動起動を無効に
+して。"},
+"note": ""
+},
+{
+"word": "autocorrect",
+
+"meaning": "自動修正",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "correct", "g": "直す"}],
+"how": "「自動で直す」→「自動修正」",
+"example": {"en": "Autocorrect changed the word.", "ja": "自動修正で単語が変わった。"},
+"note": ""
+},
+{
+"word": "autodial",
+"meaning": "自動発信",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "dial", "g": "ダイヤル"}],
+"how": "「自動でかける」→「自動発信」",
+"example": {"en": "The phone has autodial.", "ja": "その電話には自動発信がある。"},
+"note": ""
+},
+{
+"word": "autostop",
+"meaning": "自動停止",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "stop", "g": "止める"}],
+"how": "「自動で止まる」→「自動停止」",
+"example": {"en": "The machine has an autostop.", "ja": "その機械には自動停止機能が
+ある。"},
+"note": ""
+},
+{
+"word": "autovaccine",
+"meaning": "自家ワクチン",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "vaccine", "g": "ワクチン"}],
+"how": "「自分の体由来のワクチン」→「自家ワクチン」",
+"example": {"en": "They discussed autovaccine use.", "ja": "彼らは自家ワクチンの使用を
+議論した。"},
+"note": "専門的で絵にしにくい"
+},
+{
+"word": "autowash",
+"meaning": "自動洗車機",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "wash", "g": "洗う"}],
+"how": "「自動で洗う」→「自動洗車機」",
+"meaning": "自動修正",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "correct", "g": "直す"}],
+"how": "「自動で直す」→「自動修正」",
+"example": {"en": "Autocorrect changed the word.", "ja": "自動修正で単語が変わった。"},
+"note": ""
+},
+{
+"word": "autodial",
+"meaning": "自動発信",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "dial", "g": "ダイヤル"}],
+"how": "「自動でかける」→「自動発信」",
+"example": {"en": "The phone has autodial.", "ja": "その電話には自動発信がある。"},
+"note": ""
+},
+{
+"word": "autostop",
+"meaning": "自動停止",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "stop", "g": "止める"}],
+"how": "「自動で止まる」→「自動停止」",
+"example": {"en": "The machine has an autostop.", "ja": "その機械には自動停止機能が
+ある。"},
+"note": ""
+},
+{
+"word": "autovaccine",
+"meaning": "自家ワクチン",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "vaccine", "g": "ワクチン"}],
+"how": "「自分の体由来のワクチン」→「自家ワクチン」",
+"example": {"en": "They discussed autovaccine use.", "ja": "彼らは自家ワクチンの使用を
+議論した。"},
+"note": "専門的で絵にしにくい"
+},
+{
+"word": "autowash",
+"meaning": "自動洗車機",
+"parts": [{"t": "auto-", "g": "自分で"}, {"t": "wash", "g": "洗う"}],
+"how": "「自動で洗う」→「自動洗車機」",
+
+"example": {"en": "We drove through the autowash.", "ja": "私たちは自動洗車機を通った。"},
+"note": ""
+}
+]
+}
+確認表（今回出力分：syn / auto）
+接頭
+辞
+video（3語）
+video
+の2級
+確認・
+注記
+added
+数
+絵にしにくい語
+（理由）
+分解が不確かな語（理
+由）
+syn (
+syn
+-
+/
+sym
+-
+)
+symbol,
+sympathy,
+system
+2級レ
+ベル想
+定（辞
+書照合
+は条件
+付き）
+20
+syntax, synthesis,
+syndicate,
+synergy,
+symposium,
+symptom,
+symbiosis,
+sympathize,
+synapse,
+syndrome,
+synonymous（抽
+象・専門・概念
+語）
+sync（短縮形で語根が薄
+い）、
+syndicate/symposium
+（語根対応がやや複雑）
+auto
+(
+a t
+automatic,
+automobile,
+t
+h
+2級レ
+ベル想
+定（辞
+19（※
+auton
+omy-
+f
+autonomous,
+autonomy,
+t t
+h
+大きな不確実性なし
+hemi と demi の単語リストと確認表を同じ形式で
+出力してください。
+"example": {"en": "We drove through the autowash.", "ja": "私たちは自動洗車機を通った。"},
+"note": ""
+}
+]
+}
+確認表（今回出力分：syn / auto）
+接頭
+辞
+video（3語）
+video
+の2級
+確認・
+注記
+added
+数
+絵にしにくい語
+（理由）
+分解が不確かな語（理
+由）
+syn (
+syn
+-
+/
+sym
+-
+)
+symbol,
+sympathy,
+system
+2級レ
+ベル想
+定（辞
+書照合
+は条件
+付き）
+20
+syntax, synthesis,
+syndicate,
+synergy,
+symposium,
+symptom,
+symbiosis,
+sympathize,
+synapse,
+syndrome,
+synonymous（抽
+象・専門・概念
+語）
+sync（短縮形で語根が薄
+い）、
+syndicate/symposium
+（語根対応がやや複雑）
+auto
+(
+a t
+automatic,
+automobile,
+t
+h
+2級レ
+ベル想
+定（辞
+19（※
+auton
+omy-
+f
+autonomous,
+autonomy,
+t t
+h
+大きな不確実性なし
+hemi と demi の単語リストと確認表を同じ形式で
+出力してください。
+
+{
+"prefix": "hemi",
+"video": [
+{
+"word": "hemisphere",
+"meaning": "半球",
+"parts": [{"t": "hemi-", "g": "半分"}, {"t": "sphere", "g": "球"}],
+"how": "「半分の球」→「半球」",
+"example": {"en": "Japan is in the Northern Hemisphere.", "ja": "日本は北半球にある。"},
+"note": ""
+},
+{
+"word": "hemicircle",
+"meaning": "半円",
+"parts": [{"t": "hemi-", "g": "半分"}, {"t": "circle", "g": "円"}],
+"how": "「半分の円」→「半円」",
+"example": {"en": "Draw a hemicircle on the paper.", "ja": "紙に半円を描きなさい。"},
+"note": "条件付き（一般的には semicircle が多く、2級辞書語としての頻度は要確認）"
+}
+],
+"added": [
+{
+"word": "hemistich",
+"meaning": "半行（詩の）",
+"parts": [{"t": "hemi-", "g": "半分"}, {"t": "stich", "g": "行"}],
+"how": "「半分の行」→「半行」",
+"example": {"en": "The line splits into two hemistichs.", "ja": "その行は2つの半行に
+分かれる。"},
+"note": "詩学の専門語で絵にしにくい"
+},
+{
+"word": "hemitrope",
+"meaning": "半面の、双晶の",
+"parts": [{"t": "hemi-", "g": "半分"}, {"t": "trope", "g": "向きを変える"}],
+"how": "null",
+"example": {"en": "The mineral forms a hemitrope crystal.", "ja": "その鉱物は双晶を作る。"},
+{
+"prefix": "hemi",
+"video": [
+{
+"word": "hemisphere",
+"meaning": "半球",
+"parts": [{"t": "hemi-", "g": "半分"}, {"t": "sphere", "g": "球"}],
+"how": "「半分の球」→「半球」",
+"example": {"en": "Japan is in the Northern Hemisphere.", "ja": "日本は北半球にある。"},
+"note": ""
+},
+{
+"word": "hemicircle",
+"meaning": "半円",
+"parts": [{"t": "hemi-", "g": "半分"}, {"t": "circle", "g": "円"}],
+"how": "「半分の円」→「半円」",
+"example": {"en": "Draw a hemicircle on the paper.", "ja": "紙に半円を描きなさい。"},
+"note": "条件付き（一般的には semicircle が多く、2級辞書語としての頻度は要確認）"
+}
+],
+"added": [
+{
+"word": "hemistich",
+"meaning": "半行（詩の）",
+"parts": [{"t": "hemi-", "g": "半分"}, {"t": "stich", "g": "行"}],
+"how": "「半分の行」→「半行」",
+"example": {"en": "The line splits into two hemistichs.", "ja": "その行は2つの半行に
+分かれる。"},
+"note": "詩学の専門語で絵にしにくい"
+},
+{
+"word": "hemitrope",
+"meaning": "半面の、双晶の",
+"parts": [{"t": "hemi-", "g": "半分"}, {"t": "trope", "g": "向きを変える"}],
+"how": "null",
+"example": {"en": "The mineral forms a hemitrope crystal.", "ja": "その鉱物は双晶を作る。"},
+
+"note": "鉱物学の専門語で絵にしにくい"
+},
+{
+"word": "hemiplegia",
+"meaning": "片麻痺（体の半分の麻痺）",
+"parts": [{"t": "hemi-", "g": "半分"}, {"t": "plegia", "g": "打撃・麻痺"}],
+"how": "「半分の麻痺」→「片麻痺」",
+"example": {"en": "Stroke can cause hemiplegia.", "ja": "脳卒中は片麻痺を
+引き起こすことがある。"},
+"note": "医療用語のため絵にしにくい"
+},
+{
+"word": "hemiptera",
+"meaning": "カメムシ目（半翅目）",
+"parts": [{"t": "hemi-", "g": "半分"}, {"t": "ptera", "g": "羽・翼"}],
+"how": "「半分（が硬い）羽」→「カメムシ目」",
+"example": {"en": "Cicadas belong to Hemiptera.", "ja": "セミはカメムシ目に属する。"},
+"note": "生物学の分類名でやや専門的"
+},
+{
+"word": "hemimetabolous",
+"meaning": "不完全変態の",
+"parts": [{"t": "hemi-", "g": "半分"}, {"t": "metabolous", "g": "変化する"}],
+"how": "「半分だけ変化する」→「不完全変態の」",
+"example": {"en": "Grasshoppers are hemimetabolous insects.", "ja": "バッタは不完全変態の
+昆虫だ。"},
+"note": "生物学の専門語で絵にしにくい"
+},
+{
+"word": "hemisection",
+"meaning": "半切、片側切除",
+"parts": [{"t": "hemi-", "g": "半分"}, {"t": "section", "g": "切ること"}],
+"how": "「半分を切ること」→「半切」",
+"example": {"en": "The study examined a hemisection.", "ja": "その研究は半切標本を
+調べた。"},
+"note": "医療・解剖学寄りで絵にしにくい"
+},
+"note": "鉱物学の専門語で絵にしにくい"
+},
+{
+"word": "hemiplegia",
+"meaning": "片麻痺（体の半分の麻痺）",
+"parts": [{"t": "hemi-", "g": "半分"}, {"t": "plegia", "g": "打撃・麻痺"}],
+"how": "「半分の麻痺」→「片麻痺」",
+"example": {"en": "Stroke can cause hemiplegia.", "ja": "脳卒中は片麻痺を
+引き起こすことがある。"},
+"note": "医療用語のため絵にしにくい"
+},
+{
+"word": "hemiptera",
+"meaning": "カメムシ目（半翅目）",
+"parts": [{"t": "hemi-", "g": "半分"}, {"t": "ptera", "g": "羽・翼"}],
+"how": "「半分（が硬い）羽」→「カメムシ目」",
+"example": {"en": "Cicadas belong to Hemiptera.", "ja": "セミはカメムシ目に属する。"},
+"note": "生物学の分類名でやや専門的"
+},
+{
+"word": "hemimetabolous",
+"meaning": "不完全変態の",
+"parts": [{"t": "hemi-", "g": "半分"}, {"t": "metabolous", "g": "変化する"}],
+"how": "「半分だけ変化する」→「不完全変態の」",
+"example": {"en": "Grasshoppers are hemimetabolous insects.", "ja": "バッタは不完全変態の
+昆虫だ。"},
+"note": "生物学の専門語で絵にしにくい"
+},
+{
+"word": "hemisection",
+"meaning": "半切、片側切除",
+"parts": [{"t": "hemi-", "g": "半分"}, {"t": "section", "g": "切ること"}],
+"how": "「半分を切ること」→「半切」",
+"example": {"en": "The study examined a hemisection.", "ja": "その研究は半切標本を
+調べた。"},
+"note": "医療・解剖学寄りで絵にしにくい"
+},
+
+{
+"word": "hemicellulose",
+"meaning": "ヘミセルロース",
+"parts": [{"t": "hemi-", "g": "半分"}, {"t": "cellulose", "g": "セルロース"}],
+"how": "null",
+"example": {"en": "Plant walls contain hemicellulose.", "ja": "植物の細胞壁は
+ヘミセルロースを含む。"},
+"note": "化学・生化学の専門語で絵にしにくい"
+}
+]
+}
+{
+"prefix": "demi",
+"video": [
+{
+"word": "demigod",
+"meaning": "半神半人",
+"parts": [{"t": "demi-", "g": "半分"}, {"t": "god", "g": "神"}],
+"how": "「半分の神」→「半神半人」",
+"example": {"en": "Hercules was a famous demigod.", "ja": "ヘラクレスは有名な
+半神半人だった。"},
+"note": "条件付き（2級レベルとしての辞書掲載頻度は要確認）"
+},
+{
+"word": "demitasse",
+"meaning": "デミタスカップ（小型のコーヒーカップ）",
+"parts": [{"t": "demi-", "g": "半分"}, {"t": "tasse", "g": "カップ"}],
+"how": "「半分の大きさのカップ」→「デミタスカップ」",
+"example": {"en": "He drank espresso from a demitasse.", "ja": "彼はデミタスカップで
+エスプレッソを飲んだ。"},
+"note": "条件付き（2級レベルとしての辞書掲載頻度は要確認）"
+}
+],
+"added": [
+{
+"word": "demilune",
+"meaning": "半月、三日月形のもの",
+{
+"word": "hemicellulose",
+"meaning": "ヘミセルロース",
+"parts": [{"t": "hemi-", "g": "半分"}, {"t": "cellulose", "g": "セルロース"}],
+"how": "null",
+"example": {"en": "Plant walls contain hemicellulose.", "ja": "植物の細胞壁は
+ヘミセルロースを含む。"},
+"note": "化学・生化学の専門語で絵にしにくい"
+}
+]
+}
+{
+"prefix": "demi",
+"video": [
+{
+"word": "demigod",
+"meaning": "半神半人",
+"parts": [{"t": "demi-", "g": "半分"}, {"t": "god", "g": "神"}],
+"how": "「半分の神」→「半神半人」",
+"example": {"en": "Hercules was a famous demigod.", "ja": "ヘラクレスは有名な
+半神半人だった。"},
+"note": "条件付き（2級レベルとしての辞書掲載頻度は要確認）"
+},
+{
+"word": "demitasse",
+"meaning": "デミタスカップ（小型のコーヒーカップ）",
+"parts": [{"t": "demi-", "g": "半分"}, {"t": "tasse", "g": "カップ"}],
+"how": "「半分の大きさのカップ」→「デミタスカップ」",
+"example": {"en": "He drank espresso from a demitasse.", "ja": "彼はデミタスカップで
+エスプレッソを飲んだ。"},
+"note": "条件付き（2級レベルとしての辞書掲載頻度は要確認）"
+}
+],
+"added": [
+{
+"word": "demilune",
+"meaning": "半月、三日月形のもの",
+
+"parts": [{"t": "demi-", "g": "半分"}, {"t": "lune", "g": "月"}],
+"how": "「半分の月」→「半月」",
+"example": {"en": "The window has a demilune shape.", "ja": "その窓は半月形をしている。"},
+"note": ""
+},
+{
+"word": "demijohn",
+"meaning": "藤巻きの大瓶",
+"parts": [{"t": "demi-", "g": "半分"}, {"t": "john", "g": "（人名/語源諸説あり）"}],
+"how": "null",
+"example": {"en": "Wine was stored in a demijohn.", "ja": "ワインは藤巻きの大瓶に
+保存された。"},
+"note": "分解の語源はフランス語 dame-jeanne 由来とされ、接頭辞 demi- とは別系統の
+可能性が高い（要注意）"
+},
+{
+"word": "demimonde",
+"meaning": "社交界の裏の世界、花柳界",
+"parts": [{"t": "demi-", "g": "半分"}, {"t": "monde", "g": "世界"}],
+"how": "「半分の（裏の）世界」→「社交界の裏の世界」",
+"example": {"en": "The novel depicts the demimonde.", "ja": "その小説は社交界の裏の世界を
+描いている。"},
+"note": "抽象的・歴史的文脈で絵にしにくい"
+},
+{
+"word": "demirep",
+"meaning": "評判の良くない女性",
+"parts": [{"t": "demi-", "g": "半分"}, {"t": "rep", "g": "評判"}],
+"how": "「半分だけの評判」→「評判の良くない人」",
+"example": {"en": "She was labeled a demirep.", "ja": "彼女は評判の良くない女性と
+呼ばれた。"},
+"note": "古語・文語的で絵にしにくい"
+},
+{
+"word": "demisemiquaver",
+"meaning": "三十二分音符",
+"parts": [{"t": "demi-", "g": "半分"}, {"t": "semi-", "g": "半分"}, {"t": "quaver", "g": "八分音符"}],
+"parts": [{"t": "demi-", "g": "半分"}, {"t": "lune", "g": "月"}],
+"how": "「半分の月」→「半月」",
+"example": {"en": "The window has a demilune shape.", "ja": "その窓は半月形をしている。"},
+"note": ""
+},
+{
+"word": "demijohn",
+"meaning": "藤巻きの大瓶",
+"parts": [{"t": "demi-", "g": "半分"}, {"t": "john", "g": "（人名/語源諸説あり）"}],
+"how": "null",
+"example": {"en": "Wine was stored in a demijohn.", "ja": "ワインは藤巻きの大瓶に
+保存された。"},
+"note": "分解の語源はフランス語 dame-jeanne 由来とされ、接頭辞 demi- とは別系統の
+可能性が高い（要注意）"
+},
+{
+"word": "demimonde",
+"meaning": "社交界の裏の世界、花柳界",
+"parts": [{"t": "demi-", "g": "半分"}, {"t": "monde", "g": "世界"}],
+"how": "「半分の（裏の）世界」→「社交界の裏の世界」",
+"example": {"en": "The novel depicts the demimonde.", "ja": "その小説は社交界の裏の世界を
+描いている。"},
+"note": "抽象的・歴史的文脈で絵にしにくい"
+},
+{
+"word": "demirep",
+"meaning": "評判の良くない女性",
+"parts": [{"t": "demi-", "g": "半分"}, {"t": "rep", "g": "評判"}],
+"how": "「半分だけの評判」→「評判の良くない人」",
+"example": {"en": "She was labeled a demirep.", "ja": "彼女は評判の良くない女性と
+呼ばれた。"},
+"note": "古語・文語的で絵にしにくい"
+},
+{
+"word": "demisemiquaver",
+"meaning": "三十二分音符",
+"parts": [{"t": "demi-", "g": "半分"}, {"t": "semi-", "g": "半分"}, {"t": "quaver", "g": "八分音符"}],
+
+"how": "「八分音符の半分の半分」→「三十二分音符」",
+"example": {"en": "The score includes a demisemiquaver.", "ja": "楽譜に三十二分音符が
+含まれている。"},
+"note": "英式音楽用語（米式では thirty-second note）"
+}
+]
+}
+確認表（今回出力分：hemi / demi）
+接頭
+辞
+video（選ん
+だ語）
+video の2級
+確認・注記
+added
+数
+絵にしにくい語（理
+由）
+分解が不確かな語
+（理由）
+hemi
+(
+hem
+i-
+)
+hemisphere,
+hemicircle
+（2語）
+2語のみ
+（一般英単
+語で2級レ
+ベルに収ま
+る語が極め
+て少ないた
+め）。
+hemicirc
+le
+は条件付き
+（一般には
+semicirc
+le
+が主流）
+7
+hemistich, hemitrope,
+hemiplegia,
+hemiptera,
+hemimetabolous,
+hemisection,
+hemicellulose（詩
+学・鉱物学・医療・
+生物学の専門語）
+hemitrope,
+hemicellulose（直
+感的な意味の橋渡
+しがやや弱い）
+demi
+(
+dem
+i-
+)
+demigod,
+demitasse
+（2語）
+2語のみ
+（日常的な
+英単語で2
+級レベルの
+語がほとん
+どないた
+め）。
+demigod
+と
+5
+demimonde, demirep
+（抽象的・古語的）
+demijohn（フラ
+ンス語 dame-
+jeanne 由来で接頭
+辞 demi- ではな
+い可能性が高い）
+"how": "「八分音符の半分の半分」→「三十二分音符」",
+"example": {"en": "The score includes a demisemiquaver.", "ja": "楽譜に三十二分音符が
+含まれている。"},
+"note": "英式音楽用語（米式では thirty-second note）"
+}
+]
+}
+確認表（今回出力分：hemi / demi）
+接頭
+辞
+video（選ん
+だ語）
+video の2級
+確認・注記
+added
+数
+絵にしにくい語（理
+由）
+分解が不確かな語
+（理由）
+hemi
+(
+hem
+i-
+)
+hemisphere,
+hemicircle
+（2語）
+2語のみ
+（一般英単
+語で2級レ
+ベルに収ま
+る語が極め
+て少ないた
+め）。
+hemicirc
+le
+は条件付き
+（一般には
+semicirc
+le
+が主流）
+7
+hemistich, hemitrope,
+hemiplegia,
+hemiptera,
+hemimetabolous,
+hemisection,
+hemicellulose（詩
+学・鉱物学・医療・
+生物学の専門語）
+hemitrope,
+hemicellulose（直
+感的な意味の橋渡
+しがやや弱い）
+demi
+(
+dem
+i-
+)
+demigod,
+demitasse
+（2語）
+2語のみ
+（日常的な
+英単語で2
+級レベルの
+語がほとん
+どないた
+め）。
+demigod
+と
+5
+demimonde, demirep
+（抽象的・古語的）
+demijohn（フラ
+ンス語 dame-
+jeanne 由来で接頭
+辞 demi- ではな
+い可能性が高い）
+
+接頭
+辞
+video（選ん
+だ語）
+video の2級
+確認・注記
+added
+数
+絵にしにくい語（理
+由）
+分解が不確かな語
+（理由）
+demitass
+e
+はともに条
+vice と hind の単語リストと確認表を同じ形式で
+出力してください。
+{
+"prefix": "vice",
+"video": [
+{
+"word": "vice president",
+"meaning": "副大統領、副社長",
+"parts": [{"t": "vice-", "g": "代理の・副-"}, {"t": "president", "g": "大統領・社長"}],
+"how": "「大統領・社長の代理」→「副大統領・副社長」",
+"example": {"en": "She was appointed vice president.", "ja": "彼女は副社長に任命された。"},
+"note": "条件付き（2語で構成される複合表現のため、単語単位の辞書・2級リスト掲載は
+要確認）"
+},
+{
+"word": "vice chairman",
+"meaning": "副議長、副会長",
+"parts": [{"t": "vice-", "g": "代理の・副-"}, {"t": "chairman", "g": "議長・会長"}],
+"how": "「議長・会長の代理」→「副議長・副会長」",
+"example": {"en": "He serves as the vice chairman.", "ja": "彼は副議長を務めている。"},
+"note": "条件付き（複合語。現代では vice chair も多い）"
+},
+{
+"word": "vice versa",
+"meaning": "逆に、その反対もまた同様",
+接頭
+辞
+video（選ん
+だ語）
+video の2級
+確認・注記
+added
+数
+絵にしにくい語（理
+由）
+分解が不確かな語
+（理由）
+demitass
+e
+はともに条
+vice と hind の単語リストと確認表を同じ形式で
+出力してください。
+{
+"prefix": "vice",
+"video": [
+{
+"word": "vice president",
+"meaning": "副大統領、副社長",
+"parts": [{"t": "vice-", "g": "代理の・副-"}, {"t": "president", "g": "大統領・社長"}],
+"how": "「大統領・社長の代理」→「副大統領・副社長」",
+"example": {"en": "She was appointed vice president.", "ja": "彼女は副社長に任命された。"},
+"note": "条件付き（2語で構成される複合表現のため、単語単位の辞書・2級リスト掲載は
+要確認）"
+},
+{
+"word": "vice chairman",
+"meaning": "副議長、副会長",
+"parts": [{"t": "vice-", "g": "代理の・副-"}, {"t": "chairman", "g": "議長・会長"}],
+"how": "「議長・会長の代理」→「副議長・副会長」",
+"example": {"en": "He serves as the vice chairman.", "ja": "彼は副議長を務めている。"},
+"note": "条件付き（複合語。現代では vice chair も多い）"
+},
+{
+"word": "vice versa",
+"meaning": "逆に、その反対もまた同様",
+
+"parts": [{"t": "vice-", "g": "代理・交代"}, {"t": "versa", "g": "向けられた"}],
+"how": "null",
+"example": {"en": "Dogs chase cats, and vice versa.", "ja": "犬は猫を追いかけ、その逆も
+ある。"},
+"note": "条件付き（ラテン語由来の成句で、副- の接頭辞用法とはやや意味がズレる。
+2級頻出だが要注意）"
+}
+],
+"added": [
+{
+"word": "viceroy",
+"meaning": "総督、副王",
+"parts": [{"t": "vice-", "g": "代理の・副-"}, {"t": "roy", "g": "王"}],
+"how": "「王の代理」→「総督・副王」",
+"example": {"en": "The viceroy governed the colony.", "ja": "総督がその植民地を
+統治した。"},
+"note": ""
+},
+{
+"word": "vice admiral",
+"meaning": "海軍中将",
+"parts": [{"t": "vice-", "g": "代理の・副-"}, {"t": "admiral", "g": "海軍大将"}],
+"how": "「大将の次位」→「海軍中将」",
+"example": {"en": "The vice admiral led the fleet.", "ja": "海軍中将が艦隊を率いた。"},
+"note": "階級の識別が絵では難しい"
+},
+{
+"word": "vice principal",
+"meaning": "副校長、教頭",
+"parts": [{"t": "vice-", "g": "代理の・副-"}, {"t": "principal", "g": "校長"}],
+"how": "「校長の代理」→「教頭・副校長」",
+"example": {"en": "Speak to the vice principal.", "ja": "教頭先生に話してください。"},
+"note": ""
+},
+{
+"word": "vice chancellor",
+"meaning": "副学長、副首相",
+"parts": [{"t": "vice-", "g": "代理・交代"}, {"t": "versa", "g": "向けられた"}],
+"how": "null",
+"example": {"en": "Dogs chase cats, and vice versa.", "ja": "犬は猫を追いかけ、その逆も
+ある。"},
+"note": "条件付き（ラテン語由来の成句で、副- の接頭辞用法とはやや意味がズレる。
+2級頻出だが要注意）"
+}
+],
+"added": [
+{
+"word": "viceroy",
+"meaning": "総督、副王",
+"parts": [{"t": "vice-", "g": "代理の・副-"}, {"t": "roy", "g": "王"}],
+"how": "「王の代理」→「総督・副王」",
+"example": {"en": "The viceroy governed the colony.", "ja": "総督がその植民地を
+統治した。"},
+"note": ""
+},
+{
+"word": "vice admiral",
+"meaning": "海軍中将",
+"parts": [{"t": "vice-", "g": "代理の・副-"}, {"t": "admiral", "g": "海軍大将"}],
+"how": "「大将の次位」→「海軍中将」",
+"example": {"en": "The vice admiral led the fleet.", "ja": "海軍中将が艦隊を率いた。"},
+"note": "階級の識別が絵では難しい"
+},
+{
+"word": "vice principal",
+"meaning": "副校長、教頭",
+"parts": [{"t": "vice-", "g": "代理の・副-"}, {"t": "principal", "g": "校長"}],
+"how": "「校長の代理」→「教頭・副校長」",
+"example": {"en": "Speak to the vice principal.", "ja": "教頭先生に話してください。"},
+"note": ""
+},
+{
+"word": "vice chancellor",
+"meaning": "副学長、副首相",
+
+"parts": [{"t": "vice-", "g": "代理の・副-"}, {"t": "chancellor", "g": "学長・首相"}],
+"how": "「学長・首相の代理」→「副学長・副首相」",
+"example": {"en": "The vice chancellor gave a speech.", "ja": "副学長がスピーチをした。"},
+"note": "役職が抽象的で vice president 等と絵が紛らわしい"
+},
+{
+"word": "vice consul",
+"meaning": "副領事",
+"parts": [{"t": "vice-", "g": "代理の・副-"}, {"t": "consul", "g": "領事"}],
+"how": "「領事の代理」→「副領事」",
+"example": {"en": "She visited the vice consul.", "ja": "彼女は副領事を訪問した。"},
+"note": "役職が抽象的で絵にしにくい"
+},
+{
+"word": "vice captain",
+"meaning": "副キャプテン",
+"parts": [{"t": "vice-", "g": "代理の・副-"}, {"t": "captain", "g": "キャプテン"}],
+"how": "「キャプテンの代理」→「副キャプテン」",
+"example": {"en": "Tom was named vice captain.", "ja": "トムは副キャプテンに
+指名された。"},
+"note": ""
+},
+{
+"word": "viceregal",
+"meaning": "総督の、副王の",
+"parts": [{"t": "vice-", "g": "代理の・副-"}, {"t": "regal", "g": "王の"}],
+"how": "「王の代理の」→「総督の」",
+"example": {"en": "They attended a viceregal reception.", "ja": "彼らは総督主催の
+レセプションに出席した。"},
+"note": "形容詞でやや文語的・絵にしにくい"
+}
+]
+}
+{
+"prefix": "hind",
+"video": [
+{
+"parts": [{"t": "vice-", "g": "代理の・副-"}, {"t": "chancellor", "g": "学長・首相"}],
+"how": "「学長・首相の代理」→「副学長・副首相」",
+"example": {"en": "The vice chancellor gave a speech.", "ja": "副学長がスピーチをした。"},
+"note": "役職が抽象的で vice president 等と絵が紛らわしい"
+},
+{
+"word": "vice consul",
+"meaning": "副領事",
+"parts": [{"t": "vice-", "g": "代理の・副-"}, {"t": "consul", "g": "領事"}],
+"how": "「領事の代理」→「副領事」",
+"example": {"en": "She visited the vice consul.", "ja": "彼女は副領事を訪問した。"},
+"note": "役職が抽象的で絵にしにくい"
+},
+{
+"word": "vice captain",
+"meaning": "副キャプテン",
+"parts": [{"t": "vice-", "g": "代理の・副-"}, {"t": "captain", "g": "キャプテン"}],
+"how": "「キャプテンの代理」→「副キャプテン」",
+"example": {"en": "Tom was named vice captain.", "ja": "トムは副キャプテンに
+指名された。"},
+"note": ""
+},
+{
+"word": "viceregal",
+"meaning": "総督の、副王の",
+"parts": [{"t": "vice-", "g": "代理の・副-"}, {"t": "regal", "g": "王の"}],
+"how": "「王の代理の」→「総督の」",
+"example": {"en": "They attended a viceregal reception.", "ja": "彼らは総督主催の
+レセプションに出席した。"},
+"note": "形容詞でやや文語的・絵にしにくい"
+}
+]
+}
+{
+"prefix": "hind",
+"video": [
+{
+
+"word": "hindsight",
+"meaning": "後知恵、後から振り返って分かること",
+"parts": [{"t": "hind-", "g": "後ろの・後の"}, {"t": "sight", "g": "見ること・視力"}],
+"how": "「後ろ（過去）を見ること」→「後知恵」",
+"example": {"en": "In hindsight, it was a mistake.", "ja": "後から考えると、それは
+間違いだった。"},
+"note": "条件付き（2級レベル・準1級レベルの境界語のため辞書確認推奨）"
+},
+{
+"word": "hindleg",
+"meaning": "（動物の）後ろ脚",
+"parts": [{"t": "hind-", "g": "後ろの"}, {"t": "leg", "g": "脚"}],
+"how": "「後ろの脚」→「後ろ脚」",
+"example": {"en": "The dog stood on its hindlegs.", "ja": "犬は後ろ脚で立った。"},
+"note": "条件付き（通常 hind leg と2語表記することが多い）"
+}
+],
+"added": [
+{
+"word": "hindquarters",
+"meaning": "（四足動物の）後軀、後ろ脚の付け根付近",
+"parts": [{"t": "hind-", "g": "後ろの"}, {"t": "quarters", "g": "四肢の部位"}],
+"how": "「後ろ側の部位」→「後軀（後ろ半身）」",
+"example": {"en": "The horse has strong hindquarters.", "ja": "その馬は力強い後ろ半身を
+持っている。"},
+"note": ""
+},
+{
+"word": "hindmost",
+"meaning": "一番後ろの、最後尾の",
+"parts": [{"t": "hind-", "g": "後ろの"}, {"t": "most", "g": "最も"}],
+"how": "「最も後ろの」→「一番後ろの」",
+"example": {"en": "He stayed in the hindmost row.", "ja": "彼は一番後ろの列にいた。"},
+"note": ""
+},
+{
+"word": "hindbrain",
+"word": "hindsight",
+"meaning": "後知恵、後から振り返って分かること",
+"parts": [{"t": "hind-", "g": "後ろの・後の"}, {"t": "sight", "g": "見ること・視力"}],
+"how": "「後ろ（過去）を見ること」→「後知恵」",
+"example": {"en": "In hindsight, it was a mistake.", "ja": "後から考えると、それは
+間違いだった。"},
+"note": "条件付き（2級レベル・準1級レベルの境界語のため辞書確認推奨）"
+},
+{
+"word": "hindleg",
+"meaning": "（動物の）後ろ脚",
+"parts": [{"t": "hind-", "g": "後ろの"}, {"t": "leg", "g": "脚"}],
+"how": "「後ろの脚」→「後ろ脚」",
+"example": {"en": "The dog stood on its hindlegs.", "ja": "犬は後ろ脚で立った。"},
+"note": "条件付き（通常 hind leg と2語表記することが多い）"
+}
+],
+"added": [
+{
+"word": "hindquarters",
+"meaning": "（四足動物の）後軀、後ろ脚の付け根付近",
+"parts": [{"t": "hind-", "g": "後ろの"}, {"t": "quarters", "g": "四肢の部位"}],
+"how": "「後ろ側の部位」→「後軀（後ろ半身）」",
+"example": {"en": "The horse has strong hindquarters.", "ja": "その馬は力強い後ろ半身を
+持っている。"},
+"note": ""
+},
+{
+"word": "hindmost",
+"meaning": "一番後ろの、最後尾の",
+"parts": [{"t": "hind-", "g": "後ろの"}, {"t": "most", "g": "最も"}],
+"how": "「最も後ろの」→「一番後ろの」",
+"example": {"en": "He stayed in the hindmost row.", "ja": "彼は一番後ろの列にいた。"},
+"note": ""
+},
+{
+"word": "hindbrain",
+
+"meaning": "後脳",
+"parts": [{"t": "hind-", "g": "後ろの"}, {"t": "brain", "g": "脳"}],
+"how": "「脳の後ろの部分」→「後脳」",
+"example": {"en": "The hindbrain controls basic functions.", "ja": "後脳は基本的な機能を
+制御する。"},
+"note": "解剖学・生物学の専門語"
+},
+{
+"word": "hindgut",
+"meaning": "後腸",
+"parts": [{"t": "hind-", "g": "後ろの"}, {"t": "gut", "g": "腸"}],
+"how": "「腸の後ろの部分」→「後腸」",
+"example": {"en": "Water is absorbed in the hindgut.", "ja": "水分は後腸で吸収される。"},
+"note": "生物学・解剖学の専門語"
+},
+{
+"word": "hindwing",
+"meaning": "後翅（昆虫の後ろの羽）",
+"parts": [{"t": "hind-", "g": "後ろの"}, {"t": "wing", "g": "羽・翼"}],
+"how": "「後ろの羽」→「後翅」",
+"example": {"en": "The butterfly has blue hindwings.", "ja": "そのチョウは青い後翅を
+持つ。"},
+"note": ""
+}
+]
+}
+確認表（今回出力分：vice / hind）
+接頭
+辞
+video（選ん
+だ語）
+video の2級確
+認・注記
+added
+数
+絵にしにくい語
+（理由）
+分解が不確か
+な語（理由）
+vice (
+vic
+e-
+)
+vice
+president,
+vice chairman,
+3語とも条件付き
+（前2つは2語構
+成の役職名、
+vice versa は
+7
+vice admiral, vice
+chancellor, vice
+consul, viceregal
+（役職の違いが絵
+vice versa
+（厳密には接
+頭辞 vice-
+の「代理の」
+"meaning": "後脳",
+"parts": [{"t": "hind-", "g": "後ろの"}, {"t": "brain", "g": "脳"}],
+"how": "「脳の後ろの部分」→「後脳」",
+"example": {"en": "The hindbrain controls basic functions.", "ja": "後脳は基本的な機能を
+制御する。"},
+"note": "解剖学・生物学の専門語"
+},
+{
+"word": "hindgut",
+"meaning": "後腸",
+"parts": [{"t": "hind-", "g": "後ろの"}, {"t": "gut", "g": "腸"}],
+"how": "「腸の後ろの部分」→「後腸」",
+"example": {"en": "Water is absorbed in the hindgut.", "ja": "水分は後腸で吸収される。"},
+"note": "生物学・解剖学の専門語"
+},
+{
+"word": "hindwing",
+"meaning": "後翅（昆虫の後ろの羽）",
+"parts": [{"t": "hind-", "g": "後ろの"}, {"t": "wing", "g": "羽・翼"}],
+"how": "「後ろの羽」→「後翅」",
+"example": {"en": "The butterfly has blue hindwings.", "ja": "そのチョウは青い後翅を
+持つ。"},
+"note": ""
+}
+]
+}
+確認表（今回出力分：vice / hind）
+接頭
+辞
+video（選ん
+だ語）
+video の2級確
+認・注記
+added
+数
+絵にしにくい語
+（理由）
+分解が不確か
+な語（理由）
+vice (
+vic
+e-
+)
+vice
+president,
+vice chairman,
+3語とも条件付き
+（前2つは2語構
+成の役職名、
+vice versa は
+7
+vice admiral, vice
+chancellor, vice
+consul, viceregal
+（役職の違いが絵
+vice versa
+（厳密には接
+頭辞 vice-
+の「代理の」
+
+接頭
+辞
+video（選ん
+だ語）
+video の2級確
+認・注記
+added
+数
+絵にしにくい語
+（理由）
+分解が不確か
+な語（理由）
+vice versa（3
+語）
+ラテン語由来の
+成句で「副-」と
+は意味がズレる）
+では判別しにくい
+／抽象的）
+ではなく「交
+代して」の
+意）
+hind
+(
+hin
+d-
+)
+hindsight,
+hindleg（2語）
+2語のみ（設計書
+どおり例語の薄
+い接頭辞のた
+め）。
+hindsight は2
+級〜準1級境界、
+hindleg は
+hind leg の2語
+5
+hindbrain, hindgut
+（解剖学・生物学
+の専門語）
+大きな不確実
+性なし
+step の単語リストと確認表を同じ形式で
+出力してください。
+{
+"prefix": "step",
+"video": [
+{
+"word": "stepmother",
+"meaning": "継母（ままはは）",
+"parts": [{"t": "step-", "g": "継-"}, {"t": "mother", "g": "母"}],
+"how": "「再婚による母」→「継母」",
+"example": {"en": "Her stepmother is very kind to her.", "ja": "彼女の継母は彼女にとても
+優しい。"},
+"note": "条件付き（2級レベルの辞書掲載・頻出度は要確認）"
+},
+{
+接頭
+辞
+video（選ん
+だ語）
+video の2級確
+認・注記
+added
+数
+絵にしにくい語
+（理由）
+分解が不確か
+な語（理由）
+vice versa（3
+語）
+ラテン語由来の
+成句で「副-」と
+は意味がズレる）
+では判別しにくい
+／抽象的）
+ではなく「交
+代して」の
+意）
+hind
+(
+hin
+d-
+)
+hindsight,
+hindleg（2語）
+2語のみ（設計書
+どおり例語の薄
+い接頭辞のた
+め）。
+hindsight は2
+級〜準1級境界、
+hindleg は
+hind leg の2語
+5
+hindbrain, hindgut
+（解剖学・生物学
+の専門語）
+大きな不確実
+性なし
+step の単語リストと確認表を同じ形式で
+出力してください。
+{
+"prefix": "step",
+"video": [
+{
+"word": "stepmother",
+"meaning": "継母（ままはは）",
+"parts": [{"t": "step-", "g": "継-"}, {"t": "mother", "g": "母"}],
+"how": "「再婚による母」→「継母」",
+"example": {"en": "Her stepmother is very kind to her.", "ja": "彼女の継母は彼女にとても
+優しい。"},
+"note": "条件付き（2級レベルの辞書掲載・頻出度は要確認）"
+},
+{
+
+"word": "stepfather",
+"meaning": "継父（ままちち）",
+"parts": [{"t": "step-", "g": "継-"}, {"t": "father", "g": "父"}],
+"how": "「再婚による父」→「継父」",
+"example": {"en": "He lives with his mother and stepfather.", "ja": "彼は母と継父と一緒に
+暮らしている。"},
+"note": "条件付き（2級レベルの辞書掲載・頻出度は要確認）"
+},
+{
+"word": "stepbrother",
+"meaning": "義理の兄弟（継兄弟）",
+"parts": [{"t": "step-", "g": "継-"}, {"t": "brother", "g": "兄弟"}],
+"how": "「再婚による兄弟」→「義理の兄弟」",
+"example": {"en": "My stepbrother moved to Osaka.", "ja": "私の義理の兄は大阪に
+引っ越した。"},
+"note": "条件付き（2級レベルの辞書掲載・頻出度は要確認）"
+}
+],
+"added": [
+{
+"word": "stepsister",
+"meaning": "義理の姉妹（継姉妹）",
+"parts": [{"t": "step-", "g": "継-"}, {"t": "sister", "g": "姉妹"}],
+"how": "「再婚による姉妹」→「義理の姉妹」",
+"example": {"en": "She gets along well with her stepsister.", "ja": "彼女は義理の姉妹と仲が
+良い。"},
+"note": "家系図などの記号がないと sister と絵が紛らわしい"
+},
+{
+"word": "stepson",
+"meaning": "継子（義理の息子）",
+"parts": [{"t": "step-", "g": "継-"}, {"t": "son", "g": "息子"}],
+"how": "「再婚による息子」→「継子」",
+"example": {"en": "He treats his stepson like his own son.", "ja": "彼は義理の息子を実の
+息子のように扱う。"},
+"note": "実子（son）と絵で識別しにくい"
+},
+"word": "stepfather",
+"meaning": "継父（ままちち）",
+"parts": [{"t": "step-", "g": "継-"}, {"t": "father", "g": "父"}],
+"how": "「再婚による父」→「継父」",
+"example": {"en": "He lives with his mother and stepfather.", "ja": "彼は母と継父と一緒に
+暮らしている。"},
+"note": "条件付き（2級レベルの辞書掲載・頻出度は要確認）"
+},
+{
+"word": "stepbrother",
+"meaning": "義理の兄弟（継兄弟）",
+"parts": [{"t": "step-", "g": "継-"}, {"t": "brother", "g": "兄弟"}],
+"how": "「再婚による兄弟」→「義理の兄弟」",
+"example": {"en": "My stepbrother moved to Osaka.", "ja": "私の義理の兄は大阪に
+引っ越した。"},
+"note": "条件付き（2級レベルの辞書掲載・頻出度は要確認）"
+}
+],
+"added": [
+{
+"word": "stepsister",
+"meaning": "義理の姉妹（継姉妹）",
+"parts": [{"t": "step-", "g": "継-"}, {"t": "sister", "g": "姉妹"}],
+"how": "「再婚による姉妹」→「義理の姉妹」",
+"example": {"en": "She gets along well with her stepsister.", "ja": "彼女は義理の姉妹と仲が
+良い。"},
+"note": "家系図などの記号がないと sister と絵が紛らわしい"
+},
+{
+"word": "stepson",
+"meaning": "継子（義理の息子）",
+"parts": [{"t": "step-", "g": "継-"}, {"t": "son", "g": "息子"}],
+"how": "「再婚による息子」→「継子」",
+"example": {"en": "He treats his stepson like his own son.", "ja": "彼は義理の息子を実の
+息子のように扱う。"},
+"note": "実子（son）と絵で識別しにくい"
+},
+
+{
+"word": "stepdaughter",
+"meaning": "継子（義理の娘）",
+"parts": [{"t": "step-", "g": "継-"}, {"t": "daughter", "g": "娘"}],
+"how": "「再婚による娘」→「継子」",
+"example": {"en": "She bought a gift for her stepdaughter.", "ja": "彼女は義理の娘に
+プレゼントを買った。"},
+"note": "実子（daughter）と絵で識別しにくい"
+},
+{
+"word": "stepchild",
+"meaning": "継子（義理の子ども）",
+"parts": [{"t": "step-", "g": "継-"}, {"t": "child", "g": "子ども"}],
+"how": "「再婚による子ども」→「継子」",
+"example": {"en": "The law protects every stepchild.", "ja": "その法律はすべての継子を
+守る。"},
+"note": "性別・関係性が抽象的で絵にしにくい"
+},
+{
+"word": "stepparent",
+"meaning": "継親（義理の親）",
+"parts": [{"t": "step-", "g": "継-"}, {"t": "parent", "g": "親"}],
+"how": "「再婚による親」→「継親」",
+"example": {"en": "Becoming a stepparent takes patience.", "ja": "継親になるには忍耐が
+必要だ。"},
+"note": "関係性が抽象的で絵にしにくい"
+},
+{
+"word": "stepfamily",
+"meaning": "ステップファミリー（再婚家庭）",
+"parts": [{"t": "step-", "g": "継-"}, {"t": "family", "g": "家族"}],
+"how": "「再婚による家族」→「再婚家庭」",
+"example": {"en": "They built a happy stepfamily.", "ja": "彼らは幸せな再婚家庭を築いた。"},
+"note": "通常の家族（family）と絵で識別しにくい"
+},
+{
+"word": "stepgrandmother",
+{
+"word": "stepdaughter",
+"meaning": "継子（義理の娘）",
+"parts": [{"t": "step-", "g": "継-"}, {"t": "daughter", "g": "娘"}],
+"how": "「再婚による娘」→「継子」",
+"example": {"en": "She bought a gift for her stepdaughter.", "ja": "彼女は義理の娘に
+プレゼントを買った。"},
+"note": "実子（daughter）と絵で識別しにくい"
+},
+{
+"word": "stepchild",
+"meaning": "継子（義理の子ども）",
+"parts": [{"t": "step-", "g": "継-"}, {"t": "child", "g": "子ども"}],
+"how": "「再婚による子ども」→「継子」",
+"example": {"en": "The law protects every stepchild.", "ja": "その法律はすべての継子を
+守る。"},
+"note": "性別・関係性が抽象的で絵にしにくい"
+},
+{
+"word": "stepparent",
+"meaning": "継親（義理の親）",
+"parts": [{"t": "step-", "g": "継-"}, {"t": "parent", "g": "親"}],
+"how": "「再婚による親」→「継親」",
+"example": {"en": "Becoming a stepparent takes patience.", "ja": "継親になるには忍耐が
+必要だ。"},
+"note": "関係性が抽象的で絵にしにくい"
+},
+{
+"word": "stepfamily",
+"meaning": "ステップファミリー（再婚家庭）",
+"parts": [{"t": "step-", "g": "継-"}, {"t": "family", "g": "家族"}],
+"how": "「再婚による家族」→「再婚家庭」",
+"example": {"en": "They built a happy stepfamily.", "ja": "彼らは幸せな再婚家庭を築いた。"},
+"note": "通常の家族（family）と絵で識別しにくい"
+},
+{
+"word": "stepgrandmother",
+
+"meaning": "継祖母（義理の祖母）",
+"parts": [{"t": "step-", "g": "継-"}, {"t": "grandmother", "g": "祖母"}],
+"how": "「再婚による祖母」→「継祖母」",
+"example": {"en": "We visited my stepgrandmother last summer.", "ja": "去年の夏、義理の
+祖母を訪ねた。"},
+"note": "関係性が複雑で grandmother と絵で識別しにくい"
+},
+{
+"word": "stepgrandfather",
+"meaning": "継祖父（義理の祖父）",
+"parts": [{"t": "step-", "g": "継-"}, {"t": "grandfather", "g": "祖父"}],
+"how": "「再婚による祖父」→「継祖父」",
+"example": {"en": "My stepgrandfather taught me how to fish.", "ja": "義理の祖父が釣りの
+やり方を教えてくれた。"},
+"note": "関係性が複雑で grandfather と絵で識別しにくい"
+},
+{
+"word": "stepgrandchild",
+"meaning": "継孫（義理の孫）",
+"parts": [{"t": "step-", "g": "継-"}, {"t": "grandchild", "g": "孫"}],
+"how": "「再婚による孫」→「継孫」",
+"example": {"en": "She loves spending time with her stepgrandchild.", "ja": "彼女は義理の
+孫と過ごす時間が大好きだ。"},
+"note": "関係性が複雑で grandchild と絵で識別しにくい"
+}
+]
+}
+確認表（今回出力分：step）
+接頭
+辞
+video（選んだ
+語）
+video の2級
+確認・注記
+added
+数
+絵にしにくい語（理由）
+分解が不確
+かな語（理
+由）
+step
+(
+stepmother,
+stepfather,
+3語とも条件
+付き（2級レ
+9
+stepsister, stepson,
+stepdaughter, stepchild,
+なし（古英
+語 steop- 由
+"meaning": "継祖母（義理の祖母）",
+"parts": [{"t": "step-", "g": "継-"}, {"t": "grandmother", "g": "祖母"}],
+"how": "「再婚による祖母」→「継祖母」",
+"example": {"en": "We visited my stepgrandmother last summer.", "ja": "去年の夏、義理の
+祖母を訪ねた。"},
+"note": "関係性が複雑で grandmother と絵で識別しにくい"
+},
+{
+"word": "stepgrandfather",
+"meaning": "継祖父（義理の祖父）",
+"parts": [{"t": "step-", "g": "継-"}, {"t": "grandfather", "g": "祖父"}],
+"how": "「再婚による祖父」→「継祖父」",
+"example": {"en": "My stepgrandfather taught me how to fish.", "ja": "義理の祖父が釣りの
+やり方を教えてくれた。"},
+"note": "関係性が複雑で grandfather と絵で識別しにくい"
+},
+{
+"word": "stepgrandchild",
+"meaning": "継孫（義理の孫）",
+"parts": [{"t": "step-", "g": "継-"}, {"t": "grandchild", "g": "孫"}],
+"how": "「再婚による孫」→「継孫」",
+"example": {"en": "She loves spending time with her stepgrandchild.", "ja": "彼女は義理の
+孫と過ごす時間が大好きだ。"},
+"note": "関係性が複雑で grandchild と絵で識別しにくい"
+}
+]
+}
+確認表（今回出力分：step）
+接頭
+辞
+video（選んだ
+語）
+video の2級
+確認・注記
+added
+数
+絵にしにくい語（理由）
+分解が不確
+かな語（理
+由）
+step
+(
+stepmother,
+stepfather,
+3語とも条件
+付き（2級レ
+9
+stepsister, stepson,
+stepdaughter, stepchild,
+なし（古英
+語 steop- 由
+
+接頭
+辞
+video（選んだ
+語）
+video の2級
+確認・注記
+added
+数
+絵にしにくい語（理由）
+分解が不確
+かな語（理
+由）
+ste
+p-
+)
+stepbrother
+（3語）
+ベルの辞書
+掲載・頻出
+度は要確
+認。再婚に
+よる家族関係
+定）
+stepparent, stepfamily,
+stepgrandmother,
+stepgrandfather,
+stepgrandchild（いずれ
+も「再婚による関係」の
+常
+家族
+来で意味は
+一貫して
+「継-」）
+今回出力した7つの接頭辞（syn, auto, hemi, demi, vice, hind,
+step）の確認表を1つの表にまとめてください。
+今回出力した7つの接頭辞（syn / auto / hemi / demi / vice / hind / step）の確認表を1つに
+まとめました。
+接頭
+辞
+video（選ん
+だ語）
+video の2級
+確認・注記
+added
+数
+絵にしにくい語（理
+由）
+分解が不確かな
+語（理由）
+syn (
+syn
+-
+/
+sym
+-
+)
+symbol,
+sympathy,
+system（3
+語）
+2級レベル
+想定（辞書
+照合は条件
+付き）
+20
+syntax, synthesis,
+syndicate, synergy,
+symposium,
+symptom, symbiosis,
+sympathize, synapse,
+syndrome,
+synonymous（抽象・
+専門・概念語）
+sync（短縮形で
+語根が薄い）、
+syndicate /
+symposium（語
+根対応がやや複
+雑）
+auto
+(
+automatic,
+automobile,
+2級レベル
+想定（辞書
+19（※
+auton
+omy-
+free
+autonomous,
+autonomy, autotroph,
+autoimmune,
+大きな不確実性
+なし
+接頭
+辞
+video（選んだ
+語）
+video の2級
+確認・注記
+added
+数
+絵にしにくい語（理由）
+分解が不確
+かな語（理
+由）
+ste
+p-
+)
+stepbrother
+（3語）
+ベルの辞書
+掲載・頻出
+度は要確
+認。再婚に
+よる家族関係
+定）
+stepparent, stepfamily,
+stepgrandmother,
+stepgrandfather,
+stepgrandchild（いずれ
+も「再婚による関係」の
+常
+家族
+来で意味は
+一貫して
+「継-」）
+今回出力した7つの接頭辞（syn, auto, hemi, demi, vice, hind,
+step）の確認表を1つの表にまとめてください。
+今回出力した7つの接頭辞（syn / auto / hemi / demi / vice / hind / step）の確認表を1つに
+まとめました。
+接頭
+辞
+video（選ん
+だ語）
+video の2級
+確認・注記
+added
+数
+絵にしにくい語（理
+由）
+分解が不確かな
+語（理由）
+syn (
+syn
+-
+/
+sym
+-
+)
+symbol,
+sympathy,
+system（3
+語）
+2級レベル
+想定（辞書
+照合は条件
+付き）
+20
+syntax, synthesis,
+syndicate, synergy,
+symposium,
+symptom, symbiosis,
+sympathize, synapse,
+syndrome,
+synonymous（抽象・
+専門・概念語）
+sync（短縮形で
+語根が薄い）、
+syndicate /
+symposium（語
+根対応がやや複
+雑）
+auto
+(
+automatic,
+automobile,
+2級レベル
+想定（辞書
+19（※
+auton
+omy-
+free
+autonomous,
+autonomy, autotroph,
+autoimmune,
+大きな不確実性
+なし
+
+接頭
+辞
+video（選ん
+だ語）
+video の2級
+確認・注記
+added
+数
+絵にしにくい語（理
+由）
+分解が不確かな
+語（理由）
+aut
+o-
+)
+autograph（3
+語）
+照合は条件
+付き）
+は除
+外）
+autovaccine（抽象・
+医学/生物学用語）
+hemi
+(
+hem
+i-
+)
+hemisphere,
+hemicircle（2
+語）
+2語のみ
+（一般英単
+語で2級レ
+ベルに収ま
+る語が極め
+て少ないた
+め）。
+hemicirc
+le
+は条件付き
+（一般には
+semicirc
+le
+が主流）
+7
+hemistich, hemitrope,
+hemiplegia,
+hemiptera,
+hemimetabolous,
+hemisection,
+hemicellulose（詩
+学・鉱物学・医療・
+生物学の専門語）
+hemitrope,
+hemicellulose
+（直感的な意味
+の橋渡しがやや
+弱い）
+demi
+(
+dem
+i-
+)
+demigod,
+demitasse（2
+語）
+2語のみ
+（日常的な
+英単語で2
+級レベルの
+語がほとん
+どないた
+め）。
+demigod
+と
+demitass
+e
+はともに条
+件付き
+5
+demimonde, demirep
+（抽象的・古語的）
+demijohn（フラ
+ンス語 dame-
+jeanne 由来で接
+頭辞 demi- で
+はない可能性が
+高い）
+接頭
+辞
+video（選ん
+だ語）
+video の2級
+確認・注記
+added
+数
+絵にしにくい語（理
+由）
+分解が不確かな
+語（理由）
+aut
+o-
+)
+autograph（3
+語）
+照合は条件
+付き）
+は除
+外）
+autovaccine（抽象・
+医学/生物学用語）
+hemi
+(
+hem
+i-
+)
+hemisphere,
+hemicircle（2
+語）
+2語のみ
+（一般英単
+語で2級レ
+ベルに収ま
+る語が極め
+て少ないた
+め）。
+hemicirc
+le
+は条件付き
+（一般には
+semicirc
+le
+が主流）
+7
+hemistich, hemitrope,
+hemiplegia,
+hemiptera,
+hemimetabolous,
+hemisection,
+hemicellulose（詩
+学・鉱物学・医療・
+生物学の専門語）
+hemitrope,
+hemicellulose
+（直感的な意味
+の橋渡しがやや
+弱い）
+demi
+(
+dem
+i-
+)
+demigod,
+demitasse（2
+語）
+2語のみ
+（日常的な
+英単語で2
+級レベルの
+語がほとん
+どないた
+め）。
+demigod
+と
+demitass
+e
+はともに条
+件付き
+5
+demimonde, demirep
+（抽象的・古語的）
+demijohn（フラ
+ンス語 dame-
+jeanne 由来で接
+頭辞 demi- で
+はない可能性が
+高い）
+
+接頭
+辞
+video（選ん
+だ語）
+video の2級
+確認・注記
+added
+数
+絵にしにくい語（理
+由）
+分解が不確かな
+語（理由）
+vice (
+vic
+e-
+)
+vice
+president,
+vice
+chairman,
+vice versa（3
+語）
+3語とも条
+件付き（前
+2つは2語構
+成の役職
+名、
+vice
+versa
+はラテン語
+由来の成句
+で「副-」
+とは意味が
+ズレる）
+7
+vice admiral, vice
+chancellor, vice
+consul, viceregal（役
+職の違いが絵では判
+別しにくい／抽象的）
+vice versa（厳密
+には接頭辞
+vice- の「代
+理の」ではなく
+「交代して」の
+意）
+hind (
+hin
+d-
+)
+hindsight,
+hindleg（2
+語）
+2語のみ
+（設計書ど
+おり例語の
+薄い接頭辞
+のため）。
+hindsigh
+t
+は2級〜準1
+級境界、
+hindleg
+は
+hind leg
+の2語表記
+が一般的な
+ためともに
+条件付き
+5
+hindbrain, hindgut
+（解剖学・生物学の
+専門語）
+大きな不確実性
+なし
+step (
+ste
+p-
+)
+stepmother,
+stepfather,
+stepbrother
+（3語）
+3語とも条
+件付き（2
+級レベルの
+辞書掲載・
+9
+stepsister, stepson,
+stepdaughter,
+stepchild, stepparent,
+stepfamily,
+なし（古英語
+steop- 由来で意
+味は一貫して
+「継-」）
+接頭
+辞
+video（選ん
+だ語）
+video の2級
+確認・注記
+added
+数
+絵にしにくい語（理
+由）
+分解が不確かな
+語（理由）
+vice (
+vic
+e-
+)
+vice
+president,
+vice
+chairman,
+vice versa（3
+語）
+3語とも条
+件付き（前
+2つは2語構
+成の役職
+名、
+vice
+versa
+はラテン語
+由来の成句
+で「副-」
+とは意味が
+ズレる）
+7
+vice admiral, vice
+chancellor, vice
+consul, viceregal（役
+職の違いが絵では判
+別しにくい／抽象的）
+vice versa（厳密
+には接頭辞
+vice- の「代
+理の」ではなく
+「交代して」の
+意）
+hind (
+hin
+d-
+)
+hindsight,
+hindleg（2
+語）
+2語のみ
+（設計書ど
+おり例語の
+薄い接頭辞
+のため）。
+hindsigh
+t
+は2級〜準1
+級境界、
+hindleg
+は
+hind leg
+の2語表記
+が一般的な
+ためともに
+条件付き
+5
+hindbrain, hindgut
+（解剖学・生物学の
+専門語）
+大きな不確実性
+なし
+step (
+ste
+p-
+)
+stepmother,
+stepfather,
+stepbrother
+（3語）
+3語とも条
+件付き（2
+級レベルの
+辞書掲載・
+9
+stepsister, stepson,
+stepdaughter,
+stepchild, stepparent,
+stepfamily,
+なし（古英語
+steop- 由来で意
+味は一貫して
+「継-」）
+
+接頭
+辞
+video（選ん
+だ語）
+video の2級
+確認・注記
+added
+数
+絵にしにくい語（理
+由）
+分解が不確かな
+語（理由）
+頻出度は要
+確認。再婚
+による家族
+関係に限
+stepgrandmother,
+stepgrandfather,
+stepgrandchild（い
+ずれも「再婚による
+接頭
+辞
+video（選ん
+だ語）
+video の2級
+確認・注記
+added
+数
+絵にしにくい語（理
+由）
+分解が不確かな
+語（理由）
+頻出度は要
+確認。再婚
+による家族
+関係に限
+stepgrandmother,
+stepgrandfather,
+stepgrandchild（い
+ずれも「再婚による
