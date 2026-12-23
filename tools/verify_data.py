@@ -1,6 +1,19 @@
 #!/usr/bin/env python3
 """Verify pictogram-vocab-app data.json.
 
+v1.7.0 (2026-12-23): 20 new 準2級プラス prefix packs (Batch 3:
+ab/ad/bene/contra/counter/endo/eu/hyper/hypo/infra/intro/iso/mal/ob/
+per/peri/poly/sur/ultra/photo; 314 words: 55 video + 259 added).
+Total 69 packs, 1367 words: 198 video + 1169 added. gradeLabel now
+'英検3級・準2級・準2級プラス'. The 49 pre-existing packs are
+byte-identical to tools/data-v1.6.0.json. New in v1.7.0: the 20
+pre2plus prefix packs appended to the prefixes array as their own
+chain (pre2-uni.next stays null); per-word corpus fields on the new
+words (same CEFR-J + NGSL join as v1.3.0); the ab/ad/bene/contra/
+photo video words come from the v3 scripts (fixed), the rest are
+Gemini-selected and dictionary-verified only (grade re-check owed at
+video production).
+
 v1.6.0 (2026-12-23): star difficulty system removed entirely (user
 decision 「星はなくそう」). No pack carries a 'stars' field; the check
 below asserts its absence on every pack. Home groups by kind only
@@ -109,6 +122,50 @@ SUF_CHAIN = ['suf-ful', 'suf-less', 'suf-er-or', 'suf-ly', 'suf-y',
              'suf-ive', 'suf-ity', 'suf-al', 'suf-ic', 'suf-ate',
              'suf-ify', 'suf-ize', 'suf-ance', 'suf-ant', 'suf-ery',
              'suf-hood', 'suf-ship']
+# --- v1.7.0: 準2級プラス prefixes ---
+EXPECTED_COUNTS_PRE2PLUS = {
+    'pre2plus-ab': 19, 'pre2plus-ad': 23, 'pre2plus-bene': 10,
+    'pre2plus-contra': 14, 'pre2plus-counter': 11, 'pre2plus-endo': 8,
+    'pre2plus-eu': 10, 'pre2plus-hyper': 23, 'pre2plus-hypo': 11,
+    'pre2plus-infra': 7, 'pre2plus-intro': 11, 'pre2plus-iso': 9,
+    'pre2plus-mal': 23, 'pre2plus-ob': 21, 'pre2plus-per': 23,
+    'pre2plus-peri': 12, 'pre2plus-poly': 22, 'pre2plus-sur': 15,
+    'pre2plus-ultra': 21, 'pre2plus-photo': 21,
+}
+VIDEO_COUNTS_PRE2PLUS = {
+    k: (2 if k in ('pre2plus-bene', 'pre2plus-infra', 'pre2plus-iso',
+                   'pre2plus-peri', 'pre2plus-photo') else 3)
+    for k in EXPECTED_COUNTS_PRE2PLUS}
+PRE2PLUS_CHAIN = ['pre2plus-ab', 'pre2plus-ad', 'pre2plus-bene',
+                  'pre2plus-contra', 'pre2plus-counter', 'pre2plus-endo',
+                  'pre2plus-eu', 'pre2plus-hyper', 'pre2plus-hypo',
+                  'pre2plus-infra', 'pre2plus-intro', 'pre2plus-iso',
+                  'pre2plus-mal', 'pre2plus-ob', 'pre2plus-per',
+                  'pre2plus-peri', 'pre2plus-poly', 'pre2plus-sur',
+                  'pre2plus-ultra', 'pre2plus-photo']
+# --- v1.7.0: 準2級プラス prefix video words (per tools/batch3-decisions.md) ---
+RUN_PRE2PLUS_VIDEO = {
+    'pre2plus-ab': ['abnormal', 'absorb', 'abstract'],
+    'pre2plus-ad': ['adopt', 'adjust', 'adapt'],
+    'pre2plus-bene': ['benefit', 'beneficial'],
+    'pre2plus-contra': ['contrast', 'contrary', 'controversial'],
+    'pre2plus-counter': ['counterattack', 'counterpart', 'counterbalance'],
+    'pre2plus-endo': ['endoskeleton', 'endoscope', 'endorphin'],
+    'pre2plus-eu': ['euphoria', 'euphemism', 'eulogy'],
+    'pre2plus-hyper': ['hyperactive', 'hyperlink', 'hypertension'],
+    'pre2plus-hypo': ['hypothermia', 'hypoglycemia', 'hypotension'],
+    'pre2plus-infra': ['infrastructure', 'infrared'],
+    'pre2plus-intro': ['introduce', 'introduction', 'introvert'],
+    'pre2plus-iso': ['isosceles', 'isotope'],
+    'pre2plus-mal': ['malfunction', 'malnutrition', 'malware'],
+    'pre2plus-ob': ['object', 'observe', 'oppose'],
+    'pre2plus-per': ['perfect', 'perform', 'persuade'],
+    'pre2plus-peri': ['period', 'perimeter'],
+    'pre2plus-poly': ['polygon', 'polyester', 'polytechnic'],
+    'pre2plus-sur': ['surface', 'survive', 'surpass'],
+    'pre2plus-ultra': ['ultraviolet', 'ultrasonic', 'ultramodern'],
+    'pre2plus-photo': ['photography', 'photocopy'],
+}
 # --- v1.5.0: 準2級 suffix video words (all Gemini-selected) ---
 RUN2_SUF_VIDEO = {
     'suf-ive': ['active', 'creative', 'expensive'],
@@ -157,7 +214,11 @@ WORD_FORM_EXCEPTIONS = {'mislead': ['misled'],
                         'modify': ['modified'],
                         'certify': ['certifies'],
                         'glorify': ['glorifies'],
-                        'electrify': ['electrified']}
+                        'electrify': ['electrified'],
+                        # v1.7.0 Batch 3: inflected-form example kept as
+                        # natural English (same type as the above):
+                        # occupy 'Boxes occupied most of the garage.'
+                        'occupy': ['occupied']}
 # run1 video words whose data how-phrase differs from the v3 script's
 # 分解図 how-phrase. In both cases the data how is built from the parts
 # (the app's how format), while the script paraphrases:
@@ -347,16 +408,16 @@ def main():
     suffixes = DATA.get('suffixes', [])
     by_id = {p['id']: p for p in prefixes}
     by_id.update({p['id']: p for p in suffixes})
-    check(len(prefixes) == 27, f'prefix count == 27 (got {len(prefixes)})')
+    check(len(prefixes) == 47, f'prefix count == 47 (got {len(prefixes)})')
     check(len(suffixes) == 22, f'suffix count == 22 (got {len(suffixes)})')
     check(len(set(by_id)) == len(prefixes) + len(suffixes),
           'pack ids unique across prefixes + suffixes')
-    check(DATA.get('meta', {}).get('version') == '1.6.0',
-          f"meta.version == 1.6.0 (got {DATA.get('meta', {}).get('version')!r})")
+    check(DATA.get('meta', {}).get('version') == '1.7.0',
+          f"meta.version == 1.7.0 (got {DATA.get('meta', {}).get('version')!r})")
     check(not any('stars' in p for p in prefixes + suffixes),
           'no pack carries a stars field (v1.6.0 star removal)')
-    check(DATA.get('meta', {}).get('gradeLabel') == '英検3級・準2級',
-          f"meta.gradeLabel == 英検3級・準2級 (got {DATA.get('meta', {}).get('gradeLabel')!r})")
+    check(DATA.get('meta', {}).get('gradeLabel') == '英検3級・準2級・準2級プラス',
+          f"meta.gradeLabel == 英検3級・準2級・準2級プラス (got {DATA.get('meta', {}).get('gradeLabel')!r})")
 
     # --- next chains ---
     def walk(start):
@@ -372,10 +433,12 @@ def main():
     check(walk('inter') == ['inter', 'down', 'a', 'under', 'pro', 'cent', 'up'],
           '3級 next chain == inter→down→a→under→pro→cent→up')
     check(walk('pre2-co') == PRE2_CHAIN, 'pre2 next chain == co→…→uni')
+    check(walk('pre2plus-ab') == PRE2PLUS_CHAIN, 'pre2plus next chain == ab→…→photo')
     check(walk('suf-ful') == SUF_CHAIN,
           'suffix next chain == ful→less→er-or→ly→y→ish→en→ness→ment→ous→ive→ity→al→ic→ate→ify→ize→ance→ant→ery→hood→ship')
     check(by_id['up']['next'] is None, '3級 chain end: up.next is null')
     check(by_id['pre2-uni']['next'] is None, 'pre2 chain end: uni.next is null')
+    check(by_id['pre2plus-photo']['next'] is None, 'pre2plus chain end: photo.next is null')
     check(by_id['suf-ous']['next'] == 'suf-ive', 'suffix chain continues: ous.next == suf-ive')
     check(by_id['suf-ship']['next'] is None, 'suffix chain end: ship.next is null')
 
@@ -500,6 +563,29 @@ def main():
     check(total_video + total_pre2_video == 78,
           f'grand total video words == 78 (got {total_video + total_pre2_video})')
 
+    # --- 準2級プラス structure (new in v1.7.0) ---
+    print('== 準2級プラス structure ==')
+    total_pre2plus = 0
+    total_pre2plus_video = 0
+    for pid in PRE2PLUS_CHAIN:
+        p = by_id[pid]
+        check(p.get('kind') == 'prefix',
+              f'{pid}: kind == prefix (got {p.get("kind")!r})')
+        check('stars' not in p,
+              f'{pid}: no stars field (v1.6.0 star removal)')
+        check(p.get('picto') == f'prefix-{pid}',
+              f'{pid}: picto == prefix-{pid} (got {p.get("picto")!r})')
+        check(picto_ok(p.get('picto', '')),
+              f'{pid}: prefix thumbnail prefix-{pid}.png exists')
+        check('examples' not in p, f'{pid}: prefix.examples removed')
+        n, v = structural_checks(p, EXPECTED_COUNTS_PRE2PLUS[pid],
+                                 VIDEO_COUNTS_PRE2PLUS[pid], 'pre2plus')
+        total_pre2plus += n
+        total_pre2plus_video += v
+    check(total_pre2plus == 314, f'pre2plus total words == 314 (got {total_pre2plus})')
+    check(total_pre2plus_video == 55,
+          f'pre2plus total video words == 55 (got {total_pre2plus_video})')
+
     # --- 3級 suffix structure (new in v1.4.0) + 準2級 suffixes (v1.5.0) ---
     print('== suffix structure ==')
     total_suf = 0
@@ -522,11 +608,11 @@ def main():
     check(total_suf == 492, f'suffix total words == 492 (got {total_suf})')
     check(total_suf_video == 65,
           f'suffix total video words == 65 (got {total_suf_video})')
-    check(total_words + total_pre2 + total_suf == 1053,
-          f'grand total words == 1053 (got {total_words + total_pre2 + total_suf})')
-    check(total_video + total_pre2_video + total_suf_video == 143,
-          f'grand total video words == 143 '
-          f'(got {total_video + total_pre2_video + total_suf_video})')
+    check(total_words + total_pre2 + total_pre2plus + total_suf == 1367,
+          f'grand total words == 1367 (got {total_words + total_pre2 + total_pre2plus + total_suf})')
+    check(total_video + total_pre2_video + total_pre2plus_video + total_suf_video == 198,
+          f'grand total video words == 198 '
+          f'(got {total_video + total_pre2_video + total_pre2plus_video + total_suf_video})')
 
     # --- v1.3.0 corpus fields: types, CSV join, coverage, byte-identity ---
     print('== v1.3.0 corpus (CEFR-J + NGSL) ==')
@@ -570,11 +656,11 @@ def main():
         if w.get('video'):
             n_v_cefr += has_c; n_v_ngsl += has_n
             n_v_both += has_c and has_n; n_v_neither += not has_c and not has_n
-    check((n_cefr, n_ngsl, n_both, n_neither) == (523, 291, 277, 516),
-          f'coverage all == CEFR 523 / NGSL 291 / both 277 / neither 516 '
+    check((n_cefr, n_ngsl, n_both, n_neither) == (593, 333, 317, 758),
+          f'coverage all == CEFR 593 / NGSL 333 / both 317 / neither 758 '
           f'(got {n_cefr} / {n_ngsl} / {n_both} / {n_neither})')
-    check((n_v_cefr, n_v_ngsl, n_v_both, n_v_neither) == (116, 78, 72, 21),
-          f'coverage video == CEFR 116 / NGSL 78 / both 72 / neither 21 '
+    check((n_v_cefr, n_v_ngsl, n_v_both, n_v_neither) == (140, 96, 90, 52),
+          f'coverage video == CEFR 140 / NGSL 96 / both 90 / neither 52 '
           f'(got {n_v_cefr} / {n_v_ngsl} / {n_v_both} / {n_v_neither})')
     check(f'CEFR {n_cefr}語' in note and f'NGSL {n_ngsl}語' in note
           and f'両方 {n_both}語' in note and f'どちらもなし {n_neither}語' in note,
@@ -589,33 +675,35 @@ def main():
         for pid, op in old120_by_id.items():
             check(strip_corpus(by_id.get(pid)) == op,
                   f'{pid}: byte-identical to v1.2.0 (ignoring corpus fields)')
-    # v1.6.0: all 49 packs are identical to v1.5.0 except the removed
-    # 'stars' field (exact otherwise, including corpus fields — the
-    # enrich join is deterministic). This proves the star removal
-    # touched nothing else.
-    ref150 = APP / 'tools' / 'data-v1.5.0.json'
-    if not ref150.exists():
-        check(False, 'v1.5.0 reference tools/data-v1.5.0.json missing')
+    # v1.7.0: the 49 pre-existing packs are byte-identical to v1.6.0
+    # (exact, including corpus fields). This proves the Batch 3 build
+    # touched nothing already built.
+    ref160 = APP / 'tools' / 'data-v1.6.0.json'
+    if not ref160.exists():
+        check(False, 'v1.6.0 reference tools/data-v1.6.0.json missing')
     else:
-        old150 = json.loads(ref150.read_text(encoding='utf-8'))
-        check(old150.get('meta', {}).get('version') == '1.5.0',
-              'reference data.json is v1.5.0')
-        old150_by_id = {p['id']: p for p in
-                        old150['prefixes'] + old150['suffixes']}
-        for pid, op in old150_by_id.items():
-            op_nostar = {k: v for k, v in op.items() if k != 'stars'}
-            check(by_id.get(pid) == op_nostar,
-                  f'{pid}: identical to v1.5.0 except stars removed')
-    # meta: version 1.6.0; source/verifyNote/corpusNote are the new
-    # v1.6.0 texts (corpusNote coverage numbers checked above).
-    check(DATA.get('meta', {}).get('version') == '1.6.0',
-          'meta.version == 1.6.0')
+        old160 = json.loads(ref160.read_text(encoding='utf-8'))
+        check(old160.get('meta', {}).get('version') == '1.6.0',
+              'reference data.json is v1.6.0')
+        old160_by_id = {p['id']: p for p in
+                        old160['prefixes'] + old160['suffixes']}
+        for pid, op in old160_by_id.items():
+            check(by_id.get(pid) == op,
+                  f'{pid}: identical to v1.6.0')
+    # meta: version 1.7.0; source/verifyNote/corpusNote are the new
+    # v1.7.0 texts (corpusNote coverage numbers checked above).
+    check(DATA.get('meta', {}).get('version') == '1.7.0',
+          'meta.version == 1.7.0')
     check('星システムを全面廃止' in DATA.get('meta', {}).get('verifyNote', ''),
           'meta.verifyNote records the star removal')
     check('準2級接尾辞拡張' in DATA.get('meta', {}).get('source', ''),
           'meta.source mentions the 準2級 suffix expansion')
     check('準2級接尾辞' in DATA.get('meta', {}).get('verifyNote', ''),
           'meta.verifyNote mentions the 準2級 suffix decisions')
+    check('準2級プラス接頭辞拡張' in DATA.get('meta', {}).get('source', ''),
+          'meta.source mentions the 準2級プラス prefix expansion')
+    check('準2級プラス接頭辞' in DATA.get('meta', {}).get('verifyNote', ''),
+          'meta.verifyNote mentions the 準2級プラス prefix decisions')
 
     # poster/train replacements (run2/run3 video words)
     check([w['word'] for w in by_id['pre2-post']['words'][:3]]
@@ -796,6 +884,28 @@ def main():
         check([w['word'] for w in video] == words,
               f'{pid}: video words == {words}')
         check(len(video) == 3, f'{pid}: 3 video words flagged')
+        check(all(w.get('picto') and picto_ok(w['picto']) for w in video),
+              f'{pid}: video pictograms exist')
+
+    # --- v1.7.0 準2級プラス prefix video words: dictionary-only ---
+    print('== 準2級プラス prefix video words (dictionary-only) ==')
+    notes.append('準2級プラス prefix video words verified against dictionaries '
+                 'only (no scripts/ASR exist yet for the Gemini-selected ones; '
+                 'the ab/ad/bene/contra/photo video words come from the v3 '
+                 'scripts); Eiken-grade re-check is owed at future video '
+                 'production.')
+    check([w['word'] for w in by_id['pre2plus-ab']['words'][:3]]
+          == ['abnormal', 'absorb', 'abstract'],
+          'pre2plus-ab video == abnormal/absorb/abstract (v3 script, fixed)')
+    check([w['word'] for w in by_id['pre2plus-photo']['words'][:2]]
+          == ['photography', 'photocopy'],
+          'pre2plus-photo video == photography/photocopy (v3 script, fixed)')
+    for pid, words in RUN_PRE2PLUS_VIDEO.items():
+        p = by_id[pid]
+        video = [w for w in p['words'] if w.get('video') is True]
+        check([w['word'] for w in video] == words,
+              f'{pid}: video words == {words}')
+        check(len(video) == len(words), f'{pid}: {len(words)} video words flagged')
         check(all(w.get('picto') and picto_ok(w['picto']) for w in video),
               f'{pid}: video pictograms exist')
 

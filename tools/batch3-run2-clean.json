@@ -1,0 +1,2159 @@
+[
+  {
+    "prefix": "hyper",
+    "video": [
+      {
+        "word": "hyperactive",
+        "meaning": "過度に活動的な",
+        "parts": [
+          {
+            "t": "hyper-",
+            "g": "過度に"
+          },
+          {
+            "t": "active",
+            "g": "活動的な"
+          }
+        ],
+        "how": "「過度に活動的な」→「過度に活動的な」",
+        "example": {
+          "en": "The child becomes hyperactive after eating too much sugar.",
+          "ja": "その子は砂糖をとりすぎると多動になる。"
+        },
+        "note": "条件付き：準2級プラス相当の一般語として選定"
+      },
+      {
+        "word": "hyperlink",
+        "meaning": "ハイパーリンク",
+        "parts": [
+          {
+            "t": "hyper-",
+            "g": "超えて"
+          },
+          {
+            "t": "link",
+            "g": "つなぐもの"
+          }
+        ],
+        "how": "「通常の枠を超えたつながり」→「ハイパーリンク」",
+        "example": {
+          "en": "Click the hyperlink to open the next page.",
+          "ja": "次のページを開くにはハイパーリンクをクリックしてください。"
+        },
+        "note": "条件付き：IT・Web用語として定着"
+      },
+      {
+        "word": "hypertension",
+        "meaning": "高血圧",
+        "parts": [
+          {
+            "t": "hyper-",
+            "g": "過度に"
+          },
+          {
+            "t": "tension",
+            "g": "緊張、圧力"
+          }
+        ],
+        "how": "「過度の圧力」→「高血圧」",
+        "example": {
+          "en": "Regular exercise helps prevent hypertension.",
+          "ja": "定期的な運動は高血圧の予防に役立つ。"
+        },
+        "note": "条件付き：医学寄りだが一般的"
+      }
+    ],
+    "added": [
+      {
+        "word": "hypermarket",
+        "meaning": "超大型スーパーマーケット",
+        "parts": [
+          {
+            "t": "hyper-",
+            "g": "超えて"
+          },
+          {
+            "t": "market",
+            "g": "市場"
+          }
+        ],
+        "how": "「市場を超えた巨大店舗」→「超大型スーパー」",
+        "example": {
+          "en": "They bought groceries at a suburban hypermarket.",
+          "ja": "彼らは郊外の超大型スーパーで食料品を買った。"
+        },
+        "note": ""
+      },
+      {
+        "word": "hypersonic",
+        "meaning": "極超音速の",
+        "parts": [
+          {
+            "t": "hyper-",
+            "g": "超えて"
+          },
+          {
+            "t": "sonic",
+            "g": "音速の"
+          }
+        ],
+        "how": "「音速を超えた」→「極超音速の」",
+        "example": {
+          "en": "The aircraft flew at hypersonic speeds.",
+          "ja": "その航空機は極超音速で飛行した。"
+        },
+        "note": ""
+      },
+      {
+        "word": "hyperbole",
+        "meaning": "誇張法",
+        "parts": [
+          {
+            "t": "hyper-",
+            "g": "超えて"
+          },
+          {
+            "t": "bole",
+            "g": "投げること"
+          }
+        ],
+        "how": "「度を越えて投げかけること」→「誇張法」",
+        "example": {
+          "en": "Saying I waited a century is an obvious hyperbole.",
+          "ja": "1世紀待ったと言うのは明らかな誇張法だ。"
+        },
+        "note": "抽象的でピクトグラム化が難しい"
+      },
+      {
+        "word": "hyperventilate",
+        "meaning": "過呼吸になる",
+        "parts": [
+          {
+            "t": "hyper-",
+            "g": "過度に"
+          },
+          {
+            "t": "ventilate",
+            "g": "換気する"
+          }
+        ],
+        "how": "「過度に換気する」→「過呼吸になる」",
+        "example": {
+          "en": "Try to breathe slowly so you do not hyperventilate.",
+          "ja": "過呼吸にならないようにゆっくり息をしてください。"
+        },
+        "note": ""
+      },
+      {
+        "word": "hypercritical",
+        "meaning": "過度に批判的な",
+        "parts": [
+          {
+            "t": "hyper-",
+            "g": "過度に"
+          },
+          {
+            "t": "critical",
+            "g": "批判的な"
+          }
+        ],
+        "how": "「過度に批判的な」→「過度に批判的な」",
+        "example": {
+          "en": "She can be hypercritical of her own work.",
+          "ja": "彼女は自分の作品に対して過度に批判的になることがある。"
+        },
+        "note": "抽象的で絵にしにくい"
+      },
+      {
+        "word": "hypersensitive",
+        "meaning": "過敏な",
+        "parts": [
+          {
+            "t": "hyper-",
+            "g": "過度に"
+          },
+          {
+            "t": "sensitive",
+            "g": "敏感な"
+          }
+        ],
+        "how": "「過度に敏感な」→「過敏な」",
+        "example": {
+          "en": "His skin is hypersensitive to sunlight.",
+          "ja": "彼の肌は日光に過敏だ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "hypertext",
+        "meaning": "ハイパーテキスト",
+        "parts": [
+          {
+            "t": "hyper-",
+            "g": "超えて"
+          },
+          {
+            "t": "text",
+            "g": "文章"
+          }
+        ],
+        "how": "「線形の枠を超えた文章」→「ハイパーテキスト」",
+        "example": {
+          "en": "Web pages are written using hypertext.",
+          "ja": "ウェブページはハイパーテキストを使って書かれている。"
+        },
+        "note": ""
+      },
+      {
+        "word": "hyperinflation",
+        "meaning": "超インフレ",
+        "parts": [
+          {
+            "t": "hyper-",
+            "g": "過度に"
+          },
+          {
+            "t": "inflation",
+            "g": "膨張、インフレ"
+          }
+        ],
+        "how": "「極度の物価膨張」→「超インフレ」",
+        "example": {
+          "en": "The country suffered from hyperinflation.",
+          "ja": "その国は超インフレに苦しんだ。"
+        },
+        "note": "グラフ等の抽象表現が必要"
+      },
+      {
+        "word": "hyperglycemia",
+        "meaning": "高血糖",
+        "parts": [
+          {
+            "t": "hyper-",
+            "g": "過度に"
+          },
+          {
+            "t": "glycemia",
+            "g": "血糖"
+          }
+        ],
+        "how": "「血糖が過剰な状態」→「高血糖」",
+        "example": {
+          "en": "Untreated diabetes can lead to hyperglycemia.",
+          "ja": "治療しないでおくと糖尿病は高血糖につながることがある。"
+        },
+        "note": "医学用語で絵にしにくい"
+      },
+      {
+        "word": "hyperthermia",
+        "meaning": "高体温症",
+        "parts": [
+          {
+            "t": "hyper-",
+            "g": "過度に"
+          },
+          {
+            "t": "thermia",
+            "g": "熱、体温"
+          }
+        ],
+        "how": "「体温が過度に高い状態」→「高体温症」",
+        "example": {
+          "en": "Drinking water helps prevent hyperthermia in summer.",
+          "ja": "水分補給は夏の高体温症の予防に役立つ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "hyperdrive",
+        "meaning": "超光速航法",
+        "parts": [
+          {
+            "t": "hyper-",
+            "g": "超えて"
+          },
+          {
+            "t": "drive",
+            "g": "推進"
+          }
+        ],
+        "how": "「限界を超えた推進」→「超光速航法」",
+        "example": {
+          "en": "The spaceship engaged its hyperdrive.",
+          "ja": "宇宙船は超光速航法を作動させた。"
+        },
+        "note": "SF寄りの語"
+      },
+      {
+        "word": "hyperextend",
+        "meaning": "過伸展させる",
+        "parts": [
+          {
+            "t": "hyper-",
+            "g": "過度に"
+          },
+          {
+            "t": "extend",
+            "g": "伸ばす"
+          }
+        ],
+        "how": "「過度に伸ばす」→「過伸展させる」",
+        "example": {
+          "en": "Be careful not to hyperextend your knee.",
+          "ja": "膝を伸ばしすぎないように気をつけて。"
+        },
+        "note": ""
+      },
+      {
+        "word": "hyperfocus",
+        "meaning": "過集中",
+        "parts": [
+          {
+            "t": "hyper-",
+            "g": "過度に"
+          },
+          {
+            "t": "focus",
+            "g": "集中"
+          }
+        ],
+        "how": "「過度の集中」→「過集中」",
+        "example": {
+          "en": "He can hyperfocus on a puzzle for hours.",
+          "ja": "彼は何時間もパズルに過集中できる。"
+        },
+        "note": "内面状態で絵にしにくい"
+      },
+      {
+        "word": "hyperrealistic",
+        "meaning": "超写実的な",
+        "parts": [
+          {
+            "t": "hyper-",
+            "g": "超えて"
+          },
+          {
+            "t": "realistic",
+            "g": "写実的な"
+          }
+        ],
+        "how": "「写実を超えた」→「超写実的な」",
+        "example": {
+          "en": "The painting looks hyperrealistic from a distance.",
+          "ja": "その絵は遠くから見ると超写実的に見える。"
+        },
+        "note": ""
+      },
+      {
+        "word": "hyperlocal",
+        "meaning": "超地域密着型の",
+        "parts": [
+          {
+            "t": "hyper-",
+            "g": "超えて"
+          },
+          {
+            "t": "local",
+            "g": "地域の"
+          }
+        ],
+        "how": "「極端に狭い地域に絞った」→「超地域密着型の」",
+        "example": {
+          "en": "The app provides hyperlocal weather alerts.",
+          "ja": "そのアプリは超地域密着型の気象警報を出す。"
+        },
+        "note": "抽象的で絵にしにくい"
+      },
+      {
+        "word": "hyperaware",
+        "meaning": "過度に意識している",
+        "parts": [
+          {
+            "t": "hyper-",
+            "g": "過度に"
+          },
+          {
+            "t": "aware",
+            "g": "気づいている"
+          }
+        ],
+        "how": "「過度に気づいている」→「過度に意識している」",
+        "example": {
+          "en": "She was hyperaware of everyone watching her.",
+          "ja": "彼女はみんなが自分を見ているのを過度に意識していた。"
+        },
+        "note": "抽象的で絵にしにくい"
+      },
+      {
+        "word": "hypervitaminosis",
+        "meaning": "ビタミン過剰症",
+        "parts": [
+          {
+            "t": "hyper-",
+            "g": "過度に"
+          },
+          {
+            "t": "vitaminosis",
+            "g": "ビタミン症"
+          }
+        ],
+        "how": "「ビタミンの過剰状態」→「ビタミン過剰症」",
+        "example": {
+          "en": "Taking too many supplements can cause hypervitaminosis.",
+          "ja": "サプリをとりすぎるとビタミン過剰症を起こすことがある。"
+        },
+        "note": "専門用語・絵にしにくい"
+      },
+      {
+        "word": "hyperbolic",
+        "meaning": "誇張的な",
+        "parts": [
+          {
+            "t": "hyper-",
+            "g": "超えて"
+          },
+          {
+            "t": "bolic",
+            "g": "投げる性質の"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "His speech was overly hyperbolic.",
+          "ja": "彼のスピーチは誇張が過ぎた。"
+        },
+        "note": "抽象的で絵にしにくい"
+      },
+      {
+        "word": "hypergrowth",
+        "meaning": "超急成長",
+        "parts": [
+          {
+            "t": "hyper-",
+            "g": "超えて"
+          },
+          {
+            "t": "growth",
+            "g": "成長"
+          }
+        ],
+        "how": "「通常の枠を超えた成長」→「超急成長」",
+        "example": {
+          "en": "The startup experienced hypergrowth in its second year.",
+          "ja": "そのスタートアップは2年目に超急成長を遂げた。"
+        },
+        "note": "抽象的で絵にしにくい"
+      },
+      {
+        "word": "hyperlinked",
+        "meaning": "ハイパーリンクでつながれた",
+        "parts": [
+          {
+            "t": "hyper-",
+            "g": "超えて"
+          },
+          {
+            "t": "linked",
+            "g": "つながれた"
+          }
+        ],
+        "how": "「リンクで結ばれた」→「ハイパーリンクでつながれた」",
+        "example": {
+          "en": "Key terms are hyperlinked to definitions.",
+          "ja": "重要語は定義にハイパーリンクされている。"
+        },
+        "note": ""
+      }
+    ]
+  },
+  {
+    "prefix": "hypo",
+    "video": [
+      {
+        "word": "hypothermia",
+        "meaning": "低体温症",
+        "parts": [
+          {
+            "t": "hypo-",
+            "g": "下に"
+          },
+          {
+            "t": "thermia",
+            "g": "熱、体温"
+          }
+        ],
+        "how": "「体温が下がった状態」→「低体温症」",
+        "example": {
+          "en": "Wet clothes increase the risk of hypothermia.",
+          "ja": "ぬれた服は低体温症のリスクを高める。"
+        },
+        "note": "条件付き：医学寄りだが一般語として定着"
+      },
+      {
+        "word": "hypoglycemia",
+        "meaning": "低血糖",
+        "parts": [
+          {
+            "t": "hypo-",
+            "g": "下に"
+          },
+          {
+            "t": "glycemia",
+            "g": "血糖"
+          }
+        ],
+        "how": "「血糖が下がった状態」→「低血糖」",
+        "example": {
+          "en": "Skipping meals can cause hypoglycemia.",
+          "ja": "食事を抜くと低血糖を起こすことがある。"
+        },
+        "note": "条件付き：準2級プラス確認は条件付き"
+      },
+      {
+        "word": "hypotension",
+        "meaning": "低血圧",
+        "parts": [
+          {
+            "t": "hypo-",
+            "g": "下に"
+          },
+          {
+            "t": "tension",
+            "g": "緊張、圧力"
+          }
+        ],
+        "how": "「圧力が低い状態」→「低血圧」",
+        "example": {
+          "en": "Dizziness can be a sign of hypotension.",
+          "ja": "めまいは低血圧のサインであることがある。"
+        },
+        "note": "条件付き：hypertensionの対語として理解しやすい"
+      }
+    ],
+    "added": [
+      {
+        "word": "hypodermic",
+        "meaning": "皮下の",
+        "parts": [
+          {
+            "t": "hypo-",
+            "g": "下に"
+          },
+          {
+            "t": "dermic",
+            "g": "皮膚の"
+          }
+        ],
+        "how": "「皮膚の下の」→「皮下の」",
+        "example": {
+          "en": "The nurse used a hypodermic needle.",
+          "ja": "看護師は皮下注射針を使った。"
+        },
+        "note": ""
+      },
+      {
+        "word": "hypoallergenic",
+        "meaning": "低アレルギー性の",
+        "parts": [
+          {
+            "t": "hypo-",
+            "g": "下に"
+          },
+          {
+            "t": "allergenic",
+            "g": "アレルギーを起こす"
+          }
+        ],
+        "how": "「アレルギーを起こしにくい」→「低アレルギー性の」",
+        "example": {
+          "en": "This detergent is hypoallergenic.",
+          "ja": "この洗剤は低アレルギー性だ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "hypothesis",
+        "meaning": "仮説",
+        "parts": [
+          {
+            "t": "hypo-",
+            "g": "下に"
+          },
+          {
+            "t": "thesis",
+            "g": "置くこと、命題"
+          }
+        ],
+        "how": "「前提として下に置くもの」→「仮説」",
+        "example": {
+          "en": "Scientists tested the hypothesis in the lab.",
+          "ja": "科学者たちは実験室でその仮説を検証した。"
+        },
+        "note": "抽象的で絵にしにくい"
+      },
+      {
+        "word": "hypothetical",
+        "meaning": "仮説上の",
+        "parts": [
+          {
+            "t": "hypo-",
+            "g": "下に"
+          },
+          {
+            "t": "thetical",
+            "g": "仮定の"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Let us consider a hypothetical situation.",
+          "ja": "仮説上の状況を考えてみよう。"
+        },
+        "note": "抽象的で絵にしにくい"
+      },
+      {
+        "word": "hypoxia",
+        "meaning": "低酸素症",
+        "parts": [
+          {
+            "t": "hyp-",
+            "g": "下に（hypo-の短縮形）"
+          },
+          {
+            "t": "oxia",
+            "g": "酸素"
+          }
+        ],
+        "how": "「酸素が不足した状態」→「低酸素症」",
+        "example": {
+          "en": "Climbers face hypoxia at extreme altitudes.",
+          "ja": "登山者は極限の高所で低酸素症に直面する。"
+        },
+        "note": "医学用語で絵にしにくい"
+      },
+      {
+        "word": "hypothyroid",
+        "meaning": "甲状腺機能低下の",
+        "parts": [
+          {
+            "t": "hypo-",
+            "g": "下に"
+          },
+          {
+            "t": "thyroid",
+            "g": "甲状腺"
+          }
+        ],
+        "how": "「甲状腺の働きが低下した」→「甲状腺機能低下の」",
+        "example": {
+          "en": "She takes medication for a hypothyroid condition.",
+          "ja": "彼女は甲状腺機能低下症の薬を飲んでいる。"
+        },
+        "note": "専門用語・絵にしにくい"
+      },
+      {
+        "word": "hypocenter",
+        "meaning": "震源",
+        "parts": [
+          {
+            "t": "hypo-",
+            "g": "下に"
+          },
+          {
+            "t": "center",
+            "g": "中心"
+          }
+        ],
+        "how": "「真下の中心」→「震源」",
+        "example": {
+          "en": "The hypocenter was located deep underground.",
+          "ja": "震源は地下深くに位置していた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "hypoactive",
+        "meaning": "活動低下の",
+        "parts": [
+          {
+            "t": "hypo-",
+            "g": "下に"
+          },
+          {
+            "t": "active",
+            "g": "活動的な"
+          }
+        ],
+        "how": "「活動が低下した」→「活動低下の」",
+        "example": {
+          "en": "The patient showed hypoactive reflexes.",
+          "ja": "その患者は反射の低下を示した。"
+        },
+        "note": "抽象的で絵にしにくい"
+      }
+    ]
+  },
+  {
+    "prefix": "infra",
+    "video": [
+      {
+        "word": "infrastructure",
+        "meaning": "社会基盤（インフラ）",
+        "parts": [
+          {
+            "t": "infra-",
+            "g": "下に"
+          },
+          {
+            "t": "structure",
+            "g": "構造"
+          }
+        ],
+        "how": "「社会の下を支える構造」→「社会基盤」",
+        "example": {
+          "en": "The city is investing in new infrastructure.",
+          "ja": "その市は新しい社会基盤に投資している。"
+        },
+        "note": "条件付き：準2級プラスレベルの頻出語として選定"
+      },
+      {
+        "word": "infrared",
+        "meaning": "赤外線の",
+        "parts": [
+          {
+            "t": "infra-",
+            "g": "下に"
+          },
+          {
+            "t": "red",
+            "g": "赤"
+          }
+        ],
+        "how": "「赤色の光より周波数（位置）が下の」→「赤外線の」",
+        "example": {
+          "en": "The camera uses infrared light to see in the dark.",
+          "ja": "そのカメラは暗闇で見るために赤外線を使う。"
+        },
+        "note": "条件付き：準2級プラス相当の一般科学語として選定"
+      }
+    ],
+    "added": [
+      {
+        "word": "infrasonic",
+        "meaning": "超低周波の",
+        "parts": [
+          {
+            "t": "infra-",
+            "g": "下に"
+          },
+          {
+            "t": "sonic",
+            "g": "音速・音の"
+          }
+        ],
+        "how": "「人間の可聴域より下の音の」→「超低周波の」",
+        "example": {
+          "en": "Elephants communicate using infrasonic sounds.",
+          "ja": "ゾウは超低周波の音を使って意思疎通をする。"
+        },
+        "note": ""
+      },
+      {
+        "word": "infrasound",
+        "meaning": "超低周波音",
+        "parts": [
+          {
+            "t": "infra-",
+            "g": "下に"
+          },
+          {
+            "t": "sound",
+            "g": "音"
+          }
+        ],
+        "how": "「聞こえる範囲より下の音」→「超低周波音」",
+        "example": {
+          "en": "Some animals can detect infrasound before earthquakes.",
+          "ja": "動物の中には地震の前に超低周波音を感知できるものがいる。"
+        },
+        "note": ""
+      },
+      {
+        "word": "infrastructural",
+        "meaning": "社会基盤の",
+        "parts": [
+          {
+            "t": "infra-",
+            "g": "下に"
+          },
+          {
+            "t": "structural",
+            "g": "構造の"
+          }
+        ],
+        "how": "「下を支える構造の」→「社会基盤の」",
+        "example": {
+          "en": "The region faces major infrastructural challenges.",
+          "ja": "その地域は大きなインフラ上の課題に直面している。"
+        },
+        "note": "抽象的で絵にしにくい（infrastructureと意味が近いが品詞違いのため参考収録）"
+      },
+      {
+        "word": "infraspecific",
+        "meaning": "種内の（生物学）",
+        "parts": [
+          {
+            "t": "infra-",
+            "g": "下位の"
+          },
+          {
+            "t": "specific",
+            "g": "種の"
+          }
+        ],
+        "how": "「種より下位の」→「種内の」",
+        "example": {
+          "en": "Researchers studied infraspecific variation in the plants.",
+          "ja": "研究者たちはその植物の種内変異を調べた。"
+        },
+        "note": "専門用語・絵にしにくい"
+      },
+      {
+        "word": "infrahuman",
+        "meaning": "人間以下の（進化上の）",
+        "parts": [
+          {
+            "t": "infra-",
+            "g": "下に"
+          },
+          {
+            "t": "human",
+            "g": "人間"
+          }
+        ],
+        "how": "「人間の段階より下の」→「人間以下の」",
+        "example": {
+          "en": "The study examined behavior in infrahuman primates.",
+          "ja": "その研究はヒト未満の霊長類の行動を調べた。"
+        },
+        "note": "やや専門的・絵にしにくい"
+      }
+    ]
+  },
+  {
+    "prefix": "intro",
+    "video": [
+      {
+        "word": "introduce",
+        "meaning": "紹介する",
+        "parts": [
+          {
+            "t": "intro-",
+            "g": "中に"
+          },
+          {
+            "t": "duce",
+            "g": "導く"
+          }
+        ],
+        "how": "「場や人の輪の中に導き入れる」→「紹介する」",
+        "example": {
+          "en": "Let me introduce my best friend to you.",
+          "ja": "私の親友をあなたに紹介させてください。"
+        },
+        "note": "条件付き：基本語だがintro-の代表例として選定"
+      },
+      {
+        "word": "introduction",
+        "meaning": "紹介、序論",
+        "parts": [
+          {
+            "t": "intro-",
+            "g": "中に"
+          },
+          {
+            "t": "duction",
+            "g": "導くこと"
+          }
+        ],
+        "how": "「中に導き入れること」→「紹介、序論」",
+        "example": {
+          "en": "Read the introduction before chapter one.",
+          "ja": "第1章の前に序論を読みなさい。"
+        },
+        "note": "条件付き：基本語。introduceと品詞違いのため用途を分けて絵にする必要あり"
+      },
+      {
+        "word": "introvert",
+        "meaning": "内向的な人",
+        "parts": [
+          {
+            "t": "intro-",
+            "g": "内部へ"
+          },
+          {
+            "t": "vert",
+            "g": "向ける"
+          }
+        ],
+        "how": "「意識を内部へ向ける人」→「内向的な人」",
+        "example": {
+          "en": "As an introvert, she enjoys quiet evenings at home.",
+          "ja": "内向的な性格なので、彼女は家で静かな夜を楽しむ。"
+        },
+        "note": "条件付き：準2級プラス相当の一般語として選定"
+      }
+    ],
+    "added": [
+      {
+        "word": "introverted",
+        "meaning": "内向的な",
+        "parts": [
+          {
+            "t": "intro-",
+            "g": "内部へ"
+          },
+          {
+            "t": "verted",
+            "g": "向けられた"
+          }
+        ],
+        "how": "「意識が内部へ向けられた」→「内向的な」",
+        "example": {
+          "en": "He is a quiet, introverted student.",
+          "ja": "彼は静かで内向的な生徒だ。"
+        },
+        "note": "introvertの形容詞形"
+      },
+      {
+        "word": "introversion",
+        "meaning": "内向性",
+        "parts": [
+          {
+            "t": "intro-",
+            "g": "内部へ"
+          },
+          {
+            "t": "version",
+            "g": "向けること"
+          }
+        ],
+        "how": "「内部へ向けること」→「内向性」",
+        "example": {
+          "en": "Introversion is often misunderstood as shyness.",
+          "ja": "内向性はしばしば内気さと誤解される。"
+        },
+        "note": "抽象的で絵にしにくい"
+      },
+      {
+        "word": "introspect",
+        "meaning": "内省する",
+        "parts": [
+          {
+            "t": "intro-",
+            "g": "内部へ"
+          },
+          {
+            "t": "spect",
+            "g": "見る"
+          }
+        ],
+        "how": "「自分の心の中を見る」→「内省する」",
+        "example": {
+          "en": "She took a moment to introspect after the meeting.",
+          "ja": "彼女は会議の後、少しの間自分を見つめ直した。"
+        },
+        "note": ""
+      },
+      {
+        "word": "introspection",
+        "meaning": "内省",
+        "parts": [
+          {
+            "t": "intro-",
+            "g": "内部へ"
+          },
+          {
+            "t": "spection",
+            "g": "見ること"
+          }
+        ],
+        "how": "「自分の心の中を見ること」→「内省」",
+        "example": {
+          "en": "Quiet walks help encourage introspection.",
+          "ja": "静かな散歩は内省を促すのに役立つ。"
+        },
+        "note": "抽象的で絵にしにくい"
+      },
+      {
+        "word": "introspective",
+        "meaning": "内省的な",
+        "parts": [
+          {
+            "t": "intro-",
+            "g": "内部へ"
+          },
+          {
+            "t": "spective",
+            "g": "見る性質の"
+          }
+        ],
+        "how": "「自分の心の中を見つめる性質の」→「内省的な」",
+        "example": {
+          "en": "The novel has an introspective tone.",
+          "ja": "その小説は内省的なトーンを持っている。"
+        },
+        "note": "抽象的で絵にしにくい"
+      },
+      {
+        "word": "introductory",
+        "meaning": "導入の、入門の",
+        "parts": [
+          {
+            "t": "intro-",
+            "g": "中に"
+          },
+          {
+            "t": "ductory",
+            "g": "導く"
+          }
+        ],
+        "how": "「中へ導くための」→「導入の、入門の」",
+        "example": {
+          "en": "This is an introductory course in physics.",
+          "ja": "これは物理学の入門コースです。"
+        },
+        "note": ""
+      },
+      {
+        "word": "introit",
+        "meaning": "入祭唱（キリスト教）",
+        "parts": [
+          {
+            "t": "intro-",
+            "g": "中に"
+          },
+          {
+            "t": "it",
+            "g": "行く"
+          }
+        ],
+        "how": "「祭壇へ入って行くときの歌」→「入祭唱」",
+        "example": {
+          "en": "The choir sang the introit as the service began.",
+          "ja": "礼拝が始まると聖歌隊が入祭唱を歌った。"
+        },
+        "note": "やや専門的・宗教用語"
+      },
+      {
+        "word": "introjection",
+        "meaning": "取り入れ（心理学）",
+        "parts": [
+          {
+            "t": "intro-",
+            "g": "中に"
+          },
+          {
+            "t": "jection",
+            "g": "投げること"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Psychologists study introjection in child development.",
+          "ja": "心理学者は子どもの発達における取り入れを研究する。"
+        },
+        "note": "専門用語・分解が直感的でないためhowはnull"
+      }
+    ]
+  },
+  {
+    "prefix": "iso",
+    "video": [
+      {
+        "word": "isosceles",
+        "meaning": "二等辺の",
+        "parts": [
+          {
+            "t": "iso-",
+            "g": "等しい"
+          },
+          {
+            "t": "sceles",
+            "g": "脚"
+          }
+        ],
+        "how": "「等しい脚を持つ」→「二等辺の」",
+        "example": {
+          "en": "An isosceles triangle has two equal sides.",
+          "ja": "二等辺三角形は2つの等しい辺を持つ。"
+        },
+        "note": "条件付き：数学用語だが中学・高校範囲の一般語"
+      },
+      {
+        "word": "isotope",
+        "meaning": "同位体",
+        "parts": [
+          {
+            "t": "iso-",
+            "g": "等しい"
+          },
+          {
+            "t": "tope",
+            "g": "場所"
+          }
+        ],
+        "how": "「周期表で同じ場所にあるもの」→「同位体」",
+        "example": {
+          "en": "Carbon-14 is a radioactive isotope.",
+          "ja": "炭素14は放射性同位体である。"
+        },
+        "note": "条件付き：化学用語だが一般教養語として選定"
+      }
+    ],
+    "added": [
+      {
+        "word": "isobar",
+        "meaning": "等圧線",
+        "parts": [
+          {
+            "t": "iso-",
+            "g": "等しい"
+          },
+          {
+            "t": "bar",
+            "g": "圧力・重さ"
+          }
+        ],
+        "how": "「等しい圧力を結んだ線」→「等圧線」",
+        "example": {
+          "en": "Weather maps show lines of equal pressure called isobars.",
+          "ja": "天気図には等圧線と呼ばれる等しい圧力の線が示されている。"
+        },
+        "note": "天気図で描けるためピクトグラム化しやすい"
+      },
+      {
+        "word": "isotherm",
+        "meaning": "等温線",
+        "parts": [
+          {
+            "t": "iso-",
+            "g": "等しい"
+          },
+          {
+            "t": "therm",
+            "g": "熱・温度"
+          }
+        ],
+        "how": "「等しい温度を結んだ線」→「等温線」",
+        "example": {
+          "en": "The map displays isotherms for January.",
+          "ja": "その地図は1月の等温線を示している。"
+        },
+        "note": ""
+      },
+      {
+        "word": "isometric",
+        "meaning": "等尺性の（等長性の）",
+        "parts": [
+          {
+            "t": "iso-",
+            "g": "等しい"
+          },
+          {
+            "t": "metric",
+            "g": "測る・寸法"
+          }
+        ],
+        "how": "「寸法が等しい」→「等尺性の」",
+        "example": {
+          "en": "Planks are a popular isometric exercise.",
+          "ja": "プランクは人気のあるアイソメトリック（等尺性）運動だ。"
+        },
+        "note": "やや抽象的・運動や図法の表現が必要"
+      },
+      {
+        "word": "isomer",
+        "meaning": "異性体",
+        "parts": [
+          {
+            "t": "iso-",
+            "g": "等しい"
+          },
+          {
+            "t": "mer",
+            "g": "部分"
+          }
+        ],
+        "how": "「等しい部分（原子構成）でできた別構造のもの」→「異性体」",
+        "example": {
+          "en": "Glucose and fructose are structural isomers.",
+          "ja": "グルコースとフルクトースは構造異性体である。"
+        },
+        "note": "化学用語で絵にしにくい"
+      },
+      {
+        "word": "isomorphism",
+        "meaning": "同型（写像）",
+        "parts": [
+          {
+            "t": "iso-",
+            "g": "等しい"
+          },
+          {
+            "t": "morph",
+            "g": "形"
+          },
+          {
+            "t": "-ism",
+            "g": "状態"
+          }
+        ],
+        "how": "「同じ形であること」→「同型」",
+        "example": {
+          "en": "The two graphs show a clear isomorphism.",
+          "ja": "その2つのグラフは明確な同型性を示している。"
+        },
+        "note": "専門用語・抽象的で絵にしにくい"
+      },
+      {
+        "word": "isotonic",
+        "meaning": "等張の",
+        "parts": [
+          {
+            "t": "iso-",
+            "g": "等しい"
+          },
+          {
+            "t": "tonic",
+            "g": "張力・濃度"
+          }
+        ],
+        "how": "「張力・浸透圧が等しい」→「等張の」",
+        "example": {
+          "en": "Athletes often drink isotonic sports drinks.",
+          "ja": "アスリートはよくアイソトニック（等張）スポーツドリンクを飲む。"
+        },
+        "note": ""
+      },
+      {
+        "word": "isochromatic",
+        "meaning": "等色の",
+        "parts": [
+          {
+            "t": "iso-",
+            "g": "等しい"
+          },
+          {
+            "t": "chromatic",
+            "g": "色の"
+          }
+        ],
+        "how": "「同じ色の」→「等色の」",
+        "example": {
+          "en": "The filter produces an isochromatic image.",
+          "ja": "そのフィルターは等色の画像を作り出す。"
+        },
+        "note": "専門的"
+      }
+    ]
+  },
+  {
+    "prefix": "mal",
+    "video": [
+      {
+        "word": "malfunction",
+        "meaning": "誤作動する、故障",
+        "parts": [
+          {
+            "t": "mal-",
+            "g": "悪い・うまくいかない"
+          },
+          {
+            "t": "function",
+            "g": "機能"
+          }
+        ],
+        "how": "「機能がうまく働かない」→「故障、誤作動」",
+        "example": {
+          "en": "The system stopped due to a sudden malfunction.",
+          "ja": "システムは突然の誤作動により停止した。"
+        },
+        "note": "条件付き：準2級プラス相当の一般語として選定"
+      },
+      {
+        "word": "malnutrition",
+        "meaning": "栄養失調",
+        "parts": [
+          {
+            "t": "mal-",
+            "g": "悪い"
+          },
+          {
+            "t": "nutrition",
+            "g": "栄養"
+          }
+        ],
+        "how": "「悪い栄養状態」→「栄養失調」",
+        "example": {
+          "en": "Many children suffer from malnutrition in poor areas.",
+          "ja": "貧しい地域では多くの子どもたちが栄養失調に苦しんでいる。"
+        },
+        "note": "条件付き：準2級プラス相当の社会・健康分野の一般語"
+      },
+      {
+        "word": "malware",
+        "meaning": "マルウェア（悪意のあるソフト）",
+        "parts": [
+          {
+            "t": "mal-",
+            "g": "悪い"
+          },
+          {
+            "t": "ware",
+            "g": "製品・ソフト"
+          }
+        ],
+        "how": "「悪意のあるソフト」→「マルウェア」",
+        "example": {
+          "en": "Do not open attachments that may contain malware.",
+          "ja": "マルウェアを含む可能性のある添付ファイルは開かないでください。"
+        },
+        "note": "条件付き：IT・一般語として定着"
+      }
+    ],
+    "added": [
+      {
+        "word": "malaria",
+        "meaning": "マラリア",
+        "parts": [
+          {
+            "t": "mal-",
+            "g": "悪い"
+          },
+          {
+            "t": "aria",
+            "g": "空気（イタリア語）"
+          }
+        ],
+        "how": "「悪い空気（が原因と考えられた病気）」→「マラリア」",
+        "example": {
+          "en": "Mosquitoes can spread malaria in tropical regions.",
+          "ja": "蚊は熱帯地域でマラリアを広げることがある。"
+        },
+        "note": ""
+      },
+      {
+        "word": "malpractice",
+        "meaning": "医療過誤、不正行為",
+        "parts": [
+          {
+            "t": "mal-",
+            "g": "悪い"
+          },
+          {
+            "t": "practice",
+            "g": "実行・業務"
+          }
+        ],
+        "how": "「悪い業務実行」→「過誤、不正行為」",
+        "example": {
+          "en": "The doctor was sued for medical malpractice.",
+          "ja": "その医師は医療過誤で訴えられた。"
+        },
+        "note": "やや抽象的"
+      },
+      {
+        "word": "maltreat",
+        "meaning": "虐待する、酷使する",
+        "parts": [
+          {
+            "t": "mal-",
+            "g": "悪く"
+          },
+          {
+            "t": "treat",
+            "g": "扱う"
+          }
+        ],
+        "how": "「悪く扱う」→「虐待する」",
+        "example": {
+          "en": "It is illegal to maltreat animals.",
+          "ja": "動物を虐待することは違法である。"
+        },
+        "note": ""
+      },
+      {
+        "word": "maltreatment",
+        "meaning": "虐待",
+        "parts": [
+          {
+            "t": "mal-",
+            "g": "悪く"
+          },
+          {
+            "t": "treatment",
+            "g": "扱い"
+          }
+        ],
+        "how": "「悪い扱い」→「虐待」",
+        "example": {
+          "en": "The report exposed maltreatment in the facility.",
+          "ja": "その報告書は施設内での虐待を暴いた。"
+        },
+        "note": "maltreatの名詞形"
+      },
+      {
+        "word": "malicious",
+        "meaning": "悪意のある",
+        "parts": [
+          {
+            "t": "mal-",
+            "g": "悪い"
+          },
+          {
+            "t": "icious",
+            "g": "～に満ちた"
+          }
+        ],
+        "how": "「悪意に満ちた」→「悪意のある」",
+        "example": {
+          "en": "He spread malicious rumors about his coworker.",
+          "ja": "彼は同僚について悪意のあるうわさを広めた。"
+        },
+        "note": "抽象的で絵にしにくい"
+      },
+      {
+        "word": "malice",
+        "meaning": "悪意",
+        "parts": [
+          {
+            "t": "mal-",
+            "g": "悪い"
+          },
+          {
+            "t": "ice",
+            "g": "性質"
+          }
+        ],
+        "how": "「悪い性質・心」→「悪意」",
+        "example": {
+          "en": "She spoke without malice.",
+          "ja": "彼女は悪意なく話した。"
+        },
+        "note": "抽象的で絵にしにくい"
+      },
+      {
+        "word": "malignant",
+        "meaning": "悪性の",
+        "parts": [
+          {
+            "t": "mal-",
+            "g": "悪い"
+          },
+          {
+            "t": "ignant",
+            "g": "生まれる（ラテン語 gigni）"
+          }
+        ],
+        "how": "「悪く生じる」→「悪性の」",
+        "example": {
+          "en": "The test showed that the tumor was malignant.",
+          "ja": "検査の結果、その腫瘍は悪性であることが分かった。"
+        },
+        "note": "医学用語で絵にしにくい"
+      },
+      {
+        "word": "malady",
+        "meaning": "病気、弊害",
+        "parts": [
+          {
+            "t": "mal-",
+            "g": "悪い"
+          },
+          {
+            "t": "ady",
+            "g": "状態"
+          }
+        ],
+        "how": "「悪い状態」→「病気」",
+        "example": {
+          "en": "The old man suffered from a rare malady.",
+          "ja": "その老人は珍しい病気に苦しんでいた。"
+        },
+        "note": "やや文語的・抽象的"
+      },
+      {
+        "word": "malcontent",
+        "meaning": "不満分子、不平家",
+        "parts": [
+          {
+            "t": "mal-",
+            "g": "悪い"
+          },
+          {
+            "t": "content",
+            "g": "満足した"
+          }
+        ],
+        "how": "「満足できていない人」→「不満分子」",
+        "example": {
+          "en": "A few malcontents opposed the new policy.",
+          "ja": "数人の不満分子が新しい方針に反対した。"
+        },
+        "note": ""
+      },
+      {
+        "word": "malformed",
+        "meaning": "奇形の、形のゆがんだ",
+        "parts": [
+          {
+            "t": "mal-",
+            "g": "悪く"
+          },
+          {
+            "t": "formed",
+            "g": "形作られた"
+          }
+        ],
+        "how": "「悪く形作られた」→「形のゆがんだ」",
+        "example": {
+          "en": "The vase had a malformed handle.",
+          "ja": "その花瓶は取っ手の形がいびつだった。"
+        },
+        "note": ""
+      },
+      {
+        "word": "maladjustment",
+        "meaning": "不適応",
+        "parts": [
+          {
+            "t": "mal-",
+            "g": "悪く"
+          },
+          {
+            "t": "adjustment",
+            "g": "適応"
+          }
+        ],
+        "how": "「うまく適応できないこと」→「不適応」",
+        "example": {
+          "en": "Moving often can cause social maladjustment.",
+          "ja": "引っ越しが多いと社会的不適応を引き起こすことがある。"
+        },
+        "note": "抽象的で絵にしにくい"
+      },
+      {
+        "word": "malodorous",
+        "meaning": "悪臭のする",
+        "parts": [
+          {
+            "t": "mal-",
+            "g": "悪い"
+          },
+          {
+            "t": "odor",
+            "g": "におい"
+          },
+          {
+            "t": "-ous",
+            "g": "～の多い"
+          }
+        ],
+        "how": "「悪いにおいのする」→「悪臭のする」",
+        "example": {
+          "en": "A malodorous smell came from the trash bin.",
+          "ja": "ゴミ箱から悪臭が漂っていた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "malefactor",
+        "meaning": "悪人、犯罪者",
+        "parts": [
+          {
+            "t": "male-",
+            "g": "悪く"
+          },
+          {
+            "t": "factor",
+            "g": "行う人"
+          }
+        ],
+        "how": "「悪事を行う人」→「悪人、犯罪者」",
+        "example": {
+          "en": "The police arrested the malefactor.",
+          "ja": "警察はその悪人を逮捕した。"
+        },
+        "note": "やや文語的"
+      },
+      {
+        "word": "malevolent",
+        "meaning": "悪意に満ちた",
+        "parts": [
+          {
+            "t": "male-",
+            "g": "悪く"
+          },
+          {
+            "t": "volent",
+            "g": "望む"
+          }
+        ],
+        "how": "「悪いことを望む」→「悪意に満ちた」",
+        "example": {
+          "en": "The villain gave a malevolent smile.",
+          "ja": "悪役は悪意に満ちた笑みを浮かべた。"
+        },
+        "note": "抽象的で絵にしにくい"
+      },
+      {
+        "word": "malign",
+        "meaning": "中傷する",
+        "parts": [
+          {
+            "t": "mal-",
+            "g": "悪い"
+          },
+          {
+            "t": "ign",
+            "g": "生まれる（ラテン語 gigni）"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "He tried to malign his opponent during the debate.",
+          "ja": "彼は討論中に対戦相手を中傷しようとした。"
+        },
+        "note": "抽象的・分解が見えにくいためhowはnull"
+      },
+      {
+        "word": "malnourished",
+        "meaning": "栄養不良の",
+        "parts": [
+          {
+            "t": "mal-",
+            "g": "悪い"
+          },
+          {
+            "t": "nourished",
+            "g": "栄養を与えられた"
+          }
+        ],
+        "how": "「栄養状態が悪い」→「栄養不良の」",
+        "example": {
+          "en": "The stray dog looked thin and malnourished.",
+          "ja": "その野良犬はやせて栄養不良に見えた。"
+        },
+        "note": "malnutritionの関連形容詞形"
+      },
+      {
+        "word": "malfeasance",
+        "meaning": "不正行為（特に公職の）",
+        "parts": [
+          {
+            "t": "mal-",
+            "g": "悪い"
+          },
+          {
+            "t": "feasance",
+            "g": "遂行"
+          }
+        ],
+        "how": "「悪い遂行」→「不正行為」",
+        "example": {
+          "en": "The official resigned over allegations of malfeasance.",
+          "ja": "その当局者は不正行為の疑惑で辞任した。"
+        },
+        "note": "法律・報道用語で絵にしにくい"
+      },
+      {
+        "word": "malediction",
+        "meaning": "呪い、悪口",
+        "parts": [
+          {
+            "t": "male-",
+            "g": "悪く"
+          },
+          {
+            "t": "diction",
+            "g": "言葉・言うこと"
+          }
+        ],
+        "how": "「悪いことを言うこと」→「呪い、悪口」",
+        "example": {
+          "en": "She muttered a malediction under her breath.",
+          "ja": "彼女は小声で呪いの言葉をつぶやいた。"
+        },
+        "note": "やや文語的"
+      },
+      {
+        "word": "malapropos",
+        "meaning": "場違いな",
+        "parts": [
+          {
+            "t": "mal-",
+            "g": "悪い"
+          },
+          {
+            "t": "apropos",
+            "g": "適切な"
+          }
+        ],
+        "how": "「適切さに欠けた」→「場違いな」",
+        "example": {
+          "en": "His joke was completely malapropos at the funeral.",
+          "ja": "彼の冗談は葬儀では完全に場違いだった。"
+        },
+        "note": "抽象的で絵にしにくい"
+      },
+      {
+        "word": "malformation",
+        "meaning": "奇形、形成不全",
+        "parts": [
+          {
+            "t": "mal-",
+            "g": "悪い"
+          },
+          {
+            "t": "formation",
+            "g": "形成"
+          }
+        ],
+        "how": "「悪い形成」→「形成不全」",
+        "example": {
+          "en": "The scan detected a slight malformation in the bone.",
+          "ja": "スキャンで骨にわずかな形成不全が見つかった。"
+        },
+        "note": "malformedの名詞形・医学寄り"
+      }
+    ]
+  },
+  {
+    "prefix": "ob",
+    "video": [
+      {
+        "word": "object",
+        "meaning": "物体",
+        "parts": [
+          {
+            "t": "ob-",
+            "g": "向かって、前に"
+          },
+          {
+            "t": "ject",
+            "g": "投げる"
+          }
+        ],
+        "how": "「目の前に投げ出されたもの」→「物体」",
+        "example": {
+          "en": "There is a strange object on the table.",
+          "ja": "テーブルの上に奇妙な物体がある。"
+        },
+        "note": "条件付き：準2級プラス相当の基本語として選定"
+      },
+      {
+        "word": "observe",
+        "meaning": "観察する",
+        "parts": [
+          {
+            "t": "ob-",
+            "g": "向かって、前に"
+          },
+          {
+            "t": "serve",
+            "g": "守る、見守る"
+          }
+        ],
+        "how": "「向き合ってよく見守る」→「観察する」",
+        "example": {
+          "en": "Scientists observe birds in the forest.",
+          "ja": "科学者たちは森で鳥を観察する。"
+        },
+        "note": "条件付き：準2級プラス相当の一般語として選定"
+      },
+      {
+        "word": "oppose",
+        "meaning": "反対する",
+        "parts": [
+          {
+            "t": "op-",
+            "g": "向かって、反対に（ob-の同化形）"
+          },
+          {
+            "t": "pose",
+            "g": "置く"
+          }
+        ],
+        "how": "「真正面に立ちはだかって置く」→「反対する」",
+        "example": {
+          "en": "Many residents oppose the new highway plan.",
+          "ja": "多くの住民が新しい高速道路計画に反対している。"
+        },
+        "note": "条件付き：同化形（op-）の代表例として選定"
+      }
+    ],
+    "added": [
+      {
+        "word": "obstacle",
+        "meaning": "障害、障害物",
+        "parts": [
+          {
+            "t": "ob-",
+            "g": "前に、反対に"
+          },
+          {
+            "t": "stacle",
+            "g": "立つもの"
+          }
+        ],
+        "how": "「行く手を遮って立つもの」→「障害物」",
+        "example": {
+          "en": "A fallen tree blocked the road as an obstacle.",
+          "ja": "倒木が障害物となって道をふさいだ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "obtain",
+        "meaning": "得る、手に入れる",
+        "parts": [
+          {
+            "t": "ob-",
+            "g": "向かって"
+          },
+          {
+            "t": "tain",
+            "g": "保つ、つかむ"
+          }
+        ],
+        "how": "「手を伸ばしてつかみ取る」→「手に入れる」",
+        "example": {
+          "en": "You can obtain a ticket at the station.",
+          "ja": "駅でチケットを手に入れることができる。"
+        },
+        "note": ""
+      },
+      {
+        "word": "occur",
+        "meaning": "起こる、生じる",
+        "parts": [
+          {
+            "t": "oc-",
+            "g": "向かって（ob-の同化形）"
+          },
+          {
+            "t": "cur",
+            "g": "走る"
+          }
+        ],
+        "how": "「目の前に走り出てくる」→「起こる」",
+        "example": {
+          "en": "Earthquakes can occur without warning.",
+          "ja": "地震は前触れなく起こることがある。"
+        },
+        "note": "抽象的・出来事の表現が必要"
+      },
+      {
+        "word": "offend",
+        "meaning": "怒らせる、感情を害する",
+        "parts": [
+          {
+            "t": "of-",
+            "g": "向かって、ぶつけて（ob-の同化形）"
+          },
+          {
+            "t": "fend",
+            "g": "打つ、撃つ"
+          }
+        ],
+        "how": "「ぶつかって傷つける」→「感情を害する」",
+        "example": {
+          "en": "I did not mean to offend you.",
+          "ja": "あなたを怒らせるつもりはありませんでした。"
+        },
+        "note": "内面・人間関係の抽象表現"
+      },
+      {
+        "word": "obvious",
+        "meaning": "明らかな、明白な",
+        "parts": [
+          {
+            "t": "ob-",
+            "g": "前に、向かって"
+          },
+          {
+            "t": "vious",
+            "g": "道"
+          }
+        ],
+        "how": "「道の真正面にあって目に入る」→「明らかな」",
+        "example": {
+          "en": "The answer was obvious to everyone.",
+          "ja": "その答えは誰の目にも明らかだった。"
+        },
+        "note": "抽象的で絵にしにくい"
+      },
+      {
+        "word": "occupy",
+        "meaning": "占める、占領する",
+        "parts": [
+          {
+            "t": "oc-",
+            "g": "向かって（ob-の同化形）"
+          },
+          {
+            "t": "cupy",
+            "g": "つかむ、取る"
+          }
+        ],
+        "how": "「場所を押さえて取る」→「占める」",
+        "example": {
+          "en": "Boxes occupied most of the garage.",
+          "ja": "箱がガレージの大部分を占めていた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "offer",
+        "meaning": "提供する、申し出る",
+        "parts": [
+          {
+            "t": "of-",
+            "g": "向かって（ob-の同化形）"
+          },
+          {
+            "t": "fer",
+            "g": "運ぶ"
+          }
+        ],
+        "how": "「相手に向かって差し出す」→「申し出る」",
+        "example": {
+          "en": "She offered me a cup of tea.",
+          "ja": "彼女は私に紅茶を一杯出してくれた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "omit",
+        "meaning": "省く、省略する",
+        "parts": [
+          {
+            "t": "o-",
+            "g": "離れて・外へ（ob-系の短縮）"
+          },
+          {
+            "t": "mit",
+            "g": "送る、放つ"
+          }
+        ],
+        "how": "「脇へ送り出す」→「省く」",
+        "example": {
+          "en": "Do not omit your name on the form.",
+          "ja": "用紙に名前を書き忘れないでください。"
+        },
+        "note": "分解の短縮形がやや見えにくい"
+      },
+      {
+        "word": "oblige",
+        "meaning": "義務づける、喜ばせる",
+        "parts": [
+          {
+            "t": "ob-",
+            "g": "向かって、縛りつけて"
+          },
+          {
+            "t": "lige",
+            "g": "結ぶ"
+          }
+        ],
+        "how": "「縛りつけて従わせる」→「義務づける」",
+        "example": {
+          "en": "Passengers are obliged to wear seatbelts.",
+          "ja": "乗客はシートベルトを着用する義務がある。"
+        },
+        "note": "抽象的で絵にしにくい"
+      },
+      {
+        "word": "obscure",
+        "meaning": "あいまいな、目立たない",
+        "parts": [
+          {
+            "t": "ob-",
+            "g": "覆って（上に）"
+          },
+          {
+            "t": "scure",
+            "g": "覆われた・暗い"
+          }
+        ],
+        "how": "「すっかり覆い隠す」→「あいまいな」",
+        "example": {
+          "en": "Fog obscured the mountain peak.",
+          "ja": "霧が山頂を覆い隠した。"
+        },
+        "note": ""
+      },
+      {
+        "word": "obstruct",
+        "meaning": "ふさぐ、妨げる",
+        "parts": [
+          {
+            "t": "ob-",
+            "g": "前に、反対に"
+          },
+          {
+            "t": "struct",
+            "g": "建てる、積む"
+          }
+        ],
+        "how": "「行く手に壁を築く」→「ふさぐ」",
+        "example": {
+          "en": "Parked cars obstructed the narrow lane.",
+          "ja": "駐車された車が狭い路地をふさいでいた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "opportunity",
+        "meaning": "機会",
+        "parts": [
+          {
+            "t": "op-",
+            "g": "向かって（ob-の同化形）"
+          },
+          {
+            "t": "portunity",
+            "g": "港・風向き"
+          }
+        ],
+        "how": "「港へ吹き込む好都合な風」→「機会」",
+        "example": {
+          "en": "This trip is a great opportunity to practice English.",
+          "ja": "この旅行は英語を練習する絶好の機会だ。"
+        },
+        "note": "抽象的で絵にしにくい"
+      },
+      {
+        "word": "oppress",
+        "meaning": "抑圧する",
+        "parts": [
+          {
+            "t": "op-",
+            "g": "向かって、下に（ob-の同化形）"
+          },
+          {
+            "t": "press",
+            "g": "押す"
+          }
+        ],
+        "how": "「上から強く押しつける」→「抑圧する」",
+        "example": {
+          "en": "The regime oppressed peaceful protesters.",
+          "ja": "その体制は平和的な抗議者たちを抑圧した。"
+        },
+        "note": ""
+      },
+      {
+        "word": "obligatory",
+        "meaning": "義務的な",
+        "parts": [
+          {
+            "t": "ob-",
+            "g": "縛りつけて"
+          },
+          {
+            "t": "ligatory",
+            "g": "結ぶ"
+          }
+        ],
+        "how": "「結びつけて拘束する」→「義務的な」",
+        "example": {
+          "en": "Attendance is obligatory for all members.",
+          "ja": "出席は全会員に義務付けられている。"
+        },
+        "note": "obligeの関連語・抽象的"
+      },
+      {
+        "word": "obsession",
+        "meaning": "強迫観念、執着",
+        "parts": [
+          {
+            "t": "ob-",
+            "g": "取り囲んで"
+          },
+          {
+            "t": "session",
+            "g": "座ること"
+          }
+        ],
+        "how": "「頭の中に取りついて離れないこと」→「執着」",
+        "example": {
+          "en": "His obsession with rare coins lasted for years.",
+          "ja": "彼の希少コインへの執着は何年も続いた。"
+        },
+        "note": "内面・抽象的で絵にしにくい"
+      },
+      {
+        "word": "offense",
+        "meaning": "違反、犯罪、不快感",
+        "parts": [
+          {
+            "t": "of-",
+            "g": "向かって（ob-の同化形）"
+          },
+          {
+            "t": "fense",
+            "g": "打つこと"
+          }
+        ],
+        "how": "「ぶつかること・侵害」→「違反、不快感」",
+        "example": {
+          "en": "Parking here is a minor offense.",
+          "ja": "ここに駐車するのは軽微な違反だ。"
+        },
+        "note": "offendと意味が重なりやすい点に注意"
+      },
+      {
+        "word": "occurrence",
+        "meaning": "発生、出来事",
+        "parts": [
+          {
+            "t": "oc-",
+            "g": "向かって（ob-の同化形）"
+          },
+          {
+            "t": "currence",
+            "g": "走ること"
+          }
+        ],
+        "how": "「目の前に現れること」→「発生」",
+        "example": {
+          "en": "Power outages are a common occurrence in storms.",
+          "ja": "停電は嵐の際にはよくある出来事だ。"
+        },
+        "note": "occurと意味が近い"
+      },
+      {
+        "word": "oblivious",
+        "meaning": "気づかない、忘れている",
+        "parts": [
+          {
+            "t": "ob-",
+            "g": "覆って"
+          },
+          {
+            "t": "livious",
+            "g": "滑らかな・消える"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "She remained oblivious to the noise outside.",
+          "ja": "彼女は外の騒音に気づかないままだった。"
+        },
+        "note": "内面状態で絵にしにくい。語源はラテン語 oblivisci（忘れる）由来で、ob-＋livious の切り分けは不確か"
+      }
+    ]
+  }
+]

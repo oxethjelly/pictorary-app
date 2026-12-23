@@ -1,6 +1,10 @@
 #!/usr/bin/env node
 /* Pictorary v1.5.0 — headless-Chromium E2E check via CDP (pure Node, no deps).
  *
+ * v1.7.0: 20 new 準2級プラス prefix packs (Batch 3) — home now has
+ * 69 cards (47 prefix + 22 suffix), 1367 words total, plus the
+ * pre2plus-ab -> ... -> pre2plus-photo chain and the photo chain end.
+ *
  * v1.6.0: star difficulty system removed entirely (user decision
  * 2026-12-23 「星はなくそう」). No pack carries a 'stars' field;
  * no ★/☆ appears in the UI on any screen; the star legend is gone.
@@ -18,13 +22,16 @@
  *         node tools/e2e_check.mjs [http://localhost:8000/]
  * Screenshots -> tools/e2e-shots/*.png ; exits non-zero on any failure.
  *
- * Flow: home (49 cards: 27 prefix + 22 suffix, 1053 words) ->
+ * Flow: home (69 cards: 47 prefix + 22 suffix, 1367 words) ->
  * prefix page pre2-co (23 rows, 3 video badges, vocab-only video card)
  * + pre2-en (22 rows, 2 video badges) + inter (3級 video card has both
  * playlists) -> suffix page suf-ful (22 rows, 3 video badges) -> word page
  * (video word + added word, word.examples) -> new suffix page suf-ive
  * (23 rows, 3 video badges, next suf-ity) -> word page electricity
  * (video word, promoted from added) -> suffix page suf-ship (chain end,
+ * no next button) -> new prefix page pre2plus-ab (19 rows, 3 video
+ * badges, next pre2plus-ad) -> word page abnormal (video word, B1) ->
+ * prefix page pre2plus-photo (21 rows, 2 video badges, chain end,
  * no next button) -> quiz on pre2-co (6 questions,
  * 4 choices each, sampled from all words) -> progress save/restore ->
  * settings export/import -> mobile 390px overflow check.
@@ -121,8 +128,8 @@ async function main() {
     await sleep(1200);
 
     // ---- home ----
-    check(await evalJs(`document.querySelectorAll('.prefix-card').length === 49`), 'home: 49 pack cards (27 prefix + 22 suffix)');
-    check(await evalJs(`document.querySelectorAll('.p-thumb').length === 49`), 'home: 49 thumbnails');
+    check(await evalJs(`document.querySelectorAll('.prefix-card').length === 69`), 'home: 69 pack cards (47 prefix + 22 suffix)');
+    check(await evalJs(`document.querySelectorAll('.p-thumb').length === 69`), 'home: 69 thumbnails');
     check(await evalJs(`[...document.querySelectorAll('.p-thumb')].every(i => i.complete && i.naturalWidth > 0)`), 'home: all thumbnails loaded');
     check(await evalJs(`[...document.querySelectorAll('h2')].map(h => h.textContent).filter(t => t === '接頭辞' || t === '接尾辞').join(',') === '接頭辞,接尾辞'`), 'home: 接頭辞 + 接尾辞 sections');
     check(await evalJs(`document.querySelectorAll('.grade-heading').length === 0`), 'home: no grade headings (star removal)');
@@ -133,16 +140,18 @@ async function main() {
     check(await evalJs(`document.querySelectorAll('h2').length === 2`), 'home: exactly 2 section headings (接頭辞 / 接尾辞)');
     check(await evalJs(`!/(英検|3級|準2級)/.test(document.body.innerText)`), 'home: no grade-label text in UI');
     check(await evalJs(`document.title === 'Pictorary — ピクトグラムで覚える単語帳'`), 'home: title has no grade label');
-    check(await evalJs(`document.getElementById('footer-count')?.textContent.includes('接頭辞27つ・接尾辞22つ／1053語')`), 'home: footer count, no grade label');
+    check(await evalJs(`document.getElementById('footer-count')?.textContent.includes('接頭辞47つ・接尾辞22つ／1367語')`), 'home: footer count, no grade label');
     check(await evalJs(`document.body.innerText.includes('今日の3分をはじめる')`), 'home: start button present');
-    check(await evalJs(`document.body.innerText.includes('覚えた単語 0/1053')`), 'home: progress 0/1053 initially');
+    check(await evalJs(`document.body.innerText.includes('覚えた単語 0/1367')`), 'home: progress 0/1367 initially');
     check(await evalJs(`document.body.innerText.includes('覚えた 0/23')`), 'home: inter card count 0/23');
     check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'pre2-co')?.textContent.includes('覚えた 0/23')`), 'home: pre2-co card count 0/23');
     check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'pre2-with')?.textContent.includes('覚えた 0/5')`), 'home: pre2-with card count 0/5');
+    check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'pre2plus-ab')?.textContent.includes('覚えた 0/19')`), 'home: pre2plus-ab card count 0/19');
+    check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'pre2plus-photo')?.textContent.includes('覚えた 0/21')`), 'home: pre2plus-photo card count 0/21');
     check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'suf-ful')?.textContent.includes('覚えた 0/22')`), 'home: suf-ful card count 0/22');
     check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'suf-ive')?.textContent.includes('覚えた 0/23')`), 'home: suf-ive card count 0/23');
     check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'suf-ship')?.textContent.includes('覚えた 0/23')`), 'home: suf-ship card count 0/23');
-    check(await evalJs(`document.getElementById('footer-count')?.textContent.includes('1053語')`), 'home: footer count 1053');
+    check(await evalJs(`document.getElementById('footer-count')?.textContent.includes('1367語')`), 'home: footer count 1367');
     await shot('01-home-desktop.png');
 
     // ---- prefix page (pre2-co, 23 words, 3 video badges) ----
@@ -267,6 +276,52 @@ async function main() {
     check((await click(`[data-act="prefix"][data-arg="suf-ous"]`)) === 'clicked', 'click suf-ous card');
     await sleep(300);
     check(await evalJs(`document.querySelector('[data-act="prefix"][data-arg="suf-ive"]')?.textContent.includes('つぎ：-ive')`), 'suffix suf-ous: next button goes to suf-ive (new chain link)');
+
+    // ---- new prefix page (pre2plus-ab, 19 words, 3 video badges) ----
+    check((await click(`[data-act="home"]`)) === 'clicked', 'back home before pre2plus-ab');
+    await sleep(300);
+    check((await click(`[data-act="prefix"][data-arg="pre2plus-ab"]`)) === 'clicked', 'click pre2plus-ab card');
+    await sleep(300);
+    check(await evalJs(`document.querySelector('.tree-chip')?.textContent.includes('ab-')`), 'prefix pre2plus-ab: tree chip ab-');
+    check(await evalJs(`document.querySelectorAll('.word-row').length === 19`), 'prefix pre2plus-ab: 19 word rows');
+    check(await evalJs(`document.querySelectorAll('.video-badge').length === 3`), 'prefix pre2plus-ab: exactly 3 video badges');
+    check(await evalJs(`document.body.innerText.includes('1つの語源で、19つの単語が覚えられます。')`), 'prefix pre2plus-ab: closing line present');
+    check(await evalJs(`!document.body.innerText.includes('まとめ長編プレイリスト')`), 'prefix pre2plus-ab: no 3級 compilation playlist link (non-3級 pack shows vocab-only card)');
+    check(await evalJs(`document.body.innerText.includes('英単語リスト（語源と接頭辞で覚える）')`), 'prefix pre2plus-ab: vocab playlist link present');
+    check(await evalJs(`!document.querySelector('.grade-stars')`), 'prefix pre2plus-ab: no stars element');
+    check(await evalJs(`!/(英検|3級|準2級)/.test(document.body.innerText)`), 'prefix pre2plus-ab: no grade-label text in UI');
+    check(await evalJs(`document.querySelector('[data-act="prefix"][data-arg="pre2plus-ad"]')?.textContent.includes('つぎ：ad-')`), 'prefix pre2plus-ab: next button goes to pre2plus-ad (pre2plus chain)');
+    await shot('02d-prefix-pre2plus-ab.png');
+
+    // ---- new prefix word page (abnormal: video word, B1, 1 example) ----
+    check((await click(`[data-act="word"][data-arg="pre2plus-ab:abnormal"]`)) === 'clicked', 'click abnormal row (pre2plus video word)');
+    await sleep(300);
+    check(await evalJs(`document.querySelector('.word-hero .w-en')?.textContent === 'abnormal'`), 'pre2plus word: hero word abnormal');
+    check(await evalJs(`document.querySelector('.word-hero .w-ja')?.textContent === '異常な'`), 'pre2plus word: hero meaning 異常な');
+    check(await evalJs(`document.querySelector('.word-hero .video-badge')?.textContent === '動画で紹介'`), 'pre2plus word: video badge on hero (video word)');
+    check(await evalJs(`document.querySelector('.word-hero .corpus-mark')?.textContent === 'B1'`), 'pre2plus word abnormal: mark level-only (B1)');
+    check(await evalJs(`!document.querySelector('.word-hero .grade-stars')`), 'pre2plus word abnormal: no stars element');
+    check(await evalJs(`!/(英検|3級|準2級)/.test(document.body.innerText)`), 'pre2plus word abnormal: no grade-label text in UI');
+    check(await evalJs(`document.querySelectorAll('.example').length === 1`), 'pre2plus word: 1 example shown (word.examples)');
+    check(await evalJs(`document.body.innerText.includes('We had abnormal weather this winter.')`), 'pre2plus word: own example text present');
+    check(await evalJs(`document.body.innerText.includes('normal')`), 'pre2plus word: decomposition names the base normal');
+    await shot('03f-word-abnormal.png');
+    check((await click(`[data-act="prefix"][data-arg="pre2plus-ab"]`)) === 'clicked', 'pre2plus word: back to pre2plus-ab pack page');
+    await sleep(300);
+
+    // ---- pre2plus chain end (pre2plus-photo): no next button ----
+    check((await click(`[data-act="prefix"][data-arg="pre2plus-ad"]`)) === 'clicked', 'pre2plus-ab next button goes to pre2plus-ad');
+    await sleep(300);
+    check(await evalJs(`document.querySelectorAll('.word-row').length === 23`), 'prefix pre2plus-ad: 23 word rows');
+    check(await evalJs(`document.querySelectorAll('.video-badge').length === 3`), 'prefix pre2plus-ad: exactly 3 video badges');
+    check((await click(`[data-act="home"]`)) === 'clicked', 'back home before pre2plus-photo');
+    await sleep(300);
+    check((await click(`[data-act="prefix"][data-arg="pre2plus-photo"]`)) === 'clicked', 'click pre2plus-photo card');
+    await sleep(300);
+    check(await evalJs(`document.querySelectorAll('.word-row').length === 21`), 'prefix pre2plus-photo: 21 word rows');
+    check(await evalJs(`document.querySelectorAll('.video-badge').length === 2`), 'prefix pre2plus-photo: exactly 2 video badges (2-video prefix)');
+    check(await evalJs(`!document.querySelector('.grade-stars')`), 'prefix pre2plus-photo: no stars element');
+    check(await evalJs(`![...document.querySelectorAll('.btn')].some(b => b.textContent.startsWith('つぎ：'))`), 'prefix pre2plus-photo: no next button (chain end)');
 
     // ---- word page (coworker: pre2 video word, 1 example) ----
     check((await click(`[data-act="home"]`)) === 'clicked', 'back home');
@@ -393,14 +448,14 @@ async function main() {
     await sleep(1200);
     const learnedN = await evalJs(`Object.keys(JSON.parse(localStorage.getItem('pictorary.learned.v1') || '{}')).length`);
     check(learnedN === 5 || learnedN === 6, `reload: learned count persisted (${learnedN}, expected 5 or 6)`);
-    check(await evalJs(`document.body.innerText.includes('覚えた単語 ${learnedN}/1053')`), 'reload: home shows persisted count');
+    check(await evalJs(`document.body.innerText.includes('覚えた単語 ${learnedN}/1367')`), 'reload: home shows persisted count');
     check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'pre2-co')?.textContent.includes('クイズ最高 5/6')`), 'reload: quiz best persisted on card');
 
     // ---- settings: export/import ----
     check((await click(`[data-act="settings"]`)) === 'clicked', 'open settings');
     await sleep(300);
     check(await evalJs(`!!document.querySelector('#import-file')`), 'settings: import input present');
-    check(await evalJs(`document.body.innerText.includes('1053語')`), 'settings: dynamic word count');
+    check(await evalJs(`document.body.innerText.includes('1367語')`), 'settings: dynamic word count');
     check(await evalJs(`document.body.innerText.includes('CEFR-J Wordlist v1.5')`), 'settings: corpus sources shown');
     check(await evalJs(`!/(英検|3級|準2級)/.test(document.body.innerText)`), 'settings: no grade-label text in UI');
     const imported = await evalJs(`(async () => {

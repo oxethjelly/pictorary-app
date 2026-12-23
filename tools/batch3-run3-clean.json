@@ -1,0 +1,2420 @@
+[
+ {
+  "prefix": "per",
+  "video": [
+   {
+    "word": "perfect",
+    "meaning": "完全な",
+    "parts": [
+     {
+      "t": "per-",
+      "g": "完全に"
+     },
+     {
+      "t": "fect",
+      "g": "作る"
+     }
+    ],
+    "how": "「完全に作り上げた」→「完全な」",
+    "example": {
+     "en": "The weather was perfect for a picnic.",
+     "ja": "ピクニックにぴったりの天気だった。"
+    },
+    "note": "条件付き（基本語彙寄りのため準2級プラス確認は要再照合）"
+   },
+   {
+    "word": "perform",
+    "meaning": "実行する",
+    "parts": [
+     {
+      "t": "per-",
+      "g": "完全に"
+     },
+     {
+      "t": "form",
+      "g": "形作る"
+     }
+    ],
+    "how": "「形を作り上げる」→「実行する」",
+    "example": {
+     "en": "They will perform the play tonight.",
+     "ja": "彼らは今夜その劇を上演する。"
+    },
+    "note": "条件付き（準2級プラスの語彙枠確認は要再照合）"
+   },
+   {
+    "word": "persuade",
+    "meaning": "説得する",
+    "parts": [
+     {
+      "t": "per-",
+      "g": "通して"
+     },
+     {
+      "t": "suade",
+      "g": "勧める"
+     }
+    ],
+    "how": "「奥まで勧めて動かす」→「説得する」",
+    "example": {
+     "en": "She persuaded him to join the club.",
+     "ja": "彼女は彼を説得して部活に入らせた。"
+    },
+    "note": "条件付き（準2級プラスの語彙枠確認は要再照合）"
+   }
+  ],
+  "added": [
+   {
+    "word": "perceive",
+    "meaning": "知覚する",
+    "parts": [
+     {
+      "t": "per-",
+      "g": "完全に"
+     },
+     {
+      "t": "ceive",
+      "g": "取る"
+     }
+    ],
+    "how": "「しっかり捉える」→「知覚する」",
+    "example": {
+     "en": "We perceive colors through our eyes.",
+     "ja": "私たちは目を通して色を知覚する。"
+    },
+    "note": "抽象的で絵にしにくい"
+   },
+   {
+    "word": "percolate",
+    "meaning": "ろ過する",
+    "parts": [
+     {
+      "t": "per-",
+      "g": "通して"
+     },
+     {
+      "t": "colate",
+      "g": "漉す"
+     }
+    ],
+    "how": "「通して漉し落とす」→「ろ過する」",
+    "example": {
+     "en": "Hot water percolates through the grounds.",
+     "ja": "お湯が粉を通り抜けて抽出される。"
+    },
+    "note": ""
+   },
+   {
+    "word": "perennial",
+    "meaning": "多年草",
+    "parts": [
+     {
+      "t": "per-",
+      "g": "通して"
+     },
+     {
+      "t": "enni",
+      "g": "年"
+     },
+     {
+      "t": "-al",
+      "g": "〜の"
+     }
+    ],
+    "how": "「何年も生きる植物」→「多年草」",
+    "example": {
+     "en": "Lavender is a popular perennial.",
+     "ja": "ラベンダーは人気の多年草だ。"
+    },
+    "note": ""
+   },
+   {
+    "word": "perennially",
+    "meaning": "毎年のように",
+    "parts": [
+     {
+      "t": "per-",
+      "g": "通して"
+     },
+     {
+      "t": "enni",
+      "g": "年"
+     },
+     {
+      "t": "-ally",
+      "g": "〜に"
+     }
+    ],
+    "how": "「年じゅう続くように」→「毎年のように」",
+    "example": {
+     "en": "The cherry trees bloom perennially.",
+     "ja": "桜は毎年咲く。"
+    },
+    "note": "時間的な反復で絵にしにくい"
+   },
+   {
+    "word": "perforate",
+    "meaning": "穴をあける",
+    "parts": [
+     {
+      "t": "per-",
+      "g": "通して"
+     },
+     {
+      "t": "forate",
+      "g": "穴をあける"
+     }
+    ],
+    "how": "「突き抜けて穴をあける」→「穴をあける」",
+    "example": {
+     "en": "Tear along the perforated line.",
+     "ja": "ミシン目に沿って切り取ってください。"
+    },
+    "note": ""
+   },
+   {
+    "word": "perish",
+    "meaning": "滅びる",
+    "parts": [
+     {
+      "t": "per-",
+      "g": "完全に"
+     },
+     {
+      "t": "ish",
+      "g": "行く"
+     }
+    ],
+    "how": "「すっかり消え去る」→「滅びる」",
+    "example": {
+     "en": "Fresh milk will perish without refrigeration.",
+     "ja": "生乳は冷蔵しないと傷む。"
+    },
+    "note": ""
+   },
+   {
+    "word": "permanent",
+    "meaning": "永久の",
+    "parts": [
+     {
+      "t": "per-",
+      "g": "通して"
+     },
+     {
+      "t": "man",
+      "g": "とどまる"
+     },
+     {
+      "t": "-ent",
+      "g": "〜する"
+     }
+    ],
+    "how": "「ずっととどまる」→「永久の」",
+    "example": {
+     "en": "They found a permanent home.",
+     "ja": "彼らは永住できる家を見つけた。"
+    },
+    "note": "時間的な長さのため絵にしにくい"
+   },
+   {
+    "word": "permeate",
+    "meaning": "浸透する",
+    "parts": [
+     {
+      "t": "per-",
+      "g": "通して"
+     },
+     {
+      "t": "meate",
+      "g": "通る"
+     }
+    ],
+    "how": "「中まで染み通る」→「浸透する」",
+    "example": {
+     "en": "Water permeated the dry soil.",
+     "ja": "水が乾いた土に浸透した。"
+    },
+    "note": ""
+   },
+   {
+    "word": "permeation",
+    "meaning": "浸透",
+    "parts": [
+     {
+      "t": "per-",
+      "g": "通して"
+     },
+     {
+      "t": "meat",
+      "g": "通る"
+     },
+     {
+      "t": "-ion",
+      "g": "こと"
+     }
+    ],
+    "how": "「中へ染み通ること」→「浸透」",
+    "example": {
+     "en": "The permeation of light was slow.",
+     "ja": "光の浸透はゆっくりだった。"
+    },
+    "note": ""
+   },
+   {
+    "word": "permissible",
+    "meaning": "許容できる",
+    "parts": [
+     {
+      "t": "per-",
+      "g": "通して"
+     },
+     {
+      "t": "miss",
+      "g": "送る"
+     },
+     {
+      "t": "-ible",
+      "g": "〜できる"
+     }
+    ],
+    "how": "「通すことが許される」→「許容できる」",
+    "example": {
+     "en": "Calculators are not permissible in the test.",
+     "ja": "試験では電卓は認められていない。"
+    },
+    "note": "抽象的で絵にしにくい"
+   },
+   {
+    "word": "permit",
+    "meaning": "許可する",
+    "parts": [
+     {
+      "t": "per-",
+      "g": "通して"
+     },
+     {
+      "t": "mit",
+      "g": "送る"
+     }
+    ],
+    "how": "「通すことを許す」→「許可する」",
+    "example": {
+     "en": "Photos are not permitted inside.",
+     "ja": "館内での撮影は許可されていません。"
+    },
+    "note": ""
+   },
+   {
+    "word": "pernicious",
+    "meaning": "有害な",
+    "parts": [
+     {
+      "t": "per-",
+      "g": "完全に"
+     },
+     {
+      "t": "nic",
+      "g": "殺す"
+     },
+     {
+      "t": "-ious",
+      "g": "〜の"
+     }
+    ],
+    "how": "「深く害を与える」→「有害な」",
+    "example": {
+     "en": "False rumors can have a pernicious effect.",
+     "ja": "誤ったうわさは有害な影響を及ぼすことがある。"
+    },
+    "note": "抽象的で絵にしにくい"
+   },
+   {
+    "word": "perpetuate",
+    "meaning": "永続させる",
+    "parts": [
+     {
+      "t": "per-",
+      "g": "通して"
+     },
+     {
+      "t": "petu",
+      "g": "向かう"
+     },
+     {
+      "t": "-ate",
+      "g": "〜する"
+     }
+    ],
+    "how": "「絶えず続けさせる」→「永続させる」",
+    "example": {
+     "en": "Stories perpetuate local traditions.",
+     "ja": "物語は地域の伝統を永続させる。"
+    },
+    "note": "抽象的で絵にしにくい"
+   },
+   {
+    "word": "perseverant",
+    "meaning": "不屈の",
+    "parts": [
+     {
+      "t": "per-",
+      "g": "通して"
+     },
+     {
+      "t": "sever",
+      "g": "厳しい"
+     },
+     {
+      "t": "-ant",
+      "g": "〜する"
+     }
+    ],
+    "how": "「やり通す性質の」→「不屈の」",
+    "example": {
+     "en": "He remained perseverant through setbacks.",
+     "ja": "彼は挫折の中でも不屈だった。"
+    },
+    "note": "抽象的で絵にしにくい"
+   },
+   {
+    "word": "persevering",
+    "meaning": "粘り強い",
+    "parts": [
+     {
+      "t": "per-",
+      "g": "通して"
+     },
+     {
+      "t": "sever",
+      "g": "厳しい"
+     },
+     {
+      "t": "-ing",
+      "g": "〜する"
+     }
+    ],
+    "how": "「厳しくやり抜く」→「粘り強い」",
+    "example": {
+     "en": "She is a persevering student.",
+     "ja": "彼女は粘り強い生徒だ。"
+    },
+    "note": "性格を表すため絵にしにくい"
+   },
+   {
+    "word": "persist",
+    "meaning": "やり抜く",
+    "parts": [
+     {
+      "t": "per-",
+      "g": "通して"
+     },
+     {
+      "t": "sist",
+      "g": "立つ"
+     }
+    ],
+    "how": "「最後まで立ち続ける」→「やり抜く」",
+    "example": {
+     "en": "If you persist, you will improve.",
+     "ja": "やり抜けば上達する。"
+    },
+    "note": "抽象的で絵にしにくい"
+   },
+   {
+    "word": "perspicacious",
+    "meaning": "洞察力のある",
+    "parts": [
+     {
+      "t": "per-",
+      "g": "通して"
+     },
+     {
+      "t": "spic",
+      "g": "見る"
+     },
+     {
+      "t": "-acious",
+      "g": "〜の"
+     }
+    ],
+    "how": "「奥まで見通す」→「洞察力のある」",
+    "example": {
+     "en": "She made a perspicacious comment.",
+     "ja": "彼女は洞察力のあるコメントをした。"
+    },
+    "note": "抽象的で絵にしにくい；やや難語"
+   },
+   {
+    "word": "pervade",
+    "meaning": "行き渡る",
+    "parts": [
+     {
+      "t": "per-",
+      "g": "通して"
+     },
+     {
+      "t": "vade",
+      "g": "行く"
+     }
+    ],
+    "how": "「隅々まで行き渡る」→「行き渡る」",
+    "example": {
+     "en": "The scent of coffee pervaded the room.",
+     "ja": "コーヒーの香りが部屋中に満ちた。"
+    },
+    "note": ""
+   },
+   {
+    "word": "pervading",
+    "meaning": "普及している",
+    "parts": [
+     {
+      "t": "per-",
+      "g": "通して"
+     },
+     {
+      "t": "vad-",
+      "g": "行く"
+     },
+     {
+      "t": "-ing",
+      "g": "〜している"
+     }
+    ],
+    "how": "「広く行き渡っている」→「普及している」",
+    "example": {
+     "en": "There was a pervading sense of calm.",
+     "ja": "静けさが全体に漂っていた。"
+    },
+    "note": "抽象的で絵にしにくい"
+   },
+   {
+    "word": "pervasive",
+    "meaning": "広まっている",
+    "parts": [
+     {
+      "t": "per-",
+      "g": "通して"
+     },
+     {
+      "t": "vas",
+      "g": "行く"
+     },
+     {
+      "t": "-ive",
+      "g": "〜の"
+     }
+    ],
+    "how": "「あちこちに広がる」→「広まっている」",
+    "example": {
+     "en": "Smartphones have a pervasive influence.",
+     "ja": "スマートフォンは広く影響を及ぼしている。"
+    },
+    "note": "抽象的で絵にしにくい"
+   }
+  ]
+ },
+ {
+  "prefix": "peri",
+  "video": [
+   {
+    "word": "period",
+    "meaning": "期間",
+    "parts": [
+     {
+      "t": "peri-",
+      "g": "周りに"
+     },
+     {
+      "t": "od",
+      "g": "道"
+     }
+    ],
+    "how": "「ぐるりと回る道・一巡」→「期間」",
+    "example": {
+     "en": "We studied hard during the exam period.",
+     "ja": "私たちは試験期間中、一生懸命勉強した。"
+    },
+    "note": "条件付き（基本語彙寄りのため準2級プラス確認は要再照合）"
+   },
+   {
+    "word": "perimeter",
+    "meaning": "周囲の長さ",
+    "parts": [
+     {
+      "t": "peri-",
+      "g": "周りに"
+     },
+     {
+      "t": "meter",
+      "g": "測る"
+     }
+    ],
+    "how": "「周りを測ったもの」→「周囲の長さ」",
+    "example": {
+     "en": "Measure the perimeter of the garden.",
+     "ja": "庭の周囲の長さを測りなさい。"
+    },
+    "note": "条件付き（数学寄りの語のため準2級プラス確認は要再照合）"
+   }
+  ],
+  "added": [
+   {
+    "word": "pericardium",
+    "meaning": "心膜",
+    "parts": [
+     {
+      "t": "peri-",
+      "g": "周りに"
+     },
+     {
+      "t": "cardi",
+      "g": "心臓"
+     },
+     {
+      "t": "-um",
+      "g": "〜"
+     }
+    ],
+    "how": "「心臓を包む膜」→「心膜」",
+    "example": {
+     "en": "The pericardium protects the heart.",
+     "ja": "心膜は心臓を保護する。"
+    },
+    "note": "解剖学の専門用語で絵にしにくい"
+   },
+   {
+    "word": "perigee",
+    "meaning": "近地点",
+    "parts": [
+     {
+      "t": "peri-",
+      "g": "周りに"
+     },
+     {
+      "t": "gee",
+      "g": "地球"
+     }
+    ],
+    "how": "「地球に最も近づく点」→「近地点」",
+    "example": {
+     "en": "The moon is brighter at perigee.",
+     "ja": "月は近地点にあるときより明るい。"
+    },
+    "note": "天文学の専門用語"
+   },
+   {
+    "word": "perihelion",
+    "meaning": "近日点",
+    "parts": [
+     {
+      "t": "peri-",
+      "g": "周りに"
+     },
+     {
+      "t": "heli",
+      "g": "太陽"
+     },
+     {
+      "t": "-on",
+      "g": "〜"
+     }
+    ],
+    "how": "「太陽の近くに回る点」→「近日点」",
+    "example": {
+     "en": "Earth reaches perihelion in January.",
+     "ja": "地球は1月に近日点に達する。"
+    },
+    "note": "天文学の専門用語"
+   },
+   {
+    "word": "periodic",
+    "meaning": "定期的な",
+    "parts": [
+     {
+      "t": "peri-",
+      "g": "周りに"
+     },
+     {
+      "t": "od",
+      "g": "道"
+     },
+     {
+      "t": "-ic",
+      "g": "〜の"
+     }
+    ],
+    "how": "「一巡して繰り返す」→「定期的な」",
+    "example": {
+     "en": "The machine needs periodic checks.",
+     "ja": "その機械は定期的な点検が必要だ。"
+    },
+    "note": "時間的な反復で絵にしにくい"
+   },
+   {
+    "word": "periodical",
+    "meaning": "定期刊行物",
+    "parts": [
+     {
+      "t": "peri-",
+      "g": "周りに"
+     },
+     {
+      "t": "od",
+      "g": "道"
+     },
+     {
+      "t": "-ical",
+      "g": "〜の"
+     }
+    ],
+    "how": "「決まった周期で出るもの」→「定期刊行物」",
+    "example": {
+     "en": "The library has many periodicals.",
+     "ja": "その図書館には多くの定期刊行物がある。"
+    },
+    "note": ""
+   },
+   {
+    "word": "peripheral",
+    "meaning": "周辺の",
+    "parts": [
+     {
+      "t": "peri-",
+      "g": "周りに"
+     },
+     {
+      "t": "pher",
+      "g": "運ぶ"
+     },
+     {
+      "t": "-al",
+      "g": "〜の"
+     }
+    ],
+    "how": "「周囲の縁にある」→「周辺の」",
+    "example": {
+     "en": "A mouse is a peripheral device.",
+     "ja": "マウスは周辺機器だ。"
+    },
+    "note": "やや抽象的で絵にしにくい"
+   },
+   {
+    "word": "periphery",
+    "meaning": "周囲",
+    "parts": [
+     {
+      "t": "peri-",
+      "g": "周りに"
+     },
+     {
+      "t": "pher",
+      "g": "運ぶ"
+     },
+     {
+      "t": "-y",
+      "g": "状態"
+     }
+    ],
+    "how": "「ぐるりと取り巻く縁」→「周囲」",
+    "example": {
+     "en": "They live on the periphery of the city.",
+     "ja": "彼らは市の周辺部に住んでいる。"
+    },
+    "note": "空間的な縁を表すためやや抽象的"
+   },
+   {
+    "word": "periphrasis",
+    "meaning": "遠回しな表現",
+    "parts": [
+     {
+      "t": "peri-",
+      "g": "周りに"
+     },
+     {
+      "t": "phrasis",
+      "g": "表現"
+     }
+    ],
+    "how": "「回りくどく言うこと」→「遠回しな表現」",
+    "example": {
+     "en": "He avoided a direct answer with periphrasis.",
+     "ja": "彼は遠回しな表現で直接の答えを避けた。"
+    },
+    "note": "抽象的で絵にしにくい；やや難語"
+   },
+   {
+    "word": "periscope",
+    "meaning": "潜望鏡",
+    "parts": [
+     {
+      "t": "peri-",
+      "g": "周りに"
+     },
+     {
+      "t": "scope",
+      "g": "見る"
+     }
+    ],
+    "how": "「周りを見回す道具」→「潜望鏡」",
+    "example": {
+     "en": "The submarine raised its periscope.",
+     "ja": "潜水艦は潜望鏡を上げた。"
+    },
+    "note": ""
+   },
+   {
+    "word": "peristalsis",
+    "meaning": "蠕動運動",
+    "parts": [
+     {
+      "t": "peri-",
+      "g": "周りに"
+     },
+     {
+      "t": "stalsis",
+      "g": "締め付けること"
+     }
+    ],
+    "how": "「周りを順に締め付ける動き」→「蠕動運動」",
+    "example": {
+     "en": "Peristalsis moves food through the body.",
+     "ja": "蠕動運動が食べ物を体内へ運ぶ。"
+    },
+    "note": "生理学の専門用語で絵にしにくい"
+   }
+  ]
+ },
+ {
+  "prefix": "poly",
+  "video": [
+   {
+    "word": "polygon",
+    "meaning": "多角形",
+    "parts": [
+     {
+      "t": "poly-",
+      "g": "多くの"
+     },
+     {
+      "t": "gon",
+      "g": "角"
+     }
+    ],
+    "how": "「多くの角がある図形」→「多角形」",
+    "example": {
+     "en": "A hexagon is a six-sided polygon.",
+     "ja": "六角形は6つの辺を持つ多角形だ。"
+    },
+    "note": "条件付き（数学寄りの語のため準2級プラス確認は要再照合）"
+   },
+   {
+    "word": "polyester",
+    "meaning": "ポリエステル",
+    "parts": [
+     {
+      "t": "poly-",
+      "g": "多くの"
+     },
+     {
+      "t": "ester",
+      "g": "エステル"
+     }
+    ],
+    "how": "「多くのエステルが結びついた繊維」→「ポリエステル」",
+    "example": {
+     "en": "This jacket is made of polyester.",
+     "ja": "このジャケットはポリエステル製だ。"
+    },
+    "note": "条件付き（化学由来だが衣類素材として一般的）"
+   },
+   {
+    "word": "polytechnic",
+    "meaning": "工科の",
+    "parts": [
+     {
+      "t": "poly-",
+      "g": "多くの"
+     },
+     {
+      "t": "technic",
+      "g": "技術"
+     }
+    ],
+    "how": "「多くの技術を扱う」→「工科の」",
+    "example": {
+     "en": "She studies at a polytechnic institute.",
+     "ja": "彼女は工科大学で学んでいる。"
+    },
+    "note": "条件付き（準2級プラスの語彙枠確認は要再照合）"
+   }
+  ],
+  "added": [
+   {
+    "word": "polyamide",
+    "meaning": "ポリアミド",
+    "parts": [
+     {
+      "t": "poly-",
+      "g": "多くの"
+     },
+     {
+      "t": "amide",
+      "g": "アミド"
+     }
+    ],
+    "how": "「多くのアミド結合を持つ高分子」→「ポリアミド」",
+    "example": {
+     "en": "Nylon is a well-known polyamide.",
+     "ja": "ナイロンはよく知られたポリアミドだ。"
+    },
+    "note": "やや専門的"
+   },
+   {
+    "word": "polycarbonate",
+    "meaning": "ポリカーボネート",
+    "parts": [
+     {
+      "t": "poly-",
+      "g": "多くの"
+     },
+     {
+      "t": "carbonate",
+      "g": "炭酸塩"
+     }
+    ],
+    "how": "「多くの炭酸基を含む樹脂」→「ポリカーボネート」",
+    "example": {
+     "en": "Safety glasses are often made of polycarbonate.",
+     "ja": "保護メガネはよくポリカーボネートで作られる。"
+    },
+    "note": ""
+   },
+   {
+    "word": "polychromatic",
+    "meaning": "多色の",
+    "parts": [
+     {
+      "t": "poly-",
+      "g": "多くの"
+     },
+     {
+      "t": "chromat",
+      "g": "色"
+     },
+     {
+      "t": "-ic",
+      "g": "〜の"
+     }
+    ],
+    "how": "「多くの色を含む」→「多色の」",
+    "example": {
+     "en": "The light split into a polychromatic beam.",
+     "ja": "光は多色の光線に分かれた。"
+    },
+    "note": ""
+   },
+   {
+    "word": "polyclinic",
+    "meaning": "総合診療所",
+    "parts": [
+     {
+      "t": "poly-",
+      "g": "多くの"
+     },
+     {
+      "t": "clinic",
+      "g": "診療所"
+     }
+    ],
+    "how": "「多くの科を備えた診療所」→「総合診療所」",
+    "example": {
+     "en": "She visited the local polyclinic.",
+     "ja": "彼女は地元の総合診療所を訪れた。"
+    },
+    "note": ""
+   },
+   {
+    "word": "polyculture",
+    "meaning": "混作",
+    "parts": [
+     {
+      "t": "poly-",
+      "g": "多くの"
+     },
+     {
+      "t": "culture",
+      "g": "栽培"
+     }
+    ],
+    "how": "「多くの作物を一緒に育てること」→「混作」",
+    "example": {
+     "en": "Polyculture can help keep soil healthy.",
+     "ja": "混作は土壌を健康に保つのに役立つ。"
+    },
+    "note": ""
+   },
+   {
+    "word": "polyethylene",
+    "meaning": "ポリエチレン",
+    "parts": [
+     {
+      "t": "poly-",
+      "g": "多くの"
+     },
+     {
+      "t": "ethylene",
+      "g": "エチレン"
+     }
+    ],
+    "how": "「多くのエチレンが結びついた樹脂」→「ポリエチレン」",
+    "example": {
+     "en": "Many shopping bags are made of polyethylene.",
+     "ja": "多くの買い物袋はポリエチレンでできている。"
+    },
+    "note": ""
+   },
+   {
+    "word": "polygamy",
+    "meaning": "一夫多妻・一妻多夫",
+    "parts": [
+     {
+      "t": "poly-",
+      "g": "多くの"
+     },
+     {
+      "t": "gamy",
+      "g": "結婚"
+     }
+    ],
+    "how": "「複数の人と結婚すること」→「重婚・一夫多妻など」",
+    "example": {
+     "en": "Polygamy is illegal in many countries.",
+     "ja": "一夫多妻・重婚は多くの国で違法だ。"
+    },
+    "note": "社会制度のため絵にしにくい"
+   },
+   {
+    "word": "polyglot",
+    "meaning": "多言語話者",
+    "parts": [
+     {
+      "t": "poly-",
+      "g": "多くの"
+     },
+     {
+      "t": "glot",
+      "g": "舌・言語"
+     }
+    ],
+    "how": "「多くの言語を話す人」→「多言語話者」",
+    "example": {
+     "en": "She is a polyglot who speaks five languages.",
+     "ja": "彼女は5か国語を話す多言語話者だ。"
+    },
+    "note": ""
+   },
+   {
+    "word": "polygraph",
+    "meaning": "うそ発見器",
+    "parts": [
+     {
+      "t": "poly-",
+      "g": "多くの"
+     },
+     {
+      "t": "graph",
+      "g": "記録する"
+     }
+    ],
+    "how": "「多くの反応を同時に記録する装置」→「うそ発見器」",
+    "example": {
+     "en": "The suspect agreed to take a polygraph test.",
+     "ja": "容疑者はうそ発見器の検査を受けることに同意した。"
+    },
+    "note": ""
+   },
+   {
+    "word": "polyhedron",
+    "meaning": "多面体",
+    "parts": [
+     {
+      "t": "poly-",
+      "g": "多くの"
+     },
+     {
+      "t": "hedron",
+      "g": "面"
+     }
+    ],
+    "how": "「多くの面を持つ立体」→「多面体」",
+    "example": {
+     "en": "A cube is a simple polyhedron.",
+     "ja": "立方体は単純な多面体だ。"
+    },
+    "note": ""
+   },
+   {
+    "word": "polymath",
+    "meaning": "博学者",
+    "parts": [
+     {
+      "t": "poly-",
+      "g": "多くの"
+     },
+     {
+      "t": "math",
+      "g": "学ぶ"
+     }
+    ],
+    "how": "「多くの分野を学んだ人」→「博学者」",
+    "example": {
+     "en": "Leonardo da Vinci was a famous polymath.",
+     "ja": "レオナルド・ダ・ヴィンチは有名な博学者だった。"
+    },
+    "note": "抽象的な人物像のためやや絵にしにくい"
+   },
+   {
+    "word": "polymer",
+    "meaning": "重合体",
+    "parts": [
+     {
+      "t": "poly-",
+      "g": "多くの"
+     },
+     {
+      "t": "mer",
+      "g": "部分"
+     }
+    ],
+    "how": "「多くの小さな単位が連なった物質」→「重合体」",
+    "example": {
+     "en": "Plastic is a common type of polymer.",
+     "ja": "プラスチックは身近な重合体の一種だ。"
+    },
+    "note": "化学の用語だが具体例で絵にしやすい"
+   },
+   {
+    "word": "polynomial",
+    "meaning": "多項式",
+    "parts": [
+     {
+      "t": "poly-",
+      "g": "多くの"
+     },
+     {
+      "t": "nomial",
+      "g": "項"
+     }
+    ],
+    "how": "「多くの項からなる式」→「多項式」",
+    "example": {
+     "en": "We learned how to factor a polynomial.",
+     "ja": "私たちは多項式の因数分解を学んだ。"
+    },
+    "note": "数式で示す必要があり絵にしにくい"
+   },
+   {
+    "word": "polyphony",
+    "meaning": "多声音楽",
+    "parts": [
+     {
+      "t": "poly-",
+      "g": "多くの"
+     },
+     {
+      "t": "phony",
+      "g": "音"
+     }
+    ],
+    "how": "「多くの声が重なる音楽」→「多声音楽」",
+    "example": {
+     "en": "Bach is famous for his polyphony.",
+     "ja": "バッハは多声音楽で有名だ。"
+    },
+    "note": "音楽の専門用語でやや抽象的"
+   },
+   {
+    "word": "polystyrene",
+    "meaning": "ポリスチレン",
+    "parts": [
+     {
+      "t": "poly-",
+      "g": "多くの"
+     },
+     {
+      "t": "styrene",
+      "g": "スチレン"
+     }
+    ],
+    "how": "「多くのスチレンが結びついた樹脂」→「ポリスチレン」",
+    "example": {
+     "en": "The box was packed with polystyrene foam.",
+     "ja": "箱には発泡ポリスチレンが詰められていた。"
+    },
+    "note": ""
+   },
+   {
+    "word": "polysyllable",
+    "meaning": "多音節語",
+    "parts": [
+     {
+      "t": "poly-",
+      "g": "多くの"
+     },
+     {
+      "t": "syllable",
+      "g": "音節"
+     }
+    ],
+    "how": "「多くの音節からなる語」→「多音節語」",
+    "example": {
+     "en": "Children may find polysyllables hard to read.",
+     "ja": "子どもは多音節語を読むのを難しく感じることがある。"
+    },
+    "note": "言語学の概念で絵にしにくい"
+   },
+   {
+    "word": "polytheism",
+    "meaning": "多神教",
+    "parts": [
+     {
+      "t": "poly-",
+      "g": "多くの"
+     },
+     {
+      "t": "the",
+      "g": "神"
+     },
+     {
+      "t": "-ism",
+      "g": "主義"
+     }
+    ],
+    "how": "「多くの神を信じる教え」→「多神教」",
+    "example": {
+     "en": "Ancient Greece practiced polytheism.",
+     "ja": "古代ギリシャは多神教を信仰していた。"
+    },
+    "note": "宗教概念のためやや抽象的"
+   },
+   {
+    "word": "polyunsaturated",
+    "meaning": "多価不飽和の",
+    "parts": [
+     {
+      "t": "poly-",
+      "g": "多くの"
+     },
+     {
+      "t": "unsaturated",
+      "g": "不飽和の"
+     }
+    ],
+    "how": "「多くの二重結合を持つ」→「多価不飽和の」",
+    "example": {
+     "en": "Olive oil contains polyunsaturated fats.",
+     "ja": "オリーブ油には多価不飽和脂肪酸が含まれる。"
+    },
+    "note": "専門用語で絵にしにくい"
+   },
+   {
+    "word": "polyvinyl",
+    "meaning": "ポリビニル",
+    "parts": [
+     {
+      "t": "poly-",
+      "g": "多くの"
+     },
+     {
+      "t": "vinyl",
+      "g": "ビニル"
+     }
+    ],
+    "how": "「多くのビニルが連なった樹脂」→「ポリビニル」",
+    "example": {
+     "en": "The pipes are made of polyvinyl chloride.",
+     "ja": "その配管はポリ塩化ビニル製だ。"
+    },
+    "note": ""
+   }
+  ]
+ },
+ {
+  "prefix": "sur",
+  "video": [
+   {
+    "word": "surface",
+    "meaning": "表面",
+    "parts": [
+     {
+      "t": "sur-",
+      "g": "上に"
+     },
+     {
+      "t": "face",
+      "g": "面・顔"
+     }
+    ],
+    "how": "「上の面」→「表面」",
+    "example": {
+     "en": "The surface of the lake was calm.",
+     "ja": "湖の表面は穏やかだった。"
+    },
+    "note": "条件付き（基本語彙寄りのため準2級プラス確認は要再照合）"
+   },
+   {
+    "word": "survive",
+    "meaning": "生き残る",
+    "parts": [
+     {
+      "t": "sur-",
+      "g": "越えて"
+     },
+     {
+      "t": "vive",
+      "g": "生きる"
+     }
+    ],
+    "how": "「困難を越えて生きる」→「生き残る」",
+    "example": {
+     "en": "Few plants can survive in the desert.",
+     "ja": "砂漠で生き残れる植物はほとんどない。"
+    },
+    "note": "条件付き（準2級プラスの語彙枠確認は要再照合）"
+   },
+   {
+    "word": "surpass",
+    "meaning": "上回る",
+    "parts": [
+     {
+      "t": "sur-",
+      "g": "越えて"
+     },
+     {
+      "t": "pass",
+      "g": "通る・過ぎる"
+     }
+    ],
+    "how": "「通り越す」→「上回る」",
+    "example": {
+     "en": "Her score surpassed the previous record.",
+     "ja": "彼女の得点はこれまでの記録を上回った。"
+    },
+    "note": "条件付き（準2級プラスの語彙枠確認は要再照合）"
+   }
+  ],
+  "added": [
+   {
+    "word": "surcharge",
+    "meaning": "追加料金",
+    "parts": [
+     {
+      "t": "sur-",
+      "g": "上に・越えて"
+     },
+     {
+      "t": "charge",
+      "g": "料金・負担"
+     }
+    ],
+    "how": "「通常料金の上に乗せる料金」→「追加料金」",
+    "example": {
+     "en": "There is a small surcharge for delivery.",
+     "ja": "配達には少額の追加料金がかかる。"
+    },
+    "note": ""
+   },
+   {
+    "word": "surcoat",
+    "meaning": "上着（鎧の上に着る服）",
+    "parts": [
+     {
+      "t": "sur-",
+      "g": "上に"
+     },
+     {
+      "t": "coat",
+      "g": "上着"
+     }
+    ],
+    "how": "「上にはおるコート」→「上着」",
+    "example": {
+     "en": "The knight wore a red surcoat over his armor.",
+     "ja": "騎士は鎧の上に赤い上着を着ていた。"
+    },
+    "note": "歴史的な衣服でやや一般的ではない"
+   },
+   {
+    "word": "surfeit",
+    "meaning": "過剰",
+    "parts": [
+     {
+      "t": "sur-",
+      "g": "越えて"
+     },
+     {
+      "t": "feit",
+      "g": "作る"
+     }
+    ],
+    "how": "「作りすぎる・食べすぎる」→「過剰」",
+    "example": {
+     "en": "A surfeit of sweets made him feel sick.",
+     "ja": "甘いものの食べすぎで彼は気分が悪くなった。"
+    },
+    "note": "やや難語で絵にしにくい"
+   },
+   {
+    "word": "surmount",
+    "meaning": "克服する",
+    "parts": [
+     {
+      "t": "sur-",
+      "g": "上に・越えて"
+     },
+     {
+      "t": "mount",
+      "g": "登る・山"
+     }
+    ],
+    "how": "「上へ乗り越える」→「克服する」",
+    "example": {
+     "en": "They worked hard to surmount the problem.",
+     "ja": "彼らはその問題を克服するために努力した。"
+    },
+    "note": "抽象的な用法が多くやや絵にしにくい"
+   },
+   {
+    "word": "surname",
+    "meaning": "姓・苗字",
+    "parts": [
+     {
+      "t": "sur-",
+      "g": "上に"
+     },
+     {
+      "t": "name",
+      "g": "名前"
+     }
+    ],
+    "how": "「名前に加えて付けられる名」→「姓・苗字」",
+    "example": {
+     "en": "Please write your surname first.",
+     "ja": "最初に姓を書いてください。"
+    },
+    "note": ""
+   },
+   {
+    "word": "surplus",
+    "meaning": "余剰",
+    "parts": [
+     {
+      "t": "sur-",
+      "g": "上に・越えて"
+     },
+     {
+      "t": "plus",
+      "g": "さらに多い"
+     }
+    ],
+    "how": "「さらに上回って余った分」→「余剰」",
+    "example": {
+     "en": "The farm sold its surplus grain.",
+     "ja": "その農場は余剰の穀物を売った。"
+    },
+    "note": ""
+   },
+   {
+    "word": "surprint",
+    "meaning": "重ね刷りする",
+    "parts": [
+     {
+      "t": "sur-",
+      "g": "上に"
+     },
+     {
+      "t": "print",
+      "g": "印刷する"
+     }
+    ],
+    "how": "「上に印刷を重ねる」→「重ね刷りする」",
+    "example": {
+     "en": "They surprinted the date on the ticket.",
+     "ja": "彼らはチケットの上に日付を重ね刷りした。"
+    },
+    "note": ""
+   },
+   {
+    "word": "surreal",
+    "meaning": "超現実的な",
+    "parts": [
+     {
+      "t": "sur-",
+      "g": "越えて"
+     },
+     {
+      "t": "real",
+      "g": "現実の"
+     }
+    ],
+    "how": "「現実を越えた」→「超現実的な」",
+    "example": {
+     "en": "The dream felt strangely surreal.",
+     "ja": "その夢は奇妙に超現実的に感じられた。"
+    },
+    "note": "抽象的な感覚を表すため絵にしにくい"
+   },
+   {
+    "word": "surround",
+    "meaning": "取り囲む",
+    "parts": [
+     {
+      "t": "sur-",
+      "g": "上に・越えて"
+     },
+     {
+      "t": "round",
+      "g": "丸く・回る"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "Tall trees surround the house.",
+     "ja": "高い木々が家を取り囲んでいる。"
+    },
+    "note": "語源はフランス語 suronder（あふれさせる）が round と結びついた形で、分解は不確か"
+   },
+   {
+    "word": "surtax",
+    "meaning": "付加税",
+    "parts": [
+     {
+      "t": "sur-",
+      "g": "上に"
+     },
+     {
+      "t": "tax",
+      "g": "税金"
+     }
+    ],
+    "how": "「通常の税の上に乗る税」→「付加税」",
+    "example": {
+     "en": "The government introduced a surtax.",
+     "ja": "政府は付加税を導入した。"
+    },
+    "note": "制度を表すためやや絵にしにくい"
+   },
+   {
+    "word": "survey",
+    "meaning": "見渡す・調査する",
+    "parts": [
+     {
+      "t": "sur-",
+      "g": "上から"
+     },
+     {
+      "t": "vey",
+      "g": "見る"
+     }
+    ],
+    "how": "「上から広く見る」→「見渡す・調査する」",
+    "example": {
+     "en": "We stood on the hill to survey the town.",
+     "ja": "私たちは町を見渡すために丘に立った。"
+    },
+    "note": ""
+   },
+   {
+    "word": "survivor",
+    "meaning": "生存者",
+    "parts": [
+     {
+      "t": "sur-",
+      "g": "越えて"
+     },
+     {
+      "t": "viv",
+      "g": "生きる"
+     },
+     {
+      "t": "-or",
+      "g": "人"
+     }
+    ],
+    "how": "「危険を越えて生き残った人」→「生存者」",
+    "example": {
+     "en": "She is a survivor of the earthquake.",
+     "ja": "彼女はその地震の生存者だ。"
+    },
+    "note": ""
+   }
+  ]
+ },
+ {
+  "prefix": "ultra",
+  "video": [
+   {
+    "word": "ultraviolet",
+    "meaning": "紫外線の",
+    "parts": [
+     {
+      "t": "ultra-",
+      "g": "超えて"
+     },
+     {
+      "t": "violet",
+      "g": "紫"
+     }
+    ],
+    "how": "「紫を越えた波長の」→「紫外線の」",
+    "example": {
+     "en": "Sunglasses protect your eyes from ultraviolet rays.",
+     "ja": "サングラスは紫外線から目を守る。"
+    },
+    "note": "条件付き（科学寄りの語のため準2級プラス確認は要再照合）"
+   },
+   {
+    "word": "ultrasonic",
+    "meaning": "超音波の",
+    "parts": [
+     {
+      "t": "ultra-",
+      "g": "超えて"
+     },
+     {
+      "t": "sonic",
+      "g": "音の"
+     }
+    ],
+    "how": "「聞こえる音の範囲を超えた」→「超音波の」",
+    "example": {
+     "en": "Bats use ultrasonic waves to navigate.",
+     "ja": "コウモリは超音波を使って移動する。"
+    },
+    "note": "条件付き（科学寄りの語のため準2級プラス確認は要再照合）"
+   },
+   {
+    "word": "ultramodern",
+    "meaning": "超現代的な",
+    "parts": [
+     {
+      "t": "ultra-",
+      "g": "極端に"
+     },
+     {
+      "t": "modern",
+      "g": "現代的な"
+     }
+    ],
+    "how": "「極端に現代的な」→「超現代的な」",
+    "example": {
+     "en": "The city is known for its ultramodern architecture.",
+     "ja": "その街は超現代的な建築で知られている。"
+    },
+    "note": "条件付き（準2級プラスの語彙枠確認は要再照合）"
+   }
+  ],
+  "added": [
+   {
+    "word": "ultraclean",
+    "meaning": "超清潔な",
+    "parts": [
+     {
+      "t": "ultra-",
+      "g": "極端に"
+     },
+     {
+      "t": "clean",
+      "g": "清潔な"
+     }
+    ],
+    "how": "「極端に清潔な」→「超清潔な」",
+    "example": {
+     "en": "Chips are made in ultraclean rooms.",
+     "ja": "半導体チップは超清潔な部屋で作られる。"
+    },
+    "note": ""
+   },
+   {
+    "word": "ultracold",
+    "meaning": "超低温の",
+    "parts": [
+     {
+      "t": "ultra-",
+      "g": "極端に"
+     },
+     {
+      "t": "cold",
+      "g": "冷たい"
+     }
+    ],
+    "how": "「極端に冷たい」→「超低温の」",
+    "example": {
+     "en": "Scientists study ultracold atoms.",
+     "ja": "科学者たちは超低温の原子を研究している。"
+    },
+    "note": ""
+   },
+   {
+    "word": "ultraconservative",
+    "meaning": "超保守的な",
+    "parts": [
+     {
+      "t": "ultra-",
+      "g": "極端に"
+     },
+     {
+      "t": "conservative",
+      "g": "保守的な"
+     }
+    ],
+    "how": "「極端に保守的な」→「超保守的な」",
+    "example": {
+     "en": "The party took an ultraconservative stance.",
+     "ja": "その政党は超保守的な立場を取った。"
+    },
+    "note": "政治的立場を表すため絵にしにくい"
+   },
+   {
+    "word": "ultrafast",
+    "meaning": "超高速の",
+    "parts": [
+     {
+      "t": "ultra-",
+      "g": "極端に"
+     },
+     {
+      "t": "fast",
+      "g": "速い"
+     }
+    ],
+    "how": "「極端に速い」→「超高速の」",
+    "example": {
+     "en": "The office switched to ultrafast internet.",
+     "ja": "そのオフィスは超高速インターネットに切り替えた。"
+    },
+    "note": ""
+   },
+   {
+    "word": "ultrahigh",
+    "meaning": "超高の",
+    "parts": [
+     {
+      "t": "ultra-",
+      "g": "極端に"
+     },
+     {
+      "t": "high",
+      "g": "高い"
+     }
+    ],
+    "how": "「極端に高い」→「超高の」",
+    "example": {
+     "en": "The screen supports ultrahigh definition.",
+     "ja": "その画面は超高解像度に対応している。"
+    },
+    "note": ""
+   },
+   {
+    "word": "ultralight",
+    "meaning": "超軽量の",
+    "parts": [
+     {
+      "t": "ultra-",
+      "g": "極端に"
+     },
+     {
+      "t": "light",
+      "g": "軽い"
+     }
+    ],
+    "how": "「極端に軽い」→「超軽量の」",
+    "example": {
+     "en": "Campers prefer ultralight tents.",
+     "ja": "キャンパーは超軽量のテントを好む。"
+    },
+    "note": ""
+   },
+   {
+    "word": "ultralow",
+    "meaning": "超低い",
+    "parts": [
+     {
+      "t": "ultra-",
+      "g": "極端に"
+     },
+     {
+      "t": "low",
+      "g": "低い"
+     }
+    ],
+    "how": "「極端に低い」→「超低い」",
+    "example": {
+     "en": "The fridge keeps food at ultralow temperatures.",
+     "ja": "その冷蔵庫は超低温で食品を保つ。"
+    },
+    "note": ""
+   },
+   {
+    "word": "ultramarathon",
+    "meaning": "ウルトラマラソン",
+    "parts": [
+     {
+      "t": "ultra-",
+      "g": "超えて"
+     },
+     {
+      "t": "marathon",
+      "g": "マラソン"
+     }
+    ],
+    "how": "「マラソンを超えた長距離競争」→「ウルトラマラソン」",
+    "example": {
+     "en": "He trained for a 100-kilometer ultramarathon.",
+     "ja": "彼は100キロのウルトラマラソンに向けて練習した。"
+    },
+    "note": ""
+   },
+   {
+    "word": "ultramarine",
+    "meaning": "群青色の",
+    "parts": [
+     {
+      "t": "ultra-",
+      "g": "越えて"
+     },
+     {
+      "t": "marine",
+      "g": "海の"
+     }
+    ],
+    "how": "「海を越えて運ばれた顔料の色」→「群青色の」",
+    "example": {
+     "en": "She painted the sky ultramarine blue.",
+     "ja": "彼女は空を群青色に塗った。"
+    },
+    "note": ""
+   },
+   {
+    "word": "ultranationalism",
+    "meaning": "超国家主義",
+    "parts": [
+     {
+      "t": "ultra-",
+      "g": "極端に"
+     },
+     {
+      "t": "nationalism",
+      "g": "国家主義"
+     }
+    ],
+    "how": "「極端な国家主義」→「超国家主義」",
+    "example": {
+     "en": "History shows the dangers of ultranationalism.",
+     "ja": "歴史は超国家主義の危険性を示している。"
+    },
+    "note": "抽象的な思想のため絵にしにくい"
+   },
+   {
+    "word": "ultrapure",
+    "meaning": "超高純度の",
+    "parts": [
+     {
+      "t": "ultra-",
+      "g": "極端に"
+     },
+     {
+      "t": "pure",
+      "g": "純粋な"
+     }
+    ],
+    "how": "「極端に純粋な」→「超高純度の」",
+    "example": {
+     "en": "The lab requires ultrapure water.",
+     "ja": "その研究室は超高純度の水を必要とする。"
+    },
+    "note": ""
+   },
+   {
+    "word": "ultrarich",
+    "meaning": "超富裕層の",
+    "parts": [
+     {
+      "t": "ultra-",
+      "g": "極端に"
+     },
+     {
+      "t": "rich",
+      "g": "裕福な"
+     }
+    ],
+    "how": "「極端に裕福な」→「超富裕層の」",
+    "example": {
+     "en": "The island attracts ultrarich tourists.",
+     "ja": "その島は超富裕層の観光客を引き付ける。"
+    },
+    "note": ""
+   },
+   {
+    "word": "ultrasensitive",
+    "meaning": "超高感度の",
+    "parts": [
+     {
+      "t": "ultra-",
+      "g": "極端に"
+     },
+     {
+      "t": "sensitive",
+      "g": "敏感な"
+     }
+    ],
+    "how": "「極端に敏感な」→「超高感度の」",
+    "example": {
+     "en": "They built an ultrasensitive sensor.",
+     "ja": "彼らは超高感度のセンサーを作った。"
+    },
+    "note": "やや抽象的で絵にしにくい"
+   },
+   {
+    "word": "ultrashort",
+    "meaning": "超短時間の",
+    "parts": [
+     {
+      "t": "ultra-",
+      "g": "極端に"
+     },
+     {
+      "t": "short",
+      "g": "短い"
+     }
+    ],
+    "how": "「極端に短い」→「超短時間の」",
+    "example": {
+     "en": "The video is an ultrashort clip.",
+     "ja": "その動画は超短時間のクリップだ。"
+    },
+    "note": ""
+   },
+   {
+    "word": "ultrasoft",
+    "meaning": "超やわらかい",
+    "parts": [
+     {
+      "t": "ultra-",
+      "g": "極端に"
+     },
+     {
+      "t": "soft",
+      "g": "柔らかい"
+     }
+    ],
+    "how": "「極端に柔らかい」→「超やわらかい」",
+    "example": {
+     "en": "These towels are made of ultrasoft cotton.",
+     "ja": "これらのタオルは超やわらかい綿でできている。"
+    },
+    "note": ""
+   },
+   {
+    "word": "ultrasound",
+    "meaning": "超音波検査",
+    "parts": [
+     {
+      "t": "ultra-",
+      "g": "超えて"
+     },
+     {
+      "t": "sound",
+      "g": "音"
+     }
+    ],
+    "how": "「聞こえる音を超えた音波」→「超音波検査」",
+    "example": {
+     "en": "The doctor performed an ultrasound scan.",
+     "ja": "医師は超音波検査を行った。"
+    },
+    "note": ""
+   },
+   {
+    "word": "ultrathin",
+    "meaning": "極薄の",
+    "parts": [
+     {
+      "t": "ultra-",
+      "g": "極端に"
+     },
+     {
+      "t": "thin",
+      "g": "薄い"
+     }
+    ],
+    "how": "「極端に薄い」→「極薄の」",
+    "example": {
+     "en": "He bought an ultrathin laptop.",
+     "ja": "彼は極薄のノートパソコンを買った。"
+    },
+    "note": ""
+   },
+   {
+    "word": "ultrawide",
+    "meaning": "超広角の",
+    "parts": [
+     {
+      "t": "ultra-",
+      "g": "極端に"
+     },
+     {
+      "t": "wide",
+      "g": "広い"
+     }
+    ],
+    "how": "「極端に広い」→「超広角の」",
+    "example": {
+     "en": "I used an ultrawide lens for the landscape.",
+     "ja": "風景撮影に超広角レンズを使った。"
+    },
+    "note": ""
+   }
+  ]
+ },
+ {
+  "prefix": "photo",
+  "video": [
+   {
+    "word": "photography",
+    "meaning": "写真を撮ること",
+    "parts": [
+     {
+      "t": "photo-",
+      "g": "光"
+     },
+     {
+      "t": "graphy",
+      "g": "書く"
+     }
+    ],
+    "how": "「光で書くこと」→「写真を撮ること」",
+    "example": {
+     "en": "She joined the photography class this term.",
+     "ja": "彼女は今学期、写真の授業に参加しました。"
+    },
+    "note": ""
+   },
+   {
+    "word": "photocopy",
+    "meaning": "コピーする",
+    "parts": [
+     {
+      "t": "photo-",
+      "g": "光"
+     },
+     {
+      "t": "copy",
+      "g": "複写する"
+     }
+    ],
+    "how": "「光で複写すること」→「コピーする」",
+    "example": {
+     "en": "Please photocopy a document before the meeting.",
+     "ja": "会議の前に書類をコピーしてください。"
+    },
+    "note": ""
+   }
+  ],
+  "added": [
+   {
+    "word": "photocathode",
+    "meaning": "光電陰極",
+    "parts": [
+     {
+      "t": "photo-",
+      "g": "光"
+     },
+     {
+      "t": "cathode",
+      "g": "陰極"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "Light hits the photocathode inside the tube.",
+     "ja": "光が管内の光電陰極に当たる。"
+    },
+    "note": "専門用語で絵にしにくい"
+   },
+   {
+    "word": "photochemical",
+    "meaning": "光化学の",
+    "parts": [
+     {
+      "t": "photo-",
+      "g": "光"
+     },
+     {
+      "t": "chemical",
+      "g": "化学の"
+     }
+    ],
+    "how": "「光による化学反応の」→「光化学の」",
+    "example": {
+     "en": "Smog can be formed by photochemical reactions.",
+     "ja": "スモッグは光化学反応によって作られることがある。"
+    },
+    "note": "抽象的で絵にしにくい"
+   },
+   {
+    "word": "photodiode",
+    "meaning": "フォトダイオード",
+    "parts": [
+     {
+      "t": "photo-",
+      "g": "光"
+     },
+     {
+      "t": "diode",
+      "g": "二極管"
+     }
+    ],
+    "how": "「光を感知する素子」→「フォトダイオード」",
+    "example": {
+     "en": "The sensor uses a photodiode to detect light.",
+     "ja": "そのセンサーは光を検知するためにフォトダイオードを使う。"
+    },
+    "note": "専門用語で絵にしにくい"
+   },
+   {
+    "word": "photoelectric",
+    "meaning": "光電の",
+    "parts": [
+     {
+      "t": "photo-",
+      "g": "光"
+     },
+     {
+      "t": "electric",
+      "g": "電気の"
+     }
+    ],
+    "how": "「光と電気に関わる」→「光電の」",
+    "example": {
+     "en": "Solar panels rely on the photoelectric effect.",
+     "ja": "ソーラーパネルは光電効果を利用している。"
+    },
+    "note": "抽象的で絵にしにくい"
+   },
+   {
+    "word": "photogenic",
+    "meaning": "写真映えする",
+    "parts": [
+     {
+      "t": "photo-",
+      "g": "光"
+     },
+     {
+      "t": "-genic",
+      "g": "生み出す"
+     }
+    ],
+    "how": "「写真によく写る性質」→「写真映えする」",
+    "example": {
+     "en": "The old town is very photogenic.",
+     "ja": "その旧市街はとても写真映えする。"
+    },
+    "note": "性質・印象を表す語のため絵にしにくい"
+   },
+   {
+    "word": "photograph",
+    "meaning": "写真",
+    "parts": [
+     {
+      "t": "photo-",
+      "g": "光"
+     },
+     {
+      "t": "graph",
+      "g": "書く"
+     }
+    ],
+    "how": "「光で描いたもの」→「写真」",
+    "example": {
+     "en": "She took a photograph of the lake.",
+     "ja": "彼女は湖の写真を撮った。"
+    },
+    "note": "photo- の意味「光」が見えにくい"
+   },
+   {
+    "word": "photographer",
+    "meaning": "写真家",
+    "parts": [
+     {
+      "t": "photo-",
+      "g": "光"
+     },
+     {
+      "t": "graph",
+      "g": "書く"
+     },
+     {
+      "t": "-er",
+      "g": "人"
+     }
+    ],
+    "how": "「光で描く人」→「写真家」",
+    "example": {
+     "en": "He works as a wildlife photographer.",
+     "ja": "彼は野生動物の写真家として働いている。"
+    },
+    "note": "photo- の意味「光」はやや間接的"
+   },
+   {
+    "word": "photographic",
+    "meaning": "写真の",
+    "parts": [
+     {
+      "t": "photo-",
+      "g": "光"
+     },
+     {
+      "t": "graph",
+      "g": "書く"
+     },
+     {
+      "t": "-ic",
+      "g": "〜の"
+     }
+    ],
+    "how": "「写真に関する」→「写真の」",
+    "example": {
+     "en": "She has a photographic memory.",
+     "ja": "彼女は写真のように正確な記憶力を持っている。"
+    },
+    "note": "抽象的な用法が多く絵にしにくい"
+   },
+   {
+    "word": "photolithography",
+    "meaning": "フォトリソグラフィ",
+    "parts": [
+     {
+      "t": "photo-",
+      "g": "光"
+     },
+     {
+      "t": "lithography",
+      "g": "石版印刷"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "Chips are made using photolithography.",
+     "ja": "半導体チップはフォトリソグラフィで作られる。"
+    },
+    "note": "専門用語で絵にしにくい"
+   },
+   {
+    "word": "photoluminescence",
+    "meaning": "フォトルミネセンス",
+    "parts": [
+     {
+      "t": "photo-",
+      "g": "光"
+     },
+     {
+      "t": "luminescence",
+      "g": "発光"
+     }
+    ],
+    "how": "「光を吸収して発する光」→「フォトルミネセンス」",
+    "example": {
+     "en": "The material shows strong photoluminescence.",
+     "ja": "その物質は強いフォトルミネセンスを示す。"
+    },
+    "note": "専門用語で絵にしにくい"
+   },
+   {
+    "word": "photometer",
+    "meaning": "光度計",
+    "parts": [
+     {
+      "t": "photo-",
+      "g": "光"
+     },
+     {
+      "t": "meter",
+      "g": "計器"
+     }
+    ],
+    "how": "「光の強さを測る計器」→「光度計」",
+    "example": {
+     "en": "They measured the lamp with a photometer.",
+     "ja": "彼らは光度計でランプを測定した。"
+    },
+    "note": "やや専門的"
+   },
+   {
+    "word": "photomicrograph",
+    "meaning": "顕微鏡写真",
+    "parts": [
+     {
+      "t": "photo-",
+      "g": "光"
+     },
+     {
+      "t": "micro",
+      "g": "小さい"
+     },
+     {
+      "t": "graph",
+      "g": "書く"
+     }
+    ],
+    "how": "「微小なものを写した写真」→「顕微鏡写真」",
+    "example": {
+     "en": "The textbook shows a photomicrograph of cells.",
+     "ja": "その教科書には細胞の顕微鏡写真が載っている。"
+    },
+    "note": ""
+   },
+   {
+    "word": "photomontage",
+    "meaning": "フォトモンタージュ",
+    "parts": [
+     {
+      "t": "photo-",
+      "g": "光"
+     },
+     {
+      "t": "montage",
+      "g": "組み立て"
+     }
+    ],
+    "how": "「写真を組み合わせた作品」→「フォトモンタージュ」",
+    "example": {
+     "en": "The poster features a colorful photomontage.",
+     "ja": "そのポスターはカラフルなフォトモンタージュを使っている。"
+    },
+    "note": ""
+   },
+   {
+    "word": "photoperiod",
+    "meaning": "日長",
+    "parts": [
+     {
+      "t": "photo-",
+      "g": "光"
+     },
+     {
+      "t": "period",
+      "g": "期間"
+     }
+    ],
+    "how": "「光が当たる期間」→「日長」",
+    "example": {
+     "en": "Flowering depends on the photoperiod.",
+     "ja": "開花は日長に左右される。"
+    },
+    "note": "抽象的で絵にしにくい"
+   },
+   {
+    "word": "photoreceptor",
+    "meaning": "光受容体",
+    "parts": [
+     {
+      "t": "photo-",
+      "g": "光"
+     },
+     {
+      "t": "receptor",
+      "g": "受容体"
+     }
+    ],
+    "how": "「光を受け取るもの」→「光受容体」",
+    "example": {
+     "en": "Rod cells are photoreceptors in the eye.",
+     "ja": "桿体細胞は目にある光受容体だ。"
+    },
+    "note": "解剖・生理学の専門用語で絵にしにくい"
+   },
+   {
+    "word": "photosphere",
+    "meaning": "光球",
+    "parts": [
+     {
+      "t": "photo-",
+      "g": "光"
+     },
+     {
+      "t": "sphere",
+      "g": "球"
+     }
+    ],
+    "how": "「光の球」→「光球」",
+    "example": {
+     "en": "The photosphere is the visible surface of the sun.",
+     "ja": "光球は太陽の目に見える表面だ。"
+    },
+    "note": "天文学の専門用語でやや抽象的"
+   },
+   {
+    "word": "photosynthesis",
+    "meaning": "光合成",
+    "parts": [
+     {
+      "t": "photo-",
+      "g": "光"
+     },
+     {
+      "t": "synthesis",
+      "g": "合成"
+     }
+    ],
+    "how": "「光による合成」→「光合成」",
+    "example": {
+     "en": "Plants make food through photosynthesis.",
+     "ja": "植物は光合成によって栄養を作る。"
+    },
+    "note": ""
+   },
+   {
+    "word": "phototropism",
+    "meaning": "屈光性",
+    "parts": [
+     {
+      "t": "photo-",
+      "g": "光"
+     },
+     {
+      "t": "tropism",
+      "g": "向性"
+     }
+    ],
+    "how": "「光へ向かう性質」→「屈光性」",
+    "example": {
+     "en": "Phototropism helps stems grow toward sunlight.",
+     "ja": "屈光性は茎が日光に向かって伸びるのを助ける。"
+    },
+    "note": "専門用語でやや抽象的"
+   },
+   {
+    "word": "photovoltaic",
+    "meaning": "光起電力の",
+    "parts": [
+     {
+      "t": "photo-",
+      "g": "光"
+     },
+     {
+      "t": "voltaic",
+      "g": "電圧の"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "Photovoltaic cells convert sunlight into electricity.",
+     "ja": "太陽電池は日光を電気に変換する。"
+    },
+    "note": "やや専門用語で絵にしにくい；voltaic の分解は不確か"
+   }
+  ]
+ }
+]

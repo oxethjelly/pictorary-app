@@ -1,0 +1,1213 @@
+あなたは英単語リストを作るアシスタントです。
+ピクトグラム単語帳アプリ「Pictorary」のために、英検準
+2級プラスの接頭辞7つについて、各接頭辞の単語リストを
+作ります。
+{"prefix": "ab", "added": [{"word": "absent", "meaning": "欠席している", "parts": [{"t": "ab-",
+"g": "離れて"}, {"t": "sent", "g": "いる"}], "how": "「離れている」→「欠席している」",
+"example": {"en": "She was absent from school yesterday.", "ja": "彼女は昨日学校を
+欠席した。"}, "note": ""}, {"word": "abrupt", "meaning": "突然の", "parts": [{"t": "ab-", "g": "
+離れて"}, {"t": "rupt", "g": "壊す"}], "how": "「引き離して壊れた」→「突然の」", "example":
+{"en": "The train came to an abrupt stop.", "ja": "電車は突然止まった。"}, "note": "抽象的で
+絵にしにくい"}, {"word": "abolish", "meaning": "廃止する", "parts": [{"t": "ab-", "g": "離れて"},
+{"t": "olish", "g": "育つ・滅ぼす"}], "how": null, "example": {"en": "The law was abolished last
+year.", "ja": "その法律は昨年廃止された。"}, "note": "抽象的で絵にしにくい；語根分解は
+不確か"}, {"word": "abduct", "meaning": "誘拐する", "parts": [{"t": "ab-", "g": "離れて"}, {"t":
+"duct", "g": "導く"}], "how": "「連れ去る」→「誘拐する」", "example": {"en": "The child was
+abducted near the park.", "ja": "その子は公園近くで誘拐された。"}, "note": ""}, {"word":
+"abstain", "meaning": "控える", "parts": [{"t": "ab-", "g": "離れて"}, {"t": "stain", "g": "保つ"}],
+"how": "「離れて保つ」→「控える」", "example": {"en": "He abstained from voting.", "ja": "
+彼は投票を棄権した。"}, "note": "抽象的で絵にしにくい"}, {"word": "abuse", "meaning": "
+乱用する", "parts": [{"t": "ab-", "g": "離れて"}, {"t": "use", "g": "使う"}], "how": "「誤って使う」
+→「乱用する」", "example": {"en": "Never abuse your power.", "ja": "権力を
+乱用してはならない。"}, "note": "抽象的で絵にしにくい"}, {"word": "abbreviate",
+"meaning": "短縮する", "parts": [{"t": "ab-", "g": "離れて"}, {"t": "brevi", "g": "短い"}], "how":
+"「短くする」→「短縮する」", "example": {"en": "Street is often abbreviated as St.", "ja":
+"Street はしばしば St. と略される。"}, "note": ""}, {"word": "absolve", "meaning": "免除する",
+"parts": [{"t": "ab-", "g": "離れて"}, {"t": "solve", "g": "解く"}], "how": "「解き放つ」→
+「免除する」", "example": {"en": "The report absolved him of blame.", "ja": "報告書は彼の
+責任を免除した。"}, "note": "抽象的で絵にしにくい"}, {"word": "abstain", "meaning": "断つ",
+"parts": [{"t": "ab-", "g": "離れて"}, {"t": "stain", "g": "保つ"}], "how": "「離れて保つ」→
+「断つ」", "example": {"en": "She abstained from alcohol.", "ja": "彼女は酒を断った。"},
+"note": "重複注意（abstainの別義）"}, {"word": "aberrant", "meaning": "常軌を逸した",
+expand_more
+あなたは英単語リストを作るアシスタントです。
+ピクトグラム単語帳アプリ「Pictorary」のために、英検準
+2級プラスの接頭辞7つについて、各接頭辞の単語リストを
+作ります。
+{"prefix": "ab", "added": [{"word": "absent", "meaning": "欠席している", "parts": [{"t": "ab-",
+"g": "離れて"}, {"t": "sent", "g": "いる"}], "how": "「離れている」→「欠席している」",
+"example": {"en": "She was absent from school yesterday.", "ja": "彼女は昨日学校を
+欠席した。"}, "note": ""}, {"word": "abrupt", "meaning": "突然の", "parts": [{"t": "ab-", "g": "
+離れて"}, {"t": "rupt", "g": "壊す"}], "how": "「引き離して壊れた」→「突然の」", "example":
+{"en": "The train came to an abrupt stop.", "ja": "電車は突然止まった。"}, "note": "抽象的で
+絵にしにくい"}, {"word": "abolish", "meaning": "廃止する", "parts": [{"t": "ab-", "g": "離れて"},
+{"t": "olish", "g": "育つ・滅ぼす"}], "how": null, "example": {"en": "The law was abolished last
+year.", "ja": "その法律は昨年廃止された。"}, "note": "抽象的で絵にしにくい；語根分解は
+不確か"}, {"word": "abduct", "meaning": "誘拐する", "parts": [{"t": "ab-", "g": "離れて"}, {"t":
+"duct", "g": "導く"}], "how": "「連れ去る」→「誘拐する」", "example": {"en": "The child was
+abducted near the park.", "ja": "その子は公園近くで誘拐された。"}, "note": ""}, {"word":
+"abstain", "meaning": "控える", "parts": [{"t": "ab-", "g": "離れて"}, {"t": "stain", "g": "保つ"}],
+"how": "「離れて保つ」→「控える」", "example": {"en": "He abstained from voting.", "ja": "
+彼は投票を棄権した。"}, "note": "抽象的で絵にしにくい"}, {"word": "abuse", "meaning": "
+乱用する", "parts": [{"t": "ab-", "g": "離れて"}, {"t": "use", "g": "使う"}], "how": "「誤って使う」
+→「乱用する」", "example": {"en": "Never abuse your power.", "ja": "権力を
+乱用してはならない。"}, "note": "抽象的で絵にしにくい"}, {"word": "abbreviate",
+"meaning": "短縮する", "parts": [{"t": "ab-", "g": "離れて"}, {"t": "brevi", "g": "短い"}], "how":
+"「短くする」→「短縮する」", "example": {"en": "Street is often abbreviated as St.", "ja":
+"Street はしばしば St. と略される。"}, "note": ""}, {"word": "absolve", "meaning": "免除する",
+"parts": [{"t": "ab-", "g": "離れて"}, {"t": "solve", "g": "解く"}], "how": "「解き放つ」→
+「免除する」", "example": {"en": "The report absolved him of blame.", "ja": "報告書は彼の
+責任を免除した。"}, "note": "抽象的で絵にしにくい"}, {"word": "abstain", "meaning": "断つ",
+"parts": [{"t": "ab-", "g": "離れて"}, {"t": "stain", "g": "保つ"}], "how": "「離れて保つ」→
+「断つ」", "example": {"en": "She abstained from alcohol.", "ja": "彼女は酒を断った。"},
+"note": "重複注意（abstainの別義）"}, {"word": "aberrant", "meaning": "常軌を逸した",
+expand_more
+
+"parts": [{"t": "ab-", "g": "離れて"}, {"t": "err", "g": "さまよう"}], "how": "「道から外れる」→
+「常軌を逸した」", "example": {"en": "Such behavior is aberrant.", "ja": "そのような行動は
+常軌を逸している。"}, "note": "やや難解；絵にしにくい"}]}
+{"prefix": "ad", "added": [{"word": "admire", "meaning": "感嘆する", "parts": [{"t": "ad-", "g":
+"〜へ"}, {"t": "mire", "g": "見る・驚く"}], "how": "「目を向ける」→「感嘆する」", "example":
+{"en": "I admire her courage.", "ja": "私は彼女の勇気に感嘆する。"}, "note": "抽象的で
+絵にしにくい"}, {"word": "admit", "meaning": "認める", "parts": [{"t": "ad-", "g": "〜へ"}, {"t":
+"mit", "g": "送る"}], "how": "「送り入れる」→「認める」", "example": {"en": "He admitted
+his mistake.", "ja": "彼は自分の間違いを認めた。"}, "note": "抽象的で絵にしにくい"},
+{"word": "advice", "meaning": "助言", "parts": [{"t": "ad-", "g": "〜へ"}, {"t": "vis", "g": "見る"}],
+"how": "「見せる・示す」→「助言」", "example": {"en": "Thank you for your advice.", "ja": "
+助言ありがとう。"}, "note": "ad- + vis の由来に注意"}, {"word": "arrive", "meaning": "
+到着する", "parts": [{"t": "ad-", "g": "〜へ"}, {"t": "rive", "g": "岸"}], "how": "「岸へ着く」→
+「到着する」", "example": {"en": "The train arrived on time.", "ja": "電車は定刻に
+到着した。"}, "note": ""}, {"word": "attract", "meaning": "引きつける", "parts": [{"t": "ad-", "g":
+"〜へ"}, {"t": "tract", "g": "引く"}], "how": "「引き寄せる」→「引きつける」", "example":
+{"en": "Magnets attract iron.", "ja": "磁石は鉄を引きつける。"}, "note": ""}, {"word":
+"address", "meaning": "宛先", "parts": [{"t": "ad-", "g": "〜へ"}, {"t": "dress", "g": "整える"}],
+"how": "「向ける」→「宛先」", "example": {"en": "Please write your address here.", "ja": "
+ここに住所を書いてください。"}, "note": ""}, {"word": "adhere", "meaning": "付着する",
+"parts": [{"t": "ad-", "g": "〜へ"}, {"t": "here", "g": "くっつく"}], "how": "「くっつく」→
+「付着する」", "example": {"en": "Tape adheres to glass.", "ja": "テープはガラスに
+付着する。"}, "note": ""}, {"word": "announce", "meaning": "発表する", "parts": [{"t": "ad-",
+"g": "〜へ"}, {"t": "nounce", "g": "知らせる"}], "how": "「知らせる」→「発表する」",
+"example": {"en": "They announced the winner.", "ja": "彼らは勝者を発表した。"}, "note": "
+抽象的で絵にしにくい"}, {"word": "appoint", "meaning": "任命する", "parts": [{"t": "ad-", "g":
+"〜へ"}, {"t": "point", "g": "指す"}], "how": "「指し定める」→「任命する」", "example": {"en":
+"She was appointed captain.", "ja": "彼女は主将に任命された。"}, "note": "抽象的で
+絵にしにくい"}, {"word": "approve", "meaning": "承認する", "parts": [{"t": "ad-", "g": "〜へ"},
+{"t": "prove", "g": "試す・認める"}], "how": "「良いと認める」→「承認する」", "example":
+{"en": "The plan was approved.", "ja": "その計画は承認された。"}, "note": "抽象的で
+絵にしにくい"}]}
+{"prefix": "bene", "added": [{"word": "benefactor", "meaning": "恩人", "parts": [{"t": "bene-",
+"g": "よい"}, {"t": "factor", "g": "作る人"}], "how": "「よいことをする人」→「恩人」",
+"example": {"en": "He is a generous benefactor.", "ja": "彼は気前のよい恩人だ。"}, "note": "
+動画では未使用（B2レベル）"}, {"word": "benevolent", "meaning": "慈悲深い", "parts": [{"t":
+"parts": [{"t": "ab-", "g": "離れて"}, {"t": "err", "g": "さまよう"}], "how": "「道から外れる」→
+「常軌を逸した」", "example": {"en": "Such behavior is aberrant.", "ja": "そのような行動は
+常軌を逸している。"}, "note": "やや難解；絵にしにくい"}]}
+{"prefix": "ad", "added": [{"word": "admire", "meaning": "感嘆する", "parts": [{"t": "ad-", "g":
+"〜へ"}, {"t": "mire", "g": "見る・驚く"}], "how": "「目を向ける」→「感嘆する」", "example":
+{"en": "I admire her courage.", "ja": "私は彼女の勇気に感嘆する。"}, "note": "抽象的で
+絵にしにくい"}, {"word": "admit", "meaning": "認める", "parts": [{"t": "ad-", "g": "〜へ"}, {"t":
+"mit", "g": "送る"}], "how": "「送り入れる」→「認める」", "example": {"en": "He admitted
+his mistake.", "ja": "彼は自分の間違いを認めた。"}, "note": "抽象的で絵にしにくい"},
+{"word": "advice", "meaning": "助言", "parts": [{"t": "ad-", "g": "〜へ"}, {"t": "vis", "g": "見る"}],
+"how": "「見せる・示す」→「助言」", "example": {"en": "Thank you for your advice.", "ja": "
+助言ありがとう。"}, "note": "ad- + vis の由来に注意"}, {"word": "arrive", "meaning": "
+到着する", "parts": [{"t": "ad-", "g": "〜へ"}, {"t": "rive", "g": "岸"}], "how": "「岸へ着く」→
+「到着する」", "example": {"en": "The train arrived on time.", "ja": "電車は定刻に
+到着した。"}, "note": ""}, {"word": "attract", "meaning": "引きつける", "parts": [{"t": "ad-", "g":
+"〜へ"}, {"t": "tract", "g": "引く"}], "how": "「引き寄せる」→「引きつける」", "example":
+{"en": "Magnets attract iron.", "ja": "磁石は鉄を引きつける。"}, "note": ""}, {"word":
+"address", "meaning": "宛先", "parts": [{"t": "ad-", "g": "〜へ"}, {"t": "dress", "g": "整える"}],
+"how": "「向ける」→「宛先」", "example": {"en": "Please write your address here.", "ja": "
+ここに住所を書いてください。"}, "note": ""}, {"word": "adhere", "meaning": "付着する",
+"parts": [{"t": "ad-", "g": "〜へ"}, {"t": "here", "g": "くっつく"}], "how": "「くっつく」→
+「付着する」", "example": {"en": "Tape adheres to glass.", "ja": "テープはガラスに
+付着する。"}, "note": ""}, {"word": "announce", "meaning": "発表する", "parts": [{"t": "ad-",
+"g": "〜へ"}, {"t": "nounce", "g": "知らせる"}], "how": "「知らせる」→「発表する」",
+"example": {"en": "They announced the winner.", "ja": "彼らは勝者を発表した。"}, "note": "
+抽象的で絵にしにくい"}, {"word": "appoint", "meaning": "任命する", "parts": [{"t": "ad-", "g":
+"〜へ"}, {"t": "point", "g": "指す"}], "how": "「指し定める」→「任命する」", "example": {"en":
+"She was appointed captain.", "ja": "彼女は主将に任命された。"}, "note": "抽象的で
+絵にしにくい"}, {"word": "approve", "meaning": "承認する", "parts": [{"t": "ad-", "g": "〜へ"},
+{"t": "prove", "g": "試す・認める"}], "how": "「良いと認める」→「承認する」", "example":
+{"en": "The plan was approved.", "ja": "その計画は承認された。"}, "note": "抽象的で
+絵にしにくい"}]}
+{"prefix": "bene", "added": [{"word": "benefactor", "meaning": "恩人", "parts": [{"t": "bene-",
+"g": "よい"}, {"t": "factor", "g": "作る人"}], "how": "「よいことをする人」→「恩人」",
+"example": {"en": "He is a generous benefactor.", "ja": "彼は気前のよい恩人だ。"}, "note": "
+動画では未使用（B2レベル）"}, {"word": "benevolent", "meaning": "慈悲深い", "parts": [{"t":
+
+"bene-", "g": "よい"}, {"t": "volent", "g": "望む"}], "how": "「善意を望む」→「慈悲深い」",
+"example": {"en": "She has a benevolent smile.", "ja": "彼女は慈悲深い笑顔をしている。"},
+"note": "抽象的で絵にしにくい"}, {"word": "benediction", "meaning": "祝福", "parts": [{"t":
+"bene-", "g": "よい"}, {"t": "diction", "g": "言葉"}], "how": "「よい言葉」→「祝福」",
+"example": {"en": "The priest gave a benediction.", "ja": "司祭は祝福を与えた。"}, "note": "
+やや硬い語；絵にしにくい"}, {"word": "benign", "meaning": "優しい", "parts": [{"t": "bene-",
+"g": "よい"}, {"t": "gn", "g": "生まれ"}], "how": "「生まれがよい」→「優しい」", "example":
+{"en": "He has a benign nature.", "ja": "彼は優しい性格だ。"}, "note": "抽象的で
+絵にしにくい"}]}
+{"prefix": "contra", "added": [{"word": "contraband", "meaning": "密輸品", "parts": [{"t":
+"contra-", "g": "反対に"}, {"t": "band", "g": "禁制・布告"}], "how": "「布告に反する物」→
+「密輸品」", "example": {"en": "Customs seized the contraband.", "ja": "税関は密輸品を
+押収した。"}, "note": ""}, {"word": "contradict", "meaning": "矛盾する", "parts": [{"t": "contra-
+", "g": "反対に"}, {"t": "dict", "g": "言う"}], "how": "「逆のことを言う」→「矛盾する」",
+"example": {"en": "His story contradicts hers.", "ja": "彼の話は彼女の話と矛盾する。"},
+"note": "動画では未使用（B2+レベル）；抽象的"}, {"word": "contraption", "meaning": "
+奇妙な装置", "parts": [{"t": "contra-", "g": "反対に"}, {"t": "aption", "g": "仕掛け"}], "how": null,
+"example": {"en": "What is that contraption?", "ja": "その奇妙な装置は何だ？"}, "note": "
+分解は不確か"}, {"word": "contravene", "meaning": "違反する", "parts": [{"t": "contra-", "g": "
+反対に"}, {"t": "vene", "g": "来る"}], "how": "「逆らって来る」→「違反する」", "example":
+{"en": "This act contravenes the law.", "ja": "この行為は法に違反する。"}, "note": "やや硬い
+語；絵にしにくい"}]}
+{"prefix": "counter", "video": [{"word": "counterattack", "meaning": "反撃", "parts": [{"t":
+"counter-", "g": "反対に"}, {"t": "attack", "g": "攻撃"}], "how": "「攻撃への反対」→「反撃」",
+"example": {"en": "They launched a counterattack.", "ja": "彼らは反撃を開始した。"}, "note":
+"条件付き（準2級プラス語彙枠の厳密確認は要再確認）"}, {"word": "counterpart",
+"meaning": "対応するもの", "parts": [{"t": "counter-", "g": "反対に"}, {"t": "part", "g": "部分"}],
+"how": "「対になる部分」→「対応するもの」", "example": {"en": "The minister met his
+counterpart.", "ja": "大臣は相手国の閣僚と会談した。"}, "note": "条件付き"}, {"word":
+"counterbalance", "meaning": "相殺する", "parts": [{"t": "counter-", "g": "反対に"}, {"t":
+"balance", "g": "釣り合い"}], "how": "「反対の釣り合い」→「相殺する」", "example": {"en":
+"Risks are counterbalanced by gains.", "ja": "リスクは利益によって相殺される。"}, "note": "
+条件付き"}], "added": [{"word": "counterfeit", "meaning": "偽造の", "parts": [{"t": "counter-",
+"g": "反対に"}, {"t": "feit", "g": "作る"}], "how": "「本物に似せて作る」→「偽造の」",
+"example": {"en": "Police found counterfeit bills.", "ja": "警察は偽札を発見した。"}, "note":
+""}, {"word": "counterweight", "meaning": "おもり", "parts": [{"t": "counter-", "g": "反対に"},
+Classical Liberal Arts Aca…
+"bene-", "g": "よい"}, {"t": "volent", "g": "望む"}], "how": "「善意を望む」→「慈悲深い」",
+"example": {"en": "She has a benevolent smile.", "ja": "彼女は慈悲深い笑顔をしている。"},
+"note": "抽象的で絵にしにくい"}, {"word": "benediction", "meaning": "祝福", "parts": [{"t":
+"bene-", "g": "よい"}, {"t": "diction", "g": "言葉"}], "how": "「よい言葉」→「祝福」",
+"example": {"en": "The priest gave a benediction.", "ja": "司祭は祝福を与えた。"}, "note": "
+やや硬い語；絵にしにくい"}, {"word": "benign", "meaning": "優しい", "parts": [{"t": "bene-",
+"g": "よい"}, {"t": "gn", "g": "生まれ"}], "how": "「生まれがよい」→「優しい」", "example":
+{"en": "He has a benign nature.", "ja": "彼は優しい性格だ。"}, "note": "抽象的で
+絵にしにくい"}]}
+{"prefix": "contra", "added": [{"word": "contraband", "meaning": "密輸品", "parts": [{"t":
+"contra-", "g": "反対に"}, {"t": "band", "g": "禁制・布告"}], "how": "「布告に反する物」→
+「密輸品」", "example": {"en": "Customs seized the contraband.", "ja": "税関は密輸品を
+押収した。"}, "note": ""}, {"word": "contradict", "meaning": "矛盾する", "parts": [{"t": "contra-
+", "g": "反対に"}, {"t": "dict", "g": "言う"}], "how": "「逆のことを言う」→「矛盾する」",
+"example": {"en": "His story contradicts hers.", "ja": "彼の話は彼女の話と矛盾する。"},
+"note": "動画では未使用（B2+レベル）；抽象的"}, {"word": "contraption", "meaning": "
+奇妙な装置", "parts": [{"t": "contra-", "g": "反対に"}, {"t": "aption", "g": "仕掛け"}], "how": null,
+"example": {"en": "What is that contraption?", "ja": "その奇妙な装置は何だ？"}, "note": "
+分解は不確か"}, {"word": "contravene", "meaning": "違反する", "parts": [{"t": "contra-", "g": "
+反対に"}, {"t": "vene", "g": "来る"}], "how": "「逆らって来る」→「違反する」", "example":
+{"en": "This act contravenes the law.", "ja": "この行為は法に違反する。"}, "note": "やや硬い
+語；絵にしにくい"}]}
+{"prefix": "counter", "video": [{"word": "counterattack", "meaning": "反撃", "parts": [{"t":
+"counter-", "g": "反対に"}, {"t": "attack", "g": "攻撃"}], "how": "「攻撃への反対」→「反撃」",
+"example": {"en": "They launched a counterattack.", "ja": "彼らは反撃を開始した。"}, "note":
+"条件付き（準2級プラス語彙枠の厳密確認は要再確認）"}, {"word": "counterpart",
+"meaning": "対応するもの", "parts": [{"t": "counter-", "g": "反対に"}, {"t": "part", "g": "部分"}],
+"how": "「対になる部分」→「対応するもの」", "example": {"en": "The minister met his
+counterpart.", "ja": "大臣は相手国の閣僚と会談した。"}, "note": "条件付き"}, {"word":
+"counterbalance", "meaning": "相殺する", "parts": [{"t": "counter-", "g": "反対に"}, {"t":
+"balance", "g": "釣り合い"}], "how": "「反対の釣り合い」→「相殺する」", "example": {"en":
+"Risks are counterbalanced by gains.", "ja": "リスクは利益によって相殺される。"}, "note": "
+条件付き"}], "added": [{"word": "counterfeit", "meaning": "偽造の", "parts": [{"t": "counter-",
+"g": "反対に"}, {"t": "feit", "g": "作る"}], "how": "「本物に似せて作る」→「偽造の」",
+"example": {"en": "Police found counterfeit bills.", "ja": "警察は偽札を発見した。"}, "note":
+""}, {"word": "counterweight", "meaning": "おもり", "parts": [{"t": "counter-", "g": "反対に"},
+Classical Liberal Arts Aca…
+
+{"t": "weight", "g": "重さ"}], "how": "「反対側の重さ」→「おもり」", "example": {"en": "A
+counterweight keeps the door balanced.", "ja": "おもりがドアの釣り合いを保つ。"}, "note":
+""}, {"word": "countdown", "meaning": "カウントダウン", "parts": [{"t": "counter-", "g": "
+反対に"}, {"t": "down", "g": "下へ"}], "how": null, "example": {"en": "The countdown to launch
+began.", "ja": "打ち上げのカウントダウンが始まった。"}, "note": "分解は不確か"}, {"word":
+"counteroffer", "meaning": "対案", "parts": [{"t": "counter-", "g": "反対に"}, {"t": "offer", "g": "
+提案"}], "how": "「反対の提案」→「対案」", "example": {"en": "They rejected our
+counteroffer.", "ja": "彼らは我々の対案を拒否した。"}, "note": "抽象的で絵にしにくい"},
+{"word": "counterculture", "meaning": "対抗文化", "parts": [{"t": "counter-", "g": "反対に"},
+{"t": "culture", "g": "文化"}], "how": "「既存の文化への反対」→「対抗文化」", "example":
+{"en": "Music shaped the counterculture.", "ja": "音楽は対抗文化を形作った。"}, "note": "
+抽象的で絵にしにくい"}]}
+{"prefix": "endo", "video": [{"word": "endoskeleton", "meaning": "内骨格", "parts": [{"t": "endo-
+", "g": "内部の"}, {"t": "skeleton", "g": "骨格"}], "how": "「内部の骨格」→「内骨格」",
+"example": {"en": "Humans have an endoskeleton.", "ja": "人間は内骨格を持つ。"}, "note": "
+条件付き（専門用語寄り）"}, {"word": "endoscope", "meaning": "内視鏡", "parts": [{"t":
+"endo-", "g": "内部の"}, {"t": "scope", "g": "見るもの"}], "how": "「内部を見る器具」→
+「内視鏡」", "example": {"en": "The doctor used an endoscope.", "ja": "医師は内視鏡を
+使った。"}, "note": "条件付き"}, {"word": "endorphin", "meaning": "エンドルフィン", "parts":
+[{"t": "endo-", "g": "内部の"}, {"t": "morphine", "g": "鎮痛成分"}], "how": null, "example": {"en":
+"Exercise releases endorphins.", "ja": "運動はエンドルフィンを分泌する。"}, "note": "
+条件付き；分解は不確か"}], "added": [{"word": "endocrine", "meaning": "内分泌の", "parts":
+[{"t": "endo-", "g": "内部の"}, {"t": "crine", "g": "分泌する"}], "how": "「内部へ分泌する」→
+「内分泌の」", "example": {"en": "The endocrine system regulates hormones.", "ja": "
+内分泌系はホルモンを調整する。"}, "note": "医学・生物学用語；絵にしにくい"}]}
+{"prefix": "eu", "video": [{"word": "euphoria", "meaning": "多幸感", "parts": [{"t": "eu-", "g": "
+よい"}, {"t": "phoria", "g": "運ぶ・状態"}], "how": "「よい状態」→「多幸感」", "example":
+{"en": "She felt a wave of euphoria.", "ja": "彼女は多幸感に包まれた。"}, "note": "条件付き；
+抽象的で絵にしにくい"}, {"word": "euphemism", "meaning": "婉曲表現", "parts": [{"t": "eu-",
+"g": "よい"}, {"t": "phemism", "g": "語り"}], "how": "「よい言い回し」→「婉曲表現」",
+"example": {"en": "Passed away is a euphemism.", "ja": "亡くなるは婉曲表現だ。"}, "note": "
+条件付き；抽象的で絵にしにくい"}, {"word": "eulogy", "meaning": "賛辞", "parts": [{"t": "eu-
+", "g": "よい"}, {"t": "logy", "g": "言葉"}], "how": "「よい言葉」→「賛辞」", "example": {"en":
+"He gave a moving eulogy.", "ja": "彼は感動的な賛辞を述べた。"}, "note": "条件付き；
+抽象的で絵にしにくい"}], "added": [{"word": "eucalyptus", "meaning": "ユーカリ", "parts":
+[{"t": "eu-", "g": "よい"}, {"t": "calyptus", "g": "覆い"}], "how": null, "example": {"en": "Koalas eat
+{"t": "weight", "g": "重さ"}], "how": "「反対側の重さ」→「おもり」", "example": {"en": "A
+counterweight keeps the door balanced.", "ja": "おもりがドアの釣り合いを保つ。"}, "note":
+""}, {"word": "countdown", "meaning": "カウントダウン", "parts": [{"t": "counter-", "g": "
+反対に"}, {"t": "down", "g": "下へ"}], "how": null, "example": {"en": "The countdown to launch
+began.", "ja": "打ち上げのカウントダウンが始まった。"}, "note": "分解は不確か"}, {"word":
+"counteroffer", "meaning": "対案", "parts": [{"t": "counter-", "g": "反対に"}, {"t": "offer", "g": "
+提案"}], "how": "「反対の提案」→「対案」", "example": {"en": "They rejected our
+counteroffer.", "ja": "彼らは我々の対案を拒否した。"}, "note": "抽象的で絵にしにくい"},
+{"word": "counterculture", "meaning": "対抗文化", "parts": [{"t": "counter-", "g": "反対に"},
+{"t": "culture", "g": "文化"}], "how": "「既存の文化への反対」→「対抗文化」", "example":
+{"en": "Music shaped the counterculture.", "ja": "音楽は対抗文化を形作った。"}, "note": "
+抽象的で絵にしにくい"}]}
+{"prefix": "endo", "video": [{"word": "endoskeleton", "meaning": "内骨格", "parts": [{"t": "endo-
+", "g": "内部の"}, {"t": "skeleton", "g": "骨格"}], "how": "「内部の骨格」→「内骨格」",
+"example": {"en": "Humans have an endoskeleton.", "ja": "人間は内骨格を持つ。"}, "note": "
+条件付き（専門用語寄り）"}, {"word": "endoscope", "meaning": "内視鏡", "parts": [{"t":
+"endo-", "g": "内部の"}, {"t": "scope", "g": "見るもの"}], "how": "「内部を見る器具」→
+「内視鏡」", "example": {"en": "The doctor used an endoscope.", "ja": "医師は内視鏡を
+使った。"}, "note": "条件付き"}, {"word": "endorphin", "meaning": "エンドルフィン", "parts":
+[{"t": "endo-", "g": "内部の"}, {"t": "morphine", "g": "鎮痛成分"}], "how": null, "example": {"en":
+"Exercise releases endorphins.", "ja": "運動はエンドルフィンを分泌する。"}, "note": "
+条件付き；分解は不確か"}], "added": [{"word": "endocrine", "meaning": "内分泌の", "parts":
+[{"t": "endo-", "g": "内部の"}, {"t": "crine", "g": "分泌する"}], "how": "「内部へ分泌する」→
+「内分泌の」", "example": {"en": "The endocrine system regulates hormones.", "ja": "
+内分泌系はホルモンを調整する。"}, "note": "医学・生物学用語；絵にしにくい"}]}
+{"prefix": "eu", "video": [{"word": "euphoria", "meaning": "多幸感", "parts": [{"t": "eu-", "g": "
+よい"}, {"t": "phoria", "g": "運ぶ・状態"}], "how": "「よい状態」→「多幸感」", "example":
+{"en": "She felt a wave of euphoria.", "ja": "彼女は多幸感に包まれた。"}, "note": "条件付き；
+抽象的で絵にしにくい"}, {"word": "euphemism", "meaning": "婉曲表現", "parts": [{"t": "eu-",
+"g": "よい"}, {"t": "phemism", "g": "語り"}], "how": "「よい言い回し」→「婉曲表現」",
+"example": {"en": "Passed away is a euphemism.", "ja": "亡くなるは婉曲表現だ。"}, "note": "
+条件付き；抽象的で絵にしにくい"}, {"word": "eulogy", "meaning": "賛辞", "parts": [{"t": "eu-
+", "g": "よい"}, {"t": "logy", "g": "言葉"}], "how": "「よい言葉」→「賛辞」", "example": {"en":
+"He gave a moving eulogy.", "ja": "彼は感動的な賛辞を述べた。"}, "note": "条件付き；
+抽象的で絵にしにくい"}], "added": [{"word": "eucalyptus", "meaning": "ユーカリ", "parts":
+[{"t": "eu-", "g": "よい"}, {"t": "calyptus", "g": "覆い"}], "how": null, "example": {"en": "Koalas eat
+
+eucalyptus leaves.", "ja": "コアラはユーカリの葉を食べる。"}, "note": "分解は不確か"},
+{"word": "euphony", "meaning": "美音", "parts": [{"t": "eu-", "g": "よい"}, {"t": "phony", "g": "
+音"}], "how": "「よい音」→「美音」", "example": {"en": "The poem is known for its
+euphony.", "ja": "その詩は美音で知られる。"}, "note": "抽象的で絵にしにくい"}]}
+確認表
+接頭辞
+video の3語
+（counter- / endo- /
+eu-）
+追加語数
+（added）
+絵にしにくい追加語
+と理由
+分解が不確かな
+語と理由
+ab-
+変更不可（対象外）
+10（重複1件
+含むため実
+質9語）
+abrupt, abolish,
+abstain, abuse,
+absolve, aberrant
+（抽象・概念中心）
+abolish（語根の
+扱いが不確か）
+ad-
+変更不可（対象外）
+10
+admire, admit,
+announce, appoint,
+approve（抽象・動
+作概念）
+なし（advice は
+ad-＋vis に注
+意）
+bene-
+変更不可（対象外）
+4
+benevolent,
+benediction, benign
+（抽象・文語的）
+なし
+（benefactor は
+B2 相当）
+contra-
+変更不可（対象外）
+4
+contradict,
+contravene（抽象・
+法規概念）
+contraption（語
+根分解が不確
+か）
+counter-
+3語（counterattack,
+counterpart,
+counterbalance／すべ
+て条件付き）
+5
+counteroffer,
+counterculture（抽
+象概念）
+countdown（接
+頭辞・副詞の境
+界が曖昧）
+eucalyptus leaves.", "ja": "コアラはユーカリの葉を食べる。"}, "note": "分解は不確か"},
+{"word": "euphony", "meaning": "美音", "parts": [{"t": "eu-", "g": "よい"}, {"t": "phony", "g": "
+音"}], "how": "「よい音」→「美音」", "example": {"en": "The poem is known for its
+euphony.", "ja": "その詩は美音で知られる。"}, "note": "抽象的で絵にしにくい"}]}
+確認表
+接頭辞
+video の3語
+（counter- / endo- /
+eu-）
+追加語数
+（added）
+絵にしにくい追加語
+と理由
+分解が不確かな
+語と理由
+ab-
+変更不可（対象外）
+10（重複1件
+含むため実
+質9語）
+abrupt, abolish,
+abstain, abuse,
+absolve, aberrant
+（抽象・概念中心）
+abolish（語根の
+扱いが不確か）
+ad-
+変更不可（対象外）
+10
+admire, admit,
+announce, appoint,
+approve（抽象・動
+作概念）
+なし（advice は
+ad-＋vis に注
+意）
+bene-
+変更不可（対象外）
+4
+benevolent,
+benediction, benign
+（抽象・文語的）
+なし
+（benefactor は
+B2 相当）
+contra-
+変更不可（対象外）
+4
+contradict,
+contravene（抽象・
+法規概念）
+contraption（語
+根分解が不確
+か）
+counter-
+3語（counterattack,
+counterpart,
+counterbalance／すべ
+て条件付き）
+5
+counteroffer,
+counterculture（抽
+象概念）
+countdown（接
+頭辞・副詞の境
+界が曖昧）
+
+接頭辞
+video の3語
+（counter- / endo- /
+eu-）
+追加語数
+（added）
+絵にしにくい追加語
+と理由
+分解が不確かな
+語と理由
+続きを出してください。各接頭辞の added を目標20語まで
+追加してください。既に出した単語および動画の語とは
+重複しないこと。捏造せず、実在する一般的な英単語に
+限ること。見つからない接頭辞は無理に数をそろえず、
+{"prefix": "ab", "added": [{"word": "abductee", "meaning": "誘拐された人", "parts": [{"t": "ab-",
+"g": "離れて"}, {"t": "duct", "g": "導く"}], "how": null, "example": {"en": "The abductee was
+found safely.", "ja": "誘拐された人は無事に発見された。"}, "note": "やや専門的・
+文脈依存；絵にしにくい"}, {"word": "abhor", "meaning": "ひどく嫌う", "parts": [{"t": "ab-",
+"g": "離れて"}, {"t": "hor", "g": "震える・恐れる"}], "how": "「ゾッとして避ける」→「ひどく
+嫌う」", "example": {"en": "I abhor violence.", "ja": "私は暴力をひどく嫌う。"}, "note": "
+抽象的で絵にしにくい"}, {"word": "abide", "meaning": "耐える", "parts": [{"t": "ab-", "g": "
+離れて"}, {"t": "bide", "g": "待つ・とどまる"}], "how": null, "example": {"en": "I cannot abide
+rude behavior.", "ja": "無礼な態度は我慢できない。"}, "note": "抽象的で絵にしにくい；
+語根分解は不確か"}, {"word": "abject", "meaning": "みじめな", "parts": [{"t": "ab-", "g": "
+離れて"}, {"t": "ject", "g": "投げる"}], "how": "「見捨てられた」→「みじめな」", "example":
+{"en": "They lived in abject poverty.", "ja": "彼らはみじめな貧困の中で暮らした。"}, "note": "
+抽象的で絵にしにくい"}, {"word": "ablaze", "meaning": "燃えている", "parts": [{"t": "ab-", "g":
+"離れて"}, {"t": "blaze", "g": "炎"}], "how": "「炎に包まれて」→「燃えている」", "example":
+{"en": "The barn was ablaze.", "ja": "納屋が燃えていた。"}, "note": ""}, {"word": "abnegate",
+"meaning": "放棄する", "parts": [{"t": "ab-", "g": "離れて"}, {"t": "neg", "g": "否定する"}], "how":
+"「拒んで手放す」→「放棄する」", "example": {"en": "He abnegated his claim.", "ja": "彼は
+その権利を放棄した。"}, "note": "やや硬い語；絵にしにくい"}, {"word": "aboard",
+"meaning": "船に乗って", "parts": [{"t": "ab-", "g": "離れて"}, {"t": "board", "g": "板・船"}],
+"how": "「船上に」→「船に乗って」", "example": {"en": "Welcome aboard the ship.", "ja": "
+船へようこそ。"}, "note": ""}, {"word": "abominable", "meaning": "忌まわしい", "parts": [{"t":
+"ab-", "g": "離れて"}, {"t": "omin", "g": "前兆"}], "how": null, "example": {"en": "The weather was
+expand_more
+接頭辞
+video の3語
+（counter- / endo- /
+eu-）
+追加語数
+（added）
+絵にしにくい追加語
+と理由
+分解が不確かな
+語と理由
+続きを出してください。各接頭辞の added を目標20語まで
+追加してください。既に出した単語および動画の語とは
+重複しないこと。捏造せず、実在する一般的な英単語に
+限ること。見つからない接頭辞は無理に数をそろえず、
+{"prefix": "ab", "added": [{"word": "abductee", "meaning": "誘拐された人", "parts": [{"t": "ab-",
+"g": "離れて"}, {"t": "duct", "g": "導く"}], "how": null, "example": {"en": "The abductee was
+found safely.", "ja": "誘拐された人は無事に発見された。"}, "note": "やや専門的・
+文脈依存；絵にしにくい"}, {"word": "abhor", "meaning": "ひどく嫌う", "parts": [{"t": "ab-",
+"g": "離れて"}, {"t": "hor", "g": "震える・恐れる"}], "how": "「ゾッとして避ける」→「ひどく
+嫌う」", "example": {"en": "I abhor violence.", "ja": "私は暴力をひどく嫌う。"}, "note": "
+抽象的で絵にしにくい"}, {"word": "abide", "meaning": "耐える", "parts": [{"t": "ab-", "g": "
+離れて"}, {"t": "bide", "g": "待つ・とどまる"}], "how": null, "example": {"en": "I cannot abide
+rude behavior.", "ja": "無礼な態度は我慢できない。"}, "note": "抽象的で絵にしにくい；
+語根分解は不確か"}, {"word": "abject", "meaning": "みじめな", "parts": [{"t": "ab-", "g": "
+離れて"}, {"t": "ject", "g": "投げる"}], "how": "「見捨てられた」→「みじめな」", "example":
+{"en": "They lived in abject poverty.", "ja": "彼らはみじめな貧困の中で暮らした。"}, "note": "
+抽象的で絵にしにくい"}, {"word": "ablaze", "meaning": "燃えている", "parts": [{"t": "ab-", "g":
+"離れて"}, {"t": "blaze", "g": "炎"}], "how": "「炎に包まれて」→「燃えている」", "example":
+{"en": "The barn was ablaze.", "ja": "納屋が燃えていた。"}, "note": ""}, {"word": "abnegate",
+"meaning": "放棄する", "parts": [{"t": "ab-", "g": "離れて"}, {"t": "neg", "g": "否定する"}], "how":
+"「拒んで手放す」→「放棄する」", "example": {"en": "He abnegated his claim.", "ja": "彼は
+その権利を放棄した。"}, "note": "やや硬い語；絵にしにくい"}, {"word": "aboard",
+"meaning": "船に乗って", "parts": [{"t": "ab-", "g": "離れて"}, {"t": "board", "g": "板・船"}],
+"how": "「船上に」→「船に乗って」", "example": {"en": "Welcome aboard the ship.", "ja": "
+船へようこそ。"}, "note": ""}, {"word": "abominable", "meaning": "忌まわしい", "parts": [{"t":
+"ab-", "g": "離れて"}, {"t": "omin", "g": "前兆"}], "how": null, "example": {"en": "The weather was
+expand_more
+
+abominable.", "ja": "天気は最悪だった。"}, "note": "抽象的で絵にしにくい；語根分解は
+不確か"}, {"word": "abort", "meaning": "中止する", "parts": [{"t": "ab-", "g": "離れて"}, {"t":
+"ort", "g": "生まれる"}], "how": "「途中で断ち切る」→「中止する」", "example": {"en":
+"They had to abort the mission.", "ja": "彼らは任務を中止せざるを得なかった。"}, "note": "
+抽象的で絵にしにくい"}, {"word": "abrade", "meaning": "すり減らす", "parts": [{"t": "ab-",
+"g": "離れて"}, {"t": "rade", "g": "削る"}], "how": "「こすり落とす」→「すり減らす」",
+"example": {"en": "Sand abrades the rock.", "ja": "砂が岩をすり減らす。"}, "note": "やや
+専門的"}, {"word": "abscess", "meaning": "膿瘍", "parts": [{"t": "ab-", "g": "離れて"}, {"t":
+"scess", "g": "行く"}], "how": null, "example": {"en": "The dentist drained the abscess.", "ja": "
+歯科医は膿瘍を排出した。"}, "note": "医学用語；絵にしにくい"}]}
+{"prefix": "ad", "added": [{"word": "adaptable", "meaning": "順応性のある", "parts": [{"t": "ad-
+", "g": "〜へ"}, {"t": "apt", "g": "合う"}], "how": "「合わせられる」→「順応性のある」",
+"example": {"en": "She is very adaptable.", "ja": "彼女はとても順応性がある。"}, "note": "
+動画の adapt と意味が近い点に注意；抽象的"}, {"word": "addict", "meaning": "中毒者",
+"parts": [{"t": "ad-", "g": "〜へ"}, {"t": "dict", "g": "言う・捧げる"}], "how": "「身を委ねる」→
+「中毒者」", "example": {"en": "He is a work addict.", "ja": "彼は仕事中毒だ。"}, "note": "
+抽象的で絵にしにくい"}, {"word": "adequate", "meaning": "十分な", "parts": [{"t": "ad-", "g":
+"〜へ"}, {"t": "equ", "g": "等しい"}], "how": "「釣り合っている」→「十分な」", "example":
+{"en": "The salary is adequate.", "ja": "給料は十分だ。"}, "note": "抽象的で絵にしにくい"},
+{"word": "adjacent", "meaning": "隣接した", "parts": [{"t": "ad-", "g": "〜へ"}, {"t": "jacent", "g":
+"横たわる"}], "how": "「すぐそばに横たわる」→「隣接した」", "example": {"en": "Our
+room is adjacent to theirs.", "ja": "私たちの部屋は彼らの部屋に隣接している。"}, "note": ""},
+{"word": "adjoin", "meaning": "接する", "parts": [{"t": "ad-", "g": "〜へ"}, {"t": "join", "g": "
+つなぐ"}], "how": "「結びつく」→「接する」", "example": {"en": "Her garden adjoins the
+park.", "ja": "彼女の庭は公園に接している。"}, "note": ""}, {"word": "adjourn", "meaning": "
+休会する", "parts": [{"t": "ad-", "g": "〜へ"}, {"t": "journ", "g": "日"}], "how": "「別の日へ移す」
+→「休会する」", "example": {"en": "The meeting was adjourned.", "ja": "会議は休会と
+なった。"}, "note": "抽象的で絵にしにくい"}, {"word": "administer", "meaning": "管理する",
+"parts": [{"t": "ad-", "g": "〜へ"}, {"t": "minister", "g": "仕える"}], "how": "「執り行う」→
+「管理する」", "example": {"en": "Nurses administer medicine.", "ja": "看護師は薬を
+投与する。"}, "note": "抽象的で絵にしにくい"}, {"word": "admonish", "meaning": "戒める",
+"parts": [{"t": "ad-", "g": "〜へ"}, {"t": "monish", "g": "警告する"}], "how": "「注意を促す」→
+「戒める」", "example": {"en": "The teacher admonished him.", "ja": "先生は彼を戒めた。"},
+"note": "抽象的で絵にしにくい"}, {"word": "adore", "meaning": "崇拝する", "parts": [{"t": "ad-
+", "g": "〜へ"}, {"t": "ore", "g": "祈る・話す"}], "how": "「心を向けて慕う」→「崇拝する」",
+"example": {"en": "Children adore puppies.", "ja": "子どもたちは子犬を溺愛する。"}, "note": "
+感情表現で絵にしにくい"}, {"word": "adorn", "meaning": "飾る", "parts": [{"t": "ad-", "g": "〜
+abominable.", "ja": "天気は最悪だった。"}, "note": "抽象的で絵にしにくい；語根分解は
+不確か"}, {"word": "abort", "meaning": "中止する", "parts": [{"t": "ab-", "g": "離れて"}, {"t":
+"ort", "g": "生まれる"}], "how": "「途中で断ち切る」→「中止する」", "example": {"en":
+"They had to abort the mission.", "ja": "彼らは任務を中止せざるを得なかった。"}, "note": "
+抽象的で絵にしにくい"}, {"word": "abrade", "meaning": "すり減らす", "parts": [{"t": "ab-",
+"g": "離れて"}, {"t": "rade", "g": "削る"}], "how": "「こすり落とす」→「すり減らす」",
+"example": {"en": "Sand abrades the rock.", "ja": "砂が岩をすり減らす。"}, "note": "やや
+専門的"}, {"word": "abscess", "meaning": "膿瘍", "parts": [{"t": "ab-", "g": "離れて"}, {"t":
+"scess", "g": "行く"}], "how": null, "example": {"en": "The dentist drained the abscess.", "ja": "
+歯科医は膿瘍を排出した。"}, "note": "医学用語；絵にしにくい"}]}
+{"prefix": "ad", "added": [{"word": "adaptable", "meaning": "順応性のある", "parts": [{"t": "ad-
+", "g": "〜へ"}, {"t": "apt", "g": "合う"}], "how": "「合わせられる」→「順応性のある」",
+"example": {"en": "She is very adaptable.", "ja": "彼女はとても順応性がある。"}, "note": "
+動画の adapt と意味が近い点に注意；抽象的"}, {"word": "addict", "meaning": "中毒者",
+"parts": [{"t": "ad-", "g": "〜へ"}, {"t": "dict", "g": "言う・捧げる"}], "how": "「身を委ねる」→
+「中毒者」", "example": {"en": "He is a work addict.", "ja": "彼は仕事中毒だ。"}, "note": "
+抽象的で絵にしにくい"}, {"word": "adequate", "meaning": "十分な", "parts": [{"t": "ad-", "g":
+"〜へ"}, {"t": "equ", "g": "等しい"}], "how": "「釣り合っている」→「十分な」", "example":
+{"en": "The salary is adequate.", "ja": "給料は十分だ。"}, "note": "抽象的で絵にしにくい"},
+{"word": "adjacent", "meaning": "隣接した", "parts": [{"t": "ad-", "g": "〜へ"}, {"t": "jacent", "g":
+"横たわる"}], "how": "「すぐそばに横たわる」→「隣接した」", "example": {"en": "Our
+room is adjacent to theirs.", "ja": "私たちの部屋は彼らの部屋に隣接している。"}, "note": ""},
+{"word": "adjoin", "meaning": "接する", "parts": [{"t": "ad-", "g": "〜へ"}, {"t": "join", "g": "
+つなぐ"}], "how": "「結びつく」→「接する」", "example": {"en": "Her garden adjoins the
+park.", "ja": "彼女の庭は公園に接している。"}, "note": ""}, {"word": "adjourn", "meaning": "
+休会する", "parts": [{"t": "ad-", "g": "〜へ"}, {"t": "journ", "g": "日"}], "how": "「別の日へ移す」
+→「休会する」", "example": {"en": "The meeting was adjourned.", "ja": "会議は休会と
+なった。"}, "note": "抽象的で絵にしにくい"}, {"word": "administer", "meaning": "管理する",
+"parts": [{"t": "ad-", "g": "〜へ"}, {"t": "minister", "g": "仕える"}], "how": "「執り行う」→
+「管理する」", "example": {"en": "Nurses administer medicine.", "ja": "看護師は薬を
+投与する。"}, "note": "抽象的で絵にしにくい"}, {"word": "admonish", "meaning": "戒める",
+"parts": [{"t": "ad-", "g": "〜へ"}, {"t": "monish", "g": "警告する"}], "how": "「注意を促す」→
+「戒める」", "example": {"en": "The teacher admonished him.", "ja": "先生は彼を戒めた。"},
+"note": "抽象的で絵にしにくい"}, {"word": "adore", "meaning": "崇拝する", "parts": [{"t": "ad-
+", "g": "〜へ"}, {"t": "ore", "g": "祈る・話す"}], "how": "「心を向けて慕う」→「崇拝する」",
+"example": {"en": "Children adore puppies.", "ja": "子どもたちは子犬を溺愛する。"}, "note": "
+感情表現で絵にしにくい"}, {"word": "adorn", "meaning": "飾る", "parts": [{"t": "ad-", "g": "〜
+
+へ"}, {"t": "orn", "g": "整える"}], "how": "「装いを整える」→「飾る」", "example": {"en":
+"Flowers adorn the table.", "ja": "花がテーブルを飾っている。"}, "note": ""}]}
+更新後確認表（全7接頭辞）
+接頭辞
+video の3語
+（counter- / endo- /
+eu-）
+追加語数
+（added・累
+計）
+絵にしにくい追加語
+と理由
+分解が不確か
+な語と理由
+ab-
+変更不可（対象外）
+21（前回重複
+1件含むため
+実質20語）
+abrupt, abolish,
+abstain, abuse,
+absolve, aberrant,
+abductee, abhor,
+abide, abject,
+abnegate,
+abominable, abort,
+abscess
+abolish, abide,
+abominable
+ad-
+変更不可（対象外）
+20
+admire, admit,
+announce, appoint,
+approve, adaptable,
+addict, adequate,
+adjourn, administer,
+admonish, adore
+なし（advice
+は ad-＋vis に
+注意）
+bene-
+変更不可（対象外）
+4
+benevolent,
+benediction, benign
+なし
+（benefactor
+は B2 相当）
+contra-
+変更不可（対象外）
+4
+contradict,
+contravene
+contraption
+counter-
+3語（counterattack,
+counterpart,
+5
+counteroffer,
+counterculture
+countdown
+へ"}, {"t": "orn", "g": "整える"}], "how": "「装いを整える」→「飾る」", "example": {"en":
+"Flowers adorn the table.", "ja": "花がテーブルを飾っている。"}, "note": ""}]}
+更新後確認表（全7接頭辞）
+接頭辞
+video の3語
+（counter- / endo- /
+eu-）
+追加語数
+（added・累
+計）
+絵にしにくい追加語
+と理由
+分解が不確か
+な語と理由
+ab-
+変更不可（対象外）
+21（前回重複
+1件含むため
+実質20語）
+abrupt, abolish,
+abstain, abuse,
+absolve, aberrant,
+abductee, abhor,
+abide, abject,
+abnegate,
+abominable, abort,
+abscess
+abolish, abide,
+abominable
+ad-
+変更不可（対象外）
+20
+admire, admit,
+announce, appoint,
+approve, adaptable,
+addict, adequate,
+adjourn, administer,
+admonish, adore
+なし（advice
+は ad-＋vis に
+注意）
+bene-
+変更不可（対象外）
+4
+benevolent,
+benediction, benign
+なし
+（benefactor
+は B2 相当）
+contra-
+変更不可（対象外）
+4
+contradict,
+contravene
+contraption
+counter-
+3語（counterattack,
+counterpart,
+5
+counteroffer,
+counterculture
+countdown
+
+接頭辞
+video の3語
+（counter- / endo- /
+eu-）
+追加語数
+（added・累
+計）
+絵にしにくい追加語
+と理由
+分解が不確か
+な語と理由
+counterbalance／す
+べて条件付き）
+endo-
+3語（endoskeleton,
+endoscope,
+endorphin／すべて条
+1
+endocrine
+endorphin
+続きを出してください。次は bene-・contra-・counter-・
+endo-・eu- の added を、目標20語まで追加してください
+（見つからない接頭辞は無理に数をそろえず、見つかった
+分だけ）。既に出した単語および動画の語とは重複しない
+{"prefix": "bene", "added": [{"word": "beneficiary", "meaning": "受益者", "parts": [{"t": "bene-",
+"g": "よい"}, {"t": "fic", "g": "なす・作る"}], "how": "「よいこと（利益）を受ける人」→
+「受益者」", "example": {"en": "She is the main beneficiary of the will.", "ja": "彼女はその
+遺言の主な受益者だ。"}, "note": "抽象的で絵にしにくい"}, {"word": "beneficent",
+"meaning": "慈悲深い", "parts": [{"t": "bene-", "g": "よい"}, {"t": "fic", "g": "なす・作る"}],
+"how": "「よいことをなす」→「慈悲深い」", "example": {"en": "The beneficent donor
+funded the school.", "ja": "その慈悲深い寄付者が学校に資金を提供した。"}, "note": "
+文語的；benevolentと意味が近い点に注意；絵にしにくい"}, {"word": "benefice",
+"meaning": "聖職禄", "parts": [{"t": "bene-", "g": "よい"}, {"t": "fice", "g": "なす・与える"}],
+"how": "「よいもの（恵み）を与える制度」→「聖職禄」", "example": {"en": "The priest
+held a benefice in the town.", "ja": "その司祭はその町で聖職禄を持っていた。"}, "note": "
+歴史的・専門用語；絵にしにくい"}, {"word": "benevolence", "meaning": "善意", "parts":
+[{"t": "bene-", "g": "よい"}, {"t": "vol", "g": "望む"}], "how": "「よいことを望む心」→
+「善意」", "example": {"en": "He acted out of pure benevolence.", "ja": "彼は純粋な善意から
+行動した。"}, "note": "既出のbenevolentの名詞形；抽象的で絵にしにくい"}]}
+expand_more
+接頭辞
+video の3語
+（counter- / endo- /
+eu-）
+追加語数
+（added・累
+計）
+絵にしにくい追加語
+と理由
+分解が不確か
+な語と理由
+counterbalance／す
+べて条件付き）
+endo-
+3語（endoskeleton,
+endoscope,
+endorphin／すべて条
+1
+endocrine
+endorphin
+続きを出してください。次は bene-・contra-・counter-・
+endo-・eu- の added を、目標20語まで追加してください
+（見つからない接頭辞は無理に数をそろえず、見つかった
+分だけ）。既に出した単語および動画の語とは重複しない
+{"prefix": "bene", "added": [{"word": "beneficiary", "meaning": "受益者", "parts": [{"t": "bene-",
+"g": "よい"}, {"t": "fic", "g": "なす・作る"}], "how": "「よいこと（利益）を受ける人」→
+「受益者」", "example": {"en": "She is the main beneficiary of the will.", "ja": "彼女はその
+遺言の主な受益者だ。"}, "note": "抽象的で絵にしにくい"}, {"word": "beneficent",
+"meaning": "慈悲深い", "parts": [{"t": "bene-", "g": "よい"}, {"t": "fic", "g": "なす・作る"}],
+"how": "「よいことをなす」→「慈悲深い」", "example": {"en": "The beneficent donor
+funded the school.", "ja": "その慈悲深い寄付者が学校に資金を提供した。"}, "note": "
+文語的；benevolentと意味が近い点に注意；絵にしにくい"}, {"word": "benefice",
+"meaning": "聖職禄", "parts": [{"t": "bene-", "g": "よい"}, {"t": "fice", "g": "なす・与える"}],
+"how": "「よいもの（恵み）を与える制度」→「聖職禄」", "example": {"en": "The priest
+held a benefice in the town.", "ja": "その司祭はその町で聖職禄を持っていた。"}, "note": "
+歴史的・専門用語；絵にしにくい"}, {"word": "benevolence", "meaning": "善意", "parts":
+[{"t": "bene-", "g": "よい"}, {"t": "vol", "g": "望む"}], "how": "「よいことを望む心」→
+「善意」", "example": {"en": "He acted out of pure benevolence.", "ja": "彼は純粋な善意から
+行動した。"}, "note": "既出のbenevolentの名詞形；抽象的で絵にしにくい"}]}
+expand_more
+
+{"prefix": "contra", "added": [{"word": "contradiction", "meaning": "矛盾", "parts": [{"t":
+"contra-", "g": "反対に"}, {"t": "dict", "g": "言う"}], "how": "「反対のことを言うこと」→
+「矛盾」", "example": {"en": "There is a contradiction in his statement.", "ja": "彼の発言には
+矛盾がある。"}, "note": "既出のcontradictの名詞形；抽象的で絵にしにくい"}, {"word":
+"contradictory", "meaning": "矛盾した", "parts": [{"t": "contra-", "g": "反対に"}, {"t": "dict", "g":
+"言う"}], "how": "「反対のことを言う性質の」→「矛盾した」", "example": {"en": "They
+gave contradictory reports.", "ja": "彼らは矛盾した報告をした。"}, "note": "抽象的で
+絵にしにくい"}, {"word": "contraception", "meaning": "避妊", "parts": [{"t": "contra-", "g": "
+反対に"}, {"t": "cept", "g": "取る・受ける"}], "how": "「受精に反対する」→「避妊」",
+"example": {"en": "The clinic offers advice on contraception.", "ja": "その診療所は避妊に
+関する助言を行っている。"}, "note": "医学・生活用語；絵にしにくい"}, {"word":
+"contraceptive", "meaning": "避妊具", "parts": [{"t": "contra-", "g": "反対に"}, {"t": "cept", "g": "
+取る・受ける"}], "how": "「受精を防ぐもの」→「避妊具」", "example": {"en":
+"Contraceptives are sold at pharmacies.", "ja": "避妊具は薬局で販売されている。"}, "note":
+"医学用語；絵にしにくい"}, {"word": "contrabass", "meaning": "コントラバス", "parts": [{"t":
+"contra-", "g": "反対に"}, {"t": "bass", "g": "低音"}], "how": "「通常の低音よりさらに低い」→
+「コントラバス」", "example": {"en": "He plays the contrabass in the orchestra.", "ja": "彼は
+オーケストラでコントラバスを弾いている。"}, "note": ""}, {"word": "contralto", "meaning":
+"コントラルト", "parts": [{"t": "contra-", "g": "反対に"}, {"t": "alto", "g": "高音"}], "how":
+"「高音（アルト）に対置される低い女声」→「コントラルト」", "example": {"en": "She
+sang the part as a contralto.", "ja": "彼女はそのパートをコントラルトとして歌った。"},
+"note": "音楽用語；絵にしにくい"}, {"word": "contraindicate", "meaning": "禁忌とする",
+"parts": [{"t": "contra-", "g": "反対に"}, {"t": "indicate", "g": "示す"}], "how": "「反対の指示を
+出す」→「禁忌とする」", "example": {"en": "This drug is contraindicated for children.", "ja":
+"この薬は子どもへの使用が禁忌とされている。"}, "note": "医学用語；絵にしにくい"},
+{"word": "contravention", "meaning": "違反", "parts": [{"t": "contra-", "g": "反対に"}, {"t":
+"vent", "g": "来る"}], "how": "「規則に逆らって来ること」→「違反」", "example": {"en":
+"That is a contravention of the rules.", "ja": "それは規則違反だ。"}, "note": "既出の
+contraveneの名詞形；抽象的で絵にしにくい"}, {"word": "contradistinction", "meaning": "
+対比", "parts": [{"t": "contra-", "g": "反対に"}, {"t": "distinction", "g": "区別"}], "how": "「反対に
+置いて区別すること」→「対比」", "example": {"en": "He used the term in contradistinction
+to art.", "ja": "彼はその語を芸術と対比させて使った。"}, "note": "やや硬い語；動画の
+{"prefix": "contra", "added": [{"word": "contradiction", "meaning": "矛盾", "parts": [{"t":
+"contra-", "g": "反対に"}, {"t": "dict", "g": "言う"}], "how": "「反対のことを言うこと」→
+「矛盾」", "example": {"en": "There is a contradiction in his statement.", "ja": "彼の発言には
+矛盾がある。"}, "note": "既出のcontradictの名詞形；抽象的で絵にしにくい"}, {"word":
+"contradictory", "meaning": "矛盾した", "parts": [{"t": "contra-", "g": "反対に"}, {"t": "dict", "g":
+"言う"}], "how": "「反対のことを言う性質の」→「矛盾した」", "example": {"en": "They
+gave contradictory reports.", "ja": "彼らは矛盾した報告をした。"}, "note": "抽象的で
+絵にしにくい"}, {"word": "contraception", "meaning": "避妊", "parts": [{"t": "contra-", "g": "
+反対に"}, {"t": "cept", "g": "取る・受ける"}], "how": "「受精に反対する」→「避妊」",
+"example": {"en": "The clinic offers advice on contraception.", "ja": "その診療所は避妊に
+関する助言を行っている。"}, "note": "医学・生活用語；絵にしにくい"}, {"word":
+"contraceptive", "meaning": "避妊具", "parts": [{"t": "contra-", "g": "反対に"}, {"t": "cept", "g": "
+取る・受ける"}], "how": "「受精を防ぐもの」→「避妊具」", "example": {"en":
+"Contraceptives are sold at pharmacies.", "ja": "避妊具は薬局で販売されている。"}, "note":
+"医学用語；絵にしにくい"}, {"word": "contrabass", "meaning": "コントラバス", "parts": [{"t":
+"contra-", "g": "反対に"}, {"t": "bass", "g": "低音"}], "how": "「通常の低音よりさらに低い」→
+「コントラバス」", "example": {"en": "He plays the contrabass in the orchestra.", "ja": "彼は
+オーケストラでコントラバスを弾いている。"}, "note": ""}, {"word": "contralto", "meaning":
+"コントラルト", "parts": [{"t": "contra-", "g": "反対に"}, {"t": "alto", "g": "高音"}], "how":
+"「高音（アルト）に対置される低い女声」→「コントラルト」", "example": {"en": "She
+sang the part as a contralto.", "ja": "彼女はそのパートをコントラルトとして歌った。"},
+"note": "音楽用語；絵にしにくい"}, {"word": "contraindicate", "meaning": "禁忌とする",
+"parts": [{"t": "contra-", "g": "反対に"}, {"t": "indicate", "g": "示す"}], "how": "「反対の指示を
+出す」→「禁忌とする」", "example": {"en": "This drug is contraindicated for children.", "ja":
+"この薬は子どもへの使用が禁忌とされている。"}, "note": "医学用語；絵にしにくい"},
+{"word": "contravention", "meaning": "違反", "parts": [{"t": "contra-", "g": "反対に"}, {"t":
+"vent", "g": "来る"}], "how": "「規則に逆らって来ること」→「違反」", "example": {"en":
+"That is a contravention of the rules.", "ja": "それは規則違反だ。"}, "note": "既出の
+contraveneの名詞形；抽象的で絵にしにくい"}, {"word": "contradistinction", "meaning": "
+対比", "parts": [{"t": "contra-", "g": "反対に"}, {"t": "distinction", "g": "区別"}], "how": "「反対に
+置いて区別すること」→「対比」", "example": {"en": "He used the term in contradistinction
+to art.", "ja": "彼はその語を芸術と対比させて使った。"}, "note": "やや硬い語；動画の
+
+続きを出してください。前の回答は contra- の
+contradictory の例文の途中で途切れました。まず contra-
+の contradictory を完成させ、contra- の残りの追加分を
+出してください。次に counter-・endo-・eu- の追加分を
+{"prefix": "contra", "added": [{"word": "contradictory", "meaning": "矛盾した", "parts": [{"t":
+"contra-", "g": "反対に"}, {"t": "dict", "g": "言う"}], "how": "「反対のことを言う性質の」→
+「矛盾した」", "example": {"en": "They gave contradictory reports.", "ja": "彼らは矛盾した
+報告をした。"}, "note": "抽象的で絵にしにくい"}, {"word": "contraception", "meaning": "
+避妊", "parts": [{"t": "contra-", "g": "反対に"}, {"t": "cept", "g": "取る・受ける"}], "how":
+"「受精に反対する」→「避妊」", "example": {"en": "The clinic offers advice on
+contraception.", "ja": "その診療所は避妊に関する助言を行っている。"}, "note": "医学・
+生活用語；絵にしにくい"}, {"word": "contraceptive", "meaning": "避妊具", "parts": [{"t":
+"contra-", "g": "反対に"}, {"t": "cept", "g": "取る・受ける"}], "how": "「受精を防ぐもの」→
+「避妊具」", "example": {"en": "Contraceptives are sold at pharmacies.", "ja": "避妊具は
+薬局で販売されている。"}, "note": "医学用語；絵にしにくい"}, {"word": "contrabass",
+"meaning": "コントラバス", "parts": [{"t": "contra-", "g": "反対に"}, {"t": "bass", "g": "低音"}],
+"how": "「通常の低音よりさらに低い」→「コントラバス」", "example": {"en": "He plays
+the contrabass in the orchestra.", "ja": "彼はオーケストラでコントラバスを弾いている。"},
+"note": ""}, {"word": "contralto", "meaning": "コントラルト", "parts": [{"t": "contra-", "g": "
+反対に"}, {"t": "alto", "g": "高音"}], "how": "「高音（アルト）に対置される低い女声」→
+「コントラルト」", "example": {"en": "She sang the part as a contralto.", "ja": "彼女はその
+パートをコントラルトとして歌った。"}, "note": "音楽用語；絵にしにくい"}, {"word":
+"contraindicate", "meaning": "禁忌とする", "parts": [{"t": "contra-", "g": "反対に"}, {"t":
+"indicate", "g": "示す"}], "how": "「反対の指示を出す」→「禁忌とする」", "example": {"en":
+"This drug is contraindicated for children.", "ja": "この薬は子どもへの使用が禁忌と
+されている。"}, "note": "医学用語；絵にしにくい"}]}
+{"prefix": "counter", "added": [{"word": "countermeasure", "meaning": "対抗策", "parts": [{"t":
+"counter-", "g": "反対に"}, {"t": "measure", "g": "対策・尺度"}], "how": "「反対の対策」→
+「対抗策」", "example": {"en": "The government took countermeasures against inflation.",
+"ja": "政府はインフレに対する対抗策をとった。"}, "note": "抽象的で絵にしにくい"},
+{"word": "counterproductive", "meaning": "逆効果の", "parts": [{"t": "counter-", "g": "反対に"},
+{"t": "productive", "g": "生産的な"}], "how": "「生産と反対の働きをする」→「逆効果の」",
+"example": {"en": "Punishment can be counterproductive.", "ja": "罰は逆効果に
+なることがある。"}, "note": "抽象的で絵にしにくい"}, {"word": "counterfeit", "meaning": "
+expand_more
+続きを出してください。前の回答は contra- の
+contradictory の例文の途中で途切れました。まず contra-
+の contradictory を完成させ、contra- の残りの追加分を
+出してください。次に counter-・endo-・eu- の追加分を
+{"prefix": "contra", "added": [{"word": "contradictory", "meaning": "矛盾した", "parts": [{"t":
+"contra-", "g": "反対に"}, {"t": "dict", "g": "言う"}], "how": "「反対のことを言う性質の」→
+「矛盾した」", "example": {"en": "They gave contradictory reports.", "ja": "彼らは矛盾した
+報告をした。"}, "note": "抽象的で絵にしにくい"}, {"word": "contraception", "meaning": "
+避妊", "parts": [{"t": "contra-", "g": "反対に"}, {"t": "cept", "g": "取る・受ける"}], "how":
+"「受精に反対する」→「避妊」", "example": {"en": "The clinic offers advice on
+contraception.", "ja": "その診療所は避妊に関する助言を行っている。"}, "note": "医学・
+生活用語；絵にしにくい"}, {"word": "contraceptive", "meaning": "避妊具", "parts": [{"t":
+"contra-", "g": "反対に"}, {"t": "cept", "g": "取る・受ける"}], "how": "「受精を防ぐもの」→
+「避妊具」", "example": {"en": "Contraceptives are sold at pharmacies.", "ja": "避妊具は
+薬局で販売されている。"}, "note": "医学用語；絵にしにくい"}, {"word": "contrabass",
+"meaning": "コントラバス", "parts": [{"t": "contra-", "g": "反対に"}, {"t": "bass", "g": "低音"}],
+"how": "「通常の低音よりさらに低い」→「コントラバス」", "example": {"en": "He plays
+the contrabass in the orchestra.", "ja": "彼はオーケストラでコントラバスを弾いている。"},
+"note": ""}, {"word": "contralto", "meaning": "コントラルト", "parts": [{"t": "contra-", "g": "
+反対に"}, {"t": "alto", "g": "高音"}], "how": "「高音（アルト）に対置される低い女声」→
+「コントラルト」", "example": {"en": "She sang the part as a contralto.", "ja": "彼女はその
+パートをコントラルトとして歌った。"}, "note": "音楽用語；絵にしにくい"}, {"word":
+"contraindicate", "meaning": "禁忌とする", "parts": [{"t": "contra-", "g": "反対に"}, {"t":
+"indicate", "g": "示す"}], "how": "「反対の指示を出す」→「禁忌とする」", "example": {"en":
+"This drug is contraindicated for children.", "ja": "この薬は子どもへの使用が禁忌と
+されている。"}, "note": "医学用語；絵にしにくい"}]}
+{"prefix": "counter", "added": [{"word": "countermeasure", "meaning": "対抗策", "parts": [{"t":
+"counter-", "g": "反対に"}, {"t": "measure", "g": "対策・尺度"}], "how": "「反対の対策」→
+「対抗策」", "example": {"en": "The government took countermeasures against inflation.",
+"ja": "政府はインフレに対する対抗策をとった。"}, "note": "抽象的で絵にしにくい"},
+{"word": "counterproductive", "meaning": "逆効果の", "parts": [{"t": "counter-", "g": "反対に"},
+{"t": "productive", "g": "生産的な"}], "how": "「生産と反対の働きをする」→「逆効果の」",
+"example": {"en": "Punishment can be counterproductive.", "ja": "罰は逆効果に
+なることがある。"}, "note": "抽象的で絵にしにくい"}, {"word": "counterfeit", "meaning": "
+expand_more
+
+偽造する", "parts": [{"t": "counter-", "g": "反対に"}, {"t": "feit", "g": "作る"}], "how": "「本物に
+似せて作る」→「偽造する」", "example": {"en": "He was arrested for counterfeiting
+money.", "ja": "彼は紙幣を偽造した容疑で逮捕された。"}, "note": "既出のcounterfeit
+（形容詞）と品詞・意味が重なる点に注意"}, {"word": "counterclaim", "meaning": "反訴・
+逆請求", "parts": [{"t": "counter-", "g": "反対に"}, {"t": "claim", "g": "主張・請求"}], "how":
+"「反対の主張」→「反訴」", "example": {"en": "The defendant filed a counterclaim.", "ja": "
+被告は反訴を提起した。"}, "note": "法律・抽象概念で絵にしにくい"}, {"word":
+"counterclockwise", "meaning": "反時計回りの", "parts": [{"t": "counter-", "g": "反対に"}, {"t":
+"clockwise", "g": "時計回りの"}], "how": "「時計回りと反対の」→「反時計回りの」",
+"example": {"en": "Turn the knob counterclockwise.", "ja": "つまみを反時計回りに
+回してください。"}, "note": ""}]}
+{"prefix": "endo", "added": [{"word": "endothermic", "meaning": "吸熱の", "parts": [{"t":
+"endo-", "g": "内部の"}, {"t": "therm", "g": "熱"}], "how": "「熱を内部に取り込む」→
+「吸熱の」", "example": {"en": "Melting ice is an endothermic process.", "ja": "氷が
+溶けるのは吸熱過程だ。"}, "note": "化学・理科用語；絵にしにくい"}, {"word":
+"endogenous", "meaning": "内因性の", "parts": [{"t": "endo-", "g": "内部の"}, {"t": "gen", "g": "
+生じる"}], "how": "「内部から生じる」→「内因性の」", "example": {"en": "Researchers
+studied endogenous hormones.", "ja": "研究者たちは内因性ホルモンを調べた。"}, "note": "
+医学・生物学用語；絵にしにくい"}, {"word": "endoderm", "meaning": "内胚葉", "parts":
+[{"t": "endo-", "g": "内部の"}, {"t": "derm", "g": "皮膚・層"}], "how": "「内側の層」→
+「内胚葉」", "example": {"en": "The endoderm forms the lining of the gut.", "ja": "内胚葉は
+消化管の内壁を形成する。"}, "note": "生物学専門用語；絵にしにくい"}, {"word":
+"endocarp", "meaning": "内果皮", "parts": [{"t": "endo-", "g": "内部の"}, {"t": "carp", "g": "
+果実"}], "how": "「果実の内側の皮」→「内果皮」", "example": {"en": "A peach pit is the
+hard endocarp.", "ja": "桃の種は硬い内果皮だ。"}, "note": "植物学専門用語；分解は
+専門的"}]}
+{"prefix": "eu", "added": [{"word": "eugenics", "meaning": "優生学", "parts": [{"t": "eu-", "g": "
+よい"}, {"t": "gen", "g": "生まれ・血統"}], "how": "「よい血統の学問」→「優生学」",
+"example": {"en": "The textbook discusses the history of eugenics.", "ja": "その教科書は
+優生学の歴史を扱っている。"}, "note": "歴史・社会用語；抽象的で絵にしにくい"},
+{"word": "eukaryote", "meaning": "真核生物", "parts": [{"t": "eu-", "g": "よい・真の"}, {"t":
+"karyote", "g": "核"}], "how": "「はっきりした核を持つもの」→「真核生物」", "example":
+{"en": "Plants and animals are eukaryotes.", "ja": "植物と動物は真核生物だ。"}, "note": "
+生物学用語；絵にしにくい"}, {"word": "euphonious", "meaning": "語調のよい", "parts": [{"t":
+"eu-", "g": "よい"}, {"t": "phon", "g": "音"}], "how": "「よい音を持つ」→「語調のよい」",
+"example": {"en": "The speaker had a euphonious voice.", "ja": "その話し手は語調のよい声を
+偽造する", "parts": [{"t": "counter-", "g": "反対に"}, {"t": "feit", "g": "作る"}], "how": "「本物に
+似せて作る」→「偽造する」", "example": {"en": "He was arrested for counterfeiting
+money.", "ja": "彼は紙幣を偽造した容疑で逮捕された。"}, "note": "既出のcounterfeit
+（形容詞）と品詞・意味が重なる点に注意"}, {"word": "counterclaim", "meaning": "反訴・
+逆請求", "parts": [{"t": "counter-", "g": "反対に"}, {"t": "claim", "g": "主張・請求"}], "how":
+"「反対の主張」→「反訴」", "example": {"en": "The defendant filed a counterclaim.", "ja": "
+被告は反訴を提起した。"}, "note": "法律・抽象概念で絵にしにくい"}, {"word":
+"counterclockwise", "meaning": "反時計回りの", "parts": [{"t": "counter-", "g": "反対に"}, {"t":
+"clockwise", "g": "時計回りの"}], "how": "「時計回りと反対の」→「反時計回りの」",
+"example": {"en": "Turn the knob counterclockwise.", "ja": "つまみを反時計回りに
+回してください。"}, "note": ""}]}
+{"prefix": "endo", "added": [{"word": "endothermic", "meaning": "吸熱の", "parts": [{"t":
+"endo-", "g": "内部の"}, {"t": "therm", "g": "熱"}], "how": "「熱を内部に取り込む」→
+「吸熱の」", "example": {"en": "Melting ice is an endothermic process.", "ja": "氷が
+溶けるのは吸熱過程だ。"}, "note": "化学・理科用語；絵にしにくい"}, {"word":
+"endogenous", "meaning": "内因性の", "parts": [{"t": "endo-", "g": "内部の"}, {"t": "gen", "g": "
+生じる"}], "how": "「内部から生じる」→「内因性の」", "example": {"en": "Researchers
+studied endogenous hormones.", "ja": "研究者たちは内因性ホルモンを調べた。"}, "note": "
+医学・生物学用語；絵にしにくい"}, {"word": "endoderm", "meaning": "内胚葉", "parts":
+[{"t": "endo-", "g": "内部の"}, {"t": "derm", "g": "皮膚・層"}], "how": "「内側の層」→
+「内胚葉」", "example": {"en": "The endoderm forms the lining of the gut.", "ja": "内胚葉は
+消化管の内壁を形成する。"}, "note": "生物学専門用語；絵にしにくい"}, {"word":
+"endocarp", "meaning": "内果皮", "parts": [{"t": "endo-", "g": "内部の"}, {"t": "carp", "g": "
+果実"}], "how": "「果実の内側の皮」→「内果皮」", "example": {"en": "A peach pit is the
+hard endocarp.", "ja": "桃の種は硬い内果皮だ。"}, "note": "植物学専門用語；分解は
+専門的"}]}
+{"prefix": "eu", "added": [{"word": "eugenics", "meaning": "優生学", "parts": [{"t": "eu-", "g": "
+よい"}, {"t": "gen", "g": "生まれ・血統"}], "how": "「よい血統の学問」→「優生学」",
+"example": {"en": "The textbook discusses the history of eugenics.", "ja": "その教科書は
+優生学の歴史を扱っている。"}, "note": "歴史・社会用語；抽象的で絵にしにくい"},
+{"word": "eukaryote", "meaning": "真核生物", "parts": [{"t": "eu-", "g": "よい・真の"}, {"t":
+"karyote", "g": "核"}], "how": "「はっきりした核を持つもの」→「真核生物」", "example":
+{"en": "Plants and animals are eukaryotes.", "ja": "植物と動物は真核生物だ。"}, "note": "
+生物学用語；絵にしにくい"}, {"word": "euphonious", "meaning": "語調のよい", "parts": [{"t":
+"eu-", "g": "よい"}, {"t": "phon", "g": "音"}], "how": "「よい音を持つ」→「語調のよい」",
+"example": {"en": "The speaker had a euphonious voice.", "ja": "その話し手は語調のよい声を
+
+していた。"}, "note": "既出のeuphonyと意味が近い；聴覚・抽象概念"}, {"word":
+"eupeptic", "meaning": "消化のよい", "parts": [{"t": "eu-", "g": "よい"}, {"t": "peptic", "g": "
+消化の"}], "how": "「消化がよい」→「消化のよい」", "example": {"en": "He has a eupeptic
+constitution.", "ja": "彼は消化のよい体質だ。"}, "note": "まれな語；絵にしにくい"}, {"word":
+"eutopia", "meaning": "理想郷", "parts": [{"t": "eu-", "g": "よい"}, {"t": "topia", "g": "場所"}],
+"how": "「よい場所」→「理想郷」", "example": {"en": "Writers have long imagined a
+eutopia.", "ja": "作家たちは長い間理想郷を描いてきた。"}, "note": "抽象的で
+絵にしにくい；utopiaとの混同注意"}]}
+更新後確認表（全7接頭辞）
+接頭辞
+video の3語
+（counter- / endo- /
+eu-）
+追加語数
+（added・累
+計目安）
+絵にしにくい追加語と
+理由
+分解が不確か
+な語と理由
+ab-
+変更不可（対象外）
+21（重複1件含
+むため実質20
+語）
+abrupt, abolish,
+abstain, abuse,
+absolve, aberrant,
+abductee, abhor, abide,
+abject, abnegate,
+abominable, abort,
+abscess
+abolish, abide,
+abominable
+ad-
+変更不可（対象外）
+20
+admire, admit,
+announce, appoint,
+approve, adaptable,
+addict, adequate,
+adjourn, administer,
+admonish, adore
+なし（advice
+は ad-＋vis に
+注意）
+bene-
+変更不可（対象外）
+8
+benevolent,
+benediction, benign,
+beneficiary, beneficent,
+benefice, benevolence
+なし
+（benefactor
+は B2 相当）
+していた。"}, "note": "既出のeuphonyと意味が近い；聴覚・抽象概念"}, {"word":
+"eupeptic", "meaning": "消化のよい", "parts": [{"t": "eu-", "g": "よい"}, {"t": "peptic", "g": "
+消化の"}], "how": "「消化がよい」→「消化のよい」", "example": {"en": "He has a eupeptic
+constitution.", "ja": "彼は消化のよい体質だ。"}, "note": "まれな語；絵にしにくい"}, {"word":
+"eutopia", "meaning": "理想郷", "parts": [{"t": "eu-", "g": "よい"}, {"t": "topia", "g": "場所"}],
+"how": "「よい場所」→「理想郷」", "example": {"en": "Writers have long imagined a
+eutopia.", "ja": "作家たちは長い間理想郷を描いてきた。"}, "note": "抽象的で
+絵にしにくい；utopiaとの混同注意"}]}
+更新後確認表（全7接頭辞）
+接頭辞
+video の3語
+（counter- / endo- /
+eu-）
+追加語数
+（added・累
+計目安）
+絵にしにくい追加語と
+理由
+分解が不確か
+な語と理由
+ab-
+変更不可（対象外）
+21（重複1件含
+むため実質20
+語）
+abrupt, abolish,
+abstain, abuse,
+absolve, aberrant,
+abductee, abhor, abide,
+abject, abnegate,
+abominable, abort,
+abscess
+abolish, abide,
+abominable
+ad-
+変更不可（対象外）
+20
+admire, admit,
+announce, appoint,
+approve, adaptable,
+addict, adequate,
+adjourn, administer,
+admonish, adore
+なし（advice
+は ad-＋vis に
+注意）
+bene-
+変更不可（対象外）
+8
+benevolent,
+benediction, benign,
+beneficiary, beneficent,
+benefice, benevolence
+なし
+（benefactor
+は B2 相当）
+
+接頭辞
+video の3語
+（counter- / endo- /
+eu-）
+追加語数
+（added・累
+計目安）
+絵にしにくい追加語と
+理由
+分解が不確か
+な語と理由
+contra-
+変更不可（対象外）
+19（前回重複1
+件含むため実
+質18語）
+contradict, contravene,
+contradictory,
+contraception,
+contraceptive,
+contralto,
+contraindicate,
+contravention,
+contradistinction
+contraption
+counter-
+3語
+（counterattack,
+counterpart,
+counterbalance／
+すべて条件付き）
+10
+（counterfeit
+品詞重複含
+む）
+counteroffer,
+counterculture,
+countermeasure,
+counterproductive,
+counterclaim
+countdown
+endo-
+3語（endoskeleton,
+endoscope,
+endorphin／すべて
+条件付き）
+5
+endocrine,
+endothermic,
+endogenous,
+endoderm, endocarp
+endorphin,
+endocarp
+eu-
+3語（euphoria,
+7
+euphony, eugenics,
+eucalyptus
+接頭辞
+video の3語
+（counter- / endo- /
+eu-）
+追加語数
+（added・累
+計目安）
+絵にしにくい追加語と
+理由
+分解が不確か
+な語と理由
+contra-
+変更不可（対象外）
+19（前回重複1
+件含むため実
+質18語）
+contradict, contravene,
+contradictory,
+contraception,
+contraceptive,
+contralto,
+contraindicate,
+contravention,
+contradistinction
+contraption
+counter-
+3語
+（counterattack,
+counterpart,
+counterbalance／
+すべて条件付き）
+10
+（counterfeit
+品詞重複含
+む）
+counteroffer,
+counterculture,
+countermeasure,
+counterproductive,
+counterclaim
+countdown
+endo-
+3語（endoskeleton,
+endoscope,
+endorphin／すべて
+条件付き）
+5
+endocrine,
+endothermic,
+endogenous,
+endoderm, endocarp
+endorphin,
+endocarp
+eu-
+3語（euphoria,
+7
+euphony, eugenics,
+eucalyptus
