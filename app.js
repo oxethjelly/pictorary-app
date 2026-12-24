@@ -4,18 +4,22 @@
  * 学習が第一。ガチャなし。二つ名なし（MVP）。
  * 進捗は localStorage のみ。クイズの正解も「覚えた」に反映する。
  * 音声はブラウザの読み上げ（任意機能）。v1.1 で単語音声クリップに差し替え予定。
+ * v1.12.0: ホームに検索＋CEFR／英検タブ、単語画面に類義語セクション。
  */
 
 const DATA_URL = 'data.json';
+const SYNONYMS_URL = 'synonyms.json';
 const LS_LEARNED = 'pictorary.learned.v1';
 const LS_QUIZ = 'pictorary.quiz.v1';
 const HAS_SPEECH = 'speechSynthesis' in window;
 
 let DATA = null;
+let SYN = null; // synonyms.json の内容（なければ null。読めなくてもアプリは動く）
 let learned = loadJSON(LS_LEARNED, {});
 let quizBest = loadJSON(LS_QUIZ, {});
 let route = { name: 'home' };
 let quiz = null; // { prefixId, questions, index, score, answered }
+let wordPackMap = null; // 単語 → 最初に見つかったパック id（類義語リンク用）
 
 const screen = document.getElementById('screen');
 
@@ -100,6 +104,115 @@ function totalWords() {
 function totalLearned() {
   return allPacks().reduce((n, p) => n + learnedCount(p), 0);
 }
+
+/* ---------- 英検の級判定（v1.12.0） ----------
+ * 推測で割り振らない。根拠は次の通り。
+ * 接頭辞パック：id の prefix で決まる。prefix なし（inter, down, a,
+ * under, pro, cent, up）→ 3級。pre2- → 準2級。pre2plus- → 準2級プラス。
+ * grade2- → 2級。pre1- → 準1級。grade1- → 1級（Batch 7 で追加予定）。
+ * 接尾辞パック：id はすべて suf- で始まるため、下の明示テーブルで判定。
+ * どれにも当てはまらないパック → 'unknown'（級未確認）。 */
+const GRADE3_PREFIX_IDS = new Set(['inter', 'down', 'a', 'under', 'pro', 'cent', 'up']);
+const GRADE3_SUFFIX_IDS = new Set([
+  'suf-ful', 'suf-less', 'suf-er-or', 'suf-ly', 'suf-y',
+  'suf-ish', 'suf-en', 'suf-ness', 'suf-ment', 'suf-ous',
+]);
+const PRE2_SUFFIX_IDS = new Set([
+  'suf-ive', 'suf-ity', 'suf-al', 'suf-ic', 'suf-ate', 'suf-ify',
+  'suf-ize', 'suf-ance', 'suf-ant', 'suf-ery', 'suf-hood', 'suf-ship',
+]);
+function packGrade(p) {
+  const id = p.id;
+  if (id.startsWith('suf-')) {
+    if (GRADE3_SUFFIX_IDS.has(id)) return 'g3';
+    if (PRE2_SUFFIX_IDS.has(id)) return 'pre2';
+    return 'unknown';
+  }
+  if (id.startsWith('pre2plus-')) return 'pre2plus';
+  if (id.startsWith('pre2-')) return 'pre2';
+  if (id.startsWith('grade2-')) return 'g2';
+  if (id.startsWith('pre1-')) return 'pre1';
+  if (id.startsWith('grade1-')) return 'g1';
+  if (GRADE3_PREFIX_IDS.has(id)) return 'g3';
+  return 'unknown';
+}
+const GRADE_LABELS = {
+  g3: '3級', pre2: '準2級', pre2plus: '準2級プラス', g2: '2級',
+  pre1: '準1級', g1: '1級', unknown: '級未確認',
+};
+
+/* ---------- ホームの検索・絞り込み（v1.12.0） ----------
+ * 状態はモジュール変数に持つ（画面を離れて戻っても絞り込みが残る）。
+ * CEFRタブ・英検タブ・検索語は AND 条件で絞り込む。
+ * 検索語：英単語は前方一致・部分一致（大文字小文字を区別しない）、
+ * 日本語の意味は部分一致。 */
+const CEFR_TABS = ['all', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'none'];
+const CEFR_TAB_LABELS = { all: 'すべて', A1: 'A1', A2: 'A2', B1: 'B1', B2: 'B2', C1: 'C1', C2: 'C2', none: 'レベルなし' };
+const EIKEN_TABS = ['all', 'g3', 'pre2', 'pre2plus', 'g2', 'pre1', 'g1', 'unknown'];
+const EIKEN_TAB_LABELS = { all: 'すべて', g3: '3級', pre2: '準2級', pre2plus: '準2級プラス', g2: '2級', pre1: '準1級', g1: '1級', unknown: '級未確認' };
+const SEARCH_RESULT_LIMIT = 100;
+let homeFilter = { q: '', cefr: 'all', eiken: 'all' };
+function homeFilterActive() {
+  return homeFilter.q.trim() !== '' || homeFilter.cefr !== 'all' || homeFilter.eiken !== 'all';
+}
+function wordMatchesQuery(w, q) {
+  if (!q) return true;
+  const ql = q.toLowerCase();
+  return w.word.toLowerCase().includes(ql) || String(w.meaning).includes(q);
+}
+function filteredWords() {
+  const q = homeFilter.q.trim();
+  const out = [];
+  for (const p of allPacks()) {
+    if (homeFilter.eiken !== 'all' && packGrade(p) !== homeFilter.eiken) continue;
+    for (const w of p.words) {
+      if (homeFilter.cefr !== 'all') {
+        if (homeFilter.cefr === 'none' ? w.level != null : w.level !== homeFilter.cefr) continue;
+      }
+      if (!wordMatchesQuery(w, q)) continue;
+      out.push({ w, p });
+    }
+  }
+  return out;
+}
+/* 検索結果・絞り込み結果の表示だけを更新する。
+ * 検索ボックスの入力中はここだけ呼ぶ（画面全体を描き直すと
+ * 入力欄のフォーカスが失われるため）。 */
+function applyHomeFilter() {
+  const resultsEl = document.getElementById('home-results');
+  const packListEl = document.getElementById('pack-list');
+  if (!resultsEl || !packListEl) return;
+  if (!homeFilterActive()) {
+    resultsEl.innerHTML = '';
+    packListEl.style.display = '';
+    return;
+  }
+  packListEl.style.display = 'none';
+  const matches = filteredWords();
+  const shown = matches.slice(0, SEARCH_RESULT_LIMIT);
+  const rows = shown.map(({ w, p }) => `
+    <button type="button" class="word-row" data-act="word" data-arg="${p.id}:${esc(w.word)}">
+      ${pictoImg(w)}
+      <span><span class="w-en" lang="en">${esc(w.word)}</span> <span class="pack-chip">${esc(p.label)}</span><br><span class="w-ja">${esc(w.meaning)}</span></span>
+      ${learned[w.word] ? '<span class="w-learned">覚えた ✓</span>' : ''}
+    </button>`).join('');
+  let head;
+  if (matches.length === 0) {
+    head = homeFilter.eiken === 'g1'
+      ? '<p>1級のパックはまだありません。</p>'
+      : '<p>条件に合う単語が見つかりませんでした。</p>';
+  } else {
+    head = `<p class="progress-line">${matches.length}語見つかりました${matches.length > SEARCH_RESULT_LIMIT ? `（最初の${SEARCH_RESULT_LIMIT}語まで表示）` : ''}</p>`;
+  }
+  resultsEl.innerHTML = head + rows;
+}
+function buildWordPackMap() {
+  const m = new Map();
+  for (const p of allPacks()) {
+    for (const w of p.words) if (!m.has(w.word)) m.set(w.word, p.id);
+  }
+  return m;
+}
 function speak(text) {
   if (!HAS_SPEECH) return;
   speechSynthesis.cancel();
@@ -180,15 +293,30 @@ function renderHome() {
     ? `<h2>接頭辞</h2>${DATA.prefixes.map(cardFor).join('')}` : '';
   const suffixSection = (DATA.suffixes || []).length > 0
     ? `<h2>接尾辞</h2>${DATA.suffixes.map(cardFor).join('')}` : '';
+  const tabRow = (group, tabs, labels, current) => tabs.map(v =>
+    `<button type="button" class="tab${v === current ? ' active' : ''}" data-act="filter-${group}" data-arg="${v}">${esc(labels[v])}</button>`).join('');
   screen.innerHTML = `
     <div class="card">
       <p class="progress-line">覚えた単語 ${total}/${totalWords()}</p>
       <p>絵を見れば意味が分かり、接頭辞・接尾辞の意味が分かればまとめて覚えられます。</p>
       <button type="button" class="btn btn-blue" data-act="quiz" data-arg="${rec.id}">今日の3分をはじめる：${esc(rec.label)}</button>
     </div>
-    ${prefixSection}
-    ${suffixSection}
+    <div class="card search-card">
+      <label for="home-search">単語を調べる</label>
+      <input type="search" id="home-search" placeholder="英単語・日本語の意味で検索" value="${esc(homeFilter.q)}" autocomplete="off">
+      <p class="filter-label">CEFRレベル</p>
+      <div class="tab-row" role="group" aria-label="CEFRレベルで絞り込む">${tabRow('cefr', CEFR_TABS, CEFR_TAB_LABELS, homeFilter.cefr)}</div>
+      <p class="filter-label">英検の級</p>
+      <div class="tab-row" role="group" aria-label="英検の級で絞り込む">${tabRow('eiken', EIKEN_TABS, EIKEN_TAB_LABELS, homeFilter.eiken)}</div>
+      ${homeFilterActive() ? '<button type="button" class="link-btn" data-act="filter-reset">絞り込みをリセットしてパック一覧に戻る</button>' : ''}
+    </div>
+    <div id="home-results"></div>
+    <div id="pack-list">
+      ${prefixSection}
+      ${suffixSection}
+    </div>
     <p class="muted">出典：公開ソースで検証済み。新しい単語・意味は作っていません。</p>`;
+  applyHomeFilter();
 }
 
 /* ---------- prefix page (tree card; NO prefix picto card) ---------- */
@@ -267,6 +395,24 @@ function renderWord() {
     </div>`).join('');
   const isLearned = !!learned[w.word];
   const mark = corpusMark(w);
+  /* 類義語セクション（v1.12.0）：synonyms.json が読めた場合だけ出す。
+   * 類義語がアプリ内にあればその単語画面へのリンクにし、
+   * なければ意味だけ表示する。類義語がない単語はセクション自体を出さない。 */
+  let synHtml = '';
+  if (SYN && SYN.synonyms) {
+    const list = SYN.synonyms[w.word] || SYN.synonyms[w.word.toLowerCase()];
+    if (list && list.length > 0) {
+      if (!wordPackMap) wordPackMap = buildWordPackMap();
+      const items = list.map(s => {
+        const targetPack = wordPackMap.get(s.word);
+        if (targetPack) {
+          return `<li><button type="button" class="syn-link" data-act="word" data-arg="${targetPack}:${esc(s.word)}"><span lang="en">${esc(s.word)}</span> — ${esc(s.meaning)}</button></li>`;
+        }
+        return `<li><span lang="en">${esc(s.word)}</span> — ${esc(s.meaning)}</li>`;
+      }).join('');
+      synHtml = `<div class="card"><h3>類義語</h3><ul class="syn-list">${items}</ul></div>`;
+    }
+  }
   screen.innerHTML = `
     ${backBtn(`${p.label}へ戻る`, 'prefix', p.id)}
     <div class="card word-hero">
@@ -281,6 +427,7 @@ function renderWord() {
       <h3>分解</h3>
       <p class="decomp">${decomp}</p>
     </div>
+    ${synHtml}
     <div class="card">
       <h3>例文</h3>
       ${exHtml}
@@ -386,7 +533,7 @@ function renderSettings() {
     </div>
     <div class="card">
       <h3>このアプリについて</h3>
-      <p>Pictorary — ピクトグラムで覚える単語帳。接頭辞${DATA.prefixes.length}つ・接尾辞${(DATA.suffixes || []).length}つ／${totalWords()}語。</p>
+      <p>Pictorary — ピクトグラムで覚える単語帳。接頭辞${DATA.prefixes.length}つ・接尾辞${(DATA.suffixes || []).length}つ／${totalWords()}語。バージョン v1.12.0。</p>
       <p class="muted">出典：公開ソースで検証済み。新しい単語・意味は作っていません。</p>
       <p class="muted">頻度・レベル：${esc(DATA.meta.corpusNote)}</p>
       <button type="button" class="btn btn-secondary" data-act="reset-progress">進捗をすべて消す</button>
@@ -451,6 +598,9 @@ document.addEventListener('click', (ev) => {
   const arg = el.dataset.arg || '';
   if (act === 'home') go({ name: 'home' });
   else if (act === 'settings') go({ name: 'settings' });
+  else if (act === 'filter-cefr') { homeFilter.cefr = arg; render(); }
+  else if (act === 'filter-eiken') { homeFilter.eiken = arg; render(); }
+  else if (act === 'filter-reset') { homeFilter = { q: '', cefr: 'all', eiken: 'all' }; render(); }
   else if (act === 'prefix') go({ name: 'prefix', prefixId: arg });
   else if (act === 'word') {
     const [pid, word] = arg.split(':');
@@ -492,8 +642,28 @@ screen.addEventListener('change', (ev) => {
     importProgress(ev.target.files[0]);
   }
 });
+/* ホームの検索ボックス：入力のたびに結果だけを更新する。
+ * 画面全体を描き直すと入力欄のフォーカスが失われるため、ここでは
+ * applyHomeFilter() だけを呼ぶ。 */
+screen.addEventListener('input', (ev) => {
+  if (ev.target.id === 'home-search') {
+    homeFilter.q = ev.target.value;
+    applyHomeFilter();
+  }
+});
 
 /* ---------- boot ---------- */
+/* 類義語は別ファイル。404・読み込み失敗でもアプリは壊れない
+ *（SYN が null のまま＝単語画面に類義語セクションを出さない）。 */
+fetch(SYNONYMS_URL)
+  .then(r => { if (!r.ok) throw new Error('no synonyms'); return r.json(); })
+  .then(json => {
+    if (json && typeof json.synonyms === 'object') {
+      SYN = json;
+      if (route.name === 'word') render();
+    }
+  })
+  .catch(() => { /* 類義語なしで続ける */ });
 fetch(DATA_URL)
   .then(r => { if (!r.ok) throw new Error('data.json を読めませんでした'); return r.json(); })
   .then(json => {
