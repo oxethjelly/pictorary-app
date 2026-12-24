@@ -1,0 +1,1896 @@
+[
+ {
+  "prefix": "meso",
+  "video": [
+   {
+    "word": "mesosphere",
+    "meaning": "中間圏",
+    "parts": [
+     {
+      "t": "meso-",
+      "g": "中間の"
+     },
+     {
+      "t": "sphere",
+      "g": "圏・球"
+     }
+    ],
+    "how": "「中間の」＋「圏」→「中間圏（大気圏の中間層）」",
+    "example": {
+     "en": "Most meteors burn up in the mesosphere.",
+     "ja": "ほとんどの流星は中間圏で燃え尽きます。"
+    },
+    "note": "条件付き（科学用語のため辞書上の準1級該当は要確認）"
+   },
+   {
+    "word": "Mesolithic",
+    "meaning": "中石器時代の",
+    "parts": [
+     {
+      "t": "meso-",
+      "g": "中間の"
+     },
+     {
+      "t": "lith",
+      "g": "石"
+     },
+     {
+      "t": "-ic",
+      "g": "〜の"
+     }
+    ],
+    "how": "「中間の」＋「石の」→「中石器時代の」",
+    "example": {
+     "en": "Archaeologists discovered Mesolithic tools near the river.",
+     "ja": "考古学者たちは川の近くで中石器時代の道具を発見しました。"
+    },
+    "note": "条件付き（歴史用語のため準1級該当は要確認）"
+   },
+   {
+    "word": "mesoscale",
+    "meaning": "中規模の",
+    "parts": [
+     {
+      "t": "meso-",
+      "g": "中間の"
+     },
+     {
+      "t": "scale",
+      "g": "規模"
+     }
+    ],
+    "how": "「中間の」＋「規模の」→「中規模の（気象などの）」",
+    "example": {
+     "en": "Forecasters use mesoscale models to track local storms.",
+     "ja": "予報官は局地的な嵐を追跡するために中規模モデルを使います。"
+    },
+    "note": "条件付き（気象などの専門寄り語のため準1級該当は要確認）"
+   }
+  ],
+  "added": [
+   {
+    "word": "Mesopotamia",
+    "meaning": "メソポタミア",
+    "parts": [
+     {
+      "t": "meso-",
+      "g": "中間の"
+     },
+     {
+      "t": "potam",
+      "g": "川"
+     },
+     {
+      "t": "-ia",
+      "g": "地域"
+     }
+    ],
+    "how": "「中間の」＋「川」→「2つの川の間の地域（メソポタミア）」",
+    "example": {
+     "en": "Mesopotamia is known as the cradle of civilization.",
+     "ja": "メソポタミアは文明のゆりかごとして知られています。"
+    },
+    "note": "固有名詞。地図の絵にしやすい"
+   },
+   {
+    "word": "mesoderm",
+    "meaning": "中胚葉",
+    "parts": [
+     {
+      "t": "meso-",
+      "g": "中間の"
+     },
+     {
+      "t": "derm",
+      "g": "皮膚・層"
+     }
+    ],
+    "how": "「中間の」＋「層」→「中胚葉」",
+    "example": {
+     "en": "Muscles develop from the mesoderm.",
+     "ja": "筋肉は中胚葉から発達します。"
+    },
+    "note": "生物学用語。断面図なら絵にしやすいがやや専門的"
+   },
+   {
+    "word": "mesophyll",
+    "meaning": "葉肉",
+    "parts": [
+     {
+      "t": "meso-",
+      "g": "中間の"
+     },
+     {
+      "t": "phyll",
+      "g": "葉"
+     }
+    ],
+    "how": "「中間の」＋「葉」→「葉肉（葉の中間組織）」",
+    "example": {
+     "en": "Photosynthesis occurs mainly in the mesophyll.",
+     "ja": "光合成は主に葉肉で行われます。"
+    },
+    "note": "植物学用語。葉の断面図が必要でやや専門的"
+   },
+   {
+    "word": "meson",
+    "meaning": "中間子",
+    "parts": [
+     {
+      "t": "mes-",
+      "g": "中間の"
+     },
+     {
+      "t": "-on",
+      "g": "粒子"
+     }
+    ],
+    "how": "「中間の」＋「粒子」→「中間子（質量が電子と陽子の中間）」",
+    "example": {
+     "en": "A meson is an unstable subatomic particle.",
+     "ja": "中間子は不安定な素粒子です。"
+    },
+    "note": "物理学用語で絵にしにくい"
+   },
+   {
+    "word": "Mesozoic",
+    "meaning": "中生代",
+    "parts": [
+     {
+      "t": "meso-",
+      "g": "中間の"
+     },
+     {
+      "t": "zo",
+      "g": "動物・生命"
+     },
+     {
+      "t": "-ic",
+      "g": "〜の"
+     }
+    ],
+    "how": "「中間の」＋「生命の」→「中生代（恐竜の時代）」",
+    "example": {
+     "en": "Dinosaurs ruled the Earth during the Mesozoic era.",
+     "ja": "恐竜は中生代に地球を支配していました。"
+    },
+    "note": "恐竜の絵で連想可能"
+   },
+   {
+    "word": "mesocarp",
+    "meaning": "中果皮",
+    "parts": [
+     {
+      "t": "meso-",
+      "g": "中間の"
+     },
+     {
+      "t": "carp",
+      "g": "果実"
+     }
+    ],
+    "how": "「中間の」＋「果実」→「中果皮（桃の果肉など）」",
+    "example": {
+     "en": "The sweet flesh of a peach is the mesocarp.",
+     "ja": "桃の甘い果肉は中果皮です。"
+    },
+    "note": "植物学用語だが桃の断面図なら絵にしやすい"
+   },
+   {
+    "word": "mesomorph",
+    "meaning": "中胚葉型（筋肉質の体型）",
+    "parts": [
+     {
+      "t": "meso-",
+      "g": "中間の"
+     },
+     {
+      "t": "morph",
+      "g": "形"
+     }
+    ],
+    "how": "「中間の」＋「形」→「がっしりした標準的・筋肉質の体型」",
+    "example": {
+     "en": "A mesomorph typically builds muscle easily.",
+     "ja": "中胚葉型の人は一般的に筋肉がつきやすいです。"
+    },
+    "note": "体型図として絵にしやすい"
+   },
+   {
+    "word": "Mesoamerica",
+    "meaning": "メソアメリカ",
+    "parts": [
+     {
+      "t": "meso-",
+      "g": "中間の"
+     },
+     {
+      "t": "America",
+      "g": "アメリカ"
+     }
+    ],
+    "how": "「中間の」＋「アメリカ」→「メソアメリカ（中部アメリカ文化圏）」",
+    "example": {
+     "en": "Chocolate was first used in ancient Mesoamerica.",
+     "ja": "チョコレートは古代メソアメリカで最初に使われました。"
+    },
+    "note": "固有名詞。地図の絵にしやすい"
+   },
+   {
+    "word": "mesopause",
+    "meaning": "中間圏界面",
+    "parts": [
+     {
+      "t": "meso-",
+      "g": "中間の"
+     },
+     {
+      "t": "pause",
+      "g": "停止・境界"
+     }
+    ],
+    "how": "「中間の」＋「境界」→「中間圏と熱圏の境界」",
+    "example": {
+     "en": "The coldest temperatures in the atmosphere occur at the mesopause.",
+     "ja": "大気中で最も低い気温は中間圏界面で観測されます。"
+    },
+    "note": "専門用語。大気層の図なら描けるがやや絵にしにくい"
+   },
+   {
+    "word": "mesentery",
+    "meaning": "腸間膜",
+    "parts": [
+     {
+      "t": "mes-",
+      "g": "中間の"
+     },
+     {
+      "t": "enter",
+      "g": "腸"
+     },
+     {
+      "t": "-y",
+      "g": "膜・組織"
+     }
+    ],
+    "how": "「中間の」＋「腸」→「腸を固定する膜（腸間膜）」",
+    "example": {
+     "en": "The mesentery attaches the intestines to the abdominal wall.",
+     "ja": "腸間膜は腸を腹壁に結びつけています。"
+    },
+    "note": "解剖学用語で専門的"
+   }
+  ]
+ },
+ {
+  "prefix": "neo",
+  "video": [
+   {
+    "word": "neon",
+    "meaning": "ネオン（元素・ネオンサイン）",
+    "parts": [
+     {
+      "t": "ne-",
+      "g": "新しい"
+     },
+     {
+      "t": "-on",
+      "g": "元素"
+     }
+    ],
+    "how": "「新しい」＋「元素」→「ネオン」",
+    "example": {
+     "en": "The city streets were glowing with neon signs.",
+     "ja": "街の通りはネオンサインで光り輝いていました。"
+    },
+    "note": "条件付き（語義的には基礎〜中級だが準1級リスト該当は要確認。非常に絵にしやすい）"
+   },
+   {
+    "word": "neologism",
+    "meaning": "新語",
+    "parts": [
+     {
+      "t": "neo-",
+      "g": "新しい"
+     },
+     {
+      "t": "log",
+      "g": "言葉"
+     },
+     {
+      "t": "-ism",
+      "g": "〜のこと"
+     }
+    ],
+    "how": "「新しい」＋「言葉」→「新語」",
+    "example": {
+     "en": "Selfie is a popular neologism added to the dictionary.",
+     "ja": "セルフィーは辞書に追加された人気の新語です。"
+    },
+    "note": "条件付き（準1級〜1級レベル。辞書に新しい単語が入る絵で表現可能）"
+   },
+   {
+    "word": "neonatal",
+    "meaning": "新生児の",
+    "parts": [
+     {
+      "t": "neo-",
+      "g": "新しい"
+     },
+     {
+      "t": "nat",
+      "g": "生まれる"
+     },
+     {
+      "t": "-al",
+      "g": "〜の"
+     }
+    ],
+    "how": "「新しい」＋「生まれた」→「新生児の」",
+    "example": {
+     "en": "She works as a nurse in the neonatal care unit.",
+     "ja": "彼女は新生児ケアユニットで看護師として働いています。"
+    },
+    "note": "条件付き（医療寄り語。赤ちゃんの絵で非常に分かりやすい）"
+   }
+  ],
+  "added": [
+   {
+    "word": "Neolithic",
+    "meaning": "新石器時代の",
+    "parts": [
+     {
+      "t": "neo-",
+      "g": "新しい"
+     },
+     {
+      "t": "lith",
+      "g": "石"
+     },
+     {
+      "t": "-ic",
+      "g": "〜の"
+     }
+    ],
+    "how": "「新しい」＋「石の」→「新石器時代の」",
+    "example": {
+     "en": "Farming began during the Neolithic period.",
+     "ja": "農業は新石器時代に始まりました。"
+    },
+    "note": "磨製石器などの絵で表現可能"
+   },
+   {
+    "word": "neophyte",
+    "meaning": "初心者",
+    "parts": [
+     {
+      "t": "neo-",
+      "g": "新しい"
+     },
+     {
+      "t": "phyte",
+      "g": "植物・生まれたもの"
+     }
+    ],
+    "how": "「新しく」＋「芽生えたもの」→「初心者・新参者」",
+    "example": {
+     "en": "He is a neophyte in the world of classical music.",
+     "ja": "彼はクラシック音楽の世界では初心者です。"
+    },
+    "note": "双葉マークや初心者マークで絵にしやすい"
+   },
+   {
+    "word": "neoclassical",
+    "meaning": "新古典主義の",
+    "parts": [
+     {
+      "t": "neo-",
+      "g": "新しい"
+     },
+     {
+      "t": "classical",
+      "g": "古典の"
+     }
+    ],
+    "how": "「新しい」＋「古典の」→「新古典主義の」",
+    "example": {
+     "en": "The museum features grand neoclassical architecture.",
+     "ja": "その美術館は壮大な新古典主義建築が特徴です。"
+    },
+    "note": "古代ギリシャ風の現代建築の絵などで表現可能"
+   },
+   {
+    "word": "neoliberal",
+    "meaning": "新自由主義の",
+    "parts": [
+     {
+      "t": "neo-",
+      "g": "新しい"
+     },
+     {
+      "t": "liberal",
+      "g": "自由主義の"
+     }
+    ],
+    "how": "「新しい」＋「自由主義の」→「新自由主義の」",
+    "example": {
+     "en": "They debated the effects of neoliberal economic policies.",
+     "ja": "彼らは新自由主義的な経済政策の影響について議論しました。"
+    },
+    "note": "政治・経済の抽象概念のため絵にしにくい"
+   },
+   {
+    "word": "neoconservative",
+    "meaning": "新保守主義の",
+    "parts": [
+     {
+      "t": "neo-",
+      "g": "新しい"
+     },
+     {
+      "t": "conservative",
+      "g": "保守的な"
+     }
+    ],
+    "how": "「新しい」＋「保守的な」→「新保守主義の」",
+    "example": {
+     "en": "He wrote an article on neoconservative foreign policy.",
+     "ja": "彼は新保守主義の外交政策についての記事を書きました。"
+    },
+    "note": "政治思想の抽象概念のため絵にしにくい"
+   },
+   {
+    "word": "neophobia",
+    "meaning": "新奇恐怖症（新しいものへの恐怖）",
+    "parts": [
+     {
+      "t": "neo-",
+      "g": "新しい"
+     },
+     {
+      "t": "phobia",
+      "g": "恐怖"
+     }
+    ],
+    "how": "「新しいもの」＋「恐怖」→「新奇恐怖症」",
+    "example": {
+     "en": "Young children often experience food neophobia.",
+     "ja": "小さな子どもはよく新しい食べ物への拒否反応（恐怖）を示します。"
+    },
+    "note": "未知の食べ物や物体を怖がる人の絵で表現可能"
+   },
+   {
+    "word": "neoteny",
+    "meaning": "幼形成熟",
+    "parts": [
+     {
+      "t": "neo-",
+      "g": "新しい・若い"
+     },
+     {
+      "t": "ten",
+      "g": "伸ばす"
+     },
+     {
+      "t": "-y",
+      "g": "状態"
+     }
+    ],
+    "how": "「若い」＋「伸ばす（成長を引き延ばす）」→「幼形成熟」",
+    "example": {
+     "en": "The axolotl is a classic example of neoteny.",
+     "ja": "ウーパールーパーは幼形成熟の典型的な例です。"
+    },
+    "note": "専門用語だがウーパールーパーの絵で表現しやすい。語源はギリシャ語 teinein「伸ばす」。「保つ」の意は造語者 Kollmann がラテン語 tenere と混同したものと言われる（Wikipedia「Neoteny」）。"
+   },
+   {
+    "word": "neoplasm",
+    "meaning": "新生物（腫瘍）",
+    "parts": [
+     {
+      "t": "neo-",
+      "g": "新しい"
+     },
+     {
+      "t": "plasm",
+      "g": "形成物"
+     }
+    ],
+    "how": "「新しく」＋「形成されたもの」→「新生物（腫瘍）」",
+    "example": {
+     "en": "Doctors performed a biopsy on the neoplasm.",
+     "ja": "医師たちはその腫瘍の生検を行いました。"
+    },
+    "note": "医学用語で絵にしにくい"
+   },
+   {
+    "word": "neoprene",
+    "meaning": "ネオプレン（合成ゴム）",
+    "parts": [
+     {
+      "t": "neo-",
+      "g": "新しい"
+     },
+     {
+      "t": "prene",
+      "g": "プレン（化学名）"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "Most wetsuits are made of neoprene.",
+     "ja": "ほとんどのウェットスーツはネオプレンで作られています。"
+    },
+    "note": "分解のpreneは化学物質名（クロロプレン由来）で日常的ではない。ウェットスーツの絵にしやすい"
+   },
+   {
+    "word": "neocolonialism",
+    "meaning": "新植民地主義",
+    "parts": [
+     {
+      "t": "neo-",
+      "g": "新しい"
+     },
+     {
+      "t": "colonialism",
+      "g": "植民地主義"
+     }
+    ],
+    "how": "「新しい」＋「植民地主義」→「新植民地主義」",
+    "example": {
+     "en": "Critics warned against economic neocolonialism.",
+     "ja": "批評家たちは経済的な新植民地主義に警告を発しました。"
+    },
+    "note": "政治・経済の抽象概念のため絵にしにくい"
+   },
+   {
+    "word": "neomort",
+    "meaning": "脳死状態の人体",
+    "parts": [
+     {
+      "t": "neo-",
+      "g": "新しい"
+     },
+     {
+      "t": "mort",
+      "g": "死"
+     }
+    ],
+    "how": "「新しい形の」＋「死」→「脳死状態の人体」",
+    "example": {
+     "en": "The term neomort appears in some medical ethics debates.",
+     "ja": "neomortという言葉は一部の医療倫理の議論に登場します。"
+    },
+    "note": "1974年 Willard Gaylin の造語（Harper's）。脳死状態の人体を指す生命倫理用語でまれ。絵にしにくい"
+   },
+   {
+    "word": "neotropical",
+    "meaning": "新熱帯区の",
+    "parts": [
+     {
+      "t": "neo-",
+      "g": "新しい"
+     },
+     {
+      "t": "tropical",
+      "g": "熱帯の"
+     }
+    ],
+    "how": "「新しい」＋「熱帯の」→「新熱帯区の（中南米の）」",
+    "example": {
+     "en": "Many neotropical birds migrate north in the spring.",
+     "ja": "多くの新熱帯区の鳥は春に北へ渡ります。"
+    },
+    "note": "地理・生物学用語。中南米の地図と熱帯の鳥の絵で表現可能"
+   },
+   {
+    "word": "neology",
+    "meaning": "新語使用・新語作成",
+    "parts": [
+     {
+      "t": "neo-",
+      "g": "新しい"
+     },
+     {
+      "t": "log",
+      "g": "言葉"
+     },
+     {
+      "t": "-y",
+      "g": "〜のこと"
+     }
+    ],
+    "how": "「新しい」＋「言葉のこと」→「新語使用」",
+    "example": {
+     "en": "Internet slang drives rapid neology.",
+     "ja": "インターネットスラングは急速な新語作成を促します。"
+    },
+    "note": "neologismと意味が近いためクイズで混同しやすい"
+   },
+   {
+    "word": "neonate",
+    "meaning": "新生児",
+    "parts": [
+     {
+      "t": "neo-",
+      "g": "新しい"
+     },
+     {
+      "t": "nat",
+      "g": "生まれる"
+     },
+     {
+      "t": "e",
+      "g": "（名詞の語尾）"
+     }
+    ],
+    "how": "「新しく」＋「生まれた者」→「新生児」",
+    "example": {
+     "en": "The hospital treats critically ill neonates.",
+     "ja": "その病院は重症の新生児を治療しています。"
+    },
+    "note": "赤ちゃんの絵で分かりやすいが、videoのneonatalと同語源"
+   },
+   {
+    "word": "neomycin",
+    "meaning": "ネオマイシン（抗生物質）",
+    "parts": [
+     {
+      "t": "neo-",
+      "g": "新しい"
+     },
+     {
+      "t": "myc",
+      "g": "菌・カビ"
+     },
+     {
+      "t": "-in",
+      "g": "物質"
+     }
+    ],
+    "how": "「新しい」＋「菌由来の物質」→「ネオマイシン」",
+    "example": {
+     "en": "Apply a thin layer of neomycin ointment to the cut.",
+     "ja": "切り傷にネオマイシン軟膏を薄く塗ってください。"
+    },
+    "note": "薬品名。軟膏チューブの絵にしやすい"
+   }
+  ]
+ },
+ {
+  "prefix": "octo",
+  "video": [
+   {
+    "word": "octopus",
+    "meaning": "タコ",
+    "parts": [
+     {
+      "t": "octo-",
+      "g": "8つの"
+     },
+     {
+      "t": "pus",
+      "g": "足"
+     }
+    ],
+    "how": "「8つの」＋「足」→「タコ（8本足の動物）」",
+    "example": {
+     "en": "An octopus has eight long arms.",
+     "ja": "タコには8本の長い腕があります。"
+    },
+    "note": "条件付き（基礎〜中級語だが非常に絵にしやすく代表的な語のため選出。準1級リスト該当は要確認）"
+   },
+   {
+    "word": "octagon",
+    "meaning": "八角形",
+    "parts": [
+     {
+      "t": "octa-",
+      "g": "8つの"
+     },
+     {
+      "t": "gon",
+      "g": "角"
+     }
+    ],
+    "how": "「8つの」＋「角」→「八角形」",
+    "example": {
+     "en": "A standard stop sign has the shape of an octagon.",
+     "ja": "一般的な一時停止の標識は八角形の形をしています。"
+    },
+    "note": "条件付き（形が明確で絵にしやすい。準1級リスト該当は要確認）"
+   },
+   {
+    "word": "octave",
+    "meaning": "オクターブ（8度音程）",
+    "parts": [
+     {
+      "t": "oct-",
+      "g": "8つの"
+     },
+     {
+      "t": "-ave",
+      "g": "〜番目・まとまり"
+     }
+    ],
+    "how": "「8つの」＋「音程のまとまり」→「オクターブ（ドから次のドまで）」",
+    "example": {
+     "en": "She can sing notes across three octaves.",
+     "ja": "彼女は3オクターブの音域を歌うことができます。"
+    },
+    "note": "条件付き（ピアノの鍵盤図で絵にしやすい。準1級リスト該当は要確認）"
+   }
+  ],
+  "added": [
+   {
+    "word": "October",
+    "meaning": "10月",
+    "parts": [
+     {
+      "t": "octo-",
+      "g": "8つの"
+     },
+     {
+      "t": "-ber",
+      "g": "月の接尾辞"
+     }
+    ],
+    "how": "「8番目の月（古代ローマ暦）」→「10月」",
+    "example": {
+     "en": "Halloween is celebrated on October 31.",
+     "ja": "ハロウィンは10月31日に祝われます。"
+    },
+    "note": "古代ローマ暦で8番目の月だったことに由来。カレンダーの絵にしやすい"
+   },
+   {
+    "word": "octogenarian",
+    "meaning": "80代の人",
+    "parts": [
+     {
+      "t": "octo-",
+      "g": "8つの"
+     },
+     {
+      "t": "genarian",
+      "g": "〜十歳の人"
+     }
+    ],
+    "how": "「8」＋「〜十歳の人」→「80代の人」",
+    "example": {
+     "en": "The active octogenarian runs a marathon every year.",
+     "ja": "その元気な80代の人は毎年マラソンを走ります。"
+    },
+    "note": "「80」という数字と高齢者の絵で表現可能"
+   },
+   {
+    "word": "octagonal",
+    "meaning": "八角形の",
+    "parts": [
+     {
+      "t": "octa-",
+      "g": "8つの"
+     },
+     {
+      "t": "gon",
+      "g": "角"
+     },
+     {
+      "t": "-al",
+      "g": "〜の"
+     }
+    ],
+    "how": "「8つの」＋「角の」→「八角形の」",
+    "example": {
+     "en": "They sat around an octagonal wooden table.",
+     "ja": "彼らは八角形の木製テーブルを囲んで座りました。"
+    },
+    "note": "videoのoctagonと同語源の形容詞のため、クイズでの配置に注意"
+   },
+   {
+    "word": "octopod",
+    "meaning": "八腕類（タコ類）",
+    "parts": [
+     {
+      "t": "octo-",
+      "g": "8つの"
+     },
+     {
+      "t": "pod",
+      "g": "足"
+     }
+    ],
+    "how": "「8つの」＋「足」→「八腕類」",
+    "example": {
+     "en": "The squid is a ten-armed relative of the octopod.",
+     "ja": "イカは八腕類（タコ類）の10本足の仲間です。"
+    },
+    "note": "やや専門的。videoのoctopusと意味がほぼ重なるため注意"
+   },
+   {
+    "word": "octuple",
+    "meaning": "8倍の・8重の",
+    "parts": [
+     {
+      "t": "octu-",
+      "g": "8つの"
+     },
+     {
+      "t": "-ple",
+      "g": "重・倍"
+     }
+    ],
+    "how": "「8つの」＋「重なり」→「8倍の・8重の」",
+    "example": {
+     "en": "The company achieved an octuple increase in sales.",
+     "ja": "その会社は売上で8倍の増加を達成しました。"
+    },
+    "note": "「×8」の記号や重なる絵で表現可能"
+   },
+   {
+    "word": "octuplet",
+    "meaning": "八つ子",
+    "parts": [
+     {
+      "t": "octu-",
+      "g": "8つの"
+     },
+     {
+      "t": "-plet",
+      "g": "〜つ子・組"
+     }
+    ],
+    "how": "「8つの」＋「組」→「八つ子」",
+    "example": {
+     "en": "The birth of octuplets made international news.",
+     "ja": "八つ子の誕生は世界的なニュースになりました。"
+    },
+    "note": "8人の赤ちゃんの絵で分かりやすい"
+   },
+   {
+    "word": "octet",
+    "meaning": "八重奏・8人組",
+    "parts": [
+     {
+      "t": "oct-",
+      "g": "8つの"
+     },
+     {
+      "t": "-et",
+      "g": "小さな組"
+     }
+    ],
+    "how": "「8つの」＋「組」→「八重奏・8人組」",
+    "example": {
+     "en": "A string octet performed the classical piece.",
+     "ja": "弦楽八重奏団がそのクラシック曲を演奏しました。"
+    },
+    "note": "8人の演奏者の絵にしやすい"
+   },
+   {
+    "word": "octant",
+    "meaning": "八分儀（角度を測る道具）",
+    "parts": [
+     {
+      "t": "oct-",
+      "g": "8つの"
+     },
+     {
+      "t": "-ant",
+      "g": "〜のもの"
+     }
+    ],
+    "how": "「8分の1（円）」＋「道具」→「八分儀」",
+    "example": {
+     "en": "Sailors used an octant to navigate by the stars.",
+     "ja": "船乗りたちは星を頼りに航海するために八分儀を使いました。"
+    },
+    "note": "歴史・航海用語。道具の絵にはしやすい"
+   },
+   {
+    "word": "octahedron",
+    "meaning": "八面体",
+    "parts": [
+     {
+      "t": "octa-",
+      "g": "8つの"
+     },
+     {
+      "t": "hedron",
+      "g": "面・座"
+     }
+    ],
+    "how": "「8つの」＋「面」→「八面体」",
+    "example": {
+     "en": "A diamond crystal often forms an octahedron.",
+     "ja": "ダイヤモンドの結晶はよく八面体を形成します。"
+    },
+    "note": "図形・立体として非常に絵にしやすい"
+   },
+   {
+    "word": "octosyllabic",
+    "meaning": "8音節の",
+    "parts": [
+     {
+      "t": "octo-",
+      "g": "8つの"
+     },
+     {
+      "t": "syllab",
+      "g": "音節"
+     },
+     {
+      "t": "-ic",
+      "g": "〜の"
+     }
+    ],
+    "how": "「8つの」＋「音節の」→「8音節の」",
+    "example": {
+     "en": "The poem is written in octosyllabic lines.",
+     "ja": "その詩は8音節の行で書かれています。"
+    },
+    "note": "文学用語。抽象的で絵にしにくい"
+   },
+   {
+    "word": "octane",
+    "meaning": "オクタン（ガソリンの成分・オクタン価）",
+    "parts": [
+     {
+      "t": "oct-",
+      "g": "8つの"
+     },
+     {
+      "t": "-ane",
+      "g": "炭化水素"
+     }
+    ],
+    "how": "「8つの（炭素原子）」＋「炭化水素」→「オクタン」",
+    "example": {
+     "en": "Sports cars often require high-octane fuel.",
+     "ja": "スポーツカーは高オクタン価の燃料を必要とすることが多いです。"
+    },
+    "note": "ガソリンスタンドの給油ノズルや分子図で絵にしやすい"
+   },
+   {
+    "word": "octothorpe",
+    "meaning": "ハッシュ記号（#）",
+    "parts": [
+     {
+      "t": "octo-",
+      "g": "8つの"
+     },
+     {
+      "t": "thorpe",
+      "g": "（諸説あり）"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "The symbol # is technically called an octothorpe.",
+     "ja": "記号の#は専門的にはオクトソープと呼ばれます。"
+    },
+    "note": "OED 1974年初出。Bell Labs の造語。octo-（8つの点）は確かだが -thorpe の由来には諸説あり（Jim Thorpe 説・Oglethorpe 説・古ノルド語 thorp「村」説）。#の絵そのもので表現可能"
+   }
+  ]
+ },
+ {
+  "prefix": "omni",
+  "video": [
+   {
+    "word": "omnivore",
+    "meaning": "雑食動物",
+    "parts": [
+     {
+      "t": "omni-",
+      "g": "すべての"
+     },
+     {
+      "t": "vor",
+      "g": "食べる"
+     },
+     {
+      "t": "e",
+      "g": "（名詞の語尾）"
+     }
+    ],
+    "how": "「すべてを」＋「食べる」→「雑食動物（肉も草も食べる）」",
+    "example": {
+     "en": "Bears and humans are examples of omnivores.",
+     "ja": "クマや人間は雑食動物の例です。"
+    },
+    "note": "条件付き（肉と野菜の両方を食べる絵で非常に分かりやすい。準1級リスト該当は要確認）"
+   },
+   {
+    "word": "omnipotent",
+    "meaning": "全能の",
+    "parts": [
+     {
+      "t": "omni-",
+      "g": "すべての"
+     },
+     {
+      "t": "potent",
+      "g": "力のある"
+     }
+    ],
+    "how": "「すべての」＋「力のある」→「全能の」",
+    "example": {
+     "en": "In many myths, the sky god is depicted as omnipotent.",
+     "ja": "多くの神話で、天空の神は全能の存在として描かれています。"
+    },
+    "note": "条件付き（準1級レベルの重要語。全能の力の表現はやや抽象的）"
+   },
+   {
+    "word": "omniscient",
+    "meaning": "全知の",
+    "parts": [
+     {
+      "t": "omni-",
+      "g": "すべての"
+     },
+     {
+      "t": "sci",
+      "g": "知る"
+     },
+     {
+      "t": "-ent",
+      "g": "〜の"
+     }
+    ],
+    "how": "「すべてを」＋「知っている」→「全知の」",
+    "example": {
+     "en": "The novel is told by an omniscient narrator.",
+     "ja": "その小説は全知の語り手によって語られています。"
+    },
+    "note": "条件付き（準1級レベルの重要語。すべてを見通す目などのアイコンで表現可能）"
+   }
+  ],
+  "added": [
+   {
+    "word": "omnipresent",
+    "meaning": "遍在する（どこにでもある）",
+    "parts": [
+     {
+      "t": "omni-",
+      "g": "すべての"
+     },
+     {
+      "t": "present",
+      "g": "存在する"
+     }
+    ],
+    "how": "「すべての場所に」＋「存在する」→「遍在する」",
+    "example": {
+     "en": "Smartphones have become omnipresent in modern society.",
+     "ja": "スマートフォンは現代社会でどこにでも存在するようになりました。"
+    },
+    "note": "あちこちにスマホがある絵などで表現可能"
+   },
+   {
+    "word": "omnibus",
+    "meaning": "乗り合いバス（・作品集）",
+    "parts": [
+     {
+      "t": "omni-",
+      "g": "すべての"
+     },
+     {
+      "t": "-bus",
+      "g": "〜のために"
+     }
+    ],
+    "how": "「すべての人の」＋「ための（乗り物）」→「乗り合いバス」",
+    "example": {
+     "en": "The word bus is shortened from omnibus.",
+     "ja": "バスという言葉はオムニバスを短縮したものです。"
+    },
+    "note": "バスの絵で非常に分かりやすい"
+   },
+   {
+    "word": "omnivorous",
+    "meaning": "雑食性の",
+    "parts": [
+     {
+      "t": "omni-",
+      "g": "すべての"
+     },
+     {
+      "t": "vor",
+      "g": "食べる"
+     },
+     {
+      "t": "-ous",
+      "g": "〜の"
+     }
+    ],
+    "how": "「すべてを」＋「食べる」→「雑食性の」",
+    "example": {
+     "en": "Pigs are omnivorous animals that eat both plants and meat.",
+     "ja": "ブタは植物も肉も食べる雑食性の動物です。"
+    },
+    "note": "videoのomnivoreの形容詞形。クイズでの重複・混同に注意"
+   },
+   {
+    "word": "omnidirectional",
+    "meaning": "全指向性の（全方位の）",
+    "parts": [
+     {
+      "t": "omni-",
+      "g": "すべての"
+     },
+     {
+      "t": "directional",
+      "g": "方向の"
+     }
+    ],
+    "how": "「すべての」＋「方向の」→「全指向性の（マイクなど）」",
+    "example": {
+     "en": "We placed an omnidirectional microphone in the center of the table.",
+     "ja": "私たちはテーブルの中央に全指向性マイクを置きました。"
+    },
+    "note": "360度広がる矢印とマイクの絵で表現しやすい"
+   },
+   {
+    "word": "omnifarious",
+    "meaning": "多種多様な",
+    "parts": [
+     {
+      "t": "omni-",
+      "g": "すべての"
+     },
+     {
+      "t": "fari",
+      "g": "種類・語る（語源諸説あり）"
+     },
+     {
+      "t": "-ous",
+      "g": "〜の"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "The museum holds an omnifarious collection of artifacts.",
+     "ja": "その美術館は多種多様な工芸品のコレクションを所蔵しています。"
+    },
+    "note": "後期ラテン語 omnifarius「あらゆる種類の」由来は Etymonline・OED で確認済み。fari の分解は一般的でないため how は null のまま"
+   },
+   {
+    "word": "omnipotence",
+    "meaning": "全能（名詞）",
+    "parts": [
+     {
+      "t": "omni-",
+      "g": "すべての"
+     },
+     {
+      "t": "potence",
+      "g": "力"
+     }
+    ],
+    "how": "「すべての」＋「力」→「全能」",
+    "example": {
+     "en": "He acted with an illusion of omnipotence.",
+     "ja": "彼は自分が全能であるかのような錯覚を持って行動しました。"
+    },
+    "note": "抽象概念で絵にしにくい。videoのomnipotentの名詞形"
+   },
+   {
+    "word": "omniscience",
+    "meaning": "全知（名詞）",
+    "parts": [
+     {
+      "t": "omni-",
+      "g": "すべての"
+     },
+     {
+      "t": "science",
+      "g": "知識・知ること"
+     }
+    ],
+    "how": "「すべての」＋「知ること」→「全知」",
+    "example": {
+     "en": "No human can claim true omniscience.",
+     "ja": "いかなる人間も真の全知を主張することはできません。"
+    },
+    "note": "抽象概念で絵にしにくい。videoのomniscientの名詞形"
+   },
+   {
+    "word": "omnipresence",
+    "meaning": "遍在（名詞）",
+    "parts": [
+     {
+      "t": "omni-",
+      "g": "すべての"
+     },
+     {
+      "t": "presence",
+      "g": "存在"
+     }
+    ],
+    "how": "「すべての場所での」＋「存在」→「遍在」",
+    "example": {
+     "en": "The omnipresence of advertising affects our daily choices.",
+     "ja": "広告の遍在は私たちの日々の選択に影響を与えます。"
+    },
+    "note": "どこにでもあるものの絵で表現可能"
+   },
+   {
+    "word": "omni-channel",
+    "meaning": "オムニチャネル（全販売経路統合）",
+    "parts": [
+     {
+      "t": "omni-",
+      "g": "すべての"
+     },
+     {
+      "t": "channel",
+      "g": "経路"
+     }
+    ],
+    "how": "「すべての」＋「経路」→「オムニチャネル（店舗・ネット等の統合）」",
+    "example": {
+     "en": "The retailer adopted an omni-channel strategy to boost sales.",
+     "ja": "その小売業者は売上を伸ばすためにオムニチャネル戦略を採用しました。"
+    },
+    "note": "ビジネス用語。店舗・スマホ・PCが繋がる図なら絵にしやすい"
+   },
+   {
+    "word": "omnificent",
+    "meaning": "すべてを創造する",
+    "parts": [
+     {
+      "t": "omni-",
+      "g": "すべての"
+     },
+     {
+      "t": "fic",
+      "g": "作る"
+     },
+     {
+      "t": "-ent",
+      "g": "〜の"
+     }
+    ],
+    "how": "「すべてを」＋「作る」→「すべてを創造する」",
+    "example": {
+     "en": "The poet praised the omnificent power of nature.",
+     "ja": "その詩人は自然のすべてを創造する力を称えました。"
+    },
+    "note": "MW 確認：1677年初出、ラテン語 omni-＋-ficent（magnificent と同じ -ficent）。まれな文語。抽象的で絵にしにくい"
+   },
+   {
+    "word": "omnicompetent",
+    "meaning": "何でもできる・万能な",
+    "parts": [
+     {
+      "t": "omni-",
+      "g": "すべての"
+     },
+     {
+      "t": "competent",
+      "g": "能力のある"
+     }
+    ],
+    "how": "「すべての」＋「能力のある」→「万能な」",
+    "example": {
+     "en": "No single government agency is omnicompetent.",
+     "ja": "どんな単一の政府機関も万能ではありません。"
+    },
+    "note": "抽象的で絵にしにくい"
+   }
+  ]
+ },
+ {
+  "prefix": "pan",
+  "video": [
+   {
+    "word": "pandemic",
+    "meaning": "パンデミック（世界的大流行）",
+    "parts": [
+     {
+      "t": "pan-",
+      "g": "すべての"
+     },
+     {
+      "t": "dem",
+      "g": "人々"
+     },
+     {
+      "t": "-ic",
+      "g": "〜の"
+     }
+    ],
+    "how": "「すべての」＋「人々（に及ぶ）」→「世界的大流行」",
+    "example": {
+     "en": "The global pandemic changed how people work and travel.",
+     "ja": "世界的なパンデミックは人々の働き方や移動の方法を変えました。"
+    },
+    "note": "CEFR-J B2（準1級レベル確認済み）。地球全体とマスクやウイルスの絵で非常に表現しやすい"
+   },
+   {
+    "word": "panorama",
+    "meaning": "パノラマ（全景）",
+    "parts": [
+     {
+      "t": "pan-",
+      "g": "すべての"
+     },
+     {
+      "t": "orama",
+      "g": "景色・見ること"
+     }
+    ],
+    "how": "「すべてを」＋「見ること」→「パノラマ（全景）」",
+    "example": {
+     "en": "The observation deck offers a stunning panorama of the city.",
+     "ja": "その展望台からは街の素晴らしいパノラマが見渡せます。"
+    },
+    "note": "条件付き（準1級リスト該当は要確認。広く見渡す風景の絵で分かりやすい）"
+   },
+   {
+    "word": "panacea",
+    "meaning": "万能薬",
+    "parts": [
+     {
+      "t": "pan-",
+      "g": "すべての"
+     },
+     {
+      "t": "acea",
+      "g": "癒やすこと"
+     }
+    ],
+    "how": "「すべてを」＋「癒やすもの」→「万能薬」",
+    "example": {
+     "en": "Technology is not a panacea for all social problems.",
+     "ja": "テクノロジーはすべての社会問題に対する万能薬ではありません。"
+    },
+    "note": "条件付き（準1級〜1級レベルの重要語。万能薬のボトルの絵で表現可能）"
+   }
+  ],
+  "added": [
+   {
+    "word": "pantheon",
+    "meaning": "万神殿・神殿",
+    "parts": [
+     {
+      "t": "pan-",
+      "g": "すべての"
+     },
+     {
+      "t": "the",
+      "g": "神"
+     },
+     {
+      "t": "-on",
+      "g": "場所・神殿"
+     }
+    ],
+    "how": "「すべての」＋「神の場」→「万神殿」",
+    "example": {
+     "en": "The Pantheon in Rome is famous for its massive concrete dome.",
+     "ja": "ローマのパンテオンは巨大なコンクリートのドームで有名です。"
+    },
+    "note": "ドーム型の神殿の絵にしやすい"
+   },
+   {
+    "word": "panoramic",
+    "meaning": "パノラマの（全景の）",
+    "parts": [
+     {
+      "t": "pan-",
+      "g": "すべての"
+     },
+     {
+      "t": "oram",
+      "g": "景色"
+     },
+     {
+      "t": "-ic",
+      "g": "〜の"
+     }
+    ],
+    "how": "「すべてを」＋「見渡す」→「全景の」",
+    "example": {
+     "en": "Our hotel room had a panoramic view of the ocean.",
+     "ja": "私たちのホテルの部屋からは海のパノラマビューが見えました。"
+    },
+    "note": "videoのpanoramaの形容詞形のため、クイズでの混同に注意"
+   },
+   {
+    "word": "pancreas",
+    "meaning": "膵臓（すいぞう）",
+    "parts": [
+     {
+      "t": "pan-",
+      "g": "すべての"
+     },
+     {
+      "t": "creas",
+      "g": "肉"
+     }
+    ],
+    "how": "「すべてが」＋「肉（骨のない臓器）」→「膵臓」",
+    "example": {
+     "en": "The pancreas produces insulin to regulate blood sugar.",
+     "ja": "膵臓は血糖値を調節するためにインスリンを生成します。"
+    },
+    "note": "内臓の図で絵にしやすい"
+   },
+   {
+    "word": "pandemonium",
+    "meaning": "大混乱・修羅場",
+    "parts": [
+     {
+      "t": "pan-",
+      "g": "すべての"
+     },
+     {
+      "t": "demon",
+      "g": "悪魔"
+     },
+     {
+      "t": "-ium",
+      "g": "場所"
+     }
+    ],
+    "how": "「すべての」＋「悪魔のいる場所」→「大混乱」",
+    "example": {
+     "en": "Pandemonium broke out when the fire alarm went off.",
+     "ja": "火災報知器が鳴ったとき、大混乱が起きました。"
+    },
+    "note": "人々が逃げ惑う絵で表現可能"
+   },
+   {
+    "word": "pantomime",
+    "meaning": "パントマイム（無言劇）",
+    "parts": [
+     {
+      "t": "panto-",
+      "g": "すべての"
+     },
+     {
+      "t": "mime",
+      "g": "まね・役者"
+     }
+    ],
+    "how": "「すべてのものを」＋「まねる」→「パントマイム」",
+    "example": {
+     "en": "The street performer told a funny story through pantomime.",
+     "ja": "その大道芸人はパントマイムで面白い物語を伝えました。"
+    },
+    "note": "ピエロやマイム役者の絵にしやすい"
+   },
+   {
+    "word": "pan-Asian",
+    "meaning": "汎アジアの（全アジア的な）",
+    "parts": [
+     {
+      "t": "pan-",
+      "g": "すべての"
+     },
+     {
+      "t": "Asian",
+      "g": "アジアの"
+     }
+    ],
+    "how": "「すべての」＋「アジアの」→「全アジア的な」",
+    "example": {
+     "en": "They opened a new pan-Asian restaurant downtown.",
+     "ja": "彼らは街の中心部に新しいアジア料理全般のレストランを開きました。"
+    },
+    "note": "アジア全体の地図で表現可能"
+   },
+   {
+    "word": "pan-African",
+    "meaning": "汎アフリカの（全アフリカ的な）",
+    "parts": [
+     {
+      "t": "pan-",
+      "g": "すべての"
+     },
+     {
+      "t": "African",
+      "g": "アフリカの"
+     }
+    ],
+    "how": "「すべての」＋「アフリカの」→「全アフリカ的な」",
+    "example": {
+     "en": "The conference promotes pan-African economic cooperation.",
+     "ja": "その会議はアフリカ全体の経済協力を促進しています。"
+    },
+    "note": "アフリカ全体の地図で表現可能"
+   },
+   {
+    "word": "pan-European",
+    "meaning": "汎ヨーロッパの（全ヨーロッパ的な）",
+    "parts": [
+     {
+      "t": "pan-",
+      "g": "すべての"
+     },
+     {
+      "t": "European",
+      "g": "ヨーロッパの"
+     }
+    ],
+    "how": "「すべての」＋「ヨーロッパの」→「全ヨーロッパ的な」",
+    "example": {
+     "en": "The airline operates a pan-European flight network.",
+     "ja": "その航空会社はヨーロッパ全域の飛行ネットワークを運航しています。"
+    },
+    "note": "ヨーロッパ全体の地図で表現可能"
+   },
+   {
+    "word": "pantheism",
+    "meaning": "汎神論",
+    "parts": [
+     {
+      "t": "pan-",
+      "g": "すべての"
+     },
+     {
+      "t": "the",
+      "g": "神"
+     },
+     {
+      "t": "-ism",
+      "g": "主義"
+     }
+    ],
+    "how": "「すべてのものに」＋「神がいるという考え」→「汎神論」",
+    "example": {
+     "en": "Pantheism holds that God and the universe are one.",
+     "ja": "汎神論では、神と宇宙は一つであると考えられています。"
+    },
+    "note": "宗教・哲学の抽象概念のため絵にしにくい"
+   },
+   {
+    "word": "panoptic",
+    "meaning": "すべてを見渡せる",
+    "parts": [
+     {
+      "t": "pan-",
+      "g": "すべての"
+     },
+     {
+      "t": "opt",
+      "g": "見る"
+     },
+     {
+      "t": "-ic",
+      "g": "〜の"
+     }
+    ],
+    "how": "「すべてを」＋「見る」→「すべてを見渡せる」",
+    "example": {
+     "en": "The tower provided a panoptic view of the surrounding valley.",
+     "ja": "その塔からは周囲の谷をすべて見渡せる景色が得られました。"
+    },
+    "note": "監視塔や広い視界の絵で表現可能"
+   }
+  ]
+ },
+ {
+  "prefix": "proto",
+  "video": [
+   {
+    "word": "prototype",
+    "meaning": "試作品・原型",
+    "parts": [
+     {
+      "t": "proto-",
+      "g": "最初の"
+     },
+     {
+      "t": "type",
+      "g": "型"
+     }
+    ],
+    "how": "「最初の」＋「型」→「試作品・原型」",
+    "example": {
+     "en": "The engineers tested a working prototype of the electric car.",
+     "ja": "技術者たちはその電気自動車の動く試作品をテストしました。"
+    },
+    "note": "条件付き（準1級リスト該当は要確認。設計図と試作ロボット等の絵で非常に分かりやすい）"
+   },
+   {
+    "word": "protocol",
+    "meaning": "手順・議定書（プロトコル）",
+    "parts": [
+     {
+      "t": "proto-",
+      "g": "最初の"
+     },
+     {
+      "t": "col",
+      "g": "のり付け（巻物の最初のページ）"
+     }
+    ],
+    "how": "「最初の」＋「貼り付けページ」→「（公式な）手順・議定書」",
+    "example": {
+     "en": "Strict safety protocols must be followed inside the laboratory.",
+     "ja": "実験室内では厳格な安全手順に従わなければなりません。"
+    },
+    "note": "条件付き（準1級レベルの重要語。チェックリストや規約書の絵で表現可能）"
+   },
+   {
+    "word": "protagonist",
+    "meaning": "主人公",
+    "parts": [
+     {
+      "t": "prot-",
+      "g": "最初の"
+     },
+     {
+      "t": "agon",
+      "g": "闘い・競技"
+     },
+     {
+      "t": "-ist",
+      "g": "人"
+     }
+    ],
+    "how": "「最初に」＋「戦う（演技する）人」→「主人公」",
+    "example": {
+     "en": "The protagonist faces many challenges throughout the story.",
+     "ja": "主人公は物語を通して多くの試練に直面します。"
+    },
+    "note": "条件付き（準1級レベルの重要語。スポットライトを浴びる人物の絵で表現しやすい）"
+   }
+  ],
+  "added": [
+   {
+    "word": "protozoa",
+    "meaning": "原生動物",
+    "parts": [
+     {
+      "t": "proto-",
+      "g": "最初の"
+     },
+     {
+      "t": "zo",
+      "g": "動物"
+     },
+     {
+      "t": "-a",
+      "g": "複数形"
+     }
+    ],
+    "how": "「最初の（原始的な）」＋「動物」→「原生動物」",
+    "example": {
+     "en": "Amoebas are single-celled organisms classified as protozoa.",
+     "ja": "アメーバは原生動物に分類される単細胞生物です。"
+    },
+    "note": "アメーバやゾウリムシの絵にしやすい"
+   },
+   {
+    "word": "proton",
+    "meaning": "陽子",
+    "parts": [
+     {
+      "t": "prot-",
+      "g": "最初の"
+     },
+     {
+      "t": "-on",
+      "g": "粒子"
+     }
+    ],
+    "how": "「最初の（基本的な）」＋「粒子」→「陽子」",
+    "example": {
+     "en": "A hydrogen atom contains a single proton in its nucleus.",
+     "ja": "水素原子は原子核に1つの陽子を含んでいます。"
+    },
+    "note": "原子核とプラス記号の図で表現しやすい"
+   },
+   {
+    "word": "protolanguage",
+    "meaning": "祖語（元の言語）",
+    "parts": [
+     {
+      "t": "proto-",
+      "g": "最初の"
+     },
+     {
+      "t": "language",
+      "g": "言語"
+     }
+    ],
+    "how": "「最初の」＋「言語」→「祖語」",
+    "example": {
+     "en": "Linguists try to reconstruct ancient protolanguages.",
+     "ja": "言語学者たちは古代の祖語を再構しようと試みます。"
+    },
+    "note": "言語系統図なら描けるがやや抽象的"
+   },
+   {
+    "word": "protoplasm",
+    "meaning": "原形質",
+    "parts": [
+     {
+      "t": "proto-",
+      "g": "最初の"
+     },
+     {
+      "t": "plasm",
+      "g": "形成物"
+     }
+    ],
+    "how": "「最初の」＋「形成物」→「原形質（細胞の生きている物質）」",
+    "example": {
+     "en": "Protoplasm is the living substance inside a cell.",
+     "ja": "原形質は細胞の内部にある生きた物質です。"
+    },
+    "note": "細胞の図で表現可能"
+   },
+   {
+    "word": "protohistory",
+    "meaning": "原史（先史と歴史の過渡期）",
+    "parts": [
+     {
+      "t": "proto-",
+      "g": "最初の"
+     },
+     {
+      "t": "history",
+      "g": "歴史"
+     }
+    ],
+    "how": "「最初の」＋「歴史」→「原史」",
+    "example": {
+     "en": "Archaeology helps explain regions during their protohistory.",
+     "ja": "考古学は原史時代の地域を解明するのに役立ちます。"
+    },
+    "note": "歴史の抽象概念で絵にしにくい"
+   },
+   {
+    "word": "protostar",
+    "meaning": "原始星",
+    "parts": [
+     {
+      "t": "proto-",
+      "g": "最初の"
+     },
+     {
+      "t": "star",
+      "g": "星"
+     }
+    ],
+    "how": "「最初の」＋「星」→「原始星（生まれかけの星）」",
+    "example": {
+     "en": "A protostar forms from a collapsing cloud of gas and dust.",
+     "ja": "原始星はガスとちりの雲が収縮して形成されます。"
+    },
+    "note": "ガス雲の中で光る星の絵にしやすい"
+   },
+   {
+    "word": "protoplanet",
+    "meaning": "原始惑星",
+    "parts": [
+     {
+      "t": "proto-",
+      "g": "最初の"
+     },
+     {
+      "t": "planet",
+      "g": "惑星"
+     }
+    ],
+    "how": "「最初の」＋「惑星」→「原始惑星」",
+    "example": {
+     "en": "Collisions between protoplanets eventually formed the Earth.",
+     "ja": "原始惑星同士の衝突が最終的に地球を形成しました。"
+    },
+    "note": "形成途中の惑星の絵にしやすい"
+   },
+   {
+    "word": "prototypical",
+    "meaning": "典型的な・原型の",
+    "parts": [
+     {
+      "t": "proto-",
+      "g": "最初の"
+     },
+     {
+      "t": "typ",
+      "g": "型"
+     },
+     {
+      "t": "-ical",
+      "g": "〜の"
+     }
+    ],
+    "how": "「最初の」＋「型の」→「典型的な・原型の」",
+    "example": {
+     "en": "The apple is often used as a prototypical example of a fruit.",
+     "ja": "リンゴはよく果物の典型的な例として使われます。"
+    },
+    "note": "videoのprototypeの形容詞形のためクイズでの混同に注意"
+   },
+   {
+    "word": "proto-human",
+    "meaning": "原始人類",
+    "parts": [
+     {
+      "t": "proto-",
+      "g": "最初の"
+     },
+     {
+      "t": "human",
+      "g": "人間"
+     }
+    ],
+    "how": "「最初の」＋「人間」→「原始人類」",
+    "example": {
+     "en": "Fossils of proto-humans were discovered in East Africa.",
+     "ja": "原始人類の化石が東アフリカで発見されました。"
+    },
+    "note": "原始人のシルエットなどで絵にしやすい"
+   },
+   {
+    "word": "proto-industrial",
+    "meaning": "原工業化の（産業革命前の）",
+    "parts": [
+     {
+      "t": "proto-",
+      "g": "最初の"
+     },
+     {
+      "t": "industrial",
+      "g": "工業の"
+     }
+    ],
+    "how": "「最初の」＋「工業の」→「原工業化の」",
+    "example": {
+     "en": "Cottage industries were part of the proto-industrial economy.",
+     "ja": "家内工業は原工業化経済の一部でした。"
+    },
+    "note": "経済史の専門語・抽象概念で絵にしにくい"
+   },
+   {
+    "word": "proto-oncogene",
+    "meaning": "がん原遺伝子",
+    "parts": [
+     {
+      "t": "proto-",
+      "g": "最初の"
+     },
+     {
+      "t": "onco",
+      "g": "腫瘍"
+     },
+     {
+      "t": "gene",
+      "g": "遺伝子"
+     }
+    ],
+    "how": "「最初の（変化前の）」＋「がん遺伝子」→「がん原遺伝子」",
+    "example": {
+     "en": "A mutation can turn a proto-oncogene into an oncogene.",
+     "ja": "突然変異によってがん原遺伝子ががん遺伝子に変化することがあります。"
+    },
+    "note": "医学・生物学の専門用語で絵にしにくい"
+   }
+  ]
+ }
+]

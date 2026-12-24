@@ -1,0 +1,2217 @@
+[
+ {
+  "prefix": "fore",
+  "video": [
+   {
+    "word": "foresee",
+    "meaning": "予見する",
+    "parts": [
+     {
+      "t": "fore-",
+      "g": "前に"
+     },
+     {
+      "t": "see",
+      "g": "見る"
+     }
+    ],
+    "how": "前もって見る → 予見する",
+    "example": {
+     "en": "Analysts could not foresee the consequences of the sudden shift.",
+     "ja": "アナリストたちは、突然の変化の結果を予見できませんでした。"
+    },
+    "note": "台本 v4（S5）の例文を逐語で採用。Cambridge C1・CEFR-J B2（出典により級が異なる）。"
+   },
+   {
+    "word": "foreshadow",
+    "meaning": "前兆を示す",
+    "parts": [
+     {
+      "t": "fore-",
+      "g": "前に"
+     },
+     {
+      "t": "shadow",
+      "g": "影"
+     }
+    ],
+    "how": "前もって影を落とす → 前兆を示す",
+    "example": {
+     "en": "Rising tensions may foreshadow a crisis across the region.",
+     "ja": "高まる緊張が、地域全体の危機の前兆かもしれません。"
+    },
+    "note": "台本 v4（S6）の例文を逐語で採用。C1（examenglishforfree の C1 リスト。Cambridge バッジ未確認、talktoeng は C2 掲載）。"
+   }
+  ],
+  "added": [
+   {
+    "word": "forecast",
+    "meaning": "予報する",
+    "parts": [
+     {
+      "t": "fore-",
+      "g": "前に"
+     },
+     {
+      "t": "cast",
+      "g": "投げる"
+     }
+    ],
+    "how": "前に投げる → 予報する",
+    "example": {
+     "en": "They forecast rain for tomorrow.",
+     "ja": "明日は雨の予報だ。"
+    },
+    "note": "台本 v4 では fore- の動画3語目（foresee・foreshadow・forecast）。本ランではブリーフに従い added のまま。ビルド時の昇格判断はコーディネーターへ。"
+   },
+   {
+    "word": "forehead",
+    "meaning": "額",
+    "parts": [
+     {
+      "t": "fore-",
+      "g": "前に"
+     },
+     {
+      "t": "head",
+      "g": "頭"
+     }
+    ],
+    "how": "頭の前部 → 額",
+    "example": {
+     "en": "She wiped sweat from her forehead.",
+     "ja": "彼女は額の汗を拭いた。"
+    },
+    "note": ""
+   },
+   {
+    "word": "forefront",
+    "meaning": "最前線",
+    "parts": [
+     {
+      "t": "fore-",
+      "g": "前に"
+     },
+     {
+      "t": "front",
+      "g": "正面"
+     }
+    ],
+    "how": "正面の前 → 最前線",
+    "example": {
+     "en": "The lab is at the forefront of AI research.",
+     "ja": "その研究所はAI研究の最前線にいる。"
+    },
+    "note": ""
+   },
+   {
+    "word": "forearm",
+    "meaning": "前腕",
+    "parts": [
+     {
+      "t": "fore-",
+      "g": "前に"
+     },
+     {
+      "t": "arm",
+      "g": "腕"
+     }
+    ],
+    "how": "腕の前部 → 前腕",
+    "example": {
+     "en": "He carried the box on his forearm.",
+     "ja": "彼は前腕に箱をのせて運んだ。"
+    },
+    "note": ""
+   },
+   {
+    "word": "foretell",
+    "meaning": "予言する",
+    "parts": [
+     {
+      "t": "fore-",
+      "g": "前に"
+     },
+     {
+      "t": "tell",
+      "g": "告げる"
+     }
+    ],
+    "how": "前もって告げる → 予言する",
+    "example": {
+     "en": "No one can foretell the future.",
+     "ja": "未来を予言できる人はいない。"
+    },
+    "note": ""
+   },
+   {
+    "word": "forewarn",
+    "meaning": "前もって警告する",
+    "parts": [
+     {
+      "t": "fore-",
+      "g": "前に"
+     },
+     {
+      "t": "warn",
+      "g": "警告する"
+     }
+    ],
+    "how": "前もって警告する → 前もって警告する",
+    "example": {
+     "en": "Forewarned is forearmed.",
+     "ja": "備えあれば憂いなし。"
+    },
+    "note": ""
+   },
+   {
+    "word": "foreground",
+    "meaning": "前景",
+    "parts": [
+     {
+      "t": "fore-",
+      "g": "前に"
+     },
+     {
+      "t": "ground",
+      "g": "地面"
+     }
+    ],
+    "how": "地面の手前 → 前景",
+    "example": {
+     "en": "A red bicycle stands in the foreground.",
+     "ja": "前景に赤い自転車が立っている。"
+    },
+    "note": ""
+   },
+   {
+    "word": "foremost",
+    "meaning": "最も重要な",
+    "parts": [
+     {
+      "t": "fore-",
+      "g": "前に"
+     },
+     {
+      "t": "most",
+      "g": "最も"
+     }
+    ],
+    "how": "最も前にある → 最も重要な",
+    "example": {
+     "en": "Safety is our foremost concern.",
+     "ja": "安全が私たちの最優先事項だ。"
+    },
+    "note": "抽象的で絵にしにくい"
+   },
+   {
+    "word": "forefather",
+    "meaning": "祖先",
+    "parts": [
+     {
+      "t": "fore-",
+      "g": "前に"
+     },
+     {
+      "t": "father",
+      "g": "父"
+     }
+    ],
+    "how": "前の父 → 祖先",
+    "example": {
+     "en": "We honor the traditions of our forefathers.",
+     "ja": "私たちは祖先の伝統を重んじる。"
+    },
+    "note": ""
+   },
+   {
+    "word": "foreword",
+    "meaning": "序文",
+    "parts": [
+     {
+      "t": "fore-",
+      "g": "前に"
+     },
+     {
+      "t": "word",
+      "g": "言葉"
+     }
+    ],
+    "how": "本編の前の言葉 → 序文",
+    "example": {
+     "en": "The author wrote a short foreword.",
+     "ja": "著者は短い序文を書いた。"
+    },
+    "note": ""
+   },
+   {
+    "word": "foreleg",
+    "meaning": "前脚",
+    "parts": [
+     {
+      "t": "fore-",
+      "g": "前に"
+     },
+     {
+      "t": "leg",
+      "g": "脚"
+     }
+    ],
+    "how": "前の脚 → 前脚",
+    "example": {
+     "en": "The dog lifted its foreleg.",
+     "ja": "犬は前脚を持ち上げた。"
+    },
+    "note": ""
+   },
+   {
+    "word": "forefinger",
+    "meaning": "人差し指",
+    "parts": [
+     {
+      "t": "fore-",
+      "g": "前に"
+     },
+     {
+      "t": "finger",
+      "g": "指"
+     }
+    ],
+    "how": "前の指 → 人差し指",
+    "example": {
+     "en": "She pointed with her forefinger.",
+     "ja": "彼女は人差し指で指さした。"
+    },
+    "note": ""
+   },
+   {
+    "word": "foretaste",
+    "meaning": "前もって味わうこと",
+    "parts": [
+     {
+      "t": "fore-",
+      "g": "前に"
+     },
+     {
+      "t": "taste",
+      "g": "味"
+     }
+    ],
+    "how": "前の味 → 前もって味わうこと",
+    "example": {
+     "en": "The trailer gave us a foretaste of the film.",
+     "ja": "予告編で映画のさわりを味わえた。"
+    },
+    "note": "抽象的で絵にしにくい"
+   },
+   {
+    "word": "forebode",
+    "meaning": "前兆となる",
+    "parts": [
+     {
+      "t": "fore-",
+      "g": "前に"
+     },
+     {
+      "t": "bode",
+      "g": "前兆を示す"
+     }
+    ],
+    "how": "前もって前兆を示す → 前兆となる",
+    "example": {
+     "en": "Dark clouds foreboded a storm.",
+     "ja": "暗雲が嵐の前兆となった。"
+    },
+    "note": "抽象的で絵にしにくい"
+   },
+   {
+    "word": "foregone",
+    "meaning": "既定の",
+    "parts": [
+     {
+      "t": "fore-",
+      "g": "前に"
+     },
+     {
+      "t": "gone",
+      "g": "去った"
+     }
+    ],
+    "how": "既に過ぎ去った → 既定の",
+    "example": {
+     "en": "The election result seemed a foregone conclusion.",
+     "ja": "選挙結果は既定路線のように思えた。"
+    },
+    "note": "抽象的で絵にしにくい"
+   },
+   {
+    "word": "foreman",
+    "meaning": "職長",
+    "parts": [
+     {
+      "t": "fore-",
+      "g": "前に"
+     },
+     {
+      "t": "man",
+      "g": "人"
+     }
+    ],
+    "how": "前に立つ人 → 職長",
+    "example": {
+     "en": "The foreman checked the safety gear.",
+     "ja": "職長は安全装備を確認した。"
+    },
+    "note": ""
+   },
+   {
+    "word": "foredeck",
+    "meaning": "前甲板",
+    "parts": [
+     {
+      "t": "fore-",
+      "g": "前に"
+     },
+     {
+      "t": "deck",
+      "g": "甲板"
+     }
+    ],
+    "how": "船の前方の甲板 → 前甲板",
+    "example": {
+     "en": "Sailors gathered on the foredeck.",
+     "ja": "船員たちが前甲板に集まった。"
+    },
+    "note": ""
+   },
+   {
+    "word": "forenoon",
+    "meaning": "午前",
+    "parts": [
+     {
+      "t": "fore-",
+      "g": "前に"
+     },
+     {
+      "t": "noon",
+      "g": "正午"
+     }
+    ],
+    "how": "正午の前 → 午前",
+    "example": {
+     "en": "We finished the meeting in the forenoon.",
+     "ja": "午前中に会議を終えた。"
+    },
+    "note": "抽象的で絵にしにくい"
+   },
+   {
+    "word": "forepart",
+    "meaning": "前部",
+    "parts": [
+     {
+      "t": "fore-",
+      "g": "前に"
+     },
+     {
+      "t": "part",
+      "g": "部分"
+     }
+    ],
+    "how": "前の部分 → 前部",
+    "example": {
+     "en": "Dust covered the forepart of the car.",
+     "ja": "車の前部がほこりで覆われた。"
+    },
+    "note": ""
+   },
+   {
+    "word": "forequarter",
+    "meaning": "前四半身",
+    "parts": [
+     {
+      "t": "fore-",
+      "g": "前に"
+     },
+     {
+      "t": "quarter",
+      "g": "4分の1"
+     }
+    ],
+    "how": "前方の4分の1 → 前四半身",
+    "example": {
+     "en": "The butcher trimmed the forequarter.",
+     "ja": "肉屋は前四半身を整えた。"
+    },
+    "note": "やや専門的で絵にしにくい"
+   }
+  ]
+ },
+ {
+  "prefix": "bio",
+  "video": [
+   {
+    "word": "biodiversity",
+    "meaning": "命の多様性",
+    "parts": [
+     {
+      "t": "bio-",
+      "g": "命・生物"
+     },
+     {
+      "t": "diversity",
+      "g": "多様性"
+     }
+    ],
+    "how": "命の多様性 → 命の多様性",
+    "example": {
+     "en": "Our school studies biodiversity loss in the area.",
+     "ja": "私たちの学校は、地域の生物多様性の損失を調べます。"
+    },
+    "note": "台本 v4（S5）の例文を逐語で採用。C1（Oxford Learner's Topics: The environment c1＋2出典）。"
+   },
+   {
+    "word": "biodegradable",
+    "meaning": "自然に分解される",
+    "parts": [
+     {
+      "t": "bio-",
+      "g": "命・生物"
+     },
+     {
+      "t": "degradable",
+      "g": "分解できる"
+     }
+    ],
+    "how": "バクテリアの働きで分解される → 自然に分解される",
+    "example": {
+     "en": "This shop uses biodegradable packaging.",
+     "ja": "この店では、生分解性の包装を使っています。"
+    },
+    "note": "台本 v4（S6）の例文を逐語で採用。C1（Oxford Learner's＋3出典）。"
+   }
+  ],
+  "added": [
+   {
+    "word": "biology",
+    "meaning": "生物学",
+    "parts": [
+     {
+      "t": "bio-",
+      "g": "命・生物"
+     },
+     {
+      "t": "logy",
+      "g": "学"
+     }
+    ],
+    "how": "命の学 → 生物学",
+    "example": {
+     "en": "She majored in marine biology.",
+     "ja": "彼女は海洋生物学を専攻した。"
+    },
+    "note": ""
+   },
+   {
+    "word": "biography",
+    "meaning": "伝記",
+    "parts": [
+     {
+      "t": "bio-",
+      "g": "命・生物"
+     },
+     {
+      "t": "graphy",
+      "g": "記述"
+     }
+    ],
+    "how": "生涯の記述 → 伝記",
+    "example": {
+     "en": "He wrote a biography of the scientist.",
+     "ja": "彼はその科学者の伝記を書いた。"
+    },
+    "note": ""
+   },
+   {
+    "word": "biomass",
+    "meaning": "バイオマス",
+    "parts": [
+     {
+      "t": "bio-",
+      "g": "命・生物"
+     },
+     {
+      "t": "mass",
+      "g": "かたまり"
+     }
+    ],
+    "how": "生物の量 → バイオマス",
+    "example": {
+     "en": "The plant generates power from biomass.",
+     "ja": "その発電所はバイオマスから発電する。"
+    },
+    "note": ""
+   },
+   {
+    "word": "biome",
+    "meaning": "バイオーム",
+    "parts": [
+     {
+      "t": "bio-",
+      "g": "命・生物"
+     },
+     {
+      "t": "-ome",
+      "g": "集合体"
+     }
+    ],
+    "how": "生物の集合体 → バイオーム",
+    "example": {
+     "en": "Tropical rainforests are a rich biome.",
+     "ja": "熱帯雨林は豊かなバイオームだ。"
+    },
+    "note": "bio-＋-ome（ギリシャ語 -(o)ma「集合体」の接尾辞）は Etymonline・Oxford（B2）で確認済み。"
+   },
+   {
+    "word": "biosphere",
+    "meaning": "生物圏",
+    "parts": [
+     {
+      "t": "bio-",
+      "g": "命・生物"
+     },
+     {
+      "t": "sphere",
+      "g": "球体"
+     }
+    ],
+    "how": "生命の球体 → 生物圏",
+    "example": {
+     "en": "Oceans make up most of the biosphere.",
+     "ja": "海洋は生物圏の大部分を占める。"
+    },
+    "note": ""
+   },
+   {
+    "word": "biopsy",
+    "meaning": "生検",
+    "parts": [
+     {
+      "t": "bio-",
+      "g": "命・生物"
+     },
+     {
+      "t": "opsy",
+      "g": "見ること"
+     }
+    ],
+    "how": "生体組織を見ること → 生検",
+    "example": {
+     "en": "The doctor ordered a tissue biopsy.",
+     "ja": "医師は組織の生検を指示した。"
+    },
+    "note": "医療用語で絵にしにくい"
+   },
+   {
+    "word": "biotech",
+    "meaning": "バイオテクノロジー",
+    "parts": [
+     {
+      "t": "bio-",
+      "g": "命・生物"
+     },
+     {
+      "t": "tech",
+      "g": "技術"
+     }
+    ],
+    "how": "生命技術 → バイオテクノロジー",
+    "example": {
+     "en": "Biotech firms are developing new vaccines.",
+     "ja": "バイオ企業は新ワクチンを開発している。"
+    },
+    "note": "抽象的で絵にしにくい"
+   },
+   {
+    "word": "biofuel",
+    "meaning": "バイオ燃料",
+    "parts": [
+     {
+      "t": "bio-",
+      "g": "命・生物"
+     },
+     {
+      "t": "fuel",
+      "g": "燃料"
+     }
+    ],
+    "how": "生物由来の燃料 → バイオ燃料",
+    "example": {
+     "en": "Airlines are testing sustainable biofuel.",
+     "ja": "航空会社は持続可能なバイオ燃料を試験中だ。"
+    },
+    "note": ""
+   },
+   {
+    "word": "biopic",
+    "meaning": "伝記映画",
+    "parts": [
+     {
+      "t": "bio-",
+      "g": "命・生物"
+     },
+     {
+      "t": "pic",
+      "g": "映画"
+     }
+    ],
+    "how": "生涯を描いた映画 → 伝記映画",
+    "example": {
+     "en": "The musician's biopic won two awards.",
+     "ja": "その音楽家の伝記映画は 2つの賞を取った。"
+    },
+    "note": ""
+   },
+   {
+    "word": "biohazard",
+    "meaning": "生物学的危険",
+    "parts": [
+     {
+      "t": "bio-",
+      "g": "命・生物"
+     },
+     {
+      "t": "hazard",
+      "g": "危険"
+     }
+    ],
+    "how": "生物由来の危険 → 生物学的危険",
+    "example": {
+     "en": "A biohazard sign marked the lab door.",
+     "ja": "実験室のドアにバイオハザード標識があった。"
+    },
+    "note": ""
+   },
+   {
+    "word": "biometrics",
+    "meaning": "生体認証",
+    "parts": [
+     {
+      "t": "bio-",
+      "g": "命・生物"
+     },
+     {
+      "t": "metrics",
+      "g": "測定"
+     }
+    ],
+    "how": "生体測定 → 生体認証",
+    "example": {
+     "en": "The phone unlocks with biometrics.",
+     "ja": "そのスマホは生体認証で解除される。"
+    },
+    "note": ""
+   },
+   {
+    "word": "bionics",
+    "meaning": "バイオニクス",
+    "parts": [
+     {
+      "t": "bio-",
+      "g": "命・生物"
+     },
+     {
+      "t": "onics",
+      "g": "工学"
+     }
+    ],
+    "how": "生体工学 → バイオニクス",
+    "example": {
+     "en": "Advances in bionics help amputees walk.",
+     "ja": "バイオニクスの進歩が切断者の歩行を助ける。"
+    },
+    "note": "bio-＋(electr)onics の混成語。"
+   },
+   {
+    "word": "bioluminescent",
+    "meaning": "生物発光の",
+    "parts": [
+     {
+      "t": "bio-",
+      "g": "命・生物"
+     },
+     {
+      "t": "luminescent",
+      "g": "発光する"
+     }
+    ],
+    "how": "生物が発光する → 生物発光の",
+    "example": {
+     "en": "Bioluminescent algae glowed at night.",
+     "ja": "生物発光する藻類が夜に光った。"
+    },
+    "note": ""
+   },
+   {
+    "word": "biochemistry",
+    "meaning": "生化学",
+    "parts": [
+     {
+      "t": "bio-",
+      "g": "命・生物"
+     },
+     {
+      "t": "chemistry",
+      "g": "化学"
+     }
+    ],
+    "how": "生命の化学 → 生化学",
+    "example": {
+     "en": "She teaches biochemistry at the university.",
+     "ja": "彼女は大学で生化学を教えている。"
+    },
+    "note": ""
+   },
+   {
+    "word": "bioethics",
+    "meaning": "生命倫理",
+    "parts": [
+     {
+      "t": "bio-",
+      "g": "命・生物"
+     },
+     {
+      "t": "ethics",
+      "g": "倫理"
+     }
+    ],
+    "how": "生命の倫理 → 生命倫理",
+    "example": {
+     "en": "Gene editing raises bioethics debates.",
+     "ja": "遺伝子編集は生命倫理の議論を生む。"
+    },
+    "note": "抽象的で絵にしにくい"
+   },
+   {
+    "word": "bioweapon",
+    "meaning": "生物兵器",
+    "parts": [
+     {
+      "t": "bio-",
+      "g": "命・生物"
+     },
+     {
+      "t": "weapon",
+      "g": "兵器"
+     }
+    ],
+    "how": "生物を用いた兵器 → 生物兵器",
+    "example": {
+     "en": "Treaties ban the use of bioweapons.",
+     "ja": "条約は生物兵器の使用を禁じている。"
+    },
+    "note": ""
+   },
+   {
+    "word": "biogeography",
+    "meaning": "生物地理学",
+    "parts": [
+     {
+      "t": "bio-",
+      "g": "命・生物"
+     },
+     {
+      "t": "geography",
+      "g": "地理学"
+     }
+    ],
+    "how": "生物分布の地理学 → 生物地理学",
+    "example": {
+     "en": "Islands are classic sites for biogeography.",
+     "ja": "島々は生物地理学の典型的な研究地だ。"
+    },
+    "note": "専門的で絵にしにくい"
+   },
+   {
+    "word": "biofilm",
+    "meaning": "バイオフィルム",
+    "parts": [
+     {
+      "t": "bio-",
+      "g": "命・生物"
+     },
+     {
+      "t": "film",
+      "g": "膜"
+     }
+    ],
+    "how": "微生物の膜 → バイオフィルム",
+    "example": {
+     "en": "Bacteria formed a biofilm on the pipe.",
+     "ja": "配管に細菌のバイオフィルムができた。"
+    },
+    "note": "顕微鏡レベルで絵にしにくい"
+   },
+   {
+    "word": "biorhythm",
+    "meaning": "バイオリズム",
+    "parts": [
+     {
+      "t": "bio-",
+      "g": "命・生物"
+     },
+     {
+      "t": "rhythm",
+      "g": "リズム"
+     }
+    ],
+    "how": "生体のリズム → バイオリズム",
+    "example": {
+     "en": "Shift work can disrupt a person's biorhythm.",
+     "ja": "交代勤務は人のバイオリズムを乱すことがある。"
+    },
+    "note": "抽象的で絵にしにくい"
+   }
+  ]
+ },
+ {
+  "prefix": "pseudo",
+  "video": [
+   {
+    "word": "pseudonym",
+    "meaning": "偽名",
+    "parts": [
+     {
+      "t": "pseudo-",
+      "g": "偽の"
+     },
+     {
+      "t": "nym",
+      "g": "名前"
+     }
+    ],
+    "how": "偽の名前 → 偽名",
+    "example": {
+     "en": "She published the novel under a pseudonym.",
+     "ja": "彼女はその小説を偽名で出版した。"
+    },
+    "note": "条件付き：準1級レベル相当として選定（辞書確認前提）。Wiktionary で実在を確認（ギリシャ語 pseudṓnumos「偽の名前」由来）。級の再確認は動画制作時に行う。"
+   },
+   {
+    "word": "pseudoscience",
+    "meaning": "疑似科学",
+    "parts": [
+     {
+      "t": "pseudo-",
+      "g": "偽の"
+     },
+     {
+      "t": "science",
+      "g": "科学"
+     }
+    ],
+    "how": "偽の科学 → 疑似科学",
+    "example": {
+     "en": "Astrology is often classified as pseudoscience.",
+     "ja": "占星術はしばしば疑似科学に分類される。"
+    },
+    "note": "条件付き：準1級レベル相当として選定（辞書確認前提）"
+   },
+   {
+    "word": "pseudocode",
+    "meaning": "疑似コード",
+    "parts": [
+     {
+      "t": "pseudo-",
+      "g": "偽の"
+     },
+     {
+      "t": "code",
+      "g": "コード"
+     }
+    ],
+    "how": "偽のコード → 疑似コード",
+    "example": {
+     "en": "Write the algorithm in pseudocode first.",
+     "ja": "まずアルゴリズムを疑似コードで書こう。"
+    },
+    "note": "条件付き：IT系語彙のため準1級確認は条件付き"
+   }
+  ],
+  "added": [
+   {
+    "word": "pseudo-event",
+    "meaning": "疑似イベント",
+    "parts": [
+     {
+      "t": "pseudo-",
+      "g": "偽の"
+     },
+     {
+      "t": "event",
+      "g": "出来事"
+     }
+    ],
+    "how": "作られた出来事 → 疑似イベント",
+    "example": {
+     "en": "The staged ribbon-cutting was a pseudo-event.",
+     "ja": "演出されたテープカットは疑似イベントだった。"
+    },
+    "note": "抽象的で絵にしにくい"
+   },
+   {
+    "word": "pseudo-intellectual",
+    "meaning": "インテリぶる人",
+    "parts": [
+     {
+      "t": "pseudo-",
+      "g": "偽の"
+     },
+     {
+      "t": "intellectual",
+      "g": "知識人"
+     }
+    ],
+    "how": "偽の知識人 → インテリぶる人",
+    "example": {
+     "en": "He acted like a pseudo-intellectual at the party.",
+     "ja": "彼はパーティーでインテリぶって振る舞った。"
+    },
+    "note": "人物の態度で絵にしにくい"
+   },
+   {
+    "word": "pseudoclassic",
+    "meaning": "擬古典的な",
+    "parts": [
+     {
+      "t": "pseudo-",
+      "g": "偽の"
+     },
+     {
+      "t": "classic",
+      "g": "古典的な"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "The building has a pseudoclassic facade.",
+     "ja": "その建物は擬古典的な正面を持つ。"
+    },
+    "note": "建築様式でやや専門的。Dictionary.com・Cambridge で確認済み（pseudo-＋classic、1895–1900）。"
+   },
+   {
+    "word": "pseudepigrapha",
+    "meaning": "偽書群",
+    "parts": [
+     {
+      "t": "pseudo-",
+      "g": "偽の"
+     },
+     {
+      "t": "epigrapha",
+      "g": "碑文・著作"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "Scholars study ancient pseudepigrapha.",
+     "ja": "学者たちは古代の偽書群を研究する。"
+    },
+    "note": "専門的で絵にしにくい。Etymonline で確認済み：ギリシャ語 pseudepigraphos「偽の題名の」＜ pseudos「偽り」＋ epigraphē「書き物」。複数形（単数 pseudepigraphon）。"
+   },
+   {
+    "word": "pseudocarp",
+    "meaning": "偽果",
+    "parts": [
+     {
+      "t": "pseudo-",
+      "g": "偽の"
+     },
+     {
+      "t": "carp",
+      "g": "果実"
+     }
+    ],
+    "how": "果実に見える部分 → 偽果",
+    "example": {
+     "en": "A strawberry is botanically a pseudocarp.",
+     "ja": "イチゴは植物学上は偽果である。"
+    },
+    "note": "植物学用語。Wiktionary で確認済み（accessory fruit、偽果）。"
+   },
+   {
+    "word": "pseudomorph",
+    "meaning": "仮晶",
+    "parts": [
+     {
+      "t": "pseudo-",
+      "g": "偽の"
+     },
+     {
+      "t": "morph",
+      "g": "形"
+     }
+    ],
+    "how": "別の形をとるもの → 仮晶",
+    "example": {
+     "en": "The mineral formed as a pseudomorph.",
+     "ja": "その鉱物は仮晶として形成された。"
+    },
+    "note": "鉱物学用語で絵にしにくい"
+   },
+   {
+    "word": "pseudonymity",
+    "meaning": "匿名性（偽名使用）",
+    "parts": [
+     {
+      "t": "pseudo-",
+      "g": "偽の"
+     },
+     {
+      "t": "nym",
+      "g": "名前"
+     },
+     {
+      "t": "ity",
+      "g": "〜であること"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "Pseudonymity protects whistleblowers online.",
+     "ja": "偽名使用はオンラインで内部告発者を守る。"
+    },
+    "note": "抽象的で絵にしにくい。Cambridge Advanced Learner's で確認済み（偽名の使用）。parts の nymity は形態素ではないため nym＋ity に修正。"
+   },
+   {
+    "word": "pseudopodia",
+    "meaning": "偽足",
+    "parts": [
+     {
+      "t": "pseudo-",
+      "g": "偽の"
+     },
+     {
+      "t": "podia",
+      "g": "足"
+     }
+    ],
+    "how": "仮の足 → 偽足",
+    "example": {
+     "en": "Amoebas move using pseudopodia.",
+     "ja": "アメーバは偽足を使って移動する。"
+    },
+    "note": "生物学用語。pseudopodium（単数）の複数形。"
+   },
+   {
+    "word": "pseudoscorpion",
+    "meaning": "カニムシ",
+    "parts": [
+     {
+      "t": "pseudo-",
+      "g": "偽の"
+     },
+     {
+      "t": "scorpion",
+      "g": "サソリ"
+     }
+    ],
+    "how": "サソリに似た生き物 → カニムシ",
+    "example": {
+     "en": "A tiny pseudoscorpion hid under the bark.",
+     "ja": "小さなカニムシが樹皮の下に隠れていた。"
+    },
+    "note": ""
+   },
+   {
+    "word": "pseudotumor",
+    "meaning": "偽腫瘍",
+    "parts": [
+     {
+      "t": "pseudo-",
+      "g": "偽の"
+     },
+     {
+      "t": "tumor",
+      "g": "腫瘍"
+     }
+    ],
+    "how": "腫瘍に似た状態 → 偽腫瘍",
+    "example": {
+     "en": "The scan showed a pseudotumor.",
+     "ja": "スキャンは偽腫瘍を示した。"
+    },
+    "note": "医療用語で絵にしにくい"
+   },
+   {
+    "word": "pseudovector",
+    "meaning": "擬ベクトル",
+    "parts": [
+     {
+      "t": "pseudo-",
+      "g": "偽の"
+     },
+     {
+      "t": "vector",
+      "g": "ベクトル"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "Torque is represented as a pseudovector.",
+     "ja": "トルクは擬ベクトルとして表される。"
+    },
+    "note": "物理学用語で絵にしにくい"
+   },
+   {
+    "word": "pseudoword",
+    "meaning": "疑似語",
+    "parts": [
+     {
+      "t": "pseudo-",
+      "g": "偽の"
+     },
+     {
+      "t": "word",
+      "g": "語"
+     }
+    ],
+    "how": "語らしい文字列 → 疑似語",
+    "example": {
+     "en": "Researchers use pseudowords in reading tests.",
+     "ja": "研究者は読解テストに疑似語を使う。"
+    },
+    "note": "言語学・心理学用語"
+   },
+   {
+    "word": "pseudocyesis",
+    "meaning": "想像妊娠",
+    "parts": [
+     {
+      "t": "pseudo-",
+      "g": "偽の"
+     },
+     {
+      "t": "cyesis",
+      "g": "妊娠"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "Pseudocyesis mimics physical signs of pregnancy.",
+     "ja": "想像妊娠は妊娠の身体的兆候を模倣する。"
+    },
+    "note": "医学用語で絵にしにくい"
+   },
+   {
+    "word": "pseudoclass",
+    "meaning": "擬似クラス",
+    "parts": [
+     {
+      "t": "pseudo-",
+      "g": "偽の"
+     },
+     {
+      "t": "class",
+      "g": "クラス"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "Use the hover pseudoclass in CSS.",
+     "ja": "CSSでhover擬似クラスを使う。"
+    },
+    "note": "Web開発用語で絵にしにくい。Wiktionary で確認済み（CSS では通常 pseudo-class と綴る）。"
+   },
+   {
+    "word": "pseudogene",
+    "meaning": "偽遺伝子",
+    "parts": [
+     {
+      "t": "pseudo-",
+      "g": "偽の"
+     },
+     {
+      "t": "gene",
+      "g": "遺伝子"
+     }
+    ],
+    "how": "機能しない遺伝子類似配列 → 偽遺伝子",
+    "example": {
+     "en": "Sequencing revealed a human pseudogene.",
+     "ja": "配列解析でヒトの偽遺伝子が見つかった。"
+    },
+    "note": "遺伝学用語で絵にしにくい"
+   },
+   {
+    "word": "pseudomembrane",
+    "meaning": "偽膜",
+    "parts": [
+     {
+      "t": "pseudo-",
+      "g": "偽の"
+     },
+     {
+      "t": "membrane",
+      "g": "膜"
+     }
+    ],
+    "how": "膜状の付着物 → 偽膜",
+    "example": {
+     "en": "A pseudomembrane formed on the tissue.",
+     "ja": "組織の上に偽膜ができた。"
+    },
+    "note": "医学用語で絵にしにくい"
+   },
+   {
+    "word": "pseudoparenchyma",
+    "meaning": "偽柔組織",
+    "parts": [
+     {
+      "t": "pseudo-",
+      "g": "偽の"
+     },
+     {
+      "t": "parenchyma",
+      "g": "柔組織"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "Fungi can form pseudoparenchyma.",
+     "ja": "菌類は偽柔組織を形成することがある。"
+    },
+    "note": "植物・菌類学用語。Merriam-Webster・Wiktionary で確認済み（菌類の偽柔組織）。"
+   },
+   {
+    "word": "pseudosymmetry",
+    "meaning": "擬対称",
+    "parts": [
+     {
+      "t": "pseudo-",
+      "g": "偽の"
+     },
+     {
+      "t": "symmetry",
+      "g": "対称"
+     }
+    ],
+    "how": "対称に近い構造 → 擬対称",
+    "example": {
+     "en": "The crystal exhibits pseudosymmetry.",
+     "ja": "その結晶は擬対称を示す。"
+    },
+    "note": "結晶学用語で絵にしにくい"
+   },
+   {
+    "word": "pseudocroup",
+    "meaning": "偽クループ",
+    "parts": [
+     {
+      "t": "pseudo-",
+      "g": "偽の"
+     },
+     {
+      "t": "croup",
+      "g": "クループ"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "The child was diagnosed with pseudocroup.",
+     "ja": "その子は偽クループと診断された。"
+    },
+    "note": "小児科用語で絵にしにくい"
+   }
+  ]
+ },
+ {
+  "prefix": "retro",
+  "video": [
+   {
+    "word": "retrospective",
+    "meaning": "回顧的な",
+    "parts": [
+     {
+      "t": "retro-",
+      "g": "後ろに"
+     },
+     {
+      "t": "spect",
+      "g": "見る"
+     },
+     {
+      "t": "ive",
+      "g": "〜の"
+     }
+    ],
+    "how": "後ろを見る → 回顧的な",
+    "example": {
+     "en": "The museum held a retrospective exhibition.",
+     "ja": "美術館は回顧展を開催した。"
+    },
+    "note": "C1（wordlevel.net による Oxford 5000 C1 表示。Oxford 本体ページではレベルバッジを確認できず）。実在し分解は透明（retro-＋spect）。parts に -ive を補完。"
+   },
+   {
+    "word": "retrograde",
+    "meaning": "逆行する",
+    "parts": [
+     {
+      "t": "retro-",
+      "g": "後ろに"
+     },
+     {
+      "t": "grade",
+      "g": "歩み"
+     }
+    ],
+    "how": "後ろへ歩む → 逆行する",
+    "example": {
+     "en": "The planet appeared in retrograde motion.",
+     "ja": "その惑星は逆行運動をしているように見えた。"
+    },
+    "note": "条件付き：準1級レベル相当として選定（辞書確認前提）"
+   },
+   {
+    "word": "retrofit",
+    "meaning": "改修して取り付ける",
+    "parts": [
+     {
+      "t": "retro-",
+      "g": "後ろに"
+     },
+     {
+      "t": "fit",
+      "g": "適合させる"
+     }
+    ],
+    "how": "後から適合させる → 改修して取り付ける",
+    "example": {
+     "en": "Engineers retrofitted the bridge for quakes.",
+     "ja": "技術者たちは耐震のために橋を改修した。"
+    },
+    "note": "条件付き：準1級レベル相当として選定（辞書確認前提）"
+   }
+  ],
+  "added": [
+   {
+    "word": "retrospect",
+    "meaning": "回顧",
+    "parts": [
+     {
+      "t": "retro-",
+      "g": "後ろに"
+     },
+     {
+      "t": "spect",
+      "g": "見る"
+     }
+    ],
+    "how": "後ろを見ること → 回顧",
+    "example": {
+     "en": "In retrospect, we should have left earlier.",
+     "ja": "振り返ってみれば、もっと早く出るべきだった。"
+    },
+    "note": ""
+   },
+   {
+    "word": "retroactive",
+    "meaning": "遡及的な",
+    "parts": [
+     {
+      "t": "retro-",
+      "g": "後ろに"
+     },
+     {
+      "t": "active",
+      "g": "効力を持つ"
+     }
+    ],
+    "how": "過去にさかのぼって効く → 遡及的な",
+    "example": {
+     "en": "The pay raise is retroactive to April.",
+     "ja": "昇給は4月にさかのぼって適用される。"
+    },
+    "note": "抽象的で絵にしにくい"
+   },
+   {
+    "word": "retrocognition",
+    "meaning": "過去透視",
+    "parts": [
+     {
+      "t": "retro-",
+      "g": "後ろに"
+     },
+     {
+      "t": "cognition",
+      "g": "認識"
+     }
+    ],
+    "how": "過去を認識すること → 過去透視",
+    "example": {
+     "en": "Fiction plots sometimes use retrocognition.",
+     "ja": "フィクションの筋書きは時に過去透視を使う。"
+    },
+    "note": "超常・抽象概念で絵にしにくい。APA 心理学辞典・Wikipedia で確認済み（retro＋cognition、過去透視）。"
+   },
+   {
+    "word": "retroflex",
+    "meaning": "そり舌音の",
+    "parts": [
+     {
+      "t": "retro-",
+      "g": "後ろに"
+     },
+     {
+      "t": "flex",
+      "g": "曲げる"
+     }
+    ],
+    "how": "舌を後ろに曲げる → そり舌音の",
+    "example": {
+     "en": "Hindi has retroflex consonants.",
+     "ja": "ヒンディー語にはそり舌子音がある。"
+    },
+    "note": "音声学用語"
+   },
+   {
+    "word": "retrofire",
+    "meaning": "逆噴射する",
+    "parts": [
+     {
+      "t": "retro-",
+      "g": "後ろに"
+     },
+     {
+      "t": "fire",
+      "g": "噴射する"
+     }
+    ],
+    "how": "進行方向と逆に噴射する → 逆噴射する",
+    "example": {
+     "en": "The capsule retrofired before reentry.",
+     "ja": "カプセルは再突入前に逆噴射した。"
+    },
+    "note": "Dictionary.com で確認済み（retro-＋fire、1960–65）。"
+   },
+   {
+    "word": "retroflection",
+    "meaning": "そり舌化",
+    "parts": [
+     {
+      "t": "retro-",
+      "g": "後ろに"
+     },
+     {
+      "t": "flection",
+      "g": "屈曲"
+     }
+    ],
+    "how": "後ろへの屈曲 → そり舌化",
+    "example": {
+     "en": "Retroflection alters the vowel quality.",
+     "ja": "そり舌化は母音の音質を変える。"
+    },
+    "note": "音声学用語で絵にしにくい。Cambridge Advanced Learner's で確認済み（舌をそり返すこと）。"
+   },
+   {
+    "word": "retrograde-amnesia",
+    "meaning": "逆行性健忘",
+    "parts": [
+     {
+      "t": "retro-",
+      "g": "後ろに"
+     },
+     {
+      "t": "grade",
+      "g": "歩み"
+     },
+     {
+      "t": "amnesia",
+      "g": "健忘"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "Concussion can cause retrograde amnesia.",
+     "ja": "脳しんとうは逆行性健忘を起こすことがある。"
+    },
+    "note": "複合語で絵にしにくい。parts に amnesia を補完（retro-＋grade＋amnesia）。例文はスペース表記 \"retrograde amnesia\" が標準形（ビルド時の例文チェックには例外登録が必要）。"
+   },
+   {
+    "word": "retroinfection",
+    "meaning": "逆感染",
+    "parts": [
+     {
+      "t": "retro-",
+      "g": "後ろに"
+     },
+     {
+      "t": "infection",
+      "g": "感染"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "Researchers studied retroinfection in models.",
+     "ja": "研究者たちはモデルで逆感染を調べた。"
+    },
+    "note": "医学用語で絵にしにくい。CDC DPDx で確認済み（ギョウチュウの幼虫が肛門周囲から直腸へ戻る再感染）。"
+   },
+   {
+    "word": "retromingent",
+    "meaning": "後方排尿の",
+    "parts": [
+     {
+      "t": "retro-",
+      "g": "後ろに"
+     },
+     {
+      "t": "mingent",
+      "g": "排尿する"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "Camels are often cited as retromingent.",
+     "ja": "ラクダは後方排尿の例として挙げられることが多い。"
+    },
+    "note": "まれな専門語。Wiktionary・OED で確認済み（retro-＋ラテン語 mingere「排尿する」）。"
+   },
+   {
+    "word": "retroperitoneal",
+    "meaning": "後腹膜の",
+    "parts": [
+     {
+      "t": "retro-",
+      "g": "後ろに"
+     },
+     {
+      "t": "peritoneal",
+      "g": "腹膜の"
+     }
+    ],
+    "how": "腹膜の後ろの → 後腹膜の",
+    "example": {
+     "en": "The kidneys are retroperitoneal organs.",
+     "ja": "腎臓は後腹膜臓器だ。"
+    },
+    "note": "解剖学用語で絵にしにくい"
+   },
+   {
+    "word": "retroreflector",
+    "meaning": "再帰反射器",
+    "parts": [
+     {
+      "t": "retro-",
+      "g": "後ろに"
+     },
+     {
+      "t": "reflector",
+      "g": "反射器"
+     }
+    ],
+    "how": "来た方向へ反射する装置 → 再帰反射器",
+    "example": {
+     "en": "Lunar retroreflectors helped measure distance.",
+     "ja": "月面の再帰反射器は距離測定に役立った。"
+    },
+    "note": ""
+   },
+   {
+    "word": "retrorocket",
+    "meaning": "逆噴射ロケット",
+    "parts": [
+     {
+      "t": "retro-",
+      "g": "後ろに"
+     },
+     {
+      "t": "rocket",
+      "g": "ロケット"
+     }
+    ],
+    "how": "減速用に逆向きに噴射するロケット → 逆噴射ロケット",
+    "example": {
+     "en": "Retrorockets slowed the lander.",
+     "ja": "逆噴射ロケットが着陸機を減速させた。"
+    },
+    "note": "Dictionary.com・Collins で retrorocket（retro-＋rocket、1945–50）として確認済み。表記を1語に修正。"
+   },
+   {
+    "word": "retrosigmoid",
+    "meaning": "S状静脈洞後方の",
+    "parts": [
+     {
+      "t": "retro-",
+      "g": "後ろに"
+     },
+     {
+      "t": "sigmoid",
+      "g": "S字状の"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "Surgeons used a retrosigmoid approach.",
+     "ja": "外科医たちは S状静脈洞後方アプローチを用いた。"
+    },
+    "note": "脳外科用語で絵にしにくい"
+   },
+   {
+    "word": "retrospectively",
+    "meaning": "回顧的に",
+    "parts": [
+     {
+      "t": "retro-",
+      "g": "後ろに"
+     },
+     {
+      "t": "spect",
+      "g": "見る"
+     },
+     {
+      "t": "ive",
+      "g": "〜の"
+     },
+     {
+      "t": "ly",
+      "g": "〜に"
+     }
+    ],
+    "how": "後ろを振り返って → 回顧的に",
+    "example": {
+     "en": "Retrospectively, the plan was risky.",
+     "ja": "振り返ってみると、その計画は危うかった。"
+    },
+    "note": "副詞で絵にしにくい。parts に -ive・-ly を補完。"
+   },
+   {
+    "word": "retroversion",
+    "meaning": "後屈",
+    "parts": [
+     {
+      "t": "retro-",
+      "g": "後ろに"
+     },
+     {
+      "t": "version",
+      "g": "回転・向き"
+     }
+    ],
+    "how": "後ろへ向くこと → 後屈",
+    "example": {
+     "en": "The report noted mild retroversion.",
+     "ja": "報告書は軽度の後屈を記していた。"
+    },
+    "note": "医学用語で絵にしにくい"
+   },
+   {
+    "word": "retroviral",
+    "meaning": "レトロウイルスの",
+    "parts": [
+     {
+      "t": "retro-",
+      "g": "後ろに"
+     },
+     {
+      "t": "viral",
+      "g": "ウイルスの"
+     }
+    ],
+    "how": "逆転写を行うウイルスの → レトロウイルスの",
+    "example": {
+     "en": "Retroviral vectors are used in gene therapy.",
+     "ja": "レトロウイルスベクターは遺伝子治療で使われる。"
+    },
+    "note": "専門用語で絵にしにくい"
+   },
+   {
+    "word": "retrovirus",
+    "meaning": "レトロウイルス",
+    "parts": [
+     {
+      "t": "retro-",
+      "g": "後ろに"
+     },
+     {
+      "t": "virus",
+      "g": "ウイルス"
+     }
+    ],
+    "how": "RNAからDNAへ逆転写するウイルス → レトロウイルス",
+    "example": {
+     "en": "HIV is a well-known retrovirus.",
+     "ja": "HIVはよく知られたレトロウイルスだ。"
+    },
+    "note": "微視的で絵にしにくい"
+   }
+  ]
+ },
+ {
+  "prefix": "supra",
+  "video": [
+   {
+    "word": "supersonic",
+    "meaning": "超音速の",
+    "parts": [
+     {
+      "t": "super-",
+      "g": "上に・超えて"
+     },
+     {
+      "t": "sonic",
+      "g": "音の"
+     }
+    ],
+    "how": "音速を超える → 超音速の",
+    "example": {
+     "en": "Supersonic jets can fly faster than sound.",
+     "ja": "超音速ジェット機は音速より速く飛べる。"
+    },
+    "note": "条件付き：形態素は super-＋sonic（Etymonline・Merriam-Webster・Dictionary.com で確認）。super- は supra- と同じラテン語 super「上に・超えて」由来の同根異形のため、このパックに収録。級の再確認は動画制作時に行う。"
+   },
+   {
+    "word": "supranational",
+    "meaning": "超国家的な",
+    "parts": [
+     {
+      "t": "supra-",
+      "g": "上に・超えて"
+     },
+     {
+      "t": "national",
+      "g": "国家の"
+     }
+    ],
+    "how": "国家を超える → 超国家的な",
+    "example": {
+     "en": "The court has supranational authority.",
+     "ja": "その裁判所は超国家的な権限を持つ。"
+    },
+    "note": "条件付き：Oxford 5000 B2（Oxford Learner's Dictionaries で確認）。準1級≒C1より下のレベル。実在し分解は透明で基部は基本語のため採用。級の再確認は動画制作時に行う。"
+   },
+   {
+    "word": "supramolecular",
+    "meaning": "超分子の",
+    "parts": [
+     {
+      "t": "supra-",
+      "g": "上に・超えて"
+     },
+     {
+      "t": "molecular",
+      "g": "分子の"
+     }
+    ],
+    "how": "分子を超えた構造の → 超分子の",
+    "example": {
+     "en": "Supramolecular chemistry studies non-covalent bonds.",
+     "ja": "超分子化学は非共有結合を研究する。"
+    },
+    "note": "条件付き：学術語彙のため準1級確認は条件付き"
+   }
+  ],
+  "added": [
+   {
+    "word": "suprasegmental",
+    "meaning": "超分節的な",
+    "parts": [
+     {
+      "t": "supra-",
+      "g": "上に・超えて"
+     },
+     {
+      "t": "segmental",
+      "g": "分節の"
+     }
+    ],
+    "how": "音節・分節を超えた → 超分節的な",
+    "example": {
+     "en": "Stress and intonation are suprasegmental features.",
+     "ja": "強勢とイントネーションは超分節的特徴だ。"
+    },
+    "note": "音声学用語で絵にしにくい"
+   },
+   {
+    "word": "suprarenal",
+    "meaning": "副腎の",
+    "parts": [
+     {
+      "t": "supra-",
+      "g": "上に・超えて"
+     },
+     {
+      "t": "renal",
+      "g": "腎臓の"
+     }
+    ],
+    "how": "腎臓の上にある → 副腎の",
+    "example": {
+     "en": "The suprarenal gland sits above the kidney.",
+     "ja": "副腎は腎臓の上にある。"
+    },
+    "note": "解剖学用語"
+   },
+   {
+    "word": "supraorbital",
+    "meaning": "眼窩上部の",
+    "parts": [
+     {
+      "t": "supra-",
+      "g": "上に・超えて"
+     },
+     {
+      "t": "orbital",
+      "g": "眼窩の"
+     }
+    ],
+    "how": "眼窩の上の → 眼窩上部の",
+    "example": {
+     "en": "The fossil shows a heavy supraorbital ridge.",
+     "ja": "その化石は厚い眼窩上隆起を示す。"
+    },
+    "note": "解剖学・人類学用語"
+   },
+   {
+    "word": "supraglottic",
+    "meaning": "声門上部の",
+    "parts": [
+     {
+      "t": "supra-",
+      "g": "上に・超えて"
+     },
+     {
+      "t": "glottic",
+      "g": "声門の"
+     }
+    ],
+    "how": "声門の上の → 声門上部の",
+    "example": {
+     "en": "Doctors examined the supraglottic airway.",
+     "ja": "医師たちは声門上部気道を調べた。"
+    },
+    "note": "医療用語で絵にしにくい"
+   },
+   {
+    "word": "supraspinal",
+    "meaning": "脊髄上部の",
+    "parts": [
+     {
+      "t": "supra-",
+      "g": "上に・超えて"
+     },
+     {
+      "t": "spinal",
+      "g": "脊髄の"
+     }
+    ],
+    "how": "脊髄の上の → 脊髄上部の",
+    "example": {
+     "en": "Pain signals reach supraspinal centers.",
+     "ja": "痛みの信号は脊髄上部の中枢に達する。"
+    },
+    "note": "神経学用語で絵にしにくい"
+   },
+   {
+    "word": "supraliminal",
+    "meaning": "閾値上の",
+    "parts": [
+     {
+      "t": "supra-",
+      "g": "上に・超えて"
+     },
+     {
+      "t": "liminal",
+      "g": "閾値の"
+     }
+    ],
+    "how": "閾値を超える → 閾値上の",
+    "example": {
+     "en": "The stimulus was clearly supraliminal.",
+     "ja": "その刺激は明らかに閾値上だった。"
+    },
+    "note": "心理学用語で絵にしにくい。Collins・Dictionary.com で確認済み（supra-＋liminal、1890–95）。"
+   },
+   {
+    "word": "supramaximal",
+    "meaning": "最大以上の",
+    "parts": [
+     {
+      "t": "supra-",
+      "g": "上に・超えて"
+     },
+     {
+      "t": "maximal",
+      "g": "最大の"
+     }
+    ],
+    "how": "最大値を超える → 最大以上の",
+    "example": {
+     "en": "Athletes rarely need supramaximal loads.",
+     "ja": "運動選手が最大以上の負荷を必要とすることはまれだ。"
+    },
+    "note": "生理学・トレーニング用語で絵にしにくい。Wiktionary で確認済み（supra-＋maximal）。"
+   },
+   {
+    "word": "suprapubic",
+    "meaning": "恥骨上部の",
+    "parts": [
+     {
+      "t": "supra-",
+      "g": "上に・超えて"
+     },
+     {
+      "t": "pubic",
+      "g": "恥骨の"
+     }
+    ],
+    "how": "恥骨の上の → 恥骨上部の",
+    "example": {
+     "en": "Ultrasound used a suprapubic view.",
+     "ja": "超音波検査は恥骨上部からの視野を用いた。"
+    },
+    "note": "医療用語で絵にしにくい"
+   },
+   {
+    "word": "suprascapular",
+    "meaning": "肩甲骨上部の",
+    "parts": [
+     {
+      "t": "supra-",
+      "g": "上に・超えて"
+     },
+     {
+      "t": "scapular",
+      "g": "肩甲骨の"
+     }
+    ],
+    "how": "肩甲骨の上の → 肩甲骨上部の",
+    "example": {
+     "en": "The nerve runs through the suprascapular notch.",
+     "ja": "その神経は肩甲上切痕を通る。"
+    },
+    "note": "解剖学用語で絵にしにくい"
+   },
+   {
+    "word": "suprastructural",
+    "meaning": "上部構造の",
+    "parts": [
+     {
+      "t": "supra-",
+      "g": "上に・超えて"
+     },
+     {
+      "t": "structural",
+      "g": "構造の"
+     }
+    ],
+    "how": "構造の上部の → 上部構造の",
+    "example": {
+     "en": "Engineers inspected the suprastructural steel.",
+     "ja": "技術者たちは上部構造の鉄骨を点検した。"
+    },
+    "note": "工学・建築用語"
+   },
+   {
+    "word": "supralegal",
+    "meaning": "超法規的な",
+    "parts": [
+     {
+      "t": "supra-",
+      "g": "上に・超えて"
+     },
+     {
+      "t": "legal",
+      "g": "法的な"
+     }
+    ],
+    "how": "法を超える → 超法規的な",
+    "example": {
+     "en": "Some scholars debate supralegal principles.",
+     "ja": "超法規的原則を議論する学者もいる。"
+    },
+    "note": "法学・抽象概念で絵にしにくい。Wiktionary（legal の派生語）・LSD.Law で確認済み。"
+   },
+   {
+    "word": "supramundane",
+    "meaning": "超世俗的な",
+    "parts": [
+     {
+      "t": "supra-",
+      "g": "上に・超えて"
+     },
+     {
+      "t": "mundane",
+      "g": "世俗の"
+     }
+    ],
+    "how": "世俗を超える → 超世俗的な",
+    "example": {
+     "en": "The poem evokes a supramundane calm.",
+     "ja": "その詩は超世俗的な静けさを呼び起こす。"
+    },
+    "note": "抽象的で絵にしにくい。Wiktionary で確認済み（supra-＋mundane）。"
+   },
+   {
+    "word": "suprapersonal",
+    "meaning": "超個人的な",
+    "parts": [
+     {
+      "t": "supra-",
+      "g": "上に・超えて"
+     },
+     {
+      "t": "personal",
+      "g": "個人的な"
+     }
+    ],
+    "how": "個人を超える → 超個人的な",
+    "example": {
+     "en": "Rituals can foster suprapersonal bonds.",
+     "ja": "儀礼は超個人的な絆を育むことがある。"
+    },
+    "note": "心理学・社会学用語で絵にしにくい。Wiktionary で確認済み（個人を超えた）。"
+   },
+   {
+    "word": "supraterrestrial",
+    "meaning": "地球外の",
+    "parts": [
+     {
+      "t": "supra-",
+      "g": "上に・超えて"
+     },
+     {
+      "t": "terrestrial",
+      "g": "地球の"
+     }
+    ],
+    "how": "地球の上・外の → 地球外の",
+    "example": {
+     "en": "Sci-fi tales imagine supraterrestrial realms.",
+     "ja": "SF物語は地球外の領域を想像する。"
+    },
+    "note": "Wiktionary で確認済み（superterrestrial と同義）。"
+   },
+   {
+    "word": "suprathermal",
+    "meaning": "超熱の",
+    "parts": [
+     {
+      "t": "supra-",
+      "g": "上に・超えて"
+     },
+     {
+      "t": "thermal",
+      "g": "熱の"
+     }
+    ],
+    "how": "熱エネルギーを超える → 超熱の",
+    "example": {
+     "en": "Sensors detected suprathermal ions.",
+     "ja": "センサーは超熱イオンを検出した。"
+    },
+    "note": "物理学用語で絵にしにくい。プラズマ物理学の標準用語（suprathermal ions）として確認済み。"
+   },
+   {
+    "word": "supradural",
+    "meaning": "硬膜上部の",
+    "parts": [
+     {
+      "t": "supra-",
+      "g": "上に・超えて"
+     },
+     {
+      "t": "dural",
+      "g": "硬膜の"
+     }
+    ],
+    "how": "硬膜の上の → 硬膜上部の",
+    "example": {
+     "en": "The catheter stayed in the supradural space.",
+     "ja": "カテーテルは硬膜上腔にとどまった。"
+    },
+    "note": "医学用語で絵にしにくい"
+   },
+   {
+    "word": "suprahyoid",
+    "meaning": "舌骨上部の",
+    "parts": [
+     {
+      "t": "supra-",
+      "g": "上に・超えて"
+     },
+     {
+      "t": "hyoid",
+      "g": "舌骨の"
+     }
+    ],
+    "how": "舌骨の上の → 舌骨上部の",
+    "example": {
+     "en": "Suprahyoid muscles aid swallowing.",
+     "ja": "舌骨上筋群は嚥下を助ける。"
+    },
+    "note": "解剖学用語で絵にしにくい"
+   },
+   {
+    "word": "supramarginal",
+    "meaning": "縁上部の",
+    "parts": [
+     {
+      "t": "supra-",
+      "g": "上に・超えて"
+     },
+     {
+      "t": "marginal",
+      "g": "辺縁の"
+     }
+    ],
+    "how": "辺縁の上の → 縁上部の",
+    "example": {
+     "en": "The supramarginal gyrus supports language.",
+     "ja": "縁上回は言語を支える。"
+    },
+    "note": "脳科学用語で絵にしにくい"
+   },
+   {
+    "word": "supranasal",
+    "meaning": "鼻上部の",
+    "parts": [
+     {
+      "t": "supra-",
+      "g": "上に・超えて"
+     },
+     {
+      "t": "nasal",
+      "g": "鼻の"
+     }
+    ],
+    "how": "鼻の上の → 鼻上部の",
+    "example": {
+     "en": "The mask pressed lightly on the supranasal area.",
+     "ja": "マスクは鼻上部に軽く当たった。"
+    },
+    "note": "解剖学用語"
+   },
+   {
+    "word": "suprasellar",
+    "meaning": "トルコ鞍上部の",
+    "parts": [
+     {
+      "t": "supra-",
+      "g": "上に・超えて"
+     },
+     {
+      "t": "sellar",
+      "g": "鞍状の"
+     }
+    ],
+    "how": "トルコ鞍の上の → トルコ鞍上部の",
+    "example": {
+     "en": "MRI showed a suprasellar mass.",
+     "ja": "MRIはトルコ鞍上部の腫瘤を示した。"
+    },
+    "note": "放射線科・脳神経外科用語で絵にしにくい"
+   }
+  ]
+ }
+]

@@ -1,0 +1,2876 @@
+[
+  {
+    "prefix": "hetero",
+    "video": [
+      {
+        "word": "heterodox",
+        "meaning": "異端の",
+        "parts": [
+          {
+            "t": "hetero-",
+            "g": "他の"
+          },
+          {
+            "t": "dox",
+            "g": "意見"
+          }
+        ],
+        "how": "「他の意見」→「異端の」",
+        "example": {
+          "en": "Her views are heterodox.",
+          "ja": "彼女の見解は異端だ。"
+        },
+        "note": "条件付き"
+      },
+      {
+        "word": "heterogeneous",
+        "meaning": "異質な",
+        "parts": [
+          {
+            "t": "hetero-",
+            "g": "他の"
+          },
+          {
+            "t": "gen",
+            "g": "種類"
+          },
+          {
+            "t": "eous",
+            "g": "〜の"
+          }
+        ],
+        "how": "「他の種類」→「異質な」",
+        "example": {
+          "en": "The class is heterogeneous.",
+          "ja": "そのクラスは多様だ。"
+        },
+        "note": "条件付き"
+      },
+      {
+        "word": "heterosexual",
+        "meaning": "異性愛の",
+        "parts": [
+          {
+            "t": "hetero-",
+            "g": "他の"
+          },
+          {
+            "t": "sex",
+            "g": "性"
+          },
+          {
+            "t": "ual",
+            "g": "〜の"
+          }
+        ],
+        "how": "「他の性」→「異性愛の」",
+        "example": {
+          "en": "He is heterosexual.",
+          "ja": "彼は異性愛者だ。"
+        },
+        "note": ""
+      }
+    ],
+    "added": [
+      {
+        "word": "heterochromia",
+        "meaning": "虹彩異色症",
+        "parts": [
+          {
+            "t": "hetero-",
+            "g": "他の"
+          },
+          {
+            "t": "chrom",
+            "g": "色"
+          },
+          {
+            "t": "ia",
+            "g": "〜症"
+          }
+        ],
+        "how": "「他の色」→「虹彩異色症」",
+        "example": {
+          "en": "The cat has heterochromia.",
+          "ja": "その猫はオッドアイだ。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "heteroclite",
+        "meaning": "語尾変化不規則の",
+        "parts": [
+          {
+            "t": "hetero-",
+            "g": "他の"
+          },
+          {
+            "t": "clit",
+            "g": "傾く"
+          },
+          {
+            "t": "e",
+            "g": "語尾"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "That noun is heteroclite.",
+          "ja": "その名詞は不規則変化だ。"
+        },
+        "note": "専門的。Etymonline 確認済み：hetero- + -klitos（klinein「傾く・屈折させる」）由来。"
+      },
+      {
+        "word": "heterocyclic",
+        "meaning": "複素環式の",
+        "parts": [
+          {
+            "t": "hetero-",
+            "g": "他の"
+          },
+          {
+            "t": "cycl",
+            "g": "輪"
+          },
+          {
+            "t": "ic",
+            "g": "〜の"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "It is a heterocyclic ring.",
+          "ja": "それは複素環だ。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "heterodont",
+        "meaning": "異歯性の",
+        "parts": [
+          {
+            "t": "hetero-",
+            "g": "他の"
+          },
+          {
+            "t": "dont",
+            "g": "歯"
+          }
+        ],
+        "how": "「他の歯」→「異歯性」",
+        "example": {
+          "en": "Mammals are heterodont.",
+          "ja": "哺乳類は異歯性だ。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "heterodoxy",
+        "meaning": "異端説",
+        "parts": [
+          {
+            "t": "hetero-",
+            "g": "他の"
+          },
+          {
+            "t": "dox",
+            "g": "意見"
+          },
+          {
+            "t": "y",
+            "g": "〜すること"
+          }
+        ],
+        "how": "「他の意見」→「異端説」",
+        "example": {
+          "en": "He faced charges of heterodoxy.",
+          "ja": "彼は異端の罪に問われた。"
+        },
+        "note": "抽象的"
+      },
+      {
+        "word": "heterodyne",
+        "meaning": "ヘテロダイン",
+        "parts": [
+          {
+            "t": "hetero-",
+            "g": "他の"
+          },
+          {
+            "t": "dyne",
+            "g": "力"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Radio uses heterodyne reception.",
+          "ja": "ラジオはヘテロダイン受信を使う。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "heteroecious",
+        "meaning": "異主寄生の",
+        "parts": [
+          {
+            "t": "hetero-",
+            "g": "他の"
+          },
+          {
+            "t": "oec",
+            "g": "家"
+          },
+          {
+            "t": "ious",
+            "g": "〜の性質の"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Rust fungi are heteroecious.",
+          "ja": "さび菌は異主寄生だ。"
+        },
+        "note": "専門的。hetero- の末尾 -o と oec の頭 -o が1つにまとまる（Batch 4 の parallel 前例）。"
+      },
+      {
+        "word": "heterogamous",
+        "meaning": "異形配偶の",
+        "parts": [
+          {
+            "t": "hetero-",
+            "g": "他の"
+          },
+          {
+            "t": "gam",
+            "g": "結婚"
+          },
+          {
+            "t": "ous",
+            "g": "〜の性質の"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Heterogamous species vary.",
+          "ja": "異形配偶の種はさまざまだ。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "heterogamy",
+        "meaning": "異形配偶",
+        "parts": [
+          {
+            "t": "hetero-",
+            "g": "他の"
+          },
+          {
+            "t": "gam",
+            "g": "結婚"
+          },
+          {
+            "t": "y",
+            "g": "〜すること"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Heterogamy occurs in algae.",
+          "ja": "異形配偶は藻類に見られる。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "heterogeneity",
+        "meaning": "異質性",
+        "parts": [
+          {
+            "t": "hetero-",
+            "g": "他の"
+          },
+          {
+            "t": "gen",
+            "g": "種類"
+          },
+          {
+            "t": "eity",
+            "g": "〜性"
+          }
+        ],
+        "how": "「他の種類」→「異質性」",
+        "example": {
+          "en": "Cultural heterogeneity is common.",
+          "ja": "文化の異質性は一般的だ。"
+        },
+        "note": "抽象的"
+      },
+      {
+        "word": "heteromorphic",
+        "meaning": "異形の",
+        "parts": [
+          {
+            "t": "hetero-",
+            "g": "他の"
+          },
+          {
+            "t": "morph",
+            "g": "形"
+          },
+          {
+            "t": "ic",
+            "g": "〜の"
+          }
+        ],
+        "how": "「他の形」→「異形の」",
+        "example": {
+          "en": "Some plants are heteromorphic.",
+          "ja": "異形の植物もある。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "heteronym",
+        "meaning": "同綴異義語",
+        "parts": [
+          {
+            "t": "hetero-",
+            "g": "他の"
+          },
+          {
+            "t": "nym",
+            "g": "名前"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Lead is a heteronym.",
+          "ja": "leadは同綴異義語だ。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "heteroplasty",
+        "meaning": "他家移植",
+        "parts": [
+          {
+            "t": "hetero-",
+            "g": "他の"
+          },
+          {
+            "t": "plast",
+            "g": "形成"
+          },
+          {
+            "t": "y",
+            "g": "〜すること"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Heteroplasty is rare.",
+          "ja": "他家移植はまれだ。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "heterosexuality",
+        "meaning": "異性愛",
+        "parts": [
+          {
+            "t": "hetero-",
+            "g": "他の"
+          },
+          {
+            "t": "sex",
+            "g": "性"
+          },
+          {
+            "t": "uality",
+            "g": "〜であること"
+          }
+        ],
+        "how": "「他の性」→「異性愛」",
+        "example": {
+          "en": "Heterosexuality was discussed.",
+          "ja": "異性愛について議論された。"
+        },
+        "note": "抽象的"
+      },
+      {
+        "word": "heterosis",
+        "meaning": "雑種強勢",
+        "parts": [
+          {
+            "t": "hetero-",
+            "g": "他の"
+          },
+          {
+            "t": "sis",
+            "g": "状態"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Heterosis boosts crop yield.",
+          "ja": "雑種強勢は収穫量を上げる。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "heterosphere",
+        "meaning": "ヘテロ圏",
+        "parts": [
+          {
+            "t": "hetero-",
+            "g": "他の"
+          },
+          {
+            "t": "sphere",
+            "g": "球"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "The heterosphere lies high.",
+          "ja": "ヘテロ圏は高層にある。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "heterotopic",
+        "meaning": "異所性の",
+        "parts": [
+          {
+            "t": "hetero-",
+            "g": "他の"
+          },
+          {
+            "t": "top",
+            "g": "場所"
+          },
+          {
+            "t": "ic",
+            "g": "〜の"
+          }
+        ],
+        "how": "「他の場所」→「異所性の」",
+        "example": {
+          "en": "Heterotopic tissue appeared.",
+          "ja": "異所性組織が現れた。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "heterotrophic",
+        "meaning": "従属栄養の",
+        "parts": [
+          {
+            "t": "hetero-",
+            "g": "他の"
+          },
+          {
+            "t": "troph",
+            "g": "栄養"
+          },
+          {
+            "t": "ic",
+            "g": "〜の"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Animals are heterotrophic.",
+          "ja": "動物は従属栄養だ。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "heterozygous",
+        "meaning": "ヘテロ接合の",
+        "parts": [
+          {
+            "t": "hetero-",
+            "g": "他の"
+          },
+          {
+            "t": "zyg",
+            "g": "結合"
+          },
+          {
+            "t": "ous",
+            "g": "〜の性質の"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "The organism is heterozygous.",
+          "ja": "その生物はヘテロ接合だ。"
+        },
+        "note": "専門的"
+      }
+    ]
+  },
+  {
+    "prefix": "hexa",
+    "video": [
+      {
+        "word": "hexagon",
+        "meaning": "六角形",
+        "parts": [
+          {
+            "t": "hexa-",
+            "g": "6つの"
+          },
+          {
+            "t": "gon",
+            "g": "角"
+          }
+        ],
+        "how": "「6つの角」→「六角形」",
+        "example": {
+          "en": "Draw a regular hexagon.",
+          "ja": "正六角形を描きなさい。"
+        },
+        "note": "条件付き"
+      },
+      {
+        "word": "hexagonal",
+        "meaning": "六角形の",
+        "parts": [
+          {
+            "t": "hexa-",
+            "g": "6つの"
+          },
+          {
+            "t": "gon",
+            "g": "角"
+          },
+          {
+            "t": "al",
+            "g": "〜の"
+          }
+        ],
+        "how": "「6つの角」→「六角形の」",
+        "example": {
+          "en": "Bees build hexagonal cells.",
+          "ja": "ミツバチは六角形の巣を作る。"
+        },
+        "note": "条件付き"
+      },
+      {
+        "word": "hexameter",
+        "meaning": "六歩格",
+        "parts": [
+          {
+            "t": "hexa-",
+            "g": "6つの"
+          },
+          {
+            "t": "meter",
+            "g": "尺度"
+          }
+        ],
+        "how": "「6つの尺度」→「六歩格」",
+        "example": {
+          "en": "Homer wrote in hexameter.",
+          "ja": "ホメロスは六歩格で書いた。"
+        },
+        "note": "条件付き"
+      }
+    ],
+    "added": [
+      {
+        "word": "hexachlorophene",
+        "meaning": "ヘキサクロロフェン",
+        "parts": [
+          {
+            "t": "hexa-",
+            "g": "6つの"
+          },
+          {
+            "t": "chloro",
+            "g": "塩素"
+          },
+          {
+            "t": "phene",
+            "g": "フェノール"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Hexachlorophene was used as an antiseptic.",
+          "ja": "ヘキサクロロフェンは消毒薬として使われた。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "hexacord",
+        "meaning": "六音階",
+        "parts": [
+          {
+            "t": "hexa-",
+            "g": "6つの"
+          },
+          {
+            "t": "cord",
+            "g": "弦"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Medieval music used hexacords.",
+          "ja": "中世音楽は六音階を使った。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "hexadecimal",
+        "meaning": "16進法の",
+        "parts": [
+          {
+            "t": "hexa-",
+            "g": "6つの"
+          },
+          {
+            "t": "deci",
+            "g": "10"
+          },
+          {
+            "t": "mal",
+            "g": "〜の"
+          }
+        ],
+        "how": "「6と10」→「16進法の」",
+        "example": {
+          "en": "Colors use hexadecimal codes.",
+          "ja": "色は16進コードを使う。"
+        },
+        "note": "抽象的"
+      },
+      {
+        "word": "hexagram",
+        "meaning": "六芒星",
+        "parts": [
+          {
+            "t": "hexa-",
+            "g": "6つの"
+          },
+          {
+            "t": "gram",
+            "g": "線"
+          }
+        ],
+        "how": "「6つの線」→「六芒星」",
+        "example": {
+          "en": "The symbol is a hexagram.",
+          "ja": "その記号は六芒星だ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "hexahedron",
+        "meaning": "六面体",
+        "parts": [
+          {
+            "t": "hexa-",
+            "g": "6つの"
+          },
+          {
+            "t": "hedron",
+            "g": "面"
+          }
+        ],
+        "how": "「6つの面」→「六面体」",
+        "example": {
+          "en": "A cube is a hexahedron.",
+          "ja": "立方体は六面体だ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "hexamer",
+        "meaning": "六量体",
+        "parts": [
+          {
+            "t": "hexa-",
+            "g": "6つの"
+          },
+          {
+            "t": "mer",
+            "g": "部分"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "The protein forms a hexamer.",
+          "ja": "そのタンパク質は六量体を作る。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "hexane",
+        "meaning": "ヘキサン",
+        "parts": [
+          {
+            "t": "hexa-",
+            "g": "6つの"
+          },
+          {
+            "t": "ane",
+            "g": "炭化水素"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Hexane is a solvent.",
+          "ja": "ヘキサンは溶媒だ。"
+        },
+        "note": "専門的。hexa- はここでは hex- の形（hex- + -ane、Wiktionary・Dictionary.com 確認済み）。"
+      },
+      {
+        "word": "hexangular",
+        "meaning": "六角の",
+        "parts": [
+          {
+            "t": "hexa-",
+            "g": "6つの"
+          },
+          {
+            "t": "angular",
+            "g": "角の"
+          }
+        ],
+        "how": "「6つの角」→「六角の」",
+        "example": {
+          "en": "A hexangular nut fit tightly.",
+          "ja": "六角ナットがぴったりはまった。"
+        },
+        "note": "hexa- の末尾 -a と angular の頭 -a が1つにまとまる（Batch 4 の parallel 前例）。"
+      },
+      {
+        "word": "hexapla",
+        "meaning": "六カ国語対照聖書",
+        "parts": [
+          {
+            "t": "hexa-",
+            "g": "6つの"
+          },
+          {
+            "t": "pla",
+            "g": "折り目"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Origen compiled the Hexapla.",
+          "ja": "オリゲネスはヘクサプラを編纂した。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "hexaplaric",
+        "meaning": "六カ国語対照聖書の",
+        "parts": [
+          {
+            "t": "hexa-",
+            "g": "6つの"
+          },
+          {
+            "t": "plar",
+            "g": "折り目"
+          },
+          {
+            "t": "ic",
+            "g": "〜の"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Scholars studied hexaplaric notes.",
+          "ja": "学者たちは対照注記を研究した。"
+        },
+        "note": "まれな語"
+      },
+      {
+        "word": "hexapod",
+        "meaning": "六脚類",
+        "parts": [
+          {
+            "t": "hexa-",
+            "g": "6つの"
+          },
+          {
+            "t": "pod",
+            "g": "足"
+          }
+        ],
+        "how": "「6つの足」→「六脚類」",
+        "example": {
+          "en": "Insects are hexapods.",
+          "ja": "昆虫は六脚類だ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "hexarch",
+        "meaning": "六人組の首長",
+        "parts": [
+          {
+            "t": "hexa-",
+            "g": "6つの"
+          },
+          {
+            "t": "arch",
+            "g": "支配"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "The hexarch led the council.",
+          "ja": "六人組の首長が評議会を率いた。"
+        },
+        "note": "まれな語。hexa- はここでは hex- の形（hex- + -arch）。hexarchy の一員・六人組の首長（dictai・Academia の数詞表で確認済み）。"
+      },
+      {
+        "word": "hexarchy",
+        "meaning": "六頭政治",
+        "parts": [
+          {
+            "t": "hexa-",
+            "g": "6つの"
+          },
+          {
+            "t": "archy",
+            "g": "支配"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "A hexarchy ruled briefly.",
+          "ja": "六頭政治が短期間続いた。"
+        },
+        "note": "抽象的。hexa- の末尾 -a と archy の頭 -a が1つにまとまる（Batch 4 の parallel 前例）。"
+      },
+      {
+        "word": "hexastyle",
+        "meaning": "六柱式の",
+        "parts": [
+          {
+            "t": "hexa-",
+            "g": "6つの"
+          },
+          {
+            "t": "style",
+            "g": "柱"
+          }
+        ],
+        "how": "「6つの柱」→「六柱式の」",
+        "example": {
+          "en": "The temple is hexastyle.",
+          "ja": "その神殿は六柱式だ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "hexathlete",
+        "meaning": "六種競技選手",
+        "parts": [
+          {
+            "t": "hexa-",
+            "g": "6つの"
+          },
+          {
+            "t": "athlete",
+            "g": "競技者"
+          }
+        ],
+        "how": "「6種目の競技者」→「六種競技選手」",
+        "example": {
+          "en": "She is a hexathlete.",
+          "ja": "彼女は六種競技選手だ。"
+        },
+        "note": "hexa- の末尾 -a と athlete の頭 -a が1つにまとまる（Batch 4 の parallel 前例）。"
+      },
+      {
+        "word": "hexathlon",
+        "meaning": "六種競技",
+        "parts": [
+          {
+            "t": "hexa-",
+            "g": "6つの"
+          },
+          {
+            "t": "athlon",
+            "g": "競技"
+          }
+        ],
+        "how": "「6つの競技」→「六種競技」",
+        "example": {
+          "en": "Indoor hexathlon lasts two days.",
+          "ja": "室内六種競技は2日間続く。"
+        },
+        "note": "hexa- の末尾 -a と athlon の頭 -a が1つにまとまる（Batch 4 の parallel 前例）。"
+      },
+      {
+        "word": "hexatomic",
+        "meaning": "六原子の",
+        "parts": [
+          {
+            "t": "hexa-",
+            "g": "6つの"
+          },
+          {
+            "t": "atom",
+            "g": "原子"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Sulfur can be hexatomic.",
+          "ja": "硫黄は六原子になり得る。"
+        },
+        "note": "専門的。hexa- の末尾 -a と atom の頭 -a が1つにまとまる（Batch 4 の parallel 前例）。"
+      },
+      {
+        "word": "hexavalent",
+        "meaning": "六価の",
+        "parts": [
+          {
+            "t": "hexa-",
+            "g": "6つの"
+          },
+          {
+            "t": "valent",
+            "g": "価"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Hexavalent chromium is toxic.",
+          "ja": "六価クロムは有毒だ。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "hexose",
+        "meaning": "六炭糖",
+        "parts": [
+          {
+            "t": "hexa-",
+            "g": "6つの"
+          },
+          {
+            "t": "ose",
+            "g": "糖"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Glucose is a hexose.",
+          "ja": "グルコースは六炭糖だ。"
+        },
+        "note": "専門的。hexa- はここでは hex- の形（hex- + -ose）。"
+      }
+    ]
+  },
+  {
+    "prefix": "homo",
+    "video": [
+      {
+        "word": "homogeneous",
+        "meaning": "均質な",
+        "parts": [
+          {
+            "t": "homo-",
+            "g": "同じ"
+          },
+          {
+            "t": "gen",
+            "g": "種類"
+          },
+          {
+            "t": "eous",
+            "g": "〜の"
+          }
+        ],
+        "how": "「同じ種類」→「均質な」",
+        "example": {
+          "en": "The mixture is homogeneous.",
+          "ja": "その混合物は均質だ。"
+        },
+        "note": "条件付き"
+      },
+      {
+        "word": "homonym",
+        "meaning": "同音異義語",
+        "parts": [
+          {
+            "t": "homo-",
+            "g": "同じ"
+          },
+          {
+            "t": "nym",
+            "g": "名前"
+          }
+        ],
+        "how": "「同じ名前」→「同音異義語」",
+        "example": {
+          "en": "Bank is a homonym.",
+          "ja": "bankは同音異義語だ。"
+        },
+        "note": "条件付き。homophone（同音異字語）と区別。"
+      },
+      {
+        "word": "homosexual",
+        "meaning": "同性愛の",
+        "parts": [
+          {
+            "t": "homo-",
+            "g": "同じ"
+          },
+          {
+            "t": "sex",
+            "g": "性"
+          },
+          {
+            "t": "ual",
+            "g": "〜の"
+          }
+        ],
+        "how": "「同じ性」→「同性愛の」",
+        "example": {
+          "en": "They discussed homosexual rights.",
+          "ja": "彼らは同性愛の権利を議論した。"
+        },
+        "note": ""
+      }
+    ],
+    "added": [
+      {
+        "word": "homocentric",
+        "meaning": "同心の",
+        "parts": [
+          {
+            "t": "homo-",
+            "g": "同じ"
+          },
+          {
+            "t": "centr",
+            "g": "中心"
+          },
+          {
+            "t": "ic",
+            "g": "〜の"
+          }
+        ],
+        "how": "「同じ中心」→「同心の」",
+        "example": {
+          "en": "Homocentric circles appeared.",
+          "ja": "同心円が現れた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "homochromatic",
+        "meaning": "単色の",
+        "parts": [
+          {
+            "t": "homo-",
+            "g": "同じ"
+          },
+          {
+            "t": "chrom",
+            "g": "色"
+          },
+          {
+            "t": "atic",
+            "g": "〜の"
+          }
+        ],
+        "how": "「同じ色」→「単色の」",
+        "example": {
+          "en": "The painting is homochromatic.",
+          "ja": "その絵は単色だ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "homodromous",
+        "meaning": "同方向の",
+        "parts": [
+          {
+            "t": "homo-",
+            "g": "同じ"
+          },
+          {
+            "t": "drom",
+            "g": "走る"
+          },
+          {
+            "t": "ous",
+            "g": "〜の性質の"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "The motion was homodromous.",
+          "ja": "その動きは同方向だった。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "homogamy",
+        "meaning": "同類婚",
+        "parts": [
+          {
+            "t": "homo-",
+            "g": "同じ"
+          },
+          {
+            "t": "gam",
+            "g": "結婚"
+          },
+          {
+            "t": "y",
+            "g": "〜すること"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Homogamy is observed.",
+          "ja": "同類婚が観察される。"
+        },
+        "note": "抽象的"
+      },
+      {
+        "word": "homogeneity",
+        "meaning": "均質性",
+        "parts": [
+          {
+            "t": "homo-",
+            "g": "同じ"
+          },
+          {
+            "t": "gen",
+            "g": "種類"
+          },
+          {
+            "t": "eity",
+            "g": "〜性"
+          }
+        ],
+        "how": "「同じ種類」→「均質性」",
+        "example": {
+          "en": "The town lacked homogeneity.",
+          "ja": "その町は均質性に欠けていた。"
+        },
+        "note": "抽象的"
+      },
+      {
+        "word": "homogenize",
+        "meaning": "均質化する",
+        "parts": [
+          {
+            "t": "homo-",
+            "g": "同じ"
+          },
+          {
+            "t": "gen",
+            "g": "種類"
+          },
+          {
+            "t": "ize",
+            "g": "〜化する"
+          }
+        ],
+        "how": "「同じ種類にする」→「均質化する」",
+        "example": {
+          "en": "Milk is homogenized.",
+          "ja": "牛乳は均質化されている。"
+        },
+        "note": ""
+      },
+      {
+        "word": "homograph",
+        "meaning": "同綴異義語",
+        "parts": [
+          {
+            "t": "homo-",
+            "g": "同じ"
+          },
+          {
+            "t": "graph",
+            "g": "文字"
+          }
+        ],
+        "how": "「同じ文字」→「同綴異義語」",
+        "example": {
+          "en": "Bow can be a homograph.",
+          "ja": "bowは同綴異義語になり得る。"
+        },
+        "note": ""
+      },
+      {
+        "word": "homologous",
+        "meaning": "相同の",
+        "parts": [
+          {
+            "t": "homo-",
+            "g": "同じ"
+          },
+          {
+            "t": "log",
+            "g": "言葉"
+          },
+          {
+            "t": "ous",
+            "g": "〜の性質の"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "The bones are homologous.",
+          "ja": "それらの骨は相同だ。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "homomorphic",
+        "meaning": "準同型の",
+        "parts": [
+          {
+            "t": "homo-",
+            "g": "同じ"
+          },
+          {
+            "t": "morph",
+            "g": "形"
+          },
+          {
+            "t": "ic",
+            "g": "〜の"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "The maps are homomorphic.",
+          "ja": "その写像は準同型だ。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "homonymy",
+        "meaning": "同音異義",
+        "parts": [
+          {
+            "t": "homo-",
+            "g": "同じ"
+          },
+          {
+            "t": "nym",
+            "g": "名前"
+          },
+          {
+            "t": "y",
+            "g": "〜すること"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Homonymy causes puns.",
+          "ja": "同音異義は駄洒落を生む。"
+        },
+        "note": "抽象的"
+      },
+      {
+        "word": "homophobia",
+        "meaning": "同性愛嫌悪",
+        "parts": [
+          {
+            "t": "homo-",
+            "g": "同じ"
+          },
+          {
+            "t": "phobia",
+            "g": "恐怖"
+          }
+        ],
+        "how": "「同性愛への恐怖」→「同性愛嫌悪」",
+        "example": {
+          "en": "Schools fight homophobia.",
+          "ja": "学校は同性愛嫌悪と戦う。"
+        },
+        "note": "抽象的。homo- はここでは homosexual（同性愛）の略で、「同じ」の意ではない（Wikipedia 確認済み）。"
+      },
+      {
+        "word": "homophobic",
+        "meaning": "同性愛嫌悪の",
+        "parts": [
+          {
+            "t": "homo-",
+            "g": "同じ"
+          },
+          {
+            "t": "phob",
+            "g": "恐怖"
+          },
+          {
+            "t": "ic",
+            "g": "〜の"
+          }
+        ],
+        "how": "「同性愛への恐怖」→「同性愛嫌悪の」",
+        "example": {
+          "en": "Such remarks are homophobic.",
+          "ja": "そうした発言は同性愛嫌悪的だ。"
+        },
+        "note": "抽象的。homo- はここでは homosexual（同性愛）の略で、「同じ」の意ではない（Wikipedia 確認済み）。"
+      },
+      {
+        "word": "homophone",
+        "meaning": "同音異字語",
+        "parts": [
+          {
+            "t": "homo-",
+            "g": "同じ"
+          },
+          {
+            "t": "phone",
+            "g": "音"
+          }
+        ],
+        "how": "「同じ音」→「同音異字語」",
+        "example": {
+          "en": "Sea and see are homophones.",
+          "ja": "seaとseeは同音異義語だ。"
+        },
+        "note": "homonym（同音異義語：同じ綴り・同じ音で意味が違う語）と区別。同音で綴りが違う語。"
+      },
+      {
+        "word": "homopolar",
+        "meaning": "同極の",
+        "parts": [
+          {
+            "t": "homo-",
+            "g": "同じ"
+          },
+          {
+            "t": "polar",
+            "g": "極"
+          }
+        ],
+        "how": "「同じ極」→「同極の」",
+        "example": {
+          "en": "A homopolar motor spins.",
+          "ja": "単極モーターが回る。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "homorganic",
+        "meaning": "同調音器官の",
+        "parts": [
+          {
+            "t": "homo-",
+            "g": "同じ"
+          },
+          {
+            "t": "organ",
+            "g": "器官"
+          },
+          {
+            "t": "ic",
+            "g": "〜の"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "P and b are homorganic.",
+          "ja": "pとbは同調音器官だ。"
+        },
+        "note": "専門的。homo- の末尾 -o と organ の頭 -o が1つにまとまる（Batch 4 の parallel 前例）。"
+      },
+      {
+        "word": "homosexuality",
+        "meaning": "同性愛",
+        "parts": [
+          {
+            "t": "homo-",
+            "g": "同じ"
+          },
+          {
+            "t": "sex",
+            "g": "性"
+          },
+          {
+            "t": "uality",
+            "g": "〜であること"
+          }
+        ],
+        "how": "「同じ性」→「同性愛」",
+        "example": {
+          "en": "Homosexuality is legal there.",
+          "ja": "そこでは同性愛は合法だ。"
+        },
+        "note": "抽象的"
+      },
+      {
+        "word": "homothermic",
+        "meaning": "恒温の",
+        "parts": [
+          {
+            "t": "homo-",
+            "g": "同じ"
+          },
+          {
+            "t": "therm",
+            "g": "熱"
+          },
+          {
+            "t": "ic",
+            "g": "〜の"
+          }
+        ],
+        "how": "「同じ熱」→「恒温の」",
+        "example": {
+          "en": "Birds are homothermic.",
+          "ja": "鳥類は恒温だ。"
+        },
+        "note": "専門的"
+      }
+    ]
+  },
+  {
+    "prefix": "intra",
+    "video": [
+      {
+        "word": "intramural",
+        "meaning": "学内の",
+        "parts": [
+          {
+            "t": "intra-",
+            "g": "内に"
+          },
+          {
+            "t": "mur",
+            "g": "壁"
+          },
+          {
+            "t": "al",
+            "g": "〜の"
+          }
+        ],
+        "how": "「壁の内」→「学内の」",
+        "example": {
+          "en": "Intramural sports are popular.",
+          "ja": "学内スポーツは人気だ。"
+        },
+        "note": "条件付き"
+      },
+      {
+        "word": "intranet",
+        "meaning": "イントラネット",
+        "parts": [
+          {
+            "t": "intra-",
+            "g": "内に"
+          },
+          {
+            "t": "net",
+            "g": "網"
+          }
+        ],
+        "how": "「内部の網」→「イントラネット」",
+        "example": {
+          "en": "Check the company intranet.",
+          "ja": "社内イントラネットを確認して。"
+        },
+        "note": "条件付き"
+      },
+      {
+        "word": "intravenous",
+        "meaning": "静脈内の",
+        "parts": [
+          {
+            "t": "intra-",
+            "g": "内に"
+          },
+          {
+            "t": "ven",
+            "g": "静脈"
+          },
+          {
+            "t": "ous",
+            "g": "〜の性質の"
+          }
+        ],
+        "how": "「静脈の内」→「静脈内の」",
+        "example": {
+          "en": "She received intravenous fluids.",
+          "ja": "彼女は点滴を受けた。"
+        },
+        "note": "CEFR-J B2（準1級レベル）で確認済み。"
+      }
+    ],
+    "added": [
+      {
+        "word": "intracardiac",
+        "meaning": "心臓内の",
+        "parts": [
+          {
+            "t": "intra-",
+            "g": "内に"
+          },
+          {
+            "t": "cardi",
+            "g": "心臓"
+          },
+          {
+            "t": "ac",
+            "g": "〜の"
+          }
+        ],
+        "how": "「心臓の内」→「心臓内の」",
+        "example": {
+          "en": "Intracardiac pacing is used.",
+          "ja": "心臓内ペーシングが使われる。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "intracellular",
+        "meaning": "細胞内の",
+        "parts": [
+          {
+            "t": "intra-",
+            "g": "内に"
+          },
+          {
+            "t": "cell",
+            "g": "細胞"
+          },
+          {
+            "t": "ular",
+            "g": "〜の"
+          }
+        ],
+        "how": "「細胞の内」→「細胞内の」",
+        "example": {
+          "en": "Intracellular fluid is vital.",
+          "ja": "細胞内液は不可欠だ。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "intracranial",
+        "meaning": "頭蓋内の",
+        "parts": [
+          {
+            "t": "intra-",
+            "g": "内に"
+          },
+          {
+            "t": "crani",
+            "g": "頭蓋"
+          },
+          {
+            "t": "al",
+            "g": "〜の"
+          }
+        ],
+        "how": "「頭蓋の内」→「頭蓋内の」",
+        "example": {
+          "en": "Doctors checked intracranial pressure.",
+          "ja": "医師は頭蓋内圧を調べた。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "intraday",
+        "meaning": "日中の",
+        "parts": [
+          {
+            "t": "intra-",
+            "g": "内に"
+          },
+          {
+            "t": "day",
+            "g": "日"
+          }
+        ],
+        "how": "「日の中」→「日中の」",
+        "example": {
+          "en": "Intraday trading was volatile.",
+          "ja": "日中取引は荒れた。"
+        },
+        "note": "抽象的"
+      },
+      {
+        "word": "intradepartmental",
+        "meaning": "部内の",
+        "parts": [
+          {
+            "t": "intra-",
+            "g": "内に"
+          },
+          {
+            "t": "department",
+            "g": "部署"
+          },
+          {
+            "t": "al",
+            "g": "〜の"
+          }
+        ],
+        "how": "「部署の内」→「部内の」",
+        "example": {
+          "en": "Intradepartmental memos flowed.",
+          "ja": "部内メモが行き交った。"
+        },
+        "note": "抽象的"
+      },
+      {
+        "word": "intradermal",
+        "meaning": "皮内の",
+        "parts": [
+          {
+            "t": "intra-",
+            "g": "内に"
+          },
+          {
+            "t": "derm",
+            "g": "皮膚"
+          },
+          {
+            "t": "al",
+            "g": "〜の"
+          }
+        ],
+        "how": "「皮膚の内」→「皮内の」",
+        "example": {
+          "en": "An intradermal test was done.",
+          "ja": "皮内テストが行われた。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "intragenerational",
+        "meaning": "同世代間の",
+        "parts": [
+          {
+            "t": "intra-",
+            "g": "内に"
+          },
+          {
+            "t": "generation",
+            "g": "世代"
+          },
+          {
+            "t": "al",
+            "g": "〜の"
+          }
+        ],
+        "how": "「世代の内」→「同世代間の」",
+        "example": {
+          "en": "Intragenerational mobility varies.",
+          "ja": "世代内移動はさまざまだ。"
+        },
+        "note": "抽象的"
+      },
+      {
+        "word": "intragroup",
+        "meaning": "集団内の",
+        "parts": [
+          {
+            "t": "intra-",
+            "g": "内に"
+          },
+          {
+            "t": "group",
+            "g": "集団"
+          }
+        ],
+        "how": "「集団の内」→「集団内の」",
+        "example": {
+          "en": "Intragroup trust matters.",
+          "ja": "集団内の信頼が重要だ。"
+        },
+        "note": "抽象的"
+      },
+      {
+        "word": "intramolecular",
+        "meaning": "分子内の",
+        "parts": [
+          {
+            "t": "intra-",
+            "g": "内に"
+          },
+          {
+            "t": "molecul",
+            "g": "分子"
+          },
+          {
+            "t": "ar",
+            "g": "〜の"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Intramolecular bonds are strong.",
+          "ja": "分子内結合は強い。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "intramuscular",
+        "meaning": "筋肉内の",
+        "parts": [
+          {
+            "t": "intra-",
+            "g": "内に"
+          },
+          {
+            "t": "muscul",
+            "g": "筋肉"
+          },
+          {
+            "t": "ar",
+            "g": "〜の"
+          }
+        ],
+        "how": "「筋肉の内」→「筋肉内の」",
+        "example": {
+          "en": "It is an intramuscular shot.",
+          "ja": "それは筋肉注射だ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "intranational",
+        "meaning": "国内の",
+        "parts": [
+          {
+            "t": "intra-",
+            "g": "内に"
+          },
+          {
+            "t": "nation",
+            "g": "国"
+          },
+          {
+            "t": "al",
+            "g": "〜の"
+          }
+        ],
+        "how": "「国の内」→「国内の」",
+        "example": {
+          "en": "Intranational travel rose.",
+          "ja": "国内移動が増えた。"
+        },
+        "note": "抽象的"
+      },
+      {
+        "word": "intraocular",
+        "meaning": "眼内の",
+        "parts": [
+          {
+            "t": "intra-",
+            "g": "内に"
+          },
+          {
+            "t": "ocul",
+            "g": "目"
+          },
+          {
+            "t": "ar",
+            "g": "〜の"
+          }
+        ],
+        "how": "「目の内」→「眼内の」",
+        "example": {
+          "en": "Glaucoma affects intraocular pressure.",
+          "ja": "緑内障は眼圧に影響する。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "intraparty",
+        "meaning": "党内の",
+        "parts": [
+          {
+            "t": "intra-",
+            "g": "内に"
+          },
+          {
+            "t": "party",
+            "g": "政党"
+          }
+        ],
+        "how": "「党の内」→「党内の」",
+        "example": {
+          "en": "Intraparty debates grew heated.",
+          "ja": "党内論争が熱を帯びた。"
+        },
+        "note": "抽象的"
+      },
+      {
+        "word": "intrapersonal",
+        "meaning": "自己内の",
+        "parts": [
+          {
+            "t": "intra-",
+            "g": "内に"
+          },
+          {
+            "t": "person",
+            "g": "人"
+          },
+          {
+            "t": "al",
+            "g": "〜の"
+          }
+        ],
+        "how": "「自己の内」→「自己内の」",
+        "example": {
+          "en": "Intrapersonal skills help reflection.",
+          "ja": "自己内省力は振り返りに役立つ。"
+        },
+        "note": "抽象的"
+      },
+      {
+        "word": "intraschool",
+        "meaning": "校内の",
+        "parts": [
+          {
+            "t": "intra-",
+            "g": "内に"
+          },
+          {
+            "t": "school",
+            "g": "学校"
+          }
+        ],
+        "how": "「学校の内」→「校内の」",
+        "example": {
+          "en": "Intraschool contests began.",
+          "ja": "校内大会が始まった。"
+        },
+        "note": ""
+      },
+      {
+        "word": "intraspecific",
+        "meaning": "種内の",
+        "parts": [
+          {
+            "t": "intra-",
+            "g": "内に"
+          },
+          {
+            "t": "speci",
+            "g": "種"
+          },
+          {
+            "t": "fic",
+            "g": "なす・作る"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Intraspecific competition occurs.",
+          "ja": "種内競争が起きる。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "intrastate",
+        "meaning": "州内の",
+        "parts": [
+          {
+            "t": "intra-",
+            "g": "内に"
+          },
+          {
+            "t": "state",
+            "g": "州"
+          }
+        ],
+        "how": "「州の内」→「州内の」",
+        "example": {
+          "en": "Intrastate highways improved.",
+          "ja": "州内高速道路が改善した。"
+        },
+        "note": "抽象的"
+      },
+      {
+        "word": "intrauterine",
+        "meaning": "子宮内の",
+        "parts": [
+          {
+            "t": "intra-",
+            "g": "内に"
+          },
+          {
+            "t": "uter",
+            "g": "子宮"
+          },
+          {
+            "t": "ine",
+            "g": "〜の"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Intrauterine growth is tracked.",
+          "ja": "子宮内発育が追跡される。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "intravascular",
+        "meaning": "血管内の",
+        "parts": [
+          {
+            "t": "intra-",
+            "g": "内に"
+          },
+          {
+            "t": "vascul",
+            "g": "管"
+          },
+          {
+            "t": "ar",
+            "g": "〜の"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Intravascular clots are risky.",
+          "ja": "血管内血栓は危険だ。"
+        },
+        "note": "専門的"
+      }
+    ]
+  },
+  {
+    "prefix": "macro",
+    "video": [
+      {
+        "word": "macrobiotic",
+        "meaning": "マクロビオティックの",
+        "parts": [
+          {
+            "t": "macro-",
+            "g": "長い"
+          },
+          {
+            "t": "bio",
+            "g": "命"
+          },
+          {
+            "t": "tic",
+            "g": "〜の"
+          }
+        ],
+        "how": "「長い命」→「マクロビオティックの」",
+        "example": {
+          "en": "They follow a macrobiotic diet.",
+          "ja": "彼らは玄米菜食を実践している。"
+        },
+        "note": "条件付き"
+      },
+      {
+        "word": "macrocosm",
+        "meaning": "大宇宙",
+        "parts": [
+          {
+            "t": "macro-",
+            "g": "大きい"
+          },
+          {
+            "t": "cosm",
+            "g": "宇宙"
+          }
+        ],
+        "how": "「大きい宇宙」→「大宇宙」",
+        "example": {
+          "en": "The city is a macrocosm.",
+          "ja": "その都市は大宇宙だ。"
+        },
+        "note": "条件付き"
+      },
+      {
+        "word": "macroeconomics",
+        "meaning": "マクロ経済学",
+        "parts": [
+          {
+            "t": "macro-",
+            "g": "大きい"
+          },
+          {
+            "t": "economics",
+            "g": "経済学"
+          }
+        ],
+        "how": "「大きい経済学」→「マクロ経済学」",
+        "example": {
+          "en": "She studies macroeconomics.",
+          "ja": "彼女はマクロ経済学を学ぶ。"
+        },
+        "note": "条件付き"
+      }
+    ],
+    "added": [
+      {
+        "word": "macrocephaly",
+        "meaning": "大頭症",
+        "parts": [
+          {
+            "t": "macro-",
+            "g": "大きい"
+          },
+          {
+            "t": "cephal",
+            "g": "頭"
+          },
+          {
+            "t": "y",
+            "g": "〜すること"
+          }
+        ],
+        "how": "「大きい頭」→「大頭症」",
+        "example": {
+          "en": "Macrocephaly is rare.",
+          "ja": "大頭症はまれだ。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "macroclimate",
+        "meaning": "大気候",
+        "parts": [
+          {
+            "t": "macro-",
+            "g": "大きい"
+          },
+          {
+            "t": "climate",
+            "g": "気候"
+          }
+        ],
+        "how": "「大きい気候」→「大気候」",
+        "example": {
+          "en": "Regional macroclimate matters.",
+          "ja": "地域の大気候が重要だ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "macroeconomic",
+        "meaning": "マクロ経済の",
+        "parts": [
+          {
+            "t": "macro-",
+            "g": "大きい"
+          },
+          {
+            "t": "economic",
+            "g": "経済の"
+          }
+        ],
+        "how": "「大きい経済」→「マクロ経済の」",
+        "example": {
+          "en": "Macroeconomic data shifted.",
+          "ja": "マクロ経済データが動いた。"
+        },
+        "note": "抽象的"
+      },
+      {
+        "word": "macroevolution",
+        "meaning": "大進化",
+        "parts": [
+          {
+            "t": "macro-",
+            "g": "大きい"
+          },
+          {
+            "t": "evolution",
+            "g": "進化"
+          }
+        ],
+        "how": "「大きい進化」→「大進化」",
+        "example": {
+          "en": "Fossils show macroevolution.",
+          "ja": "化石は大進化を示す。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "macrofauna",
+        "meaning": "大型動物相",
+        "parts": [
+          {
+            "t": "macro-",
+            "g": "大きい"
+          },
+          {
+            "t": "fauna",
+            "g": "動物相"
+          }
+        ],
+        "how": "「大きい動物相」→「大型動物相」",
+        "example": {
+          "en": "Soil macrofauna aids decay.",
+          "ja": "土壌大型動物相は分解を助ける。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "macroflora",
+        "meaning": "大型植物相",
+        "parts": [
+          {
+            "t": "macro-",
+            "g": "大きい"
+          },
+          {
+            "t": "flora",
+            "g": "植物相"
+          }
+        ],
+        "how": "「大きい植物相」→「大型植物相」",
+        "example": {
+          "en": "Marine macroflora includes kelp.",
+          "ja": "海洋大型植物相には昆布がある。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "macrolevel",
+        "meaning": "マクロ水準の",
+        "parts": [
+          {
+            "t": "macro-",
+            "g": "大きい"
+          },
+          {
+            "t": "level",
+            "g": "水準"
+          }
+        ],
+        "how": "「大きい水準」→「マクロ水準の」",
+        "example": {
+          "en": "Analyze it at the macrolevel.",
+          "ja": "マクロ水準で分析しよう。"
+        },
+        "note": "抽象的"
+      },
+      {
+        "word": "macromolecule",
+        "meaning": "高分子",
+        "parts": [
+          {
+            "t": "macro-",
+            "g": "大きい"
+          },
+          {
+            "t": "molecule",
+            "g": "分子"
+          }
+        ],
+        "how": "「大きい分子」→「高分子」",
+        "example": {
+          "en": "DNA is a macromolecule.",
+          "ja": "DNAは高分子だ。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "macronutrient",
+        "meaning": "多量栄養素",
+        "parts": [
+          {
+            "t": "macro-",
+            "g": "大きい"
+          },
+          {
+            "t": "nutrient",
+            "g": "栄養素"
+          }
+        ],
+        "how": "「大きい栄養素」→「多量栄養素」",
+        "example": {
+          "en": "Protein is a macronutrient.",
+          "ja": "タンパク質は多量栄養素だ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "macrophage",
+        "meaning": "マクロファージ",
+        "parts": [
+          {
+            "t": "macro-",
+            "g": "大きい"
+          },
+          {
+            "t": "phage",
+            "g": "食べるもの"
+          }
+        ],
+        "how": "「大きく食べるもの」→「マクロファージ」",
+        "example": {
+          "en": "Macrophages engulf bacteria.",
+          "ja": "マクロファージは細菌を取り込む。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "macrophotography",
+        "meaning": "マクロ撮影",
+        "parts": [
+          {
+            "t": "macro-",
+            "g": "大きい"
+          },
+          {
+            "t": "photography",
+            "g": "写真"
+          }
+        ],
+        "how": "「大きい写真」→「マクロ撮影」",
+        "example": {
+          "en": "Macrophotography captures insects.",
+          "ja": "マクロ撮影は昆虫を捉える。"
+        },
+        "note": ""
+      },
+      {
+        "word": "macropsia",
+        "meaning": "大視症",
+        "parts": [
+          {
+            "t": "macro-",
+            "g": "大きい"
+          },
+          {
+            "t": "ops",
+            "g": "見る"
+          },
+          {
+            "t": "ia",
+            "g": "〜症"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Macropsia distorts size.",
+          "ja": "大視症は大きさをゆがめる。"
+        },
+        "note": "専門的。macro- の末尾 -o と ops の頭 -o が1つにまとまる（Batch 4 の parallel 前例）。"
+      },
+      {
+        "word": "macroregion",
+        "meaning": "広域圏",
+        "parts": [
+          {
+            "t": "macro-",
+            "g": "大きい"
+          },
+          {
+            "t": "region",
+            "g": "地域"
+          }
+        ],
+        "how": "「大きい地域」→「広域圏」",
+        "example": {
+          "en": "The macroregion cooperated.",
+          "ja": "その広域圏は協力した。"
+        },
+        "note": "抽象的"
+      },
+      {
+        "word": "macroscale",
+        "meaning": "巨視的スケール",
+        "parts": [
+          {
+            "t": "macro-",
+            "g": "大きい"
+          },
+          {
+            "t": "scale",
+            "g": "尺度"
+          }
+        ],
+        "how": "「大きい尺度」→「巨視的スケール」",
+        "example": {
+          "en": "Bridge design is macroscale.",
+          "ja": "橋の設計は巨視的スケールだ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "macroscopic",
+        "meaning": "肉眼で見える",
+        "parts": [
+          {
+            "t": "macro-",
+            "g": "大きい"
+          },
+          {
+            "t": "scop",
+            "g": "見る"
+          },
+          {
+            "t": "ic",
+            "g": "〜の"
+          }
+        ],
+        "how": "「大きく見る」→「肉眼で見える」",
+        "example": {
+          "en": "Crystals became macroscopic.",
+          "ja": "結晶が肉眼で見える大きさになった。"
+        },
+        "note": ""
+      },
+      {
+        "word": "macrosomia",
+        "meaning": "巨大児症",
+        "parts": [
+          {
+            "t": "macro-",
+            "g": "大きい"
+          },
+          {
+            "t": "som",
+            "g": "体"
+          },
+          {
+            "t": "ia",
+            "g": "〜症"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Macrosomia was noted.",
+          "ja": "巨大児症が記録された。"
+        },
+        "note": "専門的"
+      },
+      {
+        "word": "macrostructure",
+        "meaning": "巨視的構造",
+        "parts": [
+          {
+            "t": "macro-",
+            "g": "大きい"
+          },
+          {
+            "t": "structure",
+            "g": "構造"
+          }
+        ],
+        "how": "「大きい構造」→「巨視的構造」",
+        "example": {
+          "en": "The macrostructure held firm.",
+          "ja": "巨視的構造はしっかりしていた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "macrotrend",
+        "meaning": "巨大トレンド",
+        "parts": [
+          {
+            "t": "macro-",
+            "g": "大きい"
+          },
+          {
+            "t": "trend",
+            "g": "傾向"
+          }
+        ],
+        "how": "「大きい傾向」→「巨大トレンド」",
+        "example": {
+          "en": "Aging is a macrotrend.",
+          "ja": "高齢化は巨大トレンドだ。"
+        },
+        "note": "抽象的"
+      }
+    ]
+  },
+  {
+    "prefix": "mega",
+    "video": [
+      {
+        "word": "megabyte",
+        "meaning": "メガバイト",
+        "parts": [
+          {
+            "t": "mega-",
+            "g": "大きい"
+          },
+          {
+            "t": "byte",
+            "g": "バイト"
+          }
+        ],
+        "how": "「大きいバイト」→「メガバイト」",
+        "example": {
+          "en": "The file is five megabytes.",
+          "ja": "そのファイルは5メガバイトだ。"
+        },
+        "note": "条件付き"
+      },
+      {
+        "word": "megalomania",
+        "meaning": "誇大妄想",
+        "parts": [
+          {
+            "t": "megalo-",
+            "g": "大きい"
+          },
+          {
+            "t": "mania",
+            "g": "狂気"
+          }
+        ],
+        "how": "「大きな狂気」→「誇大妄想」",
+        "example": {
+          "en": "His speech showed megalomania.",
+          "ja": "彼のスピーチは誇大妄想を示していた。"
+        },
+        "note": "条件付き。mega- の結合形 megalo-（megas「大きい」+ mania「狂気」）。"
+      },
+      {
+        "word": "megaphone",
+        "meaning": "メガホン",
+        "parts": [
+          {
+            "t": "mega-",
+            "g": "大きい"
+          },
+          {
+            "t": "phone",
+            "g": "音"
+          }
+        ],
+        "how": "「大きな音」→「メガホン」",
+        "example": {
+          "en": "The coach used a megaphone.",
+          "ja": "コーチはメガホンを使った。"
+        },
+        "note": "条件付き"
+      }
+    ],
+    "added": [
+      {
+        "word": "megabuck",
+        "meaning": "大金",
+        "parts": [
+          {
+            "t": "mega-",
+            "g": "大きい"
+          },
+          {
+            "t": "buck",
+            "g": "ドル"
+          }
+        ],
+        "how": "「大きいドル」→「大金」",
+        "example": {
+          "en": "The deal cost megabucks.",
+          "ja": "その契約には大金がかかった。"
+        },
+        "note": ""
+      },
+      {
+        "word": "megacity",
+        "meaning": "巨大都市",
+        "parts": [
+          {
+            "t": "mega-",
+            "g": "大きい"
+          },
+          {
+            "t": "city",
+            "g": "都市"
+          }
+        ],
+        "how": "「大きい都市」→「巨大都市」",
+        "example": {
+          "en": "Tokyo is a megacity.",
+          "ja": "東京は巨大都市だ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "megadiverse",
+        "meaning": "生物多様性が極めて高い",
+        "parts": [
+          {
+            "t": "mega-",
+            "g": "大きい"
+          },
+          {
+            "t": "diverse",
+            "g": "多様な"
+          }
+        ],
+        "how": "「とても多様な」→「超多様の」",
+        "example": {
+          "en": "Brazil is megadiverse.",
+          "ja": "ブラジルは超多様だ。"
+        },
+        "note": "抽象的"
+      },
+      {
+        "word": "megadose",
+        "meaning": "大量投与",
+        "parts": [
+          {
+            "t": "mega-",
+            "g": "大きい"
+          },
+          {
+            "t": "dose",
+            "g": "量"
+          }
+        ],
+        "how": "「大きい量」→「大量投与」",
+        "example": {
+          "en": "Avoid a megadose of vitamins.",
+          "ja": "ビタミンの大量摂取は避けて。"
+        },
+        "note": ""
+      },
+      {
+        "word": "megafauna",
+        "meaning": "巨大動物群",
+        "parts": [
+          {
+            "t": "mega-",
+            "g": "大きい"
+          },
+          {
+            "t": "fauna",
+            "g": "動物相"
+          }
+        ],
+        "how": "「大きい動物群」→「巨大動物群」",
+        "example": {
+          "en": "Mammoths were megafauna.",
+          "ja": "マンモスは巨大動物群だった。"
+        },
+        "note": ""
+      },
+      {
+        "word": "megahertz",
+        "meaning": "メガヘルツ",
+        "parts": [
+          {
+            "t": "mega-",
+            "g": "大きい"
+          },
+          {
+            "t": "hertz",
+            "g": "ヘルツ"
+          }
+        ],
+        "how": "「大きいヘルツ」→「メガヘルツ」",
+        "example": {
+          "en": "FM radio uses megahertz.",
+          "ja": "FMラジオはメガヘルツを使う。"
+        },
+        "note": ""
+      },
+      {
+        "word": "megahit",
+        "meaning": "大ヒット作",
+        "parts": [
+          {
+            "t": "mega-",
+            "g": "大きい"
+          },
+          {
+            "t": "hit",
+            "g": "ヒット"
+          }
+        ],
+        "how": "「大きいヒット」→「大ヒット作」",
+        "example": {
+          "en": "The movie was a megahit.",
+          "ja": "その映画は大ヒット作だった。"
+        },
+        "note": ""
+      },
+      {
+        "word": "megalith",
+        "meaning": "巨石",
+        "parts": [
+          {
+            "t": "mega-",
+            "g": "大きい"
+          },
+          {
+            "t": "lith",
+            "g": "石"
+          }
+        ],
+        "how": "「大きい石」→「巨石」",
+        "example": {
+          "en": "Stonehenge uses megaliths.",
+          "ja": "ストーンヘンジは巨石を使う。"
+        },
+        "note": ""
+      },
+      {
+        "word": "megalodon",
+        "meaning": "メガロドン",
+        "parts": [
+          {
+            "t": "megal-",
+            "g": "大きい"
+          },
+          {
+            "t": "odon",
+            "g": "歯"
+          }
+        ],
+        "how": "「大きい歯」→「メガロドン」",
+        "example": {
+          "en": "Megalodon was a giant shark.",
+          "ja": "メガロドンは巨大なサメだった。"
+        },
+        "note": "mega- の結合形 megal-（megas「大きい」+ -odōn「歯」）は Merriam-Webster で確認済み。"
+      },
+      {
+        "word": "megalomaniac",
+        "meaning": "誇大妄想狂",
+        "parts": [
+          {
+            "t": "megalo-",
+            "g": "大きい"
+          },
+          {
+            "t": "mania",
+            "g": "狂気"
+          },
+          {
+            "t": "c",
+            "g": "〜の人"
+          }
+        ],
+        "how": "「大きな狂気の人」→「誇大妄想狂」",
+        "example": {
+          "en": "He acted like a megalomaniac.",
+          "ja": "彼は誇大妄想狂のように振る舞った。"
+        },
+        "note": "mega- の結合形 megalo-（megas「大きい」+ mania「狂気」）。"
+      },
+      {
+        "word": "megalopolis",
+        "meaning": "巨帯都市",
+        "parts": [
+          {
+            "t": "megalo-",
+            "g": "大きい"
+          },
+          {
+            "t": "polis",
+            "g": "都市"
+          }
+        ],
+        "how": "「大きい都市」→「巨帯都市」",
+        "example": {
+          "en": "The corridor forms a megalopolis.",
+          "ja": "その回廊は巨帯都市を形成する。"
+        },
+        "note": "mega- の結合形 megalo-（megas「大きい」+ polis「都市」）。"
+      },
+      {
+        "word": "megaproject",
+        "meaning": "超大型プロジェクト",
+        "parts": [
+          {
+            "t": "mega-",
+            "g": "大きい"
+          },
+          {
+            "t": "project",
+            "g": "計画"
+          }
+        ],
+        "how": "「大きい計画」→「超大型プロジェクト」",
+        "example": {
+          "en": "The dam is a megaproject.",
+          "ja": "そのダムは超大型プロジェクトだ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "megastar",
+        "meaning": "大スター",
+        "parts": [
+          {
+            "t": "mega-",
+            "g": "大きい"
+          },
+          {
+            "t": "star",
+            "g": "星"
+          }
+        ],
+        "how": "「大きい星」→「大スター」",
+        "example": {
+          "en": "She became a megastar.",
+          "ja": "彼女は大スターになった。"
+        },
+        "note": ""
+      },
+      {
+        "word": "megastore",
+        "meaning": "超大型店",
+        "parts": [
+          {
+            "t": "mega-",
+            "g": "大きい"
+          },
+          {
+            "t": "store",
+            "g": "店"
+          }
+        ],
+        "how": "「大きい店」→「超大型店」",
+        "example": {
+          "en": "They opened a megastore.",
+          "ja": "彼らは超大型店を開いた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "megastructure",
+        "meaning": "巨大構造物",
+        "parts": [
+          {
+            "t": "mega-",
+            "g": "大きい"
+          },
+          {
+            "t": "structure",
+            "g": "構造"
+          }
+        ],
+        "how": "「大きい構造」→「巨大構造物」",
+        "example": {
+          "en": "Space elevators are megastructures.",
+          "ja": "軌道エレベーターは巨大構造物だ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "megaton",
+        "meaning": "メガトン",
+        "parts": [
+          {
+            "t": "mega-",
+            "g": "大きい"
+          },
+          {
+            "t": "ton",
+            "g": "トン"
+          }
+        ],
+        "how": "「大きいトン」→「メガトン」",
+        "example": {
+          "en": "Yields are measured in megatons.",
+          "ja": "威力はメガトンで測られる。"
+        },
+        "note": ""
+      },
+      {
+        "word": "megatrend",
+        "meaning": "メガトレンド",
+        "parts": [
+          {
+            "t": "mega-",
+            "g": "大きい"
+          },
+          {
+            "t": "trend",
+            "g": "傾向"
+          }
+        ],
+        "how": "「大きい傾向」→「メガトレンド」",
+        "example": {
+          "en": "Urbanization is a megatrend.",
+          "ja": "都市化はメガトレンドだ。"
+        },
+        "note": "抽象的"
+      },
+      {
+        "word": "megatsunami",
+        "meaning": "巨大津波",
+        "parts": [
+          {
+            "t": "mega-",
+            "g": "大きい"
+          },
+          {
+            "t": "tsunami",
+            "g": "津波"
+          }
+        ],
+        "how": "「大きい津波」→「巨大津波」",
+        "example": {
+          "en": "Landslides can trigger megatsunamis.",
+          "ja": "地滑りは巨大津波を起こし得る。"
+        },
+        "note": ""
+      },
+      {
+        "word": "megawatt",
+        "meaning": "メガワット",
+        "parts": [
+          {
+            "t": "mega-",
+            "g": "大きい"
+          },
+          {
+            "t": "watt",
+            "g": "ワット"
+          }
+        ],
+        "how": "「大きいワット」→「メガワット」",
+        "example": {
+          "en": "The plant outputs 500 megawatts.",
+          "ja": "その発電所は500メガワット出力する。"
+        },
+        "note": ""
+      },
+      {
+        "word": "megawatt-hour",
+        "meaning": "メガワット時",
+        "parts": [
+          {
+            "t": "mega-",
+            "g": "大きい"
+          },
+          {
+            "t": "watt",
+            "g": "ワット"
+          },
+          {
+            "t": "hour",
+            "g": "時間"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Usage hit 10 megawatt-hours.",
+          "ja": "使用量は10メガワット時に達した。"
+        },
+        "note": "専門的。複合単位のため分解が特殊（Gemini 確認表どおり）。"
+      }
+    ]
+  }
+]

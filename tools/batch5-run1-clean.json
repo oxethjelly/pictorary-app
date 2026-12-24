@@ -1,0 +1,1276 @@
+[
+ {
+  "prefix": "ambi",
+  "video": [
+   {
+    "word": "ambiguous",
+    "meaning": "曖昧な",
+    "parts": [
+     {
+      "t": "ambi-",
+      "g": "両方"
+     },
+     {
+      "t": "agere",
+      "g": "動かす"
+     }
+    ],
+    "how": "「あちこち動く」→「曖昧な」",
+    "example": {
+     "en": "He gave an ambiguous answer.",
+     "ja": "彼は曖昧な返答をしました。"
+    },
+    "note": "CEFR-J B2（準1級レベル内）。台本 v3 の分解（ambi-＋agere）に沿う。"
+   },
+   {
+    "word": "ambivalent",
+    "meaning": "相反する気持ちの",
+    "parts": [
+     {
+      "t": "ambi-",
+      "g": "両方"
+     },
+     {
+      "t": "valent",
+      "g": "強い"
+     }
+    ],
+    "how": "「どちらも強い」→「相反する気持ちの」",
+    "example": {
+     "en": "She felt ambivalent about moving abroad.",
+     "ja": "彼女は海外への引っ越しについて、相反する気持ちでした。"
+    },
+    "note": "条件付き（C1：台本 v3 FACTS より。CEFR-J 未収録。実在し分解は透明のため採用。級の再確認は動画制作時に行う）。"
+   },
+   {
+    "word": "ambiguity",
+    "meaning": "曖昧さ",
+    "parts": [
+     {
+      "t": "ambi-",
+      "g": "両方"
+     },
+     {
+      "t": "ag-",
+      "g": "動かす"
+     },
+     {
+      "t": "ity",
+      "g": "名詞化"
+     }
+    ],
+    "how": "「あちこち動く」→「曖昧さ」",
+    "example": {
+     "en": "There is some ambiguity in the law.",
+     "ja": "その法律にはいくらか曖昧さがある。"
+    },
+    "note": "CEFR-J B2（準1級レベル内）。例文は台本になし（台本の例文は ambiguous・ambivalent の2文のみ）— 台本 FACTS のコロケーション \"ambiguity in the law\" から作成。動画制作時に台本側と突き合わせること。"
+   }
+  ],
+  "added": [
+   {
+    "word": "ambidextrous",
+    "meaning": "両利きの",
+    "parts": [
+     {
+      "t": "ambi-",
+      "g": "両方"
+     },
+     {
+      "t": "dextr",
+      "g": "右・器用な"
+     },
+     {
+      "t": "ous",
+      "g": "〜の"
+     }
+    ],
+    "how": "「両方の手を使える」→「両利きの」",
+    "example": {
+     "en": "She is ambidextrous and can write with either hand.",
+     "ja": "彼女は両利きでどちらの手でも字が書ける。"
+    },
+    "note": ""
+   },
+   {
+    "word": "ambient",
+    "meaning": "周囲の",
+    "parts": [
+     {
+      "t": "ambi-",
+      "g": "まわりに・両方"
+     },
+     {
+      "t": "ire",
+      "g": "行く"
+     }
+    ],
+    "how": "「まわりを行き渡る」→「周囲の」",
+    "example": {
+     "en": "Soft ambient music filled the cafe.",
+     "ja": "柔らかな環境音楽がカフェに満ちていた。"
+    },
+    "note": "音や光として描く必要があるためピクトグラム化はやや抽象的。語源はラテン語 ambire「まわりを行く」の現在分詞 ambiens。表層では ambient とは読めないが語源表示として維持（Batch 4 の episode と同じ扱い）。"
+   },
+   {
+    "word": "ambivert",
+    "meaning": "両向性の人",
+    "parts": [
+     {
+      "t": "ambi-",
+      "g": "両方"
+     },
+     {
+      "t": "vert",
+      "g": "向ける"
+     }
+    ],
+    "how": "「内向と外向の両方に向く」→「両向性の人」",
+    "example": {
+     "en": "As an ambivert, he enjoys parties but also needs quiet time.",
+     "ja": "両向性の彼はパーティーも好きだが静かな時間も必要とする。"
+    },
+    "note": "性格概念のため表情やアイコンの組み合わせが必要"
+   },
+   {
+    "word": "ambition",
+    "meaning": "野心",
+    "parts": [
+     {
+      "t": "ambi-",
+      "g": "まわりに"
+     },
+     {
+      "t": "ire",
+      "g": "行く"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "Her ambition is to direct her own film.",
+     "ja": "彼女の野心は自分の映画を監督することだ。"
+    },
+    "note": "抽象名詞のため絵にしにくい。語源はラテン語 ambire「まわりを行く」→ ambitio。表層では ambition とは読めないが語源表示として維持（Batch 4 の episode と同じ扱い）。"
+   }
+  ]
+ },
+ {
+  "prefix": "arch",
+  "video": [
+   {
+    "word": "architectural",
+    "meaning": "建築の",
+    "parts": [
+     {
+      "t": "archi-",
+      "g": "長・最高の"
+     },
+     {
+      "t": "tect",
+      "g": "建てる"
+     },
+     {
+      "t": "ural",
+      "g": "〜の"
+     }
+    ],
+    "how": "「建てることに関する」→「建築の」",
+    "example": {
+     "en": "This building has a unique architectural style.",
+     "ja": "この建物は独特な建築様式を持っています。"
+    },
+    "note": "条件付き（C1：台本 v4 FACTS・Oxford C1。CEFR-J 未収録。実在し分解は透明のため採用。級の再確認は動画制作時に行う）。parts は台本の archi-＋tect に接尾辞 ural を補完。"
+   },
+   {
+    "word": "archipelago",
+    "meaning": "群島",
+    "parts": [
+     {
+      "t": "archi-",
+      "g": "長・最高の"
+     },
+     {
+      "t": "pelago",
+      "g": "海"
+     }
+    ],
+    "how": "「主な海」→「群島」",
+    "example": {
+     "en": "Japan is an archipelago in East Asia.",
+     "ja": "日本は東アジアにある群島です。"
+    },
+    "note": "条件付き（C1：台本 v4 FACTS。CEFR-J 未収録。実在し分解は透明のため採用。級の再確認は動画制作時に行う）。"
+   },
+   {
+    "word": "architect",
+    "meaning": "建築家",
+    "parts": [
+     {
+      "t": "archi-",
+      "g": "長・最高の"
+     },
+     {
+      "t": "tect",
+      "g": "建てる人"
+     }
+    ],
+    "how": "「建てる人の長」→「建築家」",
+    "example": {
+     "en": "She works as an architect.",
+     "ja": "彼女は建築家として働いている。"
+    },
+    "note": "CEFR-J B1（準1級より1段易しい。台本 v4 FACTS と同じ注記。台本の語のため採用）。例文は台本になし（台本の例文は architectural・archipelago の2文のみ）。動画制作時に台本側と突き合わせること。arch- の3語目はブリーフでは2語のみだったが、台本 v4（ユーザー決定 2026-12-23 21:34「3語に減らさない」）で追加された語。"
+   }
+  ],
+  "added": [
+   {
+    "word": "patriarch",
+    "meaning": "家長",
+    "parts": [
+     {
+      "t": "patri-",
+      "g": "父"
+     },
+     {
+      "t": "arch-",
+      "g": "長・最高の"
+     }
+    ],
+    "how": "「父系の長」→「家長」",
+    "example": {
+     "en": "He is respected as the patriarch of the family.",
+     "ja": "彼は一家の家長として尊敬されている。"
+    },
+    "note": ""
+   },
+   {
+    "word": "matriarch",
+    "meaning": "女家長",
+    "parts": [
+     {
+      "t": "matri-",
+      "g": "母"
+     },
+     {
+      "t": "arch-",
+      "g": "長・最高の"
+     }
+    ],
+    "how": "「母系の長」→「女家長」",
+    "example": {
+     "en": "The matriarch kept all the family recipes.",
+     "ja": "女家長は家族のレシピをすべて保管していた。"
+    },
+    "note": ""
+   },
+   {
+    "word": "hierarchy",
+    "meaning": "階層制度",
+    "parts": [
+     {
+      "t": "hier-",
+      "g": "神聖な"
+     },
+     {
+      "t": "arch-",
+      "g": "長・最高の"
+     },
+     {
+      "t": "y",
+      "g": "〜のこと"
+     }
+    ],
+    "how": "「神聖な支配の秩序」→「階層制度」",
+    "example": {
+     "en": "There is a strict hierarchy in the company.",
+     "ja": "その会社には厳しい階層制度がある。"
+    },
+    "note": "ピラミッド図などで表現可能だが制度自体はやや抽象的"
+   },
+   {
+    "word": "anarchy",
+    "meaning": "無政府状態",
+    "parts": [
+     {
+      "t": "an-",
+      "g": "ない"
+     },
+     {
+      "t": "arch-",
+      "g": "長・最高の"
+     },
+     {
+      "t": "y",
+      "g": "〜のこと"
+     }
+    ],
+    "how": "「支配者がいない状態」→「無政府状態」",
+    "example": {
+     "en": "The city descended into anarchy after the storm.",
+     "ja": "嵐の後、その都市は無政府状態に陥った。"
+    },
+    "note": "混乱状況の描写が必要で抽象的 Etymonline：an-「ない」＋arkhos「支配者」で arch- を含む語として確認済み。"
+   },
+   {
+    "word": "archbishop",
+    "meaning": "大司教",
+    "parts": [
+     {
+      "t": "arch-",
+      "g": "長・最高の"
+     },
+     {
+      "t": "bishop",
+      "g": "司教"
+     }
+    ],
+    "how": "「最高の司教」→「大司教」",
+    "example": {
+     "en": "The archbishop led the morning service.",
+     "ja": "大司教が朝の礼拝を導いた。"
+    },
+    "note": ""
+   },
+   {
+    "word": "archetype",
+    "meaning": "典型",
+    "parts": [
+     {
+      "t": "arche-",
+      "g": "長・最高の"
+     },
+     {
+      "t": "type",
+      "g": "型"
+     }
+    ],
+    "how": "「原型となる型」→「典型」",
+    "example": {
+     "en": "He is the archetype of a classic hero.",
+     "ja": "彼は古典的なヒーローの典型だ。"
+    },
+    "note": "概念語のため絵にしにくい"
+   },
+   {
+    "word": "archive",
+    "meaning": "公文書保管所",
+    "parts": [
+     {
+      "t": "arch-",
+      "g": "長・最高の"
+     },
+     {
+      "t": "eion",
+      "g": "場所"
+     }
+    ],
+    "how": "「統治の記録を置く場所」→「公文書保管所」",
+    "example": {
+     "en": "Old photos are stored in the city archive.",
+     "ja": "古い写真は市の公文書保管所に保存されている。"
+    },
+    "note": "語源はギリシャ語 arkheion（公文書館）＜ arkhē「統治」＋ -eion「場所」（Etymonline 確認済み）。表層では archive とは読めないが語源表示として維持（Batch 4 の episode と同じ扱い）。"
+   }
+  ]
+ },
+ {
+  "prefix": "be",
+  "video": [
+   {
+    "word": "bewilder",
+    "meaning": "当惑させる",
+    "parts": [
+     {
+      "t": "be-",
+      "g": "まわりに"
+     },
+     {
+      "t": "wilder",
+      "g": "迷わせる"
+     }
+    ],
+    "how": "「まわりを迷わせる」→「当惑させる」",
+    "example": {
+     "en": "The news bewildered us all.",
+     "ja": "そのニュースは私たち全員を当惑させました。"
+    },
+    "note": "CEFR-J B2（準1級レベル内）。台本 v4 FACTS は C1（4出典）とし CEFR-J と食い違いあり — 級を断定せず注記。"
+   },
+   {
+    "word": "belittle",
+    "meaning": "軽んじる",
+    "parts": [
+     {
+      "t": "be-",
+      "g": "〜にする"
+     },
+     {
+      "t": "little",
+      "g": "小さい"
+     }
+    ],
+    "how": "「小さくする」→「軽んじる」",
+    "example": {
+     "en": "Do not belittle her hard work.",
+     "ja": "彼女の努力を軽んじてはいけません。"
+    },
+    "note": "条件付き（C1：台本 v4 FACTS は tryvocab C1 の1出典のみで要再確認。CEFR-J 未収録。実在し分解は透明のため採用。級の再確認は動画制作時に行う）。"
+   },
+   {
+    "word": "befriend",
+    "meaning": "仲良くなる",
+    "parts": [
+     {
+      "t": "be-",
+      "g": "〜にする"
+     },
+     {
+      "t": "friend",
+      "g": "友達"
+     }
+    ],
+    "how": "「友達にする」→「仲良くなる」",
+    "example": {
+     "en": "She quickly befriended the new student.",
+     "ja": "彼女は転校生とすぐに友達になった。"
+    },
+    "note": "条件付き（B2：台本 v4 FACTS。CEFR-J・NGSL 未収録。実在し分解は透明のため採用）。added から video へ移動（台本 v4 の3語目）。"
+   }
+  ],
+  "added": [
+   {
+    "word": "beloved",
+    "meaning": "最愛の",
+    "parts": [
+     {
+      "t": "be-",
+      "g": "まわりに・〜にする"
+     },
+     {
+      "t": "lov",
+      "g": "愛する"
+     },
+     {
+      "t": "ed",
+      "g": "〜された"
+     }
+    ],
+    "how": "「深く愛された」→「最愛の」",
+    "example": {
+     "en": "He returned to his beloved hometown.",
+     "ja": "彼は最愛の故郷に戻った。"
+    },
+    "note": "感情を表す形容詞のため表情やハートの補助が必要"
+   },
+   {
+    "word": "besiege",
+    "meaning": "包囲する",
+    "parts": [
+     {
+      "t": "be-",
+      "g": "まわりに"
+     },
+     {
+      "t": "siege",
+      "g": "包囲"
+     }
+    ],
+    "how": "「まわりを取り囲む」→「包囲する」",
+    "example": {
+     "en": "The castle was besieged for months.",
+     "ja": "その城は何ヶ月も包囲された。"
+    },
+    "note": ""
+   },
+   {
+    "word": "beside",
+    "meaning": "〜のそばに",
+    "parts": [
+     {
+      "t": "be-",
+      "g": "まわりに"
+     },
+     {
+      "t": "side",
+      "g": "側面"
+     }
+    ],
+    "how": "「側面の位置に」→「〜のそばに」",
+    "example": {
+     "en": "Sit beside me on the bench.",
+     "ja": "ベンチで私の隣に座ってください。"
+    },
+    "note": ""
+   },
+   {
+    "word": "betray",
+    "meaning": "裏切る",
+    "parts": [
+     {
+      "t": "be-",
+      "g": "まわりに・〜にする"
+     },
+     {
+      "t": "tray",
+      "g": "渡す"
+     }
+    ],
+    "how": "「渡して裏切る」→「裏切る」",
+    "example": {
+     "en": "He felt betrayed by his closest friend.",
+     "ja": "彼は最も親しい友人に裏切られたと感じた。"
+    },
+    "note": "Etymonline：be-＋中英語 tray（古仏 trair＜ラテン tradere「渡す」）。語源確認済み。"
+   },
+   {
+    "word": "beware",
+    "meaning": "用心する",
+    "parts": [
+     {
+      "t": "be-",
+      "g": "〜にする"
+     },
+     {
+      "t": "ware",
+      "g": "気づいている"
+     }
+    ],
+    "how": "「気づいた状態にする」→「用心する」",
+    "example": {
+     "en": "Beware of pickpockets in crowded stations.",
+     "ja": "混雑した駅ではスリに用心してください。"
+    },
+    "note": ""
+   },
+   {
+    "word": "bedazzle",
+    "meaning": "まばゆいばかりに魅了する",
+    "parts": [
+     {
+      "t": "be-",
+      "g": "まわりに・〜にする"
+     },
+     {
+      "t": "dazzle",
+      "g": "目がくらむ"
+     }
+    ],
+    "how": "「光で包み込んでくらませる」→「まばゆいばかりに魅了する」",
+    "example": {
+     "en": "The stage lights bedazzled the audience.",
+     "ja": "舞台照明が観客を魅了した。"
+    },
+    "note": ""
+   },
+   {
+    "word": "behead",
+    "meaning": "斬首する",
+    "parts": [
+     {
+      "t": "be-",
+      "g": "〜にする"
+     },
+     {
+      "t": "head",
+      "g": "頭"
+     }
+    ],
+    "how": "「頭を切り落とす動作にする」→「斬首する」",
+    "example": {
+     "en": "History texts describe how monarchs were once beheaded.",
+     "ja": "歴史書にはかつて君主が斬首された経緯が記されている。"
+    },
+    "note": "暴力表現のためピクトグラム採用時は注意が必要"
+   },
+   {
+    "word": "bejewel",
+    "meaning": "宝石で飾る",
+    "parts": [
+     {
+      "t": "be-",
+      "g": "まわりに・〜にする"
+     },
+     {
+      "t": "jewel",
+      "g": "宝石"
+     }
+    ],
+    "how": "「宝石をちりばめた状態にする」→「宝石で飾る」",
+    "example": {
+     "en": "She wore a bejeweled crown.",
+     "ja": "彼女は宝石で飾られた王冠をかぶっていた。"
+    },
+    "note": ""
+   },
+   {
+    "word": "bemuse",
+    "meaning": "ぼうっとさせる",
+    "parts": [
+     {
+      "t": "be-",
+      "g": "まわりに・〜にする"
+     },
+     {
+      "t": "muse",
+      "g": "思いめぐらす"
+     }
+    ],
+    "how": "「考え込ませてぼんやりさせる」→「ぼうっとさせる」",
+    "example": {
+     "en": "He looked bemused by the sudden question.",
+     "ja": "彼はその突然の質問にぼうっとした様子だった。"
+    },
+    "note": ""
+   }
+  ]
+ },
+ {
+  "prefix": "cata",
+  "video": [
+   {
+    "word": "catastrophe",
+    "meaning": "大災害",
+    "parts": [
+     {
+      "t": "cata-",
+      "g": "下へ"
+     },
+     {
+      "t": "strophe",
+      "g": "向きを変える"
+     }
+    ],
+    "how": "「ひっくり返る」→「大災害」",
+    "example": {
+     "en": "The region suffered a terrible catastrophe.",
+     "ja": "その地域はひどい大災害に見舞われました。"
+    },
+    "note": "CEFR-J B2（準1級レベル内）。台本 v3 FACTS は C1（Oxford C1 含む）とし CEFR-J と食い違いあり — 級を断定せず注記。"
+   },
+   {
+    "word": "catalogue",
+    "meaning": "目録",
+    "parts": [
+     {
+      "t": "cata-",
+      "g": "下へ"
+     },
+     {
+      "t": "log",
+      "g": "数える"
+     }
+    ],
+    "how": "「数え上げる」→「目録」",
+    "example": {
+     "en": "Check the items in our online catalogue.",
+     "ja": "オンラインの目録で商品を確認してください。"
+    },
+    "note": "条件付き（C1：台本 v3 FACTS・Oxford C1。CEFR-J 未収録。実在し分解は透明のため採用。級の再確認は動画制作時に行う）。"
+   },
+   {
+    "word": "catalyst",
+    "meaning": "きっかけ・触媒",
+    "parts": [
+     {
+      "t": "cata-",
+      "g": "下へ"
+     },
+     {
+      "t": "lyst",
+      "g": "ゆるめる"
+     }
+    ],
+    "how": "「分解する」→「きっかけ・触媒」",
+    "example": {
+     "en": "The new policy was a catalyst for change.",
+     "ja": "その新しい政策は変化のきっかけとなった。"
+    },
+    "note": "CEFR-J B2（準1級レベル内）。台本 v3 FACTS は C1（wakary＋eikencoach）とし CEFR-J と食い違いあり — 級を断定せず注記。例文は台本になし（台本の例文は catastrophe・catalogue の2文のみ）— 台本 FACTS のコロケーション \"a catalyst for change\" から作成。動画制作時に台本側と突き合わせること。"
+   }
+  ],
+  "added": [
+   {
+    "word": "catacomb",
+    "meaning": "地下墓所",
+    "parts": [
+     {
+      "t": "cata-",
+      "g": "下へ"
+     },
+     {
+      "t": "tumb",
+      "g": "墓"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "Visitors toured the ancient catacombs beneath the city.",
+     "ja": "観光客は街の下にある古代の地下墓所を見学した。"
+    },
+    "note": "語源は諸説あり。Etymonline：cata tumbas「墓のあいだに」説（kata-「下へ」＋tumbas「墓」）が有力で、cata- を含むことは確からしいが後半部は不確実のため分解は表示のみ。"
+   },
+   {
+    "word": "catapult",
+    "meaning": "投石機",
+    "parts": [
+     {
+      "t": "cata-",
+      "g": "下へ"
+     },
+     {
+      "t": "pult",
+      "g": "打つ・投げる"
+     }
+    ],
+    "how": "「勢いよく打ち出す装置」→「投石機」",
+    "example": {
+     "en": "A catapult launches aircraft from the deck.",
+     "ja": "カタパルトは甲板から航空機を射出する。"
+    },
+    "note": ""
+   },
+   {
+    "word": "cataract",
+    "meaning": "大滝",
+    "parts": [
+     {
+      "t": "cata-",
+      "g": "下へ"
+     },
+     {
+      "t": "ract",
+      "g": "打ち下ろす"
+     }
+    ],
+    "how": "「打ち下ろすように流れ落ちるもの」→「大滝」",
+    "example": {
+     "en": "Water plunged over the rocky cataract.",
+     "ja": "水が岩だらけの大滝を流れ落ちた。"
+    },
+    "note": "白内障の意味もあるため語義の選択に注意 語源は kata-＋arassein「打ち下ろす」（Etymonline 確認済み）。表層分割 cata-＋ract は語源表示。"
+   },
+   {
+    "word": "cataclysm",
+    "meaning": "大変動",
+    "parts": [
+     {
+      "t": "cata-",
+      "g": "下へ"
+     },
+     {
+      "t": "clysm",
+      "g": "洗い流すこと"
+     }
+    ],
+    "how": "「洗い流すような激変」→「大変動」",
+    "example": {
+     "en": "The eruption caused a regional cataclysm.",
+     "ja": "その噴火は地域的な大変動を引き起こした。"
+    },
+    "note": "災害描写になるため catastrophe と紛らわしい点に注意 語源は kataklysmos＜kata-＋klyzein「洗う」（Etymonline 確認済み）。"
+   },
+   {
+    "word": "catatonic",
+    "meaning": "緊張病性の",
+    "parts": [
+     {
+      "t": "cata-",
+      "g": "下へ"
+     },
+     {
+      "t": "ton",
+      "g": "緊張"
+     },
+     {
+      "t": "ic",
+      "g": "〜の"
+     }
+    ],
+    "how": "「緊張が極度に落ちた状態」→「緊張病性の」",
+    "example": {
+     "en": "He remained catatonic after the shock.",
+     "ja": "彼はそのショックの後、硬直したままだった。"
+    },
+    "note": "医学用語寄りで抽象度が高くピクトグラム化は困難 語源は kata-＋tonos「緊張」（Etymonline 確認済み）。"
+   },
+   {
+    "word": "cataclasm",
+    "meaning": "破砕・崩壊",
+    "parts": [
+     {
+      "t": "cata-",
+      "g": "下へ"
+     },
+     {
+      "t": "clasm",
+      "g": "砕くこと"
+     }
+    ],
+    "how": "「打ち砕くような変動」→「破砕・崩壊」",
+    "example": {
+     "en": "Geologists studied signs of ancient cataclasm.",
+     "ja": "地質学者は古代の破砕の痕跡を調べた。"
+    },
+    "note": "専門性が高く、日常語としてはややまれ。語源は kataklasis＜kata-＋klan「砕く」。意味を「地殻変動」から「破砕・崩壊」に修正（地質学では岩石の破砕変形を指す）。"
+   },
+   {
+    "word": "cataphoresis",
+    "meaning": "電気泳動",
+    "parts": [
+     {
+      "t": "cata-",
+      "g": "下へ"
+     },
+     {
+      "t": "phoresis",
+      "g": "運ぶこと"
+     }
+    ],
+    "how": "「電場で粒子を運ぶこと」→「電気泳動」",
+    "example": {
+     "en": "Cataphoresis is used in specialized lab procedures.",
+     "ja": "電気泳動は専門的な実験手順で用いられる。"
+    },
+    "note": "専門用語のため絵にしにくい 電気泳動（electrophoresis）の別名（Wikipedia・Dictionary.com 確認済み）。"
+   }
+  ]
+ },
+ {
+  "prefix": "di",
+  "video": [
+   {
+    "word": "dilemma",
+    "meaning": "板挟み",
+    "parts": [
+     {
+      "t": "di-",
+      "g": "2つ"
+     },
+     {
+      "t": "lemma",
+      "g": "前提"
+     }
+    ],
+    "how": "「2つの前提」→「板挟み」",
+    "example": {
+     "en": "The policy created a difficult moral dilemma.",
+     "ja": "その政策は、難しい道徳的な板挟みを生みました。"
+    },
+    "note": "CEFR-J B2（準1級レベル内）。台本 v4 FACTS は C1（Oxford C1 含む）とし CEFR-J と食い違いあり — 級を断定せず注記。"
+   },
+   {
+    "word": "dichotomy",
+    "meaning": "二分法",
+    "parts": [
+     {
+      "t": "di-",
+      "g": "2つ"
+     },
+     {
+      "t": "chotomy",
+      "g": "切ること"
+     }
+    ],
+    "how": "「2つに切る」→「二分法」",
+    "example": {
+     "en": "There is a sharp dichotomy between the two groups.",
+     "ja": "その2つのグループの間には、はっきりした対立があります。"
+    },
+    "note": "条件付き（C1：台本 v4 FACTS は talktoeng C1 の1出典のみで、C1/C2 の食い違いあり。CEFR-J 未収録。実在し分解は透明のため採用。級の再確認は動画制作時に行う）。"
+   },
+   {
+    "word": "dioxide",
+    "meaning": "二酸化物",
+    "parts": [
+     {
+      "t": "di-",
+      "g": "2つ"
+     },
+     {
+      "t": "oxide",
+      "g": "酸化物"
+     }
+    ],
+    "how": "「酸素が2つ」→「二酸化物」",
+    "example": {
+     "en": "Plants absorb carbon dioxide during photosynthesis.",
+     "ja": "植物は光合成で二酸化炭素を吸収する。"
+    },
+    "note": "CEFR-J B1（準1級より1段易しい。台本 v4 FACTS と同じ注記）。added から video へ移動（台本 v4 の3語目）。"
+   }
+  ],
+  "added": [
+   {
+    "word": "digraph",
+    "meaning": "二重音字",
+    "parts": [
+     {
+      "t": "di-",
+      "g": "2つ"
+     },
+     {
+      "t": "graph",
+      "g": "書く・文字"
+     }
+    ],
+    "how": "「2文字で1音を表すつづり」→「二重音字」",
+    "example": {
+     "en": "The letters sh form a digraph in English.",
+     "ja": "英語の sh は二重音字を作る。"
+    },
+    "note": "文字表記の解説になるためピクトグラム化はやや抽象的"
+   },
+   {
+    "word": "diphthong",
+    "meaning": "二重母音",
+    "parts": [
+     {
+      "t": "di-",
+      "g": "2つ"
+     },
+     {
+      "t": "phthong",
+      "g": "音"
+     }
+    ],
+    "how": "「2つの母音が連なる音」→「二重母音」",
+    "example": {
+     "en": "The sound in coin is a diphthong.",
+     "ja": "coin の母音は二重母音だ。"
+    },
+    "note": "音声学の概念のため絵にしにくい"
+   },
+   {
+    "word": "dimetric",
+    "meaning": "二軸性の",
+    "parts": [
+     {
+      "t": "di-",
+      "g": "2つ"
+     },
+     {
+      "t": "metric",
+      "g": "測る"
+     }
+    ],
+    "how": "「2つの尺度・軸を持つ」→「二軸性の」",
+    "example": {
+     "en": "Dimetric projection is used in technical drawing.",
+     "ja": "二軸投影は製図で用いられる。"
+    },
+    "note": "専門性が高く絵にしにくい"
+   },
+   {
+    "word": "diatomic",
+    "meaning": "二原子の",
+    "parts": [
+     {
+      "t": "di-",
+      "g": "2つ"
+     },
+     {
+      "t": "atomic",
+      "g": "原子の"
+     }
+    ],
+    "how": "「2つの原子からなる」→「二原子の」",
+    "example": {
+     "en": "Oxygen gas is a diatomic molecule.",
+     "ja": "酸素ガスは二原子分子だ。"
+    },
+    "note": "化学モデル図が必要でやや専門的"
+   },
+   {
+    "word": "disyllable",
+    "meaning": "二音節語",
+    "parts": [
+     {
+      "t": "di-",
+      "g": "2つ"
+     },
+     {
+      "t": "syllable",
+      "g": "音節"
+     }
+    ],
+    "how": "「2つの音節からなる語」→「二音節語」",
+    "example": {
+     "en": "Water is a common disyllable.",
+     "ja": "water はよくある二音節語だ。"
+    },
+    "note": "音声・言語概念のため絵にしにくい"
+   },
+   {
+    "word": "diptych",
+    "meaning": "二連祭壇画",
+    "parts": [
+     {
+      "t": "di-",
+      "g": "2つ"
+     },
+     {
+      "t": "ptych",
+      "g": "折りたたむ・板"
+     }
+    ],
+    "how": "「2枚つづりのパネル」→「二連祭壇画」",
+    "example": {
+     "en": "The museum displayed a medieval diptych.",
+     "ja": "博物館は中世の二連祭壇画を展示した。"
+    },
+    "note": ""
+   },
+   {
+    "word": "digamy",
+    "meaning": "再婚",
+    "parts": [
+     {
+      "t": "di-",
+      "g": "2つ"
+     },
+     {
+      "t": "gamy",
+      "g": "結婚"
+     }
+    ],
+    "how": "「2度目の結婚」→「再婚」",
+    "example": {
+     "en": "Legal rules around digamy vary by country.",
+     "ja": "再婚に関する法制度は国によって異なる。"
+    },
+    "note": "制度・状態を表すため絵にしにくい"
+   }
+  ]
+ },
+ {
+  "prefix": "dys",
+  "video": [
+   {
+    "word": "dysfunction",
+    "meaning": "機能不全",
+    "parts": [
+     {
+      "t": "dys-",
+      "g": "悪い・困難な"
+     },
+     {
+      "t": "function",
+      "g": "機能"
+     }
+    ],
+    "how": "「機能がうまく働かないこと」→「機能不全」",
+    "example": {
+     "en": "Sleep deprivation can cause cognitive dysfunction.",
+     "ja": "睡眠不足は認知機能不全を引き起こすことがある。"
+    },
+    "note": "条件付き：英検準1級レベルとして辞書確認が未完了のため条件付き扱い"
+   },
+   {
+    "word": "dyslexia",
+    "meaning": "難読症",
+    "parts": [
+     {
+      "t": "dys-",
+      "g": "悪い・困難な"
+     },
+     {
+      "t": "lexia",
+      "g": "言葉・読むこと"
+     }
+    ],
+    "how": "「文字を読むことが困難な状態」→「難読症」",
+    "example": {
+     "en": "She received extra time on exams due to dyslexia.",
+     "ja": "彼女は難読症のため試験で追加時間を得た。"
+    },
+    "note": "条件付き：準1級収録の確実性は未確認のため条件付き扱い"
+   },
+   {
+    "word": "dystopia",
+    "meaning": "暗黒郷",
+    "parts": [
+     {
+      "t": "dys-",
+      "g": "悪い・困難な"
+     },
+     {
+      "t": "topia",
+      "g": "場所"
+     }
+    ],
+    "how": "「望ましくない・抑圧的な場所」→「暗黒郷」",
+    "example": {
+     "en": "The novel depicts a surveillance dystopia.",
+     "ja": "その小説は監視社会のディストピアを描いている。"
+    },
+    "note": "条件付き：準1級収録の確実性は未確認のため条件付き扱い"
+   }
+  ],
+  "added": [
+   {
+    "word": "dyspepsia",
+    "meaning": "消化不良",
+    "parts": [
+     {
+      "t": "dys-",
+      "g": "悪い・困難な"
+     },
+     {
+      "t": "pepsia",
+      "g": "消化"
+     }
+    ],
+    "how": "「消化がうまくいかない状態」→「消化不良」",
+    "example": {
+     "en": "Eating too quickly can trigger dyspepsia.",
+     "ja": "早食いは消化不良を引き起こすことがある。"
+    },
+    "note": "体調症状のため胃のアイコンなど補助が必要"
+   },
+   {
+    "word": "dyspnea",
+    "meaning": "呼吸困難",
+    "parts": [
+     {
+      "t": "dys-",
+      "g": "悪い・困難な"
+     },
+     {
+      "t": "pnea",
+      "g": "呼吸"
+     }
+    ],
+    "how": "「息をすることが困難な状態」→「呼吸困難」",
+    "example": {
+     "en": "He reported mild dyspnea after climbing the stairs.",
+     "ja": "彼は階段を上った後に軽い息切れを訴えた。"
+    },
+    "note": "医学用語寄りで抽象度が高い"
+   },
+   {
+    "word": "dysphagia",
+    "meaning": "嚥下障害",
+    "parts": [
+     {
+      "t": "dys-",
+      "g": "悪い・困難な"
+     },
+     {
+      "t": "phagia",
+      "g": "食べること"
+     }
+    ],
+    "how": "「飲み込むことが困難な状態」→「嚥下障害」",
+    "example": {
+     "en": "Speech therapists help patients with dysphagia.",
+     "ja": "言語聴覚士は嚥下障害の患者を支援する。"
+    },
+    "note": "医療・専門用語のため絵にしにくい"
+   },
+   {
+    "word": "dysphasia",
+    "meaning": "言語障害",
+    "parts": [
+     {
+      "t": "dys-",
+      "g": "悪い・困難な"
+     },
+     {
+      "t": "phasia",
+      "g": "話すこと"
+     }
+    ],
+    "how": "「言葉の理解や発話が困難な状態」→「言語障害」",
+    "example": {
+     "en": "Stroke survivors sometimes experience dysphasia.",
+     "ja": "脳卒中の回復期に言語障害が起きることがある。"
+    },
+    "note": "専門用語のため絵にしにくい"
+   },
+   {
+    "word": "dysuria",
+    "meaning": "排尿痛",
+    "parts": [
+     {
+      "t": "dys-",
+      "g": "悪い・困難な"
+     },
+     {
+      "t": "uria",
+      "g": "尿"
+     }
+    ],
+    "how": "「排尿時の困難や痛み」→「排尿痛」",
+    "example": {
+     "en": "Dysuria is a common reason to consult a doctor.",
+     "ja": "排尿痛は受診のよくある理由の一つだ。"
+    },
+    "note": "医療用語かつピクトグラム化は不向き"
+   },
+   {
+    "word": "dystrophy",
+    "meaning": "栄養障害",
+    "parts": [
+     {
+      "t": "dys-",
+      "g": "悪い・困難な"
+     },
+     {
+      "t": "trophy",
+      "g": "栄養・成長"
+     }
+    ],
+    "how": "「組織の栄養や発育が損なわれること」→「栄養障害」",
+    "example": {
+     "en": "Muscular dystrophy affects muscle fibers over time.",
+     "ja": "筋ジストロフィーは時間とともに筋線維に影響する。"
+    },
+    "note": "専門性が高く絵にしにくい"
+   },
+   {
+    "word": "dysentery",
+    "meaning": "赤痢",
+    "parts": [
+     {
+      "t": "dys-",
+      "g": "悪い・困難な"
+     },
+     {
+      "t": "enter",
+      "g": "腸"
+     },
+     {
+      "t": "y",
+      "g": "〜のこと"
+     }
+    ],
+    "how": "「腸の重篤な炎症・不調」→「赤痢」",
+    "example": {
+     "en": "Clean water prevents outbreaks of dysentery.",
+     "ja": "清潔な水は赤痢の発生を防ぐ。"
+    },
+    "note": "疾患名のため抽象的・専門的"
+   },
+   {
+    "word": "dyspraxia",
+    "meaning": "協調運動障害",
+    "parts": [
+     {
+      "t": "dys-",
+      "g": "悪い・困難な"
+     },
+     {
+      "t": "praxia",
+      "g": "行為・動作"
+     }
+    ],
+    "how": "「動作の協調が困難な状態」→「協調運動障害」",
+    "example": {
+     "en": "Occupational therapy supports children with dyspraxia.",
+     "ja": "作業療法は協調運動障害のある子どもを支援する。"
+    },
+    "note": "動作のぎこちなさを単一ピクトグラムで表しにくい"
+   }
+  ]
+ }
+]
