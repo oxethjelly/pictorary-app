@@ -81,7 +81,31 @@ function pictoImg(word, cls, alt) {
 }
 
 /* ---------- routing ---------- */
-function go(next) { route = next; render(); window.scrollTo(0, 0); }
+/* 戻ったときに元の位置を復元するためのスクロール記憶。
+ * キーは画面ごと（ホーム／接頭辞ID／単語／クイズ／設定）。
+ * 87パックあるホームで、戻るたびに一番上へ飛ぶと居場所が分からなくなるため、
+ * 離れる前のスクロール位置を画面ごとに覚えて、戻ったときに復元する。
+ * ブラウザの「戻る」（iPhoneのスワイプも）でアプリ内を戻れるよう、
+ * History API にも画面を積む。 */
+const scrollMemory = {};
+function routeKey(r) {
+  if (r.name === 'prefix') return 'prefix:' + r.prefixId;
+  if (r.name === 'word') return 'word:' + r.prefixId + ':' + r.word;
+  return r.name;
+}
+function go(next, opts) {
+  scrollMemory[routeKey(route)] = window.scrollY;
+  route = next;
+  render();
+  const saved = scrollMemory[routeKey(route)];
+  window.scrollTo(0, saved !== undefined ? saved : 0);
+  if (!opts || !opts.fromPopState) history.pushState(route, '');
+}
+window.addEventListener('popstate', (ev) => {
+  go(ev.state || { name: 'home' }, { fromPopState: true });
+});
+/* 初期状態を履歴に記録（ブラウザの「戻る」でホームに戻れるように）。 */
+history.replaceState({ name: 'home' }, '');
 function backBtn(label, act, arg) {
   return `<p><button type="button" class="link-btn" data-act="${act}"${arg ? ` data-arg="${esc(arg)}"` : ''}>← ${esc(label)}</button></p>`;
 }
