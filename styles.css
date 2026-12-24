@@ -165,6 +165,18 @@ button {
 .decomp { font-size: 17px; line-height: 2; }
 .decomp .part { display: inline-block; background: var(--navy-3); border: 1px solid var(--line); border-radius: 8px; padding: 2px 10px; margin: 2px; }
 .decomp .part b { color: var(--gold); }
+/* ---- 分解パーツのタグ（v1.11.0）：パックに一致するパーツはタップできるチップ ---- */
+/* 金の枠＋濃い金の背景＋「›」で、タップして別パックへ行けることが分かる。 */
+.decomp button.part-tag {
+  min-height: 36px;
+  min-width: 0;
+  text-align: left;
+  border-color: var(--gold);
+  background: #3A2E00;
+}
+.decomp button.part-tag:hover { background: #544300; }
+.decomp button.part-tag:active { background: #6B5500; }
+.decomp button.part-tag::after { content: " ›"; color: var(--gold); font-weight: 700; }
 .decomp .how { display: block; margin-top: 8px; color: var(--muted); }
 .example { border-top: 1px solid var(--line); padding: 12px 0 4px; }
 .example p { margin: 4px 0; }

@@ -46,6 +46,40 @@ function packById(id) {
     || (DATA.suffixes || []).find(p => p.id === id);
 }
 function prefixById(id) { return packById(id); }
+/* ---------- 分解パーツのタグ化（v1.11.0） ----------
+ * 単語画面の「分解」で、パーツのテキストがアプリ内のパックに一致したら
+ * そのパックへのタグ（ボタン）にする。タップでそのパックの単語一覧へ。
+ * 照合は正規化して行う：前後の "-" を除去し、pack.id / pack.label
+ * （"/"・"／" 区切りの各部分も）と比較する。
+ * 同じ名前のパックが複数ある場合（inter / pro / cent / en）は、
+ * いま見ている単語のパックを優先し、なければデータ順で先のものを選ぶ。
+ * 一致しないパーツ（語根など）は plain text のまま。
+ * data.json は変えない。表示層だけの変更。 */
+function normAffix(s) {
+  return String(s).trim().replace(/^-+|-+$/g, '').toLowerCase();
+}
+let partPackMap = null;
+function buildPartPackMap() {
+  const map = new Map();
+  const add = (key, id) => {
+    if (!key) return;
+    if (!map.has(key)) map.set(key, []);
+    if (!map.get(key).includes(id)) map.get(key).push(id);
+  };
+  for (const p of allPacks()) {
+    add(normAffix(p.id), p.id);
+    add(normAffix(p.label), p.id);
+    for (const seg of String(p.label).split(/[/／]/)) add(normAffix(seg), p.id);
+  }
+  return map;
+}
+function packForPart(text, currentPackId) {
+  if (!partPackMap) partPackMap = buildPartPackMap();
+  const ids = partPackMap.get(normAffix(text));
+  if (!ids || ids.length === 0) return null;
+  if (currentPackId && ids.includes(currentPackId)) return packById(currentPackId);
+  return packById(ids[0]);
+}
 /* 頻度・レベル表示（v1.3.0）：ある部分だけを出す。
  * 頻度 高 · A2 / 頻度 中 / A2 / （どちらもなし → 何も出さない）。 */
 function corpusMark(w) {
@@ -209,8 +243,17 @@ function renderWord() {
   const p = packById(route.prefixId);
   const w = p && p.words.find(x => x.word === route.word);
   if (!w) { go({ name: 'home' }); return; }
-  const decompParts = w.parts.map(pt =>
-    `<span class="part"><b lang="en">${esc(pt.t)}</b> ${esc(pt.g)}</span>`).join(' ＋ ');
+  // 分解パーツのうち、アプリ内のパックに一致するものはタグ化する。
+  // タップでそのパックの単語一覧へ（既存の data-act="prefix" 経由）。
+  // 一致しないパーツ（語根など）は今まで通り plain text。
+  const decompParts = w.parts.map(pt => {
+    const target = packForPart(pt.t, p.id);
+    const inner = `<b lang="en">${esc(pt.t)}</b> ${esc(pt.g)}`;
+    if (target) {
+      return `<button type="button" class="part part-tag" data-act="prefix" data-arg="${target.id}" title="${esc(target.label)}の単語一覧を見る">${inner}</button>`;
+    }
+    return `<span class="part">${inner}</span>`;
+  }).join(' ＋ ');
   const decomp = w.how
     ? `${decompParts}<span class="how">${esc(w.how)}</span>`
     : `${decompParts}<span class="how">分解と意味を並べています。橋渡しの文言はありません。</span>`;
