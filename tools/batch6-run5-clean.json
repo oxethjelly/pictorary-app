@@ -1,0 +1,3083 @@
+[
+  {
+    "suffix": "ette",
+    "video": [
+      {
+        "word": "cigarette",
+        "meaning": "紙巻きタバコ",
+        "parts": [
+          {
+            "t": "cigar",
+            "g": "葉巻"
+          },
+          {
+            "t": "-ette",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さい葉巻」→「紙巻きタバコ」",
+        "example": {
+          "en": "He lit a cigarette.",
+          "ja": "彼はタバコに火をつけた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "cassette",
+        "meaning": "カセットテープ",
+        "parts": [
+          {
+            "t": "cass",
+            "g": "箱（フランス語 casse）"
+          },
+          {
+            "t": "-ette",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さい箱」→「カセットテープ」",
+        "example": {
+          "en": "I played the music on a cassette.",
+          "ja": "私はカセットテープで音楽を流した。"
+        },
+        "note": "条件付き：CEFR-J A2（日常語）。準1級での頻出度は教材による。Etymonline・Dictionary.com で確認済み：フランス語 casse「箱」＋-ette。"
+      },
+      {
+        "word": "statuette",
+        "meaning": "小像",
+        "parts": [
+          {
+            "t": "statu",
+            "g": "像"
+          },
+          {
+            "t": "-ette",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さい像」→「小像」",
+        "example": {
+          "en": "There is a bronze statuette on the shelf.",
+          "ja": "棚の上に青銅の小像がある。"
+        },
+        "note": "条件付き：準1級レベルの上位語に近いが、接尾辞の意味が最も明確で絵にしやすい。Wiktionary・Etymonline で確認済み：statue＋-ette。"
+      }
+    ],
+    "added": [
+      {
+        "word": "kitchenette",
+        "meaning": "簡易キッチン",
+        "parts": [
+          {
+            "t": "kitchen",
+            "g": "台所"
+          },
+          {
+            "t": "-ette",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さい台所」→「簡易キッチン」",
+        "example": {
+          "en": "The room has a small kitchenette.",
+          "ja": "その部屋には小さな簡易キッチンがある。"
+        },
+        "note": "Etymonline で確認済み：kitchen＋-ette（1905年、アメリカ英語）。"
+      },
+      {
+        "word": "dinette",
+        "meaning": "小さな食堂",
+        "parts": [
+          {
+            "t": "din",
+            "g": "食事をする"
+          },
+          {
+            "t": "-ette",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さい食事スペース」→「小さな食堂」",
+        "example": {
+          "en": "We ate breakfast in the dinette.",
+          "ja": "私たちは小さな食堂で朝食をとった。"
+        },
+        "note": ""
+      },
+      {
+        "word": "novelette",
+        "meaning": "短編小説",
+        "parts": [
+          {
+            "t": "novel",
+            "g": "小説"
+          },
+          {
+            "t": "-ette",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さい小説」→「短編小説」",
+        "example": {
+          "en": "She wrote a short novelette.",
+          "ja": "彼女は短い小説を書いた。"
+        },
+        "note": "絵にしにくい：本や原稿のピクトグラムで表す必要がある"
+      },
+      {
+        "word": "launderette",
+        "meaning": "コインランドリー",
+        "parts": [
+          {
+            "t": "launder",
+            "g": "洗濯する"
+          },
+          {
+            "t": "-ette",
+            "g": "小さい〜（施設）"
+          }
+        ],
+        "how": "「小さい洗濯所」→「コインランドリー」",
+        "example": {
+          "en": "I washed my clothes at the launderette.",
+          "ja": "私はコインランドリーで服を洗った。"
+        },
+        "note": ""
+      },
+      {
+        "word": "majorette",
+        "meaning": "バトントワラー（女性）",
+        "parts": [
+          {
+            "t": "major",
+            "g": "鼓手長"
+          },
+          {
+            "t": "-ette",
+            "g": "女性の〜"
+          }
+        ],
+        "how": "「女性の鼓手長」→「バトントワラー」",
+        "example": {
+          "en": "The majorette led the parade.",
+          "ja": "バトントワラーがパレードを先導した。"
+        },
+        "note": ""
+      },
+      {
+        "word": "usherette",
+        "meaning": "女性案内係",
+        "parts": [
+          {
+            "t": "usher",
+            "g": "案内係"
+          },
+          {
+            "t": "-ette",
+            "g": "女性の〜"
+          }
+        ],
+        "how": "「女性の案内係」→「映画館などの女性案内係」",
+        "example": {
+          "en": "The usherette showed us to our seats.",
+          "ja": "女性案内係が私たちを席へ案内した。"
+        },
+        "note": ""
+      },
+      {
+        "word": "bachelorette",
+        "meaning": "独身女性",
+        "parts": [
+          {
+            "t": "bachelor",
+            "g": "独身男性"
+          },
+          {
+            "t": "-ette",
+            "g": "女性の〜"
+          }
+        ],
+        "how": "「女性の独身者」→「独身女性」",
+        "example": {
+          "en": "She is planning a bachelorette party.",
+          "ja": "彼女は独身さよならパーティーを計画している。"
+        },
+        "note": "絵にしにくい：人物と指輪などで抽象的に示す必要がある"
+      },
+      {
+        "word": "brunette",
+        "meaning": "栗色の髪の女性",
+        "parts": [
+          {
+            "t": "brun",
+            "g": "茶色（フランス語由来）"
+          },
+          {
+            "t": "-ette",
+            "g": "女性の〜"
+          }
+        ],
+        "how": "「茶色の髪の女性」→「栗色の髪の女性」",
+        "example": {
+          "en": "The brunette smiled at me.",
+          "ja": "その栗色の髪の女性は私に微笑んだ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "suffragette",
+        "meaning": "女性参政権運動家",
+        "parts": [
+          {
+            "t": "suffrag",
+            "g": "参政権"
+          },
+          {
+            "t": "-ette",
+            "g": "女性の〜"
+          }
+        ],
+        "how": "「参政権を求める女性」→「女性参政権運動家」",
+        "example": {
+          "en": "She marched as a suffragette.",
+          "ja": "彼女は女性参政権運動家として行進した。"
+        },
+        "note": ""
+      },
+      {
+        "word": "maisonette",
+        "meaning": "メゾネット（2階建て集合住宅）",
+        "parts": [
+          {
+            "t": "maison",
+            "g": "家（フランス語由来）"
+          },
+          {
+            "t": "-ette",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さい家」→「メゾネット」",
+        "example": {
+          "en": "They live in a two-story maisonette.",
+          "ja": "彼らは2階建てのメゾネットに住んでいる。"
+        },
+        "note": ""
+      },
+      {
+        "word": "towelette",
+        "meaning": "ウェットティッシュ",
+        "parts": [
+          {
+            "t": "towel",
+            "g": "タオル"
+          },
+          {
+            "t": "-ette",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さいタオル」→「ウェットティッシュ（お手拭き）」",
+        "example": {
+          "en": "Please use this moist towelette.",
+          "ja": "このウェットティッシュを使ってください。"
+        },
+        "note": ""
+      },
+      {
+        "word": "leatherette",
+        "meaning": "合成皮革",
+        "parts": [
+          {
+            "t": "leather",
+            "g": "革"
+          },
+          {
+            "t": "-ette",
+            "g": "模造の〜"
+          }
+        ],
+        "how": "「模造の革」→「合成皮革」",
+        "example": {
+          "en": "The bag is made of leatherette.",
+          "ja": "そのカバンは合成皮革でできている。"
+        },
+        "note": "絵にしにくい：革の質感の記号化が必要"
+      },
+      {
+        "word": "flannelette",
+        "meaning": "フランネル風の綿織物",
+        "parts": [
+          {
+            "t": "flannel",
+            "g": "フランネル"
+          },
+          {
+            "t": "-ette",
+            "g": "模造の〜"
+          }
+        ],
+        "how": "「フランネルに似せた布」→「フランネル風の綿織物」",
+        "example": {
+          "en": "She wore flannelette pajamas.",
+          "ja": "彼女はフランネル風のパジャマを着ていた。"
+        },
+        "note": "絵にしにくい：布の質感を絵で表すのが難しい"
+      },
+      {
+        "word": "rosette",
+        "meaning": "バラ飾り",
+        "parts": [
+          {
+            "t": "ros",
+            "g": "バラ"
+          },
+          {
+            "t": "-ette",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さいバラ」→「バラ飾り」",
+        "example": {
+          "en": "The winning horse wore a blue rosette.",
+          "ja": "勝った馬は青いバラ飾りをつけていた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "palette",
+        "meaning": "絵の具のパレット",
+        "parts": [
+          {
+            "t": "pal",
+            "g": "へら（フランス語 pale「シャベル」）"
+          },
+          {
+            "t": "-ette",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さいへら」→「絵の具のパレット」",
+        "example": {
+          "en": "He mixed colors on the palette.",
+          "ja": "彼はパレットの上で色を混ぜた。"
+        },
+        "note": "Etymonline で確認済み：フランス語 palette は pale「シャベル・へら」の指小形。"
+      },
+      {
+        "word": "marionette",
+        "meaning": "マリオネット（操り人形）",
+        "parts": [
+          {
+            "t": "Marion",
+            "g": "マリアの愛称"
+          },
+          {
+            "t": "-ette",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さなマリア像」→「操り人形」",
+        "example": {
+          "en": "The marionette danced on strings.",
+          "ja": "その操り人形は糸で踊った。"
+        },
+        "note": "分解が不確か：聖母マリアの人形に由来するとされる"
+      },
+      {
+        "word": "pipette",
+        "meaning": "ピペット（スポイト）",
+        "parts": [
+          {
+            "t": "pip",
+            "g": "管"
+          },
+          {
+            "t": "-ette",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さい管」→「ピペット」",
+        "example": {
+          "en": "Use a pipette to drop the liquid.",
+          "ja": "液体を垂らすのにピペットを使いなさい。"
+        },
+        "note": ""
+      },
+      {
+        "word": "vignette",
+        "meaning": "小さな挿絵・短い描写",
+        "parts": [
+          {
+            "t": "vign",
+            "g": "ブドウのつる（フランス語）"
+          },
+          {
+            "t": "-ette",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さいブドウの飾り」→「小さな挿絵」",
+        "example": {
+          "en": "The book begins with a brief vignette.",
+          "ja": "その本は短い挿話から始まる。"
+        },
+        "note": ""
+      }
+    ]
+  },
+  {
+    "suffix": "ics",
+    "video": [
+      {
+        "word": "economics",
+        "meaning": "経済学",
+        "parts": [
+          {
+            "t": "econom",
+            "g": "経済"
+          },
+          {
+            "t": "-ics",
+            "g": "〜学"
+          }
+        ],
+        "how": "「経済の学問」→「経済学」",
+        "example": {
+          "en": "She studies economics at university.",
+          "ja": "彼女は大学で経済学を学んでいる。"
+        },
+        "note": ""
+      },
+      {
+        "word": "politics",
+        "meaning": "政治学",
+        "parts": [
+          {
+            "t": "polit",
+            "g": "政治の"
+          },
+          {
+            "t": "-ics",
+            "g": "〜学"
+          }
+        ],
+        "how": "「政治に関する学問」→「政治学」",
+        "example": {
+          "en": "He is interested in politics.",
+          "ja": "彼は政治に興味がある。"
+        },
+        "note": ""
+      },
+      {
+        "word": "ethics",
+        "meaning": "倫理学",
+        "parts": [
+          {
+            "t": "eth",
+            "g": "道徳・倫理"
+          },
+          {
+            "t": "-ics",
+            "g": "〜学"
+          }
+        ],
+        "how": "「倫理の学問」→「倫理学」",
+        "example": {
+          "en": "Medical ethics is an important subject.",
+          "ja": "医療倫理は重要な科目である。"
+        },
+        "note": "絵にしにくい：天秤などの象徴で表す必要がある。Etymonline で確認済み：ギリシャ語 ēthika「倫理」＋-ics。"
+      }
+    ],
+    "added": [
+      {
+        "word": "physics",
+        "meaning": "物理学",
+        "parts": [
+          {
+            "t": "phys",
+            "g": "自然（ギリシャ語由来）"
+          },
+          {
+            "t": "-ics",
+            "g": "〜学"
+          }
+        ],
+        "how": "「自然の学問」→「物理学」",
+        "example": {
+          "en": "Physics is my favorite subject.",
+          "ja": "物理学は私の好きな教科だ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "mathematics",
+        "meaning": "数学",
+        "parts": [
+          {
+            "t": "mathemat",
+            "g": "学ぶこと（ギリシャ語由来）"
+          },
+          {
+            "t": "-ics",
+            "g": "〜学"
+          }
+        ],
+        "how": "「学ぶべき事柄の学問」→「数学」",
+        "example": {
+          "en": "He is good at mathematics.",
+          "ja": "彼は数学が得意だ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "athletics",
+        "meaning": "陸上競技",
+        "parts": [
+          {
+            "t": "athlet",
+            "g": "運動選手"
+          },
+          {
+            "t": "-ics",
+            "g": "〜の技術"
+          }
+        ],
+        "how": "「運動選手の技術」→「陸上競技」",
+        "example": {
+          "en": "She joined the athletics club.",
+          "ja": "彼女は陸上競技部に入った。"
+        },
+        "note": ""
+      },
+      {
+        "word": "gymnastics",
+        "meaning": "体操競技",
+        "parts": [
+          {
+            "t": "gymnast",
+            "g": "体操選手"
+          },
+          {
+            "t": "-ics",
+            "g": "〜の技術・競技"
+          }
+        ],
+        "how": "「体操選手の技術」→「体操競技」",
+        "example": {
+          "en": "Gymnastics requires great flexibility.",
+          "ja": "体操競技には高い柔軟性が必要だ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "acrobatics",
+        "meaning": "曲芸・アクロバット",
+        "parts": [
+          {
+            "t": "acrobat",
+            "g": "軽業師"
+          },
+          {
+            "t": "-ics",
+            "g": "〜の技術"
+          }
+        ],
+        "how": "「軽業師の技術」→「曲芸」",
+        "example": {
+          "en": "The circus featured amazing acrobatics.",
+          "ja": "そのサーカスは見事な曲芸を披露した。"
+        },
+        "note": ""
+      },
+      {
+        "word": "electronics",
+        "meaning": "電子工学",
+        "parts": [
+          {
+            "t": "electron",
+            "g": "電子"
+          },
+          {
+            "t": "-ics",
+            "g": "〜の技術・学問"
+          }
+        ],
+        "how": "「電子の技術」→「電子工学」",
+        "example": {
+          "en": "He works in the electronics industry.",
+          "ja": "彼は電子工業界で働いている。"
+        },
+        "note": ""
+      },
+      {
+        "word": "robotics",
+        "meaning": "ロボット工学",
+        "parts": [
+          {
+            "t": "robot",
+            "g": "ロボット"
+          },
+          {
+            "t": "-ics",
+            "g": "〜の技術・学問"
+          }
+        ],
+        "how": "「ロボットの技術」→「ロボット工学」",
+        "example": {
+          "en": "Robotics is advancing rapidly.",
+          "ja": "ロボット工学は急速に進歩している。"
+        },
+        "note": ""
+      },
+      {
+        "word": "genetics",
+        "meaning": "遺伝学",
+        "parts": [
+          {
+            "t": "genet",
+            "g": "遺伝の"
+          },
+          {
+            "t": "-ics",
+            "g": "〜学"
+          }
+        ],
+        "how": "「遺伝の学問」→「遺伝学」",
+        "example": {
+          "en": "She researches human genetics.",
+          "ja": "彼女はヒト遺伝学を研究している。"
+        },
+        "note": ""
+      },
+      {
+        "word": "linguistics",
+        "meaning": "言語学",
+        "parts": [
+          {
+            "t": "linguist",
+            "g": "言語学者"
+          },
+          {
+            "t": "-ics",
+            "g": "〜学"
+          }
+        ],
+        "how": "「言語の学問」→「言語学」",
+        "example": {
+          "en": "He majored in linguistics.",
+          "ja": "彼は言語学を専攻した。"
+        },
+        "note": ""
+      },
+      {
+        "word": "acoustics",
+        "meaning": "音響学",
+        "parts": [
+          {
+            "t": "acoust",
+            "g": "音の"
+          },
+          {
+            "t": "-ics",
+            "g": "〜学"
+          }
+        ],
+        "how": "「音の学問」→「音響学」",
+        "example": {
+          "en": "The hall has excellent acoustics.",
+          "ja": "そのホールは音響が素晴らしい。"
+        },
+        "note": ""
+      },
+      {
+        "word": "optics",
+        "meaning": "光学",
+        "parts": [
+          {
+            "t": "opt",
+            "g": "光の"
+          },
+          {
+            "t": "-ics",
+            "g": "〜学"
+          }
+        ],
+        "how": "「光の学問」→「光学」",
+        "example": {
+          "en": "Optics is a branch of physics.",
+          "ja": "光学は物理学の一分野である。"
+        },
+        "note": ""
+      },
+      {
+        "word": "statistics",
+        "meaning": "統計学",
+        "parts": [
+          {
+            "t": "statist",
+            "g": "統計の"
+          },
+          {
+            "t": "-ics",
+            "g": "〜学"
+          }
+        ],
+        "how": "「統計の学問」→「統計学」",
+        "example": {
+          "en": "We learned basic statistics in class.",
+          "ja": "私たちは授業で基礎統計学を学んだ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "mechanics",
+        "meaning": "力学",
+        "parts": [
+          {
+            "t": "mechan",
+            "g": "機械・力の"
+          },
+          {
+            "t": "-ics",
+            "g": "〜学"
+          }
+        ],
+        "how": "「機械・力の学問」→「力学」",
+        "example": {
+          "en": "He understands the mechanics of flight.",
+          "ja": "彼は飛行の力学を理解している。"
+        },
+        "note": ""
+      },
+      {
+        "word": "aerodynamics",
+        "meaning": "空気力学",
+        "parts": [
+          {
+            "t": "aero",
+            "g": "空気の"
+          },
+          {
+            "t": "dynam",
+            "g": "動き"
+          },
+          {
+            "t": "-ics",
+            "g": "〜学"
+          }
+        ],
+        "how": "「空気の動きの学問」→「空気力学」",
+        "example": {
+          "en": "Car designers study aerodynamics.",
+          "ja": "自動車の設計者は空気力学を研究する。"
+        },
+        "note": ""
+      },
+      {
+        "word": "thermodynamics",
+        "meaning": "熱力学",
+        "parts": [
+          {
+            "t": "thermo",
+            "g": "熱の"
+          },
+          {
+            "t": "dynam",
+            "g": "動き"
+          },
+          {
+            "t": "-ics",
+            "g": "〜学"
+          }
+        ],
+        "how": "「熱の動きの学問」→「熱力学」",
+        "example": {
+          "en": "The laws of thermodynamics govern heat.",
+          "ja": "熱力学の法則は熱を支配する。"
+        },
+        "note": ""
+      },
+      {
+        "word": "ceramics",
+        "meaning": "陶芸・窯業",
+        "parts": [
+          {
+            "t": "ceram",
+            "g": "陶器の"
+          },
+          {
+            "t": "-ics",
+            "g": "〜の技術"
+          }
+        ],
+        "how": "「陶器の技術」→「陶芸」",
+        "example": {
+          "en": "She takes a class in ceramics.",
+          "ja": "彼女は陶芸の教室に通っている。"
+        },
+        "note": ""
+      },
+      {
+        "word": "graphics",
+        "meaning": "図形処理・画像技術",
+        "parts": [
+          {
+            "t": "graph",
+            "g": "図の"
+          },
+          {
+            "t": "-ics",
+            "g": "〜の技術"
+          }
+        ],
+        "how": "「図を描く技術」→「画像技術」",
+        "example": {
+          "en": "The game has amazing graphics.",
+          "ja": "そのゲームは素晴らしいグラフィックだ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "logistics",
+        "meaning": "物流・兵站",
+        "parts": [
+          {
+            "t": "logist",
+            "g": "物資輸送の"
+          },
+          {
+            "t": "-ics",
+            "g": "〜の技術"
+          }
+        ],
+        "how": "「物資輸送の技術」→「物流」",
+        "example": {
+          "en": "Logistics is crucial for online shopping.",
+          "ja": "物流はオンラインショッピングにとって重要だ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "phonetics",
+        "meaning": "音声学",
+        "parts": [
+          {
+            "t": "phonet",
+            "g": "音声の"
+          },
+          {
+            "t": "-ics",
+            "g": "〜学"
+          }
+        ],
+        "how": "「音声の学問」→「音声学」",
+        "example": {
+          "en": "Phonetics helps us improve pronunciation.",
+          "ja": "音声学は発音を改善するのに役立つ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "aesthetics",
+        "meaning": "美学",
+        "parts": [
+          {
+            "t": "aesthet",
+            "g": "美の・感性の"
+          },
+          {
+            "t": "-ics",
+            "g": "〜学"
+          }
+        ],
+        "how": "「美の学問」→「美学」",
+        "example": {
+          "en": "Japanese aesthetics values simplicity.",
+          "ja": "日本の美学は簡素さを重んじる。"
+        },
+        "note": "絵にしにくい：抽象的な概念。Etymonline・Wiktionary で確認済み：aesthetic＋-ics（1803年）。"
+      }
+    ]
+  },
+  {
+    "suffix": "let",
+    "video": [
+      {
+        "word": "leaflet",
+        "meaning": "ちらし・小冊子",
+        "parts": [
+          {
+            "t": "leaf",
+            "g": "葉（紙1枚）"
+          },
+          {
+            "t": "-let",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さい紙」→「ちらし」",
+        "example": {
+          "en": "She handed out a leaflet.",
+          "ja": "彼女はちらしを配った。"
+        },
+        "note": ""
+      },
+      {
+        "word": "booklet",
+        "meaning": "小冊子",
+        "parts": [
+          {
+            "t": "book",
+            "g": "本"
+          },
+          {
+            "t": "-let",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さい本」→「小冊子」",
+        "example": {
+          "en": "Read this instruction booklet.",
+          "ja": "この説明用の小冊子を読みなさい。"
+        },
+        "note": ""
+      },
+      {
+        "word": "droplet",
+        "meaning": "小滴",
+        "parts": [
+          {
+            "t": "drop",
+            "g": "しずく"
+          },
+          {
+            "t": "-let",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さいしずく」→「小滴」",
+        "example": {
+          "en": "Water droplets formed on the glass.",
+          "ja": "ガラスに水滴ができた。"
+        },
+        "note": "条件付き：準1級レベルに近い語だが、辞書によっては一般語扱い。Dictionary.com・Wiktionary で確認済み：drop＋-let。"
+      }
+    ],
+    "added": [
+      {
+        "word": "piglet",
+        "meaning": "子ブタ",
+        "parts": [
+          {
+            "t": "pig",
+            "g": "ブタ"
+          },
+          {
+            "t": "-let",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さいブタ」→「子ブタ」",
+        "example": {
+          "en": "A cute piglet ran across the yard.",
+          "ja": "かわいい子ブタが庭を走った。"
+        },
+        "note": ""
+      },
+      {
+        "word": "owlet",
+        "meaning": "フクロウのひな",
+        "parts": [
+          {
+            "t": "owl",
+            "g": "フクロウ"
+          },
+          {
+            "t": "-let",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さいフクロウ」→「フクロウのひな」",
+        "example": {
+          "en": "The owlet sat in the nest.",
+          "ja": "フクロウのひなが巣に座っていた。"
+        },
+        "note": "owl＋-let。綴りでは l が1つにまとまって owlet（Batch 5 の biome と同じ例外扱い）。"
+      },
+      {
+        "word": "bracelet",
+        "meaning": "ブレスレット",
+        "parts": [
+          {
+            "t": "brace",
+            "g": "腕（古フランス語 bras「腕」）"
+          },
+          {
+            "t": "-let",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さい腕飾り」→「ブレスレット」",
+        "example": {
+          "en": "She wore a silver bracelet.",
+          "ja": "彼女は銀のブレスレットをつけていた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "anklet",
+        "meaning": "アンクレット",
+        "parts": [
+          {
+            "t": "ank",
+            "g": "足首（ankle の le を落とした結合形）"
+          },
+          {
+            "t": "-let",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さい足首飾り」→「アンクレット」",
+        "example": {
+          "en": "She bought a gold anklet.",
+          "ja": "彼女は金のアンクレットを買った。"
+        },
+        "note": "ankle＋-let。l は接尾辞 -let と共有するため結合形は ank。"
+      },
+      {
+        "word": "armlet",
+        "meaning": "腕章・アームバンド",
+        "parts": [
+          {
+            "t": "arm",
+            "g": "腕"
+          },
+          {
+            "t": "-let",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さい腕飾り」→「腕章」",
+        "example": {
+          "en": "The guard wore a red armlet.",
+          "ja": "警備員は赤い腕章をつけていた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "ringlet",
+        "meaning": "巻き毛・小さな輪",
+        "parts": [
+          {
+            "t": "ring",
+            "g": "輪"
+          },
+          {
+            "t": "-let",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さい輪」→「巻き毛」",
+        "example": {
+          "en": "Her hair fell in ringlets.",
+          "ja": "彼女の髪は巻き毛になって垂れていた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "streamlet",
+        "meaning": "小川",
+        "parts": [
+          {
+            "t": "stream",
+            "g": "流れ"
+          },
+          {
+            "t": "-let",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さい流れ」→「小川」",
+        "example": {
+          "en": "A clear streamlet ran through the forest.",
+          "ja": "澄んだ小川が森を流れていた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "islet",
+        "meaning": "小島",
+        "parts": [
+          {
+            "t": "is",
+            "g": "島（isle の le を落とした結合形）"
+          },
+          {
+            "t": "-let",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さい島」→「小島」",
+        "example": {
+          "en": "We swam to a tiny islet.",
+          "ja": "私たちは小さな島まで泳いだ。"
+        },
+        "note": "isle＋-let。l は接尾辞 -let と共有するため結合形は is。"
+      },
+      {
+        "word": "flatlet",
+        "meaning": "ワンルームマンション",
+        "parts": [
+          {
+            "t": "flat",
+            "g": "アパート（英）"
+          },
+          {
+            "t": "-let",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さいアパート」→「ワンルームマンション」",
+        "example": {
+          "en": "He rents a small flatlet in London.",
+          "ja": "彼はロンドンで小さなワンルームを借りている。"
+        },
+        "note": "Oxford Learner's・Wiktionary で確認済み（英：とても小さなアパート、flat＋-let）。"
+      },
+      {
+        "word": "starlet",
+        "meaning": "売り出し中の若手女優",
+        "parts": [
+          {
+            "t": "star",
+            "g": "スター"
+          },
+          {
+            "t": "-let",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さいスター」→「若手スター」",
+        "example": {
+          "en": "She is a rising Hollywood starlet.",
+          "ja": "彼女は売り出し中のハリウッドの若手女優だ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "kinglet",
+        "meaning": "小国の王（またはキクイタダキ）",
+        "parts": [
+          {
+            "t": "king",
+            "g": "王"
+          },
+          {
+            "t": "-let",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さい王」→「小国の王」",
+        "example": {
+          "en": "A kinglet ruled the small island.",
+          "ja": "小国の王がその小さな島を統治していた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "eyelet",
+        "meaning": "ハトメ・ひも通し穴",
+        "parts": [
+          {
+            "t": "eye",
+            "g": "目・穴"
+          },
+          {
+            "t": "-let",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さい目（穴）」→「ひも通し穴」",
+        "example": {
+          "en": "Thread the lace through the eyelet.",
+          "ja": "靴ひもを穴に通しなさい。"
+        },
+        "note": ""
+      },
+      {
+        "word": "cutlet",
+        "meaning": "カツレツ",
+        "parts": [
+          {
+            "t": "côte",
+            "g": "あばら骨（フランス語）"
+          },
+          {
+            "t": "-let",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さいあばら肉」→「カツレツ」",
+        "example": {
+          "en": "I ordered a pork cutlet.",
+          "ja": "私はポークカツレツを注文した。"
+        },
+        "note": "フランス語 côtelette（côte「あばら骨」の指小形）に由来。綴りは英語の cut の影響を受けた（Oxford・Wiktionary で確認済み）。英語の cut とは無関係。côte＋-let は綴りが組み立てと一致しないため例外扱い。"
+      },
+      {
+        "word": "wavelet",
+        "meaning": "さざ波",
+        "parts": [
+          {
+            "t": "wave",
+            "g": "波"
+          },
+          {
+            "t": "-let",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さい波」→「さざ波」",
+        "example": {
+          "en": "Small wavelets lapped against the shore.",
+          "ja": "小さなさざ波が岸に打ち寄せた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "coverlet",
+        "meaning": "ベッドカバー",
+        "parts": [
+          {
+            "t": "cover",
+            "g": "覆い"
+          },
+          {
+            "t": "-let",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さい覆い」→「ベッドカバー」",
+        "example": {
+          "en": "She pulled the coverlet over her.",
+          "ja": "彼女はベッドカバーを体に引き寄せた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "rootlet",
+        "meaning": "細い根・根毛",
+        "parts": [
+          {
+            "t": "root",
+            "g": "根"
+          },
+          {
+            "t": "-let",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さい根」→「細い根」",
+        "example": {
+          "en": "The plant spread tiny rootlets in the soil.",
+          "ja": "その植物は土の中に細い根を広げた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "gauntlet",
+        "meaning": "こて（防具の手袋）",
+        "parts": [
+          {
+            "t": "gant",
+            "g": "手袋（フランス語）"
+          },
+          {
+            "t": "-let",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さな手袋」→「鎧の手袋」",
+        "example": {
+          "en": "The knight wore iron gauntlets.",
+          "ja": "騎士は鉄のこてをつけていた。"
+        },
+        "note": "古フランス語 gantelet（gant「手袋」の指小形）に由来。綴りは gauntlet（異形 gantlet）。Oxford・Etymonline で確認済み。gant＋-let は綴りが組み立てと一致しないため例外扱い。"
+      }
+    ]
+  },
+  {
+    "suffix": "like",
+    "video": [
+      {
+        "word": "lifelike",
+        "meaning": "生きているような",
+        "parts": [
+          {
+            "t": "life",
+            "g": "命"
+          },
+          {
+            "t": "-like",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「命があるような」→「生きているような」",
+        "example": {
+          "en": "The statue looks very lifelike.",
+          "ja": "その像はとても生きているように見える。"
+        },
+        "note": ""
+      },
+      {
+        "word": "childlike",
+        "meaning": "子どもらしい（純真な）",
+        "parts": [
+          {
+            "t": "child",
+            "g": "子ども"
+          },
+          {
+            "t": "-like",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「子どものような」→「純真な」",
+        "example": {
+          "en": "She has a childlike curiosity.",
+          "ja": "彼女は子どもらしい好奇心を持っている。"
+        },
+        "note": ""
+      },
+      {
+        "word": "businesslike",
+        "meaning": "事務的な・てきぱきした",
+        "parts": [
+          {
+            "t": "business",
+            "g": "仕事"
+          },
+          {
+            "t": "-like",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「仕事らしい」→「てきぱきした」",
+        "example": {
+          "en": "He handled the meeting in a businesslike way.",
+          "ja": "彼は会議をてきぱきと進行した。"
+        },
+        "note": "絵にしにくい：スーツ姿や書類などの記号で補う必要がある"
+      }
+    ],
+    "added": [
+      {
+        "word": "catlike",
+        "meaning": "猫のような",
+        "parts": [
+          {
+            "t": "cat",
+            "g": "猫"
+          },
+          {
+            "t": "-like",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「猫のような」→「しなやかな・猫のような」",
+        "example": {
+          "en": "She moved with catlike grace.",
+          "ja": "彼女は猫のようなしなやかさで動いた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "doglike",
+        "meaning": "犬のような",
+        "parts": [
+          {
+            "t": "dog",
+            "g": "犬"
+          },
+          {
+            "t": "-like",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「犬のような」→「忠実な・犬のような」",
+        "example": {
+          "en": "He showed doglike devotion to his boss.",
+          "ja": "彼は上司に犬のような忠誠心を示した。"
+        },
+        "note": ""
+      },
+      {
+        "word": "birdlike",
+        "meaning": "鳥のような",
+        "parts": [
+          {
+            "t": "bird",
+            "g": "鳥"
+          },
+          {
+            "t": "-like",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「鳥のような」→「鳥に似た」",
+        "example": {
+          "en": "The instrument made a birdlike sound.",
+          "ja": "その楽器は鳥のような音を出した。"
+        },
+        "note": ""
+      },
+      {
+        "word": "apelike",
+        "meaning": "類人猿のような",
+        "parts": [
+          {
+            "t": "ape",
+            "g": "類人猿"
+          },
+          {
+            "t": "-like",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「類人猿のような」→「猿に似た」",
+        "example": {
+          "en": "The creature had an apelike walk.",
+          "ja": "その生き物は類人猿のような歩き方をしていた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "snakelike",
+        "meaning": "ヘビのような",
+        "parts": [
+          {
+            "t": "snake",
+            "g": "ヘビ"
+          },
+          {
+            "t": "-like",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「ヘビのような」→「くねくねした」",
+        "example": {
+          "en": "A snakelike road wound up the hill.",
+          "ja": "ヘビのような道が丘を上へと曲がりくねっていた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "dreamlike",
+        "meaning": "夢のような",
+        "parts": [
+          {
+            "t": "dream",
+            "g": "夢"
+          },
+          {
+            "t": "-like",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「夢のような」→「幻想的な」",
+        "example": {
+          "en": "The forest had a dreamlike atmosphere.",
+          "ja": "その森は夢のような雰囲気だった。"
+        },
+        "note": ""
+      },
+      {
+        "word": "warlike",
+        "meaning": "好戦的な",
+        "parts": [
+          {
+            "t": "war",
+            "g": "戦争"
+          },
+          {
+            "t": "-like",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「戦争を好むような」→「好戦的な」",
+        "example": {
+          "en": "The tribe was known to be warlike.",
+          "ja": "その部族は好戦的であることで知られていた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "godlike",
+        "meaning": "神のような",
+        "parts": [
+          {
+            "t": "god",
+            "g": "神"
+          },
+          {
+            "t": "-like",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「神のような」→「神々しい」",
+        "example": {
+          "en": "The hero possessed godlike strength.",
+          "ja": "その英雄は神のような力を持っていた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "ladylike",
+        "meaning": "淑女らしい",
+        "parts": [
+          {
+            "t": "lady",
+            "g": "淑女"
+          },
+          {
+            "t": "-like",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「淑女のような」→「上品な」",
+        "example": {
+          "en": "She sat in a ladylike manner.",
+          "ja": "彼女は淑女らしく座った。"
+        },
+        "note": ""
+      },
+      {
+        "word": "statesmanlike",
+        "meaning": "政治家らしい",
+        "parts": [
+          {
+            "t": "statesman",
+            "g": "政治家"
+          },
+          {
+            "t": "-like",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「すぐれた政治家のような」→「政治家らしい」",
+        "example": {
+          "en": "He gave a statesmanlike speech.",
+          "ja": "彼は政治家らしい演説をした。"
+        },
+        "note": "絵にしにくい：演壇に立つ人物などで表現する必要がある"
+      },
+      {
+        "word": "sportsmanlike",
+        "meaning": "スポーツマンらしい",
+        "parts": [
+          {
+            "t": "sportsman",
+            "g": "スポーツマン"
+          },
+          {
+            "t": "-like",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「スポーツマンのような」→「正々堂々とした」",
+        "example": {
+          "en": "Shaking hands is sportsmanlike behavior.",
+          "ja": "握手をするのはスポーツマンらしい振る舞いだ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "glasslike",
+        "meaning": "ガラスのような",
+        "parts": [
+          {
+            "t": "glass",
+            "g": "ガラス"
+          },
+          {
+            "t": "-like",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「ガラスのような」→「透明で滑らかな」",
+        "example": {
+          "en": "The lake had a glasslike surface.",
+          "ja": "その湖はガラスのような水面だった。"
+        },
+        "note": ""
+      },
+      {
+        "word": "parklike",
+        "meaning": "公園のような",
+        "parts": [
+          {
+            "t": "park",
+            "g": "公園"
+          },
+          {
+            "t": "-like",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「公園のような」→「緑豊かな」",
+        "example": {
+          "en": "The campus has a parklike setting.",
+          "ja": "そのキャンパスは公園のような環境だ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "boxlike",
+        "meaning": "箱のような",
+        "parts": [
+          {
+            "t": "box",
+            "g": "箱"
+          },
+          {
+            "t": "-like",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「箱のような」→「四角い」",
+        "example": {
+          "en": "They built a boxlike house.",
+          "ja": "彼らは箱のような家を建てた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "shelllike",
+        "meaning": "貝殻のような",
+        "parts": [
+          {
+            "t": "shell",
+            "g": "貝殻"
+          },
+          {
+            "t": "-like",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「貝殻のような」→「貝に似た」",
+        "example": {
+          "en": "The ear had a delicate shelllike shape.",
+          "ja": "その耳は繊細な貝殻のような形をしていた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "threadlike",
+        "meaning": "糸のような",
+        "parts": [
+          {
+            "t": "thread",
+            "g": "糸"
+          },
+          {
+            "t": "-like",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「糸のような」→「とても細い」",
+        "example": {
+          "en": "Threadlike roots grew from the bulb.",
+          "ja": "球根から糸のような根が伸びた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "needlelike",
+        "meaning": "針のような",
+        "parts": [
+          {
+            "t": "needle",
+            "g": "針"
+          },
+          {
+            "t": "-like",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「針のような」→「細く尖った」",
+        "example": {
+          "en": "Pine trees have needlelike leaves.",
+          "ja": "松の木は針のような葉を持っている。"
+        },
+        "note": ""
+      },
+      {
+        "word": "starlike",
+        "meaning": "星のような",
+        "parts": [
+          {
+            "t": "star",
+            "g": "星"
+          },
+          {
+            "t": "-like",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「星のような」→「星に似た」",
+        "example": {
+          "en": "The flower has a starlike shape.",
+          "ja": "その花は星のような形をしている。"
+        },
+        "note": ""
+      },
+      {
+        "word": "cloudlike",
+        "meaning": "雲のような",
+        "parts": [
+          {
+            "t": "cloud",
+            "g": "雲"
+          },
+          {
+            "t": "-like",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「雲のような」→「ふわふわした」",
+        "example": {
+          "en": "White cloudlike smoke rose into the sky.",
+          "ja": "白い雲のような煙が空に昇った。"
+        },
+        "note": ""
+      },
+      {
+        "word": "homelike",
+        "meaning": "家庭的な",
+        "parts": [
+          {
+            "t": "home",
+            "g": "家"
+          },
+          {
+            "t": "-like",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「家のような」→「くつろげる・家庭的な」",
+        "example": {
+          "en": "The cafe has a warm, homelike feel.",
+          "ja": "そのカフェは温かく家庭的な雰囲気だ。"
+        },
+        "note": ""
+      }
+    ]
+  },
+  {
+    "suffix": "ling",
+    "video": [
+      {
+        "word": "seedling",
+        "meaning": "苗木",
+        "parts": [
+          {
+            "t": "seed",
+            "g": "種"
+          },
+          {
+            "t": "-ling",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さい種から出たもの」→「苗木」",
+        "example": {
+          "en": "She planted a tomato seedling.",
+          "ja": "彼女はトマトの苗を植えた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "sibling",
+        "meaning": "きょうだい",
+        "parts": [
+          {
+            "t": "sib",
+            "g": "血縁（古英語）"
+          },
+          {
+            "t": "-ling",
+            "g": "〜の子・人"
+          }
+        ],
+        "how": "「同じ血縁の子」→「きょうだい」",
+        "example": {
+          "en": "Do you have any siblings?",
+          "ja": "きょうだいはいますか。"
+        },
+        "note": ""
+      },
+      {
+        "word": "duckling",
+        "meaning": "アヒルのひな",
+        "parts": [
+          {
+            "t": "duck",
+            "g": "アヒル"
+          },
+          {
+            "t": "-ling",
+            "g": "〜の子"
+          }
+        ],
+        "how": "「アヒルの子」→「アヒルのひな」",
+        "example": {
+          "en": "Five ducklings followed their mother.",
+          "ja": "5羽のアヒルのひなが母鳥についていった。"
+        },
+        "note": "条件付き：日常的で分かりやすい語だが、英検準1級の難度としてはやや易しい。Etymonline・Wiktionary で確認済み：duck＋-ling。"
+      }
+    ],
+    "added": [
+      {
+        "word": "sapling",
+        "meaning": "若木",
+        "parts": [
+          {
+            "t": "sap",
+            "g": "樹液"
+          },
+          {
+            "t": "-ling",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「樹液が満ちた若い木」→「若木」",
+        "example": {
+          "en": "The wind bent the young sapling.",
+          "ja": "風が若い若木を曲げた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "gosling",
+        "meaning": "ガチョウのひな",
+        "parts": [
+          {
+            "t": "gos",
+            "g": "ガチョウ"
+          },
+          {
+            "t": "-ling",
+            "g": "〜の子"
+          }
+        ],
+        "how": "「ガチョウの子」→「ガチョウのひな」",
+        "example": {
+          "en": "The goslings swam in the pond.",
+          "ja": "ガチョウのひなが池で泳いでいた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "fledgling",
+        "meaning": "ひな鳥（初心者）",
+        "parts": [
+          {
+            "t": "fledg",
+            "g": "羽毛が生える"
+          },
+          {
+            "t": "-ling",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「羽毛が生えたばかりの小さい鳥」→「ひな鳥」",
+        "example": {
+          "en": "The fledgling took its first flight.",
+          "ja": "そのひな鳥は初めて飛んだ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "hatchling",
+        "meaning": "孵化したばかりの幼体",
+        "parts": [
+          {
+            "t": "hatch",
+            "g": "孵化する"
+          },
+          {
+            "t": "-ling",
+            "g": "〜の子"
+          }
+        ],
+        "how": "「孵化したばかりの子」→「幼体」",
+        "example": {
+          "en": "Sea turtle hatchlings raced to the sea.",
+          "ja": "ウミガメの赤ちゃんが海へ走った。"
+        },
+        "note": ""
+      },
+      {
+        "word": "nestling",
+        "meaning": "巣にいるひな鳥",
+        "parts": [
+          {
+            "t": "nest",
+            "g": "巣"
+          },
+          {
+            "t": "-ling",
+            "g": "〜の子"
+          }
+        ],
+        "how": "「巣にいる小さい子」→「巣立ち前のひな」",
+        "example": {
+          "en": "The mother bird fed the nestlings.",
+          "ja": "母鳥は巣のひなたちに餌をやった。"
+        },
+        "note": ""
+      },
+      {
+        "word": "yearling",
+        "meaning": "1歳獣（特に子馬）",
+        "parts": [
+          {
+            "t": "year",
+            "g": "年"
+          },
+          {
+            "t": "-ling",
+            "g": "〜の動物"
+          }
+        ],
+        "how": "「1年目の動物」→「1歳獣」",
+        "example": {
+          "en": "The yearling ran around the pasture.",
+          "ja": "1歳の子馬が牧草地を走り回った。"
+        },
+        "note": ""
+      },
+      {
+        "word": "fingerling",
+        "meaning": "指大の稚魚",
+        "parts": [
+          {
+            "t": "finger",
+            "g": "指"
+          },
+          {
+            "t": "-ling",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「指ほどの小さい魚」→「稚魚」",
+        "example": {
+          "en": "They released trout fingerlings into the river.",
+          "ja": "彼らはマスの稚魚を川に放流した。"
+        },
+        "note": ""
+      },
+      {
+        "word": "darling",
+        "meaning": "いとしい人",
+        "parts": [
+          {
+            "t": "dear",
+            "g": "いとしい"
+          },
+          {
+            "t": "-ling",
+            "g": "小さい〜（愛称）"
+          }
+        ],
+        "how": "「いとしい小さな人」→「いとしい人」",
+        "example": {
+          "en": "Good morning, darling.",
+          "ja": "おはよう、あなた。"
+        },
+        "note": "古英語 deorling＜deor「いとしい」＋-ling。母音が変化して darling（Batch 5 の biome と同じ例外扱い）。"
+      },
+      {
+        "word": "foundling",
+        "meaning": "捨て子",
+        "parts": [
+          {
+            "t": "found",
+            "g": "見つけられた"
+          },
+          {
+            "t": "-ling",
+            "g": "〜の子"
+          }
+        ],
+        "how": "「見つけられた子」→「捨て子」",
+        "example": {
+          "en": "The story is about a young foundling.",
+          "ja": "その物語は幼い捨て子についてのものだ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "underling",
+        "meaning": "部下・手下",
+        "parts": [
+          {
+            "t": "under",
+            "g": "下に"
+          },
+          {
+            "t": "-ling",
+            "g": "〜の人"
+          }
+        ],
+        "how": "「下にいる人」→「部下」",
+        "example": {
+          "en": "The boss yelled at his underlings.",
+          "ja": "上司は部下たちに怒鳴った。"
+        },
+        "note": ""
+      },
+      {
+        "word": "weakling",
+        "meaning": "弱虫・虚弱な人",
+        "parts": [
+          {
+            "t": "weak",
+            "g": "弱い"
+          },
+          {
+            "t": "-ling",
+            "g": "〜の人"
+          }
+        ],
+        "how": "「弱い人」→「弱虫」",
+        "example": {
+          "en": "He refused to be called a weakling.",
+          "ja": "彼は弱虫と呼ばれることを拒んだ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "earthling",
+        "meaning": "地球人",
+        "parts": [
+          {
+            "t": "earth",
+            "g": "地球"
+          },
+          {
+            "t": "-ling",
+            "g": "〜の者"
+          }
+        ],
+        "how": "「地球の者」→「地球人」",
+        "example": {
+          "en": "The alien spoke to the earthlings.",
+          "ja": "宇宙人は地球人たちに話しかけた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "princeling",
+        "meaning": "小国の王子",
+        "parts": [
+          {
+            "t": "prince",
+            "g": "王子"
+          },
+          {
+            "t": "-ling",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さい王子」→「小国の王子」",
+        "example": {
+          "en": "The young princeling visited the capital.",
+          "ja": "若い小国の王子が都を訪れた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "hireling",
+        "meaning": "雇われ人（軽蔑的）",
+        "parts": [
+          {
+            "t": "hire",
+            "g": "雇う"
+          },
+          {
+            "t": "-ling",
+            "g": "〜の人"
+          }
+        ],
+        "how": "「金で雇われる人」→「雇われ人」",
+        "example": {
+          "en": "He was just a paid hireling.",
+          "ja": "彼はただの金で雇われた手下だった。"
+        },
+        "note": ""
+      },
+      {
+        "word": "codling",
+        "meaning": "タラの幼魚",
+        "parts": [
+          {
+            "t": "cod",
+            "g": "タラ"
+          },
+          {
+            "t": "-ling",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「小さいタラ」→「タラの幼魚」",
+        "example": {
+          "en": "The fishermen caught several codlings.",
+          "ja": "漁師たちはタラの幼魚を数匹捕まえた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "starling",
+        "meaning": "ムクドリ",
+        "parts": [
+          {
+            "t": "stær",
+            "g": "ムクドリ（古英語）"
+          },
+          {
+            "t": "-ling",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「古英語 stær（ムクドリ）＋-ling」→「ムクドリ」",
+        "example": {
+          "en": "A flock of starlings flew across the sky.",
+          "ja": "ムクドリの群れが空を横切って飛んだ。"
+        },
+        "note": "古英語 stærling＜stær「ムクドリ」＋-ling（Etymonline・Oxford で確認済み）。stær は「星」ではない。綴りは starling（æ→a）のため例外扱い。"
+      },
+      {
+        "word": "suckling",
+        "meaning": "乳飲み子",
+        "parts": [
+          {
+            "t": "suck",
+            "g": "吸う"
+          },
+          {
+            "t": "-ling",
+            "g": "〜の子"
+          }
+        ],
+        "how": "「乳を吸う子」→「乳飲み子」",
+        "example": {
+          "en": "The mother held the suckling child.",
+          "ja": "母親は乳飲み子を抱いていた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "youngling",
+        "meaning": "若者・幼い生き物",
+        "parts": [
+          {
+            "t": "young",
+            "g": "若い"
+          },
+          {
+            "t": "-ling",
+            "g": "〜の者"
+          }
+        ],
+        "how": "「若い者」→「幼い生き物」",
+        "example": {
+          "en": "The elder taught the younglings.",
+          "ja": "長老は若者たちに教えた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "stripling",
+        "meaning": "若造・青年",
+        "parts": [
+          {
+            "t": "strip",
+            "g": "細長いもの"
+          },
+          {
+            "t": "-ling",
+            "g": "小さい〜"
+          }
+        ],
+        "how": "「ひょろ長い若者」→「青年」",
+        "example": {
+          "en": "He was just a stripling when he left home.",
+          "ja": "彼は家を出たときまだ若造だった。"
+        },
+        "note": "分解が不確か：細長い枝（strip）のように成長途中の若者を指す比喩とされる"
+      }
+    ]
+  },
+  {
+    "suffix": "oid",
+    "video": [
+      {
+        "word": "asteroid",
+        "meaning": "小惑星",
+        "parts": [
+          {
+            "t": "aster",
+            "g": "星（ギリシャ語）"
+          },
+          {
+            "t": "-oid",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「星のようなもの」→「小惑星」",
+        "example": {
+          "en": "An asteroid passed near the Earth.",
+          "ja": "小惑星が地球の近くを通過した。"
+        },
+        "note": ""
+      },
+      {
+        "word": "humanoid",
+        "meaning": "人間型のロボット（人間に似たもの）",
+        "parts": [
+          {
+            "t": "human",
+            "g": "人間"
+          },
+          {
+            "t": "-oid",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「人間のようなもの」→「人間型のロボット」",
+        "example": {
+          "en": "Scientists built a humanoid robot.",
+          "ja": "科学者たちは人間型ロボットを作った。"
+        },
+        "note": ""
+      },
+      {
+        "word": "android",
+        "meaning": "アンドロイド（人造人間）",
+        "parts": [
+          {
+            "t": "andr",
+            "g": "人間・男性（ギリシャ語）"
+          },
+          {
+            "t": "-oid",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「人間のようなもの」→「人造人間」",
+        "example": {
+          "en": "The movie features a friendly android.",
+          "ja": "その映画には友好的なアンドロイドが登場する。"
+        },
+        "note": "条件付き：カタカナ語として定着しているが、英検準1級テキストでの掲載は限定的。Etymonline・Merriam-Webster で確認済み：ギリシャ語 andr-「人間・男性」＋-oid。"
+      }
+    ],
+    "added": [
+      {
+        "word": "celluloid",
+        "meaning": "セルロイド",
+        "parts": [
+          {
+            "t": "cellul",
+            "g": "セルロース"
+          },
+          {
+            "t": "-oid",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「セルロースに似た物質」→「セルロイド」",
+        "example": {
+          "en": "Old movies were recorded on celluloid.",
+          "ja": "昔の映画はセルロイドフィルムに記録された。"
+        },
+        "note": "元は商標名（1870年代）だが現在は一般名詞。Etymonline で確認済み：cellulose＋-oid。"
+      },
+      {
+        "word": "cuboid",
+        "meaning": "直方体",
+        "parts": [
+          {
+            "t": "cub",
+            "g": "立方体"
+          },
+          {
+            "t": "-oid",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「立方体のような形」→「直方体」",
+        "example": {
+          "en": "A brick is shaped like a cuboid.",
+          "ja": "レンガは直方体の形をしている。"
+        },
+        "note": ""
+      },
+      {
+        "word": "spheroid",
+        "meaning": "回転楕円体",
+        "parts": [
+          {
+            "t": "spher",
+            "g": "球"
+          },
+          {
+            "t": "-oid",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「球のような形」→「やや潰れた球体」",
+        "example": {
+          "en": "The Earth is actually a spheroid.",
+          "ja": "地球は実際にはわずかに潰れた球体だ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "trapezoid",
+        "meaning": "台形",
+        "parts": [
+          {
+            "t": "trapez",
+            "g": "テーブル（ギリシャ語 trapeza）"
+          },
+          {
+            "t": "-oid",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「テーブルのような形」→「台形」",
+        "example": {
+          "en": "Draw a trapezoid on the paper.",
+          "ja": "紙に台形を描きなさい。"
+        },
+        "note": "Etymonline で確認済み：ギリシャ語 trapeza「テーブル」＋-oeides「〜のような」。"
+      },
+      {
+        "word": "ovoid",
+        "meaning": "卵形の",
+        "parts": [
+          {
+            "t": "ov",
+            "g": "卵（ラテン語）"
+          },
+          {
+            "t": "-oid",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「卵のような形」→「卵形の」",
+        "example": {
+          "en": "The stone has an ovoid shape.",
+          "ja": "その石は卵形をしている。"
+        },
+        "note": ""
+      },
+      {
+        "word": "cycloid",
+        "meaning": "サイクロイド（曲線）",
+        "parts": [
+          {
+            "t": "cycl",
+            "g": "円・車輪"
+          },
+          {
+            "t": "-oid",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「車輪が描くような曲線」→「サイクロイド」",
+        "example": {
+          "en": "A rolling wheel traces a cycloid.",
+          "ja": "転がる車輪はサイクロイドを描く。"
+        },
+        "note": ""
+      },
+      {
+        "word": "conoid",
+        "meaning": "円錐状の",
+        "parts": [
+          {
+            "t": "con",
+            "g": "円錐"
+          },
+          {
+            "t": "-oid",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「円錐のような」→「円錐状の」",
+        "example": {
+          "en": "The shell is roughly conoid.",
+          "ja": "その貝殻は大体円錐状だ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "metalloid",
+        "meaning": "半金属",
+        "parts": [
+          {
+            "t": "metall",
+            "g": "金属"
+          },
+          {
+            "t": "-oid",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「金属のような性質を持つもの」→「半金属」",
+        "example": {
+          "en": "Silicon is a common metalloid.",
+          "ja": "ケイ素は一般的な半金属である。"
+        },
+        "note": ""
+      },
+      {
+        "word": "alkaloid",
+        "meaning": "アルカロイド",
+        "parts": [
+          {
+            "t": "alkal",
+            "g": "アルカリ"
+          },
+          {
+            "t": "-oid",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「アルカリのような物質」→「アルカロイド」",
+        "example": {
+          "en": "Caffeine is a natural alkaloid.",
+          "ja": "カフェインは天然のアルカロイドである。"
+        },
+        "note": "絵にしにくい：化学物質のため分子や葉の記号で表す必要がある"
+      },
+      {
+        "word": "steroid",
+        "meaning": "ステロイド",
+        "parts": [
+          {
+            "t": "ster",
+            "g": "ステロール"
+          },
+          {
+            "t": "-oid",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「ステロールに似た化合物」→「ステロイド」",
+        "example": {
+          "en": "The doctor prescribed a steroid cream.",
+          "ja": "医師はステロイド軟膏を処方した。"
+        },
+        "note": ""
+      },
+      {
+        "word": "thyroid",
+        "meaning": "甲状腺",
+        "parts": [
+          {
+            "t": "thyr",
+            "g": "盾（ギリシャ語）"
+          },
+          {
+            "t": "-oid",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「盾のような形のもの」→「甲状腺」",
+        "example": {
+          "en": "The thyroid is located in the neck.",
+          "ja": "甲状腺は首にある。"
+        },
+        "note": ""
+      },
+      {
+        "word": "adenoid",
+        "meaning": "アデノイド（咽頭扁桃）",
+        "parts": [
+          {
+            "t": "aden",
+            "g": "腺（ギリシャ語）"
+          },
+          {
+            "t": "-oid",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「腺のような組織」→「咽頭扁桃」",
+        "example": {
+          "en": "Enlarged adenoids can block breathing.",
+          "ja": "肥大したアデノイドは呼吸を妨げることがある。"
+        },
+        "note": ""
+      },
+      {
+        "word": "tabloid",
+        "meaning": "タブロイド紙",
+        "parts": [
+          {
+            "t": "tabl",
+            "g": "錠剤（tablet）"
+          },
+          {
+            "t": "-oid",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「錠剤に似たもの」→「タブロイド紙」",
+        "example": {
+          "en": "I read the news in a tabloid.",
+          "ja": "私はタブロイド紙でそのニュースを読んだ。"
+        },
+        "note": "元は1884年の圧縮錠剤の商標名（tablet＋-oid）。Etymonline で確認済み。"
+      },
+      {
+        "word": "polaroid",
+        "meaning": "ポラロイド（インスタント写真）",
+        "parts": [
+          {
+            "t": "polar",
+            "g": "偏光の"
+          },
+          {
+            "t": "-oid",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「偏光板のようなもの」→「ポラロイド」",
+        "example": {
+          "en": "She took a Polaroid of her friends.",
+          "ja": "彼女は友人たちのポラロイド写真を撮った。"
+        },
+        "note": "元は商標名（1936年、polarize＋-oid）。Etymonline で確認済み。現在は一般名詞（インスタント写真）として使われる。"
+      },
+      {
+        "word": "paranoid",
+        "meaning": "被害妄想の",
+        "parts": [
+          {
+            "t": "paran",
+            "g": "偏執病"
+          },
+          {
+            "t": "-oid",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「偏執病のような」→「被害妄想の」",
+        "example": {
+          "en": "He became paranoid about security.",
+          "ja": "彼は安全面について被害妄想的になった。"
+        },
+        "note": "絵にしにくい：心理状態のため吹き出しや視線の記号が必要"
+      },
+      {
+        "word": "factoid",
+        "meaning": "本当らしく思われている誤報",
+        "parts": [
+          {
+            "t": "fact",
+            "g": "事実"
+          },
+          {
+            "t": "-oid",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「事実のようなもの」→「事実めいた情報」",
+        "example": {
+          "en": "The article is full of useless factoids.",
+          "ja": "その記事は役に立たない豆知識だらけだ。"
+        },
+        "note": "絵にしにくい：概念的"
+      },
+      {
+        "word": "petaloid",
+        "meaning": "花びらのような",
+        "parts": [
+          {
+            "t": "petal",
+            "g": "花びら"
+          },
+          {
+            "t": "-oid",
+            "g": "〜のような"
+          }
+        ],
+        "how": "「花びらのような」→「花弁状の」",
+        "example": {
+          "en": "The plant has bright petaloid leaves.",
+          "ja": "その植物は鮮やかな花びらのような葉を持つ。"
+        },
+        "note": ""
+      }
+    ]
+  },
+  {
+    "suffix": "wise",
+    "video": [
+      {
+        "word": "clockwise",
+        "meaning": "時計回りに",
+        "parts": [
+          {
+            "t": "clock",
+            "g": "時計"
+          },
+          {
+            "t": "-wise",
+            "g": "〜の方向に"
+          }
+        ],
+        "how": "「時計の針の方向に」→「時計回りに」",
+        "example": {
+          "en": "Turn the knob clockwise.",
+          "ja": "つまみを時計回りに回しなさい。"
+        },
+        "note": ""
+      },
+      {
+        "word": "otherwise",
+        "meaning": "そうでなければ",
+        "parts": [
+          {
+            "t": "other",
+            "g": "別の"
+          },
+          {
+            "t": "-wise",
+            "g": "〜の点で・方法で"
+          }
+        ],
+        "how": "「別の方法で」→「そうでなければ」",
+        "example": {
+          "en": "Hurry up, otherwise you will be late.",
+          "ja": "急ぎなさい、さもなければ遅刻するよ。"
+        },
+        "note": "絵にしにくい：分岐する矢印で表現する"
+      },
+      {
+        "word": "likewise",
+        "meaning": "同様に",
+        "parts": [
+          {
+            "t": "like",
+            "g": "同じ"
+          },
+          {
+            "t": "-wise",
+            "g": "〜の点で・方法で"
+          }
+        ],
+        "how": "「同じ方法で」→「同様に」",
+        "example": {
+          "en": "She waved, and I did likewise.",
+          "ja": "彼女は手を振り、私も同様にした。"
+        },
+        "note": "絵にしにくい：イコール記号や同じ動作の並びで表現する"
+      }
+    ],
+    "added": [
+      {
+        "word": "anticlockwise",
+        "meaning": "反時計回りに（主に英）",
+        "parts": [
+          {
+            "t": "anti",
+            "g": "反対の"
+          },
+          {
+            "t": "clock",
+            "g": "時計"
+          },
+          {
+            "t": "-wise",
+            "g": "〜の方向に"
+          }
+        ],
+        "how": "「時計の反対方向に」→「反時計回りに」",
+        "example": {
+          "en": "Stir the soup anticlockwise.",
+          "ja": "スープを反時計回りにかき混ぜなさい。"
+        },
+        "note": "counterclockwise と同義（既存 data.json の counter- パックに収録済みのため本パックでは不採用）。"
+      },
+      {
+        "word": "lengthwise",
+        "meaning": "縦に・長さの方向に",
+        "parts": [
+          {
+            "t": "length",
+            "g": "長さ"
+          },
+          {
+            "t": "-wise",
+            "g": "〜の方向に"
+          }
+        ],
+        "how": "「長さの方向に」→「縦に」",
+        "example": {
+          "en": "Cut the carrot lengthwise.",
+          "ja": "ニンジンを縦に切りなさい。"
+        },
+        "note": ""
+      },
+      {
+        "word": "crosswise",
+        "meaning": "横に・交差して",
+        "parts": [
+          {
+            "t": "cross",
+            "g": "交差する"
+          },
+          {
+            "t": "-wise",
+            "g": "〜の方向に"
+          }
+        ],
+        "how": "「交差する方向に」→「横に・斜めに」",
+        "example": {
+          "en": "Slice the bread crosswise.",
+          "ja": "パンを横にスライスしなさい。"
+        },
+        "note": ""
+      },
+      {
+        "word": "sidewise",
+        "meaning": "横向きに",
+        "parts": [
+          {
+            "t": "side",
+            "g": "横"
+          },
+          {
+            "t": "-wise",
+            "g": "〜の方向に"
+          }
+        ],
+        "how": "「横の方向に」→「横向きに」",
+        "example": {
+          "en": "He glanced sidewise at me.",
+          "ja": "彼は私を横目で見た。"
+        },
+        "note": ""
+      },
+      {
+        "word": "edgewise",
+        "meaning": "横向きに・端から",
+        "parts": [
+          {
+            "t": "edge",
+            "g": "端・縁"
+          },
+          {
+            "t": "-wise",
+            "g": "〜の方向に"
+          }
+        ],
+        "how": "「端の方向に」→「縦向き・横向きに」",
+        "example": {
+          "en": "Put the book in the box edgewise.",
+          "ja": "本を箱に立てて（端を下にして）入れなさい。"
+        },
+        "note": ""
+      },
+      {
+        "word": "stepwise",
+        "meaning": "段階的に",
+        "parts": [
+          {
+            "t": "step",
+            "g": "段階"
+          },
+          {
+            "t": "-wise",
+            "g": "〜の方法で"
+          }
+        ],
+        "how": "「段階を踏む方法で」→「段階的に」",
+        "example": {
+          "en": "We solved the problem stepwise.",
+          "ja": "私たちはその問題を段階的に解決した。"
+        },
+        "note": ""
+      },
+      {
+        "word": "pairwise",
+        "meaning": "ペアごとに",
+        "parts": [
+          {
+            "t": "pair",
+            "g": "組"
+          },
+          {
+            "t": "-wise",
+            "g": "〜の方法で"
+          }
+        ],
+        "how": "「組ごとの方法で」→「ペアごとに」",
+        "example": {
+          "en": "Compare the items pairwise.",
+          "ja": "項目をペアごとに比較しなさい。"
+        },
+        "note": ""
+      },
+      {
+        "word": "piecewise",
+        "meaning": "少しずつ・断片的に",
+        "parts": [
+          {
+            "t": "piece",
+            "g": "かけら"
+          },
+          {
+            "t": "-wise",
+            "g": "〜の方法で"
+          }
+        ],
+        "how": "「かけらごとの方法で」→「少しずつ」",
+        "example": {
+          "en": "The work was done piecewise.",
+          "ja": "その作業は少しずつ行われた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "coastwise",
+        "meaning": "海岸に沿って",
+        "parts": [
+          {
+            "t": "coast",
+            "g": "海岸"
+          },
+          {
+            "t": "-wise",
+            "g": "〜の方向に"
+          }
+        ],
+        "how": "「海岸の方向に」→「海岸に沿って」",
+        "example": {
+          "en": "The ship sailed coastwise.",
+          "ja": "その船は海岸に沿って航行した。"
+        },
+        "note": ""
+      },
+      {
+        "word": "slantwise",
+        "meaning": "斜めに",
+        "parts": [
+          {
+            "t": "slant",
+            "g": "傾き"
+          },
+          {
+            "t": "-wise",
+            "g": "〜の方向に"
+          }
+        ],
+        "how": "「傾いた方向に」→「斜めに」",
+        "example": {
+          "en": "Rain fell slantwise in the wind.",
+          "ja": "風が吹いて雨が斜めに降った。"
+        },
+        "note": ""
+      },
+      {
+        "word": "weatherwise",
+        "meaning": "天気の点では",
+        "parts": [
+          {
+            "t": "weather",
+            "g": "天気"
+          },
+          {
+            "t": "-wise",
+            "g": "〜の点で"
+          }
+        ],
+        "how": "「天気の点では」→「天候に関して」",
+        "example": {
+          "en": "Weatherwise, it was a great trip.",
+          "ja": "天気の面では、素晴らしい旅行だった。"
+        },
+        "note": ""
+      },
+      {
+        "word": "timewise",
+        "meaning": "時間の点では",
+        "parts": [
+          {
+            "t": "time",
+            "g": "時間"
+          },
+          {
+            "t": "-wise",
+            "g": "〜の点で"
+          }
+        ],
+        "how": "「時間の点では」→「時間に関して」",
+        "example": {
+          "en": "Timewise, we are right on schedule.",
+          "ja": "時間的には、予定通りだ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "moneywise",
+        "meaning": "お金の面では",
+        "parts": [
+          {
+            "t": "money",
+            "g": "お金"
+          },
+          {
+            "t": "-wise",
+            "g": "〜の点で"
+          }
+        ],
+        "how": "「お金の点では」→「金銭面で」",
+        "example": {
+          "en": "Moneywise, it is a good deal.",
+          "ja": "お金の面では、お買い得だ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "pricewise",
+        "meaning": "価格の面では",
+        "parts": [
+          {
+            "t": "price",
+            "g": "価格"
+          },
+          {
+            "t": "-wise",
+            "g": "〜の点で"
+          }
+        ],
+        "how": "「価格の点では」→「価格に関して」",
+        "example": {
+          "en": "Pricewise, this model is cheaper.",
+          "ja": "価格の面では、このモデルの方が安い。"
+        },
+        "note": ""
+      },
+      {
+        "word": "healthwise",
+        "meaning": "健康の面では",
+        "parts": [
+          {
+            "t": "health",
+            "g": "健康"
+          },
+          {
+            "t": "-wise",
+            "g": "〜の点で"
+          }
+        ],
+        "how": "「健康の点では」→「健康に関して」",
+        "example": {
+          "en": "Healthwise, he is doing much better.",
+          "ja": "健康面では、彼はかなり良くなっている。"
+        },
+        "note": ""
+      },
+      {
+        "word": "careerwise",
+        "meaning": "キャリアの面では",
+        "parts": [
+          {
+            "t": "career",
+            "g": "経歴・仕事"
+          },
+          {
+            "t": "-wise",
+            "g": "〜の点で"
+          }
+        ],
+        "how": "「キャリアの点では」→「仕事に関して」",
+        "example": {
+          "en": "Careerwise, moving to Tokyo was wise.",
+          "ja": "キャリアの面では、東京への移住は賢明だった。"
+        },
+        "note": "絵にしにくい：グラフや階段などの記号が必要"
+      },
+      {
+        "word": "businesswise",
+        "meaning": "ビジネスの面では",
+        "parts": [
+          {
+            "t": "business",
+            "g": "事業・仕事"
+          },
+          {
+            "t": "-wise",
+            "g": "〜の点で"
+          }
+        ],
+        "how": "「ビジネスの点では」→「事業に関して」",
+        "example": {
+          "en": "Businesswise, this year was successful.",
+          "ja": "事業の面では、今年は成功だった。"
+        },
+        "note": "絵にしにくい：抽象的"
+      },
+      {
+        "word": "budgetwise",
+        "meaning": "予算の面では",
+        "parts": [
+          {
+            "t": "budget",
+            "g": "予算"
+          },
+          {
+            "t": "-wise",
+            "g": "〜の点で"
+          }
+        ],
+        "how": "「予算の点では」→「予算に関して」",
+        "example": {
+          "en": "Budgetwise, we cannot afford a new car.",
+          "ja": "予算の面では、新しい車は買えない。"
+        },
+        "note": ""
+      },
+      {
+        "word": "contrariwise",
+        "meaning": "それとは逆に",
+        "parts": [
+          {
+            "t": "contrari",
+            "g": "反対の"
+          },
+          {
+            "t": "-wise",
+            "g": "〜の方法で"
+          }
+        ],
+        "how": "「反対の方法で」→「それとは逆に」",
+        "example": {
+          "en": "Contrariwise, he decided to stay.",
+          "ja": "それとは逆に、彼は残ることに決めた。"
+        },
+        "note": "絵にしにくい：逆向きの矢印で表す必要がある"
+      }
+    ]
+  }
+]

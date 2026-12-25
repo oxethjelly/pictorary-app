@@ -1,0 +1,1997 @@
+[
+  {
+    "suffix": "ian",
+    "video": [
+      {
+        "word": "musician",
+        "meaning": "音楽家",
+        "parts": [
+          {
+            "t": "music",
+            "g": "音楽"
+          },
+          {
+            "t": "-ian",
+            "g": "〜の人"
+          }
+        ],
+        "how": "「音楽の人」→「音楽家」",
+        "example": {
+          "en": "She is a talented musician.",
+          "ja": "彼女は才能ある音楽家だ。"
+        },
+        "note": "条件付き（辞書で準2級プラス配当を厳密確認できないため）"
+      },
+      {
+        "word": "politician",
+        "meaning": "政治家",
+        "parts": [
+          {
+            "t": "politic",
+            "g": "政治"
+          },
+          {
+            "t": "-ian",
+            "g": "〜の人"
+          }
+        ],
+        "how": "「政治の人」→「政治家」",
+        "example": {
+          "en": "The politician gave a speech.",
+          "ja": "その政治家は演説をした。"
+        },
+        "note": "条件付き（辞書で準2級プラス配当を厳密確認できないため）"
+      },
+      {
+        "word": "historian",
+        "meaning": "歴史家",
+        "parts": [
+          {
+            "t": "histori-",
+            "g": "歴史"
+          },
+          {
+            "t": "-an",
+            "g": "〜の人"
+          }
+        ],
+        "how": "「歴史の人」→「歴史家」",
+        "example": {
+          "en": "A historian studied the letters.",
+          "ja": "歴史家がその手紙を調べた。"
+        },
+        "note": "history の y が i に変わる結合形（histori- + -an）。 コーディネーター決定：-arian パックの video 語 librarian と重複するため、librarian を -ian video から外し、added から historian を video へ昇格（Batch 2・Batch 4 の video 差し替え前例）。historian は CEFR-J B1。条件付き（辞書で準2級プラス配当を厳密確認できないため）。"
+      }
+    ],
+    "added": [
+      {
+        "word": "American",
+        "meaning": "アメリカ人",
+        "parts": [
+          {
+            "t": "Americ-",
+            "g": "アメリカ"
+          },
+          {
+            "t": "-an",
+            "g": "〜の人"
+          }
+        ],
+        "how": "「アメリカの人」→「アメリカ人」",
+        "example": {
+          "en": "He is an American citizen.",
+          "ja": "彼はアメリカ市民だ。"
+        },
+        "note": "語末の母音が脱落する結合形（Americ- + -an）。"
+      },
+      {
+        "word": "Canadian",
+        "meaning": "カナダ人",
+        "parts": [
+          {
+            "t": "Canad-",
+            "g": "カナダ"
+          },
+          {
+            "t": "-ian",
+            "g": "〜の人"
+          }
+        ],
+        "how": "「カナダの人」→「カナダ人」",
+        "example": {
+          "en": "Canadian winters are cold.",
+          "ja": "カナダの冬は寒い。"
+        },
+        "note": "語末の母音が脱落する結合形（Canad- + -ian）。"
+      },
+      {
+        "word": "Italian",
+        "meaning": "イタリア人",
+        "parts": [
+          {
+            "t": "Itali-",
+            "g": "イタリア"
+          },
+          {
+            "t": "-an",
+            "g": "〜の人"
+          }
+        ],
+        "how": "「イタリアの人」→「イタリア人」",
+        "example": {
+          "en": "She loves Italian food.",
+          "ja": "彼女はイタリア料理が好きだ。"
+        },
+        "note": "Italy の y が i に変わる結合形（Itali- + -an）。"
+      },
+      {
+        "word": "Asian",
+        "meaning": "アジア人",
+        "parts": [
+          {
+            "t": "Asi-",
+            "g": "アジア"
+          },
+          {
+            "t": "-an",
+            "g": "〜の人"
+          }
+        ],
+        "how": "「アジアの人」→「アジア人」",
+        "example": {
+          "en": "Tokyo is a major Asian city.",
+          "ja": "東京はアジアの主要都市だ。"
+        },
+        "note": "語末の母音が脱落する結合形（Asi- + -an）。"
+      },
+      {
+        "word": "European",
+        "meaning": "ヨーロッパ人",
+        "parts": [
+          {
+            "t": "Europ-",
+            "g": "ヨーロッパ"
+          },
+          {
+            "t": "-ean",
+            "g": "〜の人"
+          }
+        ],
+        "how": "「ヨーロッパの人」→「ヨーロッパ人」",
+        "example": {
+          "en": "European trains are fast.",
+          "ja": "ヨーロッパの列車は速い。"
+        },
+        "note": "語末の e が脱落し -ean がつく結合形（Europ- + -ean）。"
+      },
+      {
+        "word": "Australian",
+        "meaning": "オーストラリア人",
+        "parts": [
+          {
+            "t": "Australi-",
+            "g": "オーストラリア"
+          },
+          {
+            "t": "-an",
+            "g": "〜の人"
+          }
+        ],
+        "how": "「オーストラリアの人」→「オーストラリア人」",
+        "example": {
+          "en": "An Australian surfer won.",
+          "ja": "オーストラリア人のサーファーが勝った。"
+        },
+        "note": "語末の母音が脱落する結合形（Australi- + -an）。"
+      },
+      {
+        "word": "African",
+        "meaning": "アフリカ人",
+        "parts": [
+          {
+            "t": "Afric-",
+            "g": "アフリカ"
+          },
+          {
+            "t": "-an",
+            "g": "〜の人"
+          }
+        ],
+        "how": "「アフリカの人」→「アフリカ人」",
+        "example": {
+          "en": "African wildlife is diverse.",
+          "ja": "アフリカの野生生物は多様だ。"
+        },
+        "note": "語末の母音が脱落する結合形（Afric- + -an）。"
+      },
+      {
+        "word": "Brazilian",
+        "meaning": "ブラジル人",
+        "parts": [
+          {
+            "t": "Brazil",
+            "g": "ブラジル"
+          },
+          {
+            "t": "-ian",
+            "g": "〜の人"
+          }
+        ],
+        "how": "「ブラジルの人」→「ブラジル人」",
+        "example": {
+          "en": "Brazilian music is lively.",
+          "ja": "ブラジル音楽は活気がある。"
+        },
+        "note": ""
+      },
+      {
+        "word": "Indian",
+        "meaning": "インド人",
+        "parts": [
+          {
+            "t": "Indi-",
+            "g": "インド"
+          },
+          {
+            "t": "-an",
+            "g": "〜の人"
+          }
+        ],
+        "how": "「インドの人」→「インド人」",
+        "example": {
+          "en": "Indian spices are fragrant.",
+          "ja": "インドのスパイスは香り高い。"
+        },
+        "note": "語末の母音が脱落する結合形（Indi- + -an）。"
+      },
+      {
+        "word": "Korean",
+        "meaning": "韓国人",
+        "parts": [
+          {
+            "t": "Kore-",
+            "g": "韓国"
+          },
+          {
+            "t": "-an",
+            "g": "〜の人"
+          }
+        ],
+        "how": "「韓国の人」→「韓国人」",
+        "example": {
+          "en": "She speaks Korean fluently.",
+          "ja": "彼女は韓国語を流暢に話す。"
+        },
+        "note": "語末の母音が脱落する結合形（Kore- + -an）。"
+      },
+      {
+        "word": "Russian",
+        "meaning": "ロシア人",
+        "parts": [
+          {
+            "t": "Russi-",
+            "g": "ロシア"
+          },
+          {
+            "t": "-an",
+            "g": "〜の人"
+          }
+        ],
+        "how": "「ロシアの人」→「ロシア人」",
+        "example": {
+          "en": "Russian chess players are strong.",
+          "ja": "ロシアのチェス選手は強い。"
+        },
+        "note": "語末の母音が脱落する結合形（Russi- + -an）。"
+      },
+      {
+        "word": "physician",
+        "meaning": "内科医",
+        "parts": [
+          {
+            "t": "physic",
+            "g": "医学・薬"
+          },
+          {
+            "t": "-ian",
+            "g": "〜の人"
+          }
+        ],
+        "how": "「医学の人」→「内科医」",
+        "example": {
+          "en": "Consult a physician for diagnosis.",
+          "ja": "診断は内科医に相談しなさい。"
+        },
+        "note": ""
+      },
+      {
+        "word": "magician",
+        "meaning": "手品師",
+        "parts": [
+          {
+            "t": "magic",
+            "g": "魔法・手品"
+          },
+          {
+            "t": "-ian",
+            "g": "〜の人"
+          }
+        ],
+        "how": "「手品の人」→「手品師」",
+        "example": {
+          "en": "The magician pulled out a rabbit.",
+          "ja": "手品師はウサギを取り出した。"
+        },
+        "note": ""
+      },
+      {
+        "word": "comedian",
+        "meaning": "コメディアン",
+        "parts": [
+          {
+            "t": "comedi-",
+            "g": "喜劇"
+          },
+          {
+            "t": "-an",
+            "g": "〜の人"
+          }
+        ],
+        "how": "「喜劇の人」→「コメディアン」",
+        "example": {
+          "en": "The comedian made everyone laugh.",
+          "ja": "そのコメディアンはみんなを笑わせた。"
+        },
+        "note": "comedy の y が i に変わる結合形（comedi- + -an）。"
+      },
+      {
+        "word": "mathematician",
+        "meaning": "数学者",
+        "parts": [
+          {
+            "t": "mathematic-",
+            "g": "数学"
+          },
+          {
+            "t": "-ian",
+            "g": "〜の人"
+          }
+        ],
+        "how": "「数学の人」→「数学者」",
+        "example": {
+          "en": "She is a brilliant mathematician.",
+          "ja": "彼女は優秀な数学者だ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "electrician",
+        "meaning": "電気技師",
+        "parts": [
+          {
+            "t": "electric",
+            "g": "電気"
+          },
+          {
+            "t": "-ian",
+            "g": "〜の人"
+          }
+        ],
+        "how": "「電気の人」→「電気技師」",
+        "example": {
+          "en": "Call an electrician to fix the outlet.",
+          "ja": "コンセント修理に電気技師を呼んで。"
+        },
+        "note": ""
+      },
+      {
+        "word": "technician",
+        "meaning": "技術者",
+        "parts": [
+          {
+            "t": "technic",
+            "g": "技術"
+          },
+          {
+            "t": "-ian",
+            "g": "〜の人"
+          }
+        ],
+        "how": "「技術の人」→「技術者」",
+        "example": {
+          "en": "A lab technician checked the sample.",
+          "ja": "検査技師がサンプルを確認した。"
+        },
+        "note": ""
+      },
+      {
+        "word": "veterinarian",
+        "meaning": "獣医",
+        "parts": [
+          {
+            "t": "veterinari-",
+            "g": "獣医学"
+          },
+          {
+            "t": "-an",
+            "g": "〜の人"
+          }
+        ],
+        "how": "「獣医学の人」→「獣医」",
+        "example": {
+          "en": "The veterinarian vaccinated the puppy.",
+          "ja": "獣医が子犬に予防接種をした。"
+        },
+        "note": "veterinary の y が i に変わる結合形（veterinari- + -an）。"
+      },
+      {
+        "word": "guardian",
+        "meaning": "保護者",
+        "parts": [
+          {
+            "t": "guard",
+            "g": "守る"
+          },
+          {
+            "t": "-ian",
+            "g": "〜の人"
+          }
+        ],
+        "how": "「守る人」→「保護者」",
+        "example": {
+          "en": "A parent or legal guardian must sign.",
+          "ja": "親または法定保護者が署名する必要がある。"
+        },
+        "note": ""
+      }
+    ]
+  },
+  {
+    "suffix": "ure",
+    "video": [
+      {
+        "word": "adventure",
+        "meaning": "冒険",
+        "parts": [
+          {
+            "t": "advent",
+            "g": "到来"
+          },
+          {
+            "t": "-ure",
+            "g": "〜すること・結果"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "They went on a mountain adventure.",
+          "ja": "彼らは山の冒険に出かけた。"
+        },
+        "note": "条件付き（辞書で準2級プラス配当を厳密確認できないため；追加候補は未確認のため1語のまま）"
+      }
+    ],
+    "added": [
+      {
+        "word": "picture",
+        "meaning": "絵",
+        "parts": [
+          {
+            "t": "pict-",
+            "g": "描く"
+          },
+          {
+            "t": "-ure",
+            "g": "〜の結果"
+          }
+        ],
+        "how": "「描いた結果」→「絵」",
+        "example": {
+          "en": "Draw a picture of a tree.",
+          "ja": "木の絵を描きなさい。"
+        },
+        "note": ""
+      },
+      {
+        "word": "nature",
+        "meaning": "自然",
+        "parts": [
+          {
+            "t": "nat-",
+            "g": "生まれる"
+          },
+          {
+            "t": "-ure",
+            "g": "〜の性質"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "We love walking in nature.",
+          "ja": "私たちは自然の中を歩くのが好きだ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "future",
+        "meaning": "未来",
+        "parts": [
+          {
+            "t": "fut-",
+            "g": "なる・来る"
+          },
+          {
+            "t": "-ure",
+            "g": "〜の状態"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Plan ahead for the future.",
+          "ja": "未来のために前もって計画しよう。"
+        },
+        "note": ""
+      },
+      {
+        "word": "culture",
+        "meaning": "文化",
+        "parts": [
+          {
+            "t": "cult-",
+            "g": "耕す"
+          },
+          {
+            "t": "-ure",
+            "g": "〜すること・結果"
+          }
+        ],
+        "how": "「耕すこと」→「文化」",
+        "example": {
+          "en": "Tea is part of Japanese culture.",
+          "ja": "お茶は日本文化の一部だ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "failure",
+        "meaning": "失敗",
+        "parts": [
+          {
+            "t": "fail",
+            "g": "失敗する"
+          },
+          {
+            "t": "-ure",
+            "g": "〜すること・結果"
+          }
+        ],
+        "how": "「失敗すること」→「失敗」",
+        "example": {
+          "en": "Learn from every failure.",
+          "ja": "すべての失敗から学びなさい。"
+        },
+        "note": "抽象的でピクトグラム化しにくい"
+      },
+      {
+        "word": "pleasure",
+        "meaning": "喜び",
+        "parts": [
+          {
+            "t": "pleas-",
+            "g": "喜ばせる"
+          },
+          {
+            "t": "-ure",
+            "g": "〜の状態"
+          }
+        ],
+        "how": "「喜ぶ状態」→「喜び」",
+        "example": {
+          "en": "It was a pleasure meeting you.",
+          "ja": "お会いできてうれしかったです。"
+        },
+        "note": "抽象的でピクトグラム化しにくい"
+      },
+      {
+        "word": "pressure",
+        "meaning": "圧力",
+        "parts": [
+          {
+            "t": "press",
+            "g": "押す"
+          },
+          {
+            "t": "-ure",
+            "g": "〜すること・結果"
+          }
+        ],
+        "how": "「押すこと」→「圧力」",
+        "example": {
+          "en": "Check the tire pressure.",
+          "ja": "タイヤの空気圧を確認しなさい。"
+        },
+        "note": ""
+      },
+      {
+        "word": "measure",
+        "meaning": "測定",
+        "parts": [
+          {
+            "t": "meas-",
+            "g": "測る"
+          },
+          {
+            "t": "-ure",
+            "g": "〜すること・結果"
+          }
+        ],
+        "how": "「測ること」→「測定」",
+        "example": {
+          "en": "Measure the length with a ruler.",
+          "ja": "定規で長さを測りなさい。"
+        },
+        "note": ""
+      },
+      {
+        "word": "treasure",
+        "meaning": "宝物",
+        "parts": [
+          {
+            "t": "treas-",
+            "g": "宝"
+          },
+          {
+            "t": "-ure",
+            "g": "〜のもの"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Pirates hid the treasure.",
+          "ja": "海賊はその宝物を隠した。"
+        },
+        "note": ""
+      },
+      {
+        "word": "furniture",
+        "meaning": "家具",
+        "parts": [
+          {
+            "t": "furnit-",
+            "g": "備える"
+          },
+          {
+            "t": "-ure",
+            "g": "〜のもの"
+          }
+        ],
+        "how": "「備えるもの」→「家具」",
+        "example": {
+          "en": "They bought new furniture.",
+          "ja": "彼らは新しい家具を買った。"
+        },
+        "note": "furnish の語幹 furnit-（フランス語 fournir 由来）。"
+      },
+      {
+        "word": "departure",
+        "meaning": "出発",
+        "parts": [
+          {
+            "t": "depart",
+            "g": "出発する"
+          },
+          {
+            "t": "-ure",
+            "g": "〜すること"
+          }
+        ],
+        "how": "「出発すること」→「出発」",
+        "example": {
+          "en": "Check the flight departure time.",
+          "ja": "便の出発時刻を確認しなさい。"
+        },
+        "note": ""
+      },
+      {
+        "word": "closure",
+        "meaning": "閉鎖",
+        "parts": [
+          {
+            "t": "clos-",
+            "g": "閉じる"
+          },
+          {
+            "t": "-ure",
+            "g": "〜すること"
+          }
+        ],
+        "how": "「閉じること」→「閉鎖」",
+        "example": {
+          "en": "The road closure lasted all day.",
+          "ja": "道路閉鎖は一日中続いた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "exposure",
+        "meaning": "さらされること",
+        "parts": [
+          {
+            "t": "expos-",
+            "g": "さらす"
+          },
+          {
+            "t": "-ure",
+            "g": "〜すること"
+          }
+        ],
+        "how": "「さらすこと」→「さらされること」",
+        "example": {
+          "en": "Avoid too much sun exposure.",
+          "ja": "日焼けしすぎないようにしなさい。"
+        },
+        "note": ""
+      },
+      {
+        "word": "mixture",
+        "meaning": "混合物",
+        "parts": [
+          {
+            "t": "mix",
+            "g": "混ぜる"
+          },
+          {
+            "t": "-ture",
+            "g": "〜の結果"
+          }
+        ],
+        "how": "「混ぜた結果」→「混合物」",
+        "example": {
+          "en": "Stir the mixture gently.",
+          "ja": "混合物をそっとかき混ぜなさい。"
+        },
+        "note": ""
+      },
+      {
+        "word": "fixture",
+        "meaning": "固定設備",
+        "parts": [
+          {
+            "t": "fix",
+            "g": "固定する"
+          },
+          {
+            "t": "-ture",
+            "g": "〜のもの"
+          }
+        ],
+        "how": "「固定したもの」→「固定設備」",
+        "example": {
+          "en": "Light fixtures hang from the ceiling.",
+          "ja": "照明器具が天井から下がっている。"
+        },
+        "note": ""
+      },
+      {
+        "word": "capture",
+        "meaning": "捕獲",
+        "parts": [
+          {
+            "t": "capt-",
+            "g": "つかむ"
+          },
+          {
+            "t": "-ure",
+            "g": "〜すること"
+          }
+        ],
+        "how": "「つかむこと」→「捕獲」",
+        "example": {
+          "en": "The photo captured the sunset.",
+          "ja": "その写真は夕日を捉えた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "lecture",
+        "meaning": "講義",
+        "parts": [
+          {
+            "t": "lect-",
+            "g": "読む・選ぶ"
+          },
+          {
+            "t": "-ure",
+            "g": "〜すること"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Students took notes during the lecture.",
+          "ja": "学生たちは講義中にメモを取った。"
+        },
+        "note": ""
+      },
+      {
+        "word": "sculpture",
+        "meaning": "彫刻",
+        "parts": [
+          {
+            "t": "sculpt",
+            "g": "彫る"
+          },
+          {
+            "t": "-ure",
+            "g": "〜の結果"
+          }
+        ],
+        "how": "「彫った結果」→「彫刻」",
+        "example": {
+          "en": "A bronze sculpture stood in the park.",
+          "ja": "公園にブロンズの彫刻が立っていた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "architecture",
+        "meaning": "建築",
+        "parts": [
+          {
+            "t": "architect",
+            "g": "建築家"
+          },
+          {
+            "t": "-ure",
+            "g": "〜の分野"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "She studies modern architecture.",
+          "ja": "彼女は現代建築を学んでいる。"
+        },
+        "note": ""
+      },
+      {
+        "word": "signature",
+        "meaning": "署名",
+        "parts": [
+          {
+            "t": "sign",
+            "g": "署名する"
+          },
+          {
+            "t": "-ature",
+            "g": "〜すること・結果"
+          }
+        ],
+        "how": "「署名した結果」→「署名」",
+        "example": {
+          "en": "Please leave your signature here.",
+          "ja": "ここに署名をお願いします。"
+        },
+        "note": ""
+      }
+    ]
+  },
+  {
+    "suffix": "acy",
+    "video": [
+      {
+        "word": "privacy",
+        "meaning": "プライバシー",
+        "parts": [
+          {
+            "t": "priv-",
+            "g": "私的な"
+          },
+          {
+            "t": "-acy",
+            "g": "〜の状態"
+          }
+        ],
+        "how": "「私的な状態」→「プライバシー」",
+        "example": {
+          "en": "Respect people's online privacy.",
+          "ja": "人々のオンライン上のプライバシーを尊重しなさい。"
+        },
+        "note": "条件付き（辞書で準2級プラス配当を厳密確認できないため；抽象的で絵にしにくい）"
+      },
+      {
+        "word": "accuracy",
+        "meaning": "正確さ",
+        "parts": [
+          {
+            "t": "accurac-",
+            "g": "正確な"
+          },
+          {
+            "t": "-y",
+            "g": "〜の状態"
+          }
+        ],
+        "how": "「正確な状態」→「正確さ」",
+        "example": {
+          "en": "Accuracy matters in science.",
+          "ja": "科学では正確さが重要だ。"
+        },
+        "note": "条件付き（辞書で準2級プラス配当を厳密確認できないため；分解は-acy系だが基部境界に注意）"
+      },
+      {
+        "word": "democracy",
+        "meaning": "民主主義",
+        "parts": [
+          {
+            "t": "demo-",
+            "g": "民衆"
+          },
+          {
+            "t": "-cracy",
+            "g": "支配・体制"
+          }
+        ],
+        "how": "「民衆の支配」→「民主主義」",
+        "example": {
+          "en": "Free elections support democracy.",
+          "ja": "自由選挙は民主主義を支える。"
+        },
+        "note": "条件付き（辞書で準2級プラス配当を厳密確認できないため；抽象的で絵にしにくい）"
+      }
+    ],
+    "added": [
+      {
+        "word": "piracy",
+        "meaning": "海賊行為",
+        "parts": [
+          {
+            "t": "pirac-",
+            "g": "海賊"
+          },
+          {
+            "t": "-y",
+            "g": "〜の状態・行為"
+          }
+        ],
+        "how": "「海賊の行為」→「海賊行為」",
+        "example": {
+          "en": "Laws protect against software piracy.",
+          "ja": "法律はソフトウェアの海賊版行為を禁じている。"
+        },
+        "note": ""
+      },
+      {
+        "word": "legacy",
+        "meaning": "遺産",
+        "parts": [
+          {
+            "t": "leg-",
+            "g": "託す・任命する"
+          },
+          {
+            "t": "-acy",
+            "g": "〜のもの"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "She left a lasting legacy.",
+          "ja": "彼女は長く残る遺産を残した。"
+        },
+        "note": "抽象的でピクトグラム化しにくい"
+      },
+      {
+        "word": "diplomacy",
+        "meaning": "外交",
+        "parts": [
+          {
+            "t": "diplomac-",
+            "g": "外交の"
+          },
+          {
+            "t": "-y",
+            "g": "〜の職務・状態"
+          }
+        ],
+        "how": "「外交の状態」→「外交」",
+        "example": {
+          "en": "Diplomacy helped end the dispute.",
+          "ja": "外交が紛争終結に役立った。"
+        },
+        "note": "抽象的でピクトグラム化しにくい。フランス語 diplomatie 由来。"
+      },
+      {
+        "word": "literacy",
+        "meaning": "読み書き能力",
+        "parts": [
+          {
+            "t": "literac-",
+            "g": "読み書きできる"
+          },
+          {
+            "t": "-y",
+            "g": "〜の状態"
+          }
+        ],
+        "how": "「読み書きできる状態」→「読み書き能力」",
+        "example": {
+          "en": "Digital literacy is essential today.",
+          "ja": "今日ではデジタルリテラシーが不可欠だ。"
+        },
+        "note": "抽象的でピクトグラム化しにくい"
+      },
+      {
+        "word": "obstinacy",
+        "meaning": "頑固さ",
+        "parts": [
+          {
+            "t": "obstinac-",
+            "g": "頑固な"
+          },
+          {
+            "t": "-y",
+            "g": "〜の性質"
+          }
+        ],
+        "how": "「頑固な性質」→「頑固さ」",
+        "example": {
+          "en": "His obstinacy delayed the plan.",
+          "ja": "彼の頑固さが計画を遅らせた。"
+        },
+        "note": "抽象的でピクトグラム化しにくい"
+      },
+      {
+        "word": "delicacy",
+        "meaning": "繊細さ",
+        "parts": [
+          {
+            "t": "delicac-",
+            "g": "繊細な"
+          },
+          {
+            "t": "-y",
+            "g": "〜の性質"
+          }
+        ],
+        "how": "「繊細な性質」→「繊細さ」",
+        "example": {
+          "en": "Handle the glass with delicacy.",
+          "ja": "そのガラスは繊細に扱いなさい。"
+        },
+        "note": "抽象的でピクトグラム化しにくい"
+      },
+      {
+        "word": "intimacy",
+        "meaning": "親密さ",
+        "parts": [
+          {
+            "t": "intimac-",
+            "g": "親密な"
+          },
+          {
+            "t": "-y",
+            "g": "〜の状態"
+          }
+        ],
+        "how": "「親密な状態」→「親密さ」",
+        "example": {
+          "en": "Years built intimacy between them.",
+          "ja": "歳月が二人の間に親密さを築いた。"
+        },
+        "note": "抽象的でピクトグラム化しにくい"
+      },
+      {
+        "word": "adequacy",
+        "meaning": "十分さ",
+        "parts": [
+          {
+            "t": "adequac-",
+            "g": "十分な"
+          },
+          {
+            "t": "-y",
+            "g": "〜の状態"
+          }
+        ],
+        "how": "「十分な状態」→「十分さ」",
+        "example": {
+          "en": "They questioned the adequacy of funds.",
+          "ja": "彼らは資金の十分さに疑問を呈した。"
+        },
+        "note": "抽象的でピクトグラム化しにくい"
+      },
+      {
+        "word": "fallacy",
+        "meaning": "誤謬",
+        "parts": [
+          {
+            "t": "fall-",
+            "g": "欺く・誤る"
+          },
+          {
+            "t": "-acy",
+            "g": "〜の状態"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "That argument contains a fallacy.",
+          "ja": "その議論には誤謬が含まれている。"
+        },
+        "note": "抽象的でピクトグラム化しにくい"
+      },
+      {
+        "word": "conspiracy",
+        "meaning": "陰謀",
+        "parts": [
+          {
+            "t": "conspir-",
+            "g": "共謀する"
+          },
+          {
+            "t": "-acy",
+            "g": "〜の行為"
+          }
+        ],
+        "how": "「共謀する行為」→「陰謀」",
+        "example": {
+          "en": "They uncovered a conspiracy.",
+          "ja": "彼らは陰謀を暴いた。"
+        },
+        "note": "抽象的でピクトグラム化しにくい"
+      },
+      {
+        "word": "supremacy",
+        "meaning": "覇権",
+        "parts": [
+          {
+            "t": "suprem-",
+            "g": "最高の"
+          },
+          {
+            "t": "-acy",
+            "g": "〜の状態"
+          }
+        ],
+        "how": "「最高の地位」→「覇権」",
+        "example": {
+          "en": "Teams compete for supremacy.",
+          "ja": "チームは覇権を争う。"
+        },
+        "note": "抽象的でピクトグラム化しにくい"
+      },
+      {
+        "word": "aristocracy",
+        "meaning": "貴族政治",
+        "parts": [
+          {
+            "t": "aristo-",
+            "g": "最良の"
+          },
+          {
+            "t": "-cracy",
+            "g": "支配"
+          }
+        ],
+        "how": "「最良の者の支配」→「貴族政治」",
+        "example": {
+          "en": "Power once belonged to the aristocracy.",
+          "ja": "かつて権力は貴族階級にあった。"
+        },
+        "note": "抽象的でピクトグラム化しにくい"
+      },
+      {
+        "word": "autocracy",
+        "meaning": "専制政治",
+        "parts": [
+          {
+            "t": "auto-",
+            "g": "自己"
+          },
+          {
+            "t": "-cracy",
+            "g": "支配"
+          }
+        ],
+        "how": "「自己の支配」→「専制政治」",
+        "example": {
+          "en": "An autocracy concentrates power.",
+          "ja": "専制政治は権力を集中させる。"
+        },
+        "note": "抽象的でピクトグラム化しにくい"
+      },
+      {
+        "word": "bureaucracy",
+        "meaning": "官僚制",
+        "parts": [
+          {
+            "t": "bureau",
+            "g": "役所"
+          },
+          {
+            "t": "-cracy",
+            "g": "支配"
+          }
+        ],
+        "how": "「役所の支配」→「官僚制」",
+        "example": {
+          "en": "Paperwork slowed the bureaucracy.",
+          "ja": "事務手続きが官僚機構を遅らせた。"
+        },
+        "note": "抽象的でピクトグラム化しにくい"
+      },
+      {
+        "word": "pharmacy",
+        "meaning": "薬局",
+        "parts": [
+          {
+            "t": "pharm-",
+            "g": "薬"
+          },
+          {
+            "t": "-acy",
+            "g": "〜の場所"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Buy bandages at the pharmacy.",
+          "ja": "薬局で包帯を買いなさい。"
+        },
+        "note": ""
+      },
+      {
+        "word": "lunacy",
+        "meaning": "狂気",
+        "parts": [
+          {
+            "t": "lun-",
+            "g": "月"
+          },
+          {
+            "t": "-acy",
+            "g": "〜の状態"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Driving in that storm was lunacy.",
+          "ja": "あの嵐の中を運転するのは狂気だった。"
+        },
+        "note": "抽象的でピクトグラム化しにくい。ラテン語 luna「月」由来（月の影響で気が狂うという古い考え）。"
+      },
+      {
+        "word": "celibacy",
+        "meaning": "独身生活",
+        "parts": [
+          {
+            "t": "celibac-",
+            "g": "独身の"
+          },
+          {
+            "t": "-y",
+            "g": "〜の状態"
+          }
+        ],
+        "how": "「独身の状態」→「独身生活」",
+        "example": {
+          "en": "He chose a life of celibacy.",
+          "ja": "彼は独身生活を選んだ。"
+        },
+        "note": "抽象的でピクトグラム化しにくい"
+      },
+      {
+        "word": "efficacy",
+        "meaning": "効能",
+        "parts": [
+          {
+            "t": "efficac-",
+            "g": "効力のある"
+          },
+          {
+            "t": "-y",
+            "g": "〜の性質"
+          }
+        ],
+        "how": "「効力のある性質」→「効能」",
+        "example": {
+          "en": "Tests confirmed the drug's efficacy.",
+          "ja": "試験でその薬の効能が確認された。"
+        },
+        "note": "抽象的でピクトグラム化しにくい"
+      }
+    ]
+  },
+  {
+    "suffix": "ancy",
+    "video": [
+      {
+        "word": "emergency",
+        "meaning": "緊急事態",
+        "parts": [
+          {
+            "t": "emergenc-",
+            "g": "現れる"
+          },
+          {
+            "t": "-y",
+            "g": "〜の状態"
+          }
+        ],
+        "how": "「現れる状態」→「緊急事態」",
+        "example": {
+          "en": "Call 119 in an emergency.",
+          "ja": "緊急時は119番に電話しなさい。"
+        },
+        "note": "条件付き（辞書で準2級プラス配当を厳密確認できないため）"
+      },
+      {
+        "word": "pregnancy",
+        "meaning": "妊娠",
+        "parts": [
+          {
+            "t": "pregnanc-",
+            "g": "妊娠した"
+          },
+          {
+            "t": "-y",
+            "g": "〜の状態"
+          }
+        ],
+        "how": "「妊娠した状態」→「妊娠」",
+        "example": {
+          "en": "Routine checkups support a healthy pregnancy.",
+          "ja": "定期検診は健康な妊娠を支える。"
+        },
+        "note": "条件付き（辞書で準2級プラス配当を厳密確認できないため）"
+      },
+      {
+        "word": "frequency",
+        "meaning": "頻度",
+        "parts": [
+          {
+            "t": "frequenc-",
+            "g": "頻繁な"
+          },
+          {
+            "t": "-y",
+            "g": "〜の度合い"
+          }
+        ],
+        "how": "「頻繁な度合い」→「頻度」",
+        "example": {
+          "en": "Train frequency increases at rush hour.",
+          "ja": "ラッシュ時は電車の本数が増える。"
+        },
+        "note": "条件付き（辞書で準2級プラス配当を厳密確認できないため；抽象的で絵にしにくい）"
+      }
+    ],
+    "added": [
+      {
+        "word": "vacancy",
+        "meaning": "空室",
+        "parts": [
+          {
+            "t": "vacanc-",
+            "g": "空いている"
+          },
+          {
+            "t": "-y",
+            "g": "〜の状態"
+          }
+        ],
+        "how": "「空いている状態」→「空室」",
+        "example": {
+          "en": "The hotel posted a vacancy sign.",
+          "ja": "そのホテルは空室ありの看板を出した。"
+        },
+        "note": ""
+      },
+      {
+        "word": "buoyancy",
+        "meaning": "浮力",
+        "parts": [
+          {
+            "t": "buoyanc-",
+            "g": "浮く"
+          },
+          {
+            "t": "-y",
+            "g": "〜の性質"
+          }
+        ],
+        "how": "「浮く性質」→「浮力」",
+        "example": {
+          "en": "Buoyancy keeps the boat afloat.",
+          "ja": "浮力がボートを浮かせる。"
+        },
+        "note": ""
+      },
+      {
+        "word": "latency",
+        "meaning": "潜伏期間",
+        "parts": [
+          {
+            "t": "latenc-",
+            "g": "潜在的な"
+          },
+          {
+            "t": "-y",
+            "g": "〜の状態"
+          }
+        ],
+        "how": "「潜在的な状態」→「潜伏期間」",
+        "example": {
+          "en": "Network latency stayed low.",
+          "ja": "ネットワークの遅延は低く保たれた。"
+        },
+        "note": "抽象的でピクトグラム化しにくい"
+      },
+      {
+        "word": "fluency",
+        "meaning": "流暢さ",
+        "parts": [
+          {
+            "t": "fluenc-",
+            "g": "流暢な"
+          },
+          {
+            "t": "-y",
+            "g": "〜の状態"
+          }
+        ],
+        "how": "「流暢な状態」→「流暢さ」",
+        "example": {
+          "en": "Reading builds language fluency.",
+          "ja": "読書は言語の流暢さを育てる。"
+        },
+        "note": "抽象的でピクトグラム化しにくい"
+      },
+      {
+        "word": "efficiency",
+        "meaning": "効率",
+        "parts": [
+          {
+            "t": "efficienc-",
+            "g": "効率的な"
+          },
+          {
+            "t": "-y",
+            "g": "〜の度合い"
+          }
+        ],
+        "how": "「効率的な度合い」→「効率」",
+        "example": {
+          "en": "Solar panels improved energy efficiency.",
+          "ja": "ソーラーパネルがエネルギー効率を高めた。"
+        },
+        "note": "抽象的でピクトグラム化しにくい"
+      },
+      {
+        "word": "consistency",
+        "meaning": "一貫性",
+        "parts": [
+          {
+            "t": "consistenc-",
+            "g": "一貫した"
+          },
+          {
+            "t": "-y",
+            "g": "〜の状態"
+          }
+        ],
+        "how": "「一貫した状態」→「一貫性」",
+        "example": {
+          "en": "Consistency matters in practice.",
+          "ja": "練習では一貫性が大切だ。"
+        },
+        "note": "抽象的でピクトグラム化しにくい"
+      },
+      {
+        "word": "currency",
+        "meaning": "通貨",
+        "parts": [
+          {
+            "t": "currenc-",
+            "g": "流通する"
+          },
+          {
+            "t": "-y",
+            "g": "〜の状態・もの"
+          }
+        ],
+        "how": "「流通するもの」→「通貨」",
+        "example": {
+          "en": "Exchange yen for local currency.",
+          "ja": "円を現地の通貨に両替しなさい。"
+        },
+        "note": ""
+      },
+      {
+        "word": "agency",
+        "meaning": "代理店",
+        "parts": [
+          {
+            "t": "agenc-",
+            "g": "代理する"
+          },
+          {
+            "t": "-y",
+            "g": "〜の立場・組織"
+          }
+        ],
+        "how": "「代理する立場」→「代理店」",
+        "example": {
+          "en": "Book tickets at a travel agency.",
+          "ja": "旅行代理店でチケットを予約しなさい。"
+        },
+        "note": ""
+      },
+      {
+        "word": "urgency",
+        "meaning": "緊急性",
+        "parts": [
+          {
+            "t": "urgenc-",
+            "g": "緊急の"
+          },
+          {
+            "t": "-y",
+            "g": "〜の状態"
+          }
+        ],
+        "how": "「緊急の状態」→「緊急性」",
+        "example": {
+          "en": "The doctor noted the urgency.",
+          "ja": "医師はその緊急性を指摘した。"
+        },
+        "note": "抽象的でピクトグラム化しにくい"
+      },
+      {
+        "word": "tendency",
+        "meaning": "傾向",
+        "parts": [
+          {
+            "t": "tend",
+            "g": "向かう"
+          },
+          {
+            "t": "-ency",
+            "g": "〜の状態"
+          }
+        ],
+        "how": "「向かう状態」→「傾向」",
+        "example": {
+          "en": "People have a tendency to forget.",
+          "ja": "人は忘れる傾向がある。"
+        },
+        "note": "抽象的でピクトグラム化しにくい"
+      },
+      {
+        "word": "decency",
+        "meaning": "礼儀正しさ",
+        "parts": [
+          {
+            "t": "decenc-",
+            "g": "礼儀正しい"
+          },
+          {
+            "t": "-y",
+            "g": "〜の性質"
+          }
+        ],
+        "how": "「礼儀正しい性質」→「礼儀正しさ」",
+        "example": {
+          "en": "Show basic decency to neighbors.",
+          "ja": "近所の人には基本的な礼儀を示しなさい。"
+        },
+        "note": "抽象的でピクトグラム化しにくい"
+      },
+      {
+        "word": "constancy",
+        "meaning": "不変性",
+        "parts": [
+          {
+            "t": "constanc-",
+            "g": "一定の"
+          },
+          {
+            "t": "-y",
+            "g": "〜の状態"
+          }
+        ],
+        "how": "「一定の状態」→「不変性」",
+        "example": {
+          "en": "They admired her constancy.",
+          "ja": "彼らは彼女の一貫性を称賛した。"
+        },
+        "note": "抽象的でピクトグラム化しにくい"
+      },
+      {
+        "word": "brilliancy",
+        "meaning": "輝き",
+        "parts": [
+          {
+            "t": "brillianc-",
+            "g": "輝かしい"
+          },
+          {
+            "t": "-y",
+            "g": "〜の状態"
+          }
+        ],
+        "how": "「輝かしい状態」→「輝き」",
+        "example": {
+          "en": "The diamond shone with brilliancy.",
+          "ja": "そのダイヤモンドは輝きを放った。"
+        },
+        "note": "抽象的でピクトグラム化しにくい"
+      },
+      {
+        "word": "elegancy",
+        "meaning": "優雅さ",
+        "parts": [
+          {
+            "t": "eleganc-",
+            "g": "優雅な"
+          },
+          {
+            "t": "-y",
+            "g": "〜の性質"
+          }
+        ],
+        "how": "「優雅な性質」→「優雅さ」",
+        "example": {
+          "en": "The design had simple elegancy.",
+          "ja": "そのデザインには素朴な優雅さがあった。"
+        },
+        "note": "抽象的でピクトグラム化しにくい。まれな語（elegance の古い異形）。"
+      },
+      {
+        "word": "infancy",
+        "meaning": "乳児期",
+        "parts": [
+          {
+            "t": "infanc-",
+            "g": "乳児"
+          },
+          {
+            "t": "-y",
+            "g": "〜の状態"
+          }
+        ],
+        "how": "「乳児の状態」→「乳児期」",
+        "example": {
+          "en": "The project is still in infancy.",
+          "ja": "そのプロジェクトはまだ初期段階だ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "redundancy",
+        "meaning": "重複",
+        "parts": [
+          {
+            "t": "redundanc-",
+            "g": "余分な"
+          },
+          {
+            "t": "-y",
+            "g": "〜の状態"
+          }
+        ],
+        "how": "「余分な状態」→「重複」",
+        "example": {
+          "en": "Backup servers prevent redundancy failure.",
+          "ja": "バックアップサーバーは冗長性の欠如による障害を防ぐ。"
+        },
+        "note": "抽象的でピクトグラム化しにくい"
+      },
+      {
+        "word": "dependency",
+        "meaning": "依存",
+        "parts": [
+          {
+            "t": "dependenc-",
+            "g": "依存する"
+          },
+          {
+            "t": "-y",
+            "g": "〜の状態"
+          }
+        ],
+        "how": "「依存する状態」→「依存」",
+        "example": {
+          "en": "Reduce dependency on fossil fuels.",
+          "ja": "化石燃料への依存を減らしなさい。"
+        },
+        "note": "抽象的でピクトグラム化しにくい"
+      },
+      {
+        "word": "occupancy",
+        "meaning": "占有",
+        "parts": [
+          {
+            "t": "occupanc-",
+            "g": "占有する"
+          },
+          {
+            "t": "-y",
+            "g": "〜の状態"
+          }
+        ],
+        "how": "「占有する状態」→「占有」",
+        "example": {
+          "en": "Hotel occupancy rose in summer.",
+          "ja": "夏にホテルの稼働率が上がった。"
+        },
+        "note": "抽象的でピクトグラム化しにくい"
+      },
+      {
+        "word": "hesitancy",
+        "meaning": "ためらい",
+        "parts": [
+          {
+            "t": "hesitanc-",
+            "g": "ためらう"
+          },
+          {
+            "t": "-y",
+            "g": "〜の状態"
+          }
+        ],
+        "how": "「ためらう状態」→「ためらい」",
+        "example": {
+          "en": "She answered without hesitancy.",
+          "ja": "彼女はためらいなく答えた。"
+        },
+        "note": ""
+      }
+    ]
+  },
+  {
+    "suffix": "esque",
+    "video": [
+      {
+        "word": "picturesque",
+        "meaning": "絵のように美しい",
+        "parts": [
+          {
+            "t": "pictur-",
+            "g": "絵"
+          },
+          {
+            "t": "-esque",
+            "g": "〜風の"
+          }
+        ],
+        "how": "「絵のような」→「絵のように美しい」",
+        "example": {
+          "en": "We visited a picturesque village.",
+          "ja": "私たちは絵のように美しい村を訪れた。"
+        },
+        "note": "条件付き（辞書で準2級プラス配当を厳密確認できないため）。picture の語末 e が脱落する結合形（pictur- + -esque）。"
+      },
+      {
+        "word": "grotesque",
+        "meaning": "グロテスクな",
+        "parts": [
+          {
+            "t": "grot-",
+            "g": "洞窟"
+          },
+          {
+            "t": "-esque",
+            "g": "〜風の"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Gargoyles have grotesque faces.",
+          "ja": "ガーゴイルはグロテスクな顔をしている。"
+        },
+        "note": "条件付き（辞書で準2級プラス配当を厳密確認できないため）。grotto「洞窟」の語幹 grot-（イタリア語 grotta 由来の借用語）。"
+      },
+      {
+        "word": "statuesque",
+        "meaning": "彫像のように堂々とした",
+        "parts": [
+          {
+            "t": "statu-",
+            "g": "彫像"
+          },
+          {
+            "t": "-esque",
+            "g": "〜風の"
+          }
+        ],
+        "how": "「彫像のような」→「彫像のように堂々とした」",
+        "example": {
+          "en": "She had a statuesque posture.",
+          "ja": "彼女は彫像のように堂々とした姿勢をしていた。"
+        },
+        "note": "条件付き（辞書で準2級プラス配当を厳密確認できないため）。statue の語末 e が脱落する結合形（statu- + -esque）。"
+      }
+    ],
+    "added": [
+      {
+        "word": "burlesque",
+        "meaning": "風刺喜劇",
+        "parts": [
+          {
+            "t": "burl-",
+            "g": "冗談"
+          },
+          {
+            "t": "-esque",
+            "g": "〜風の"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "The play was a light burlesque.",
+          "ja": "その劇は軽い風刺喜劇だった。"
+        },
+        "note": "抽象的でピクトグラム化しにくい。イタリア語 burlesco（burla「冗談」）由来の借用語。"
+      },
+      {
+        "word": "arabesque",
+        "meaning": "アラベスク模様",
+        "parts": [
+          {
+            "t": "Arab",
+            "g": "アラブ"
+          },
+          {
+            "t": "-esque",
+            "g": "〜風の"
+          }
+        ],
+        "how": "「アラブ風の」→「アラベスク模様」",
+        "example": {
+          "en": "Tilework featured an arabesque pattern.",
+          "ja": "タイル細工にはアラベスク模様が描かれていた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "Kafkaesque",
+        "meaning": "カフカ的な",
+        "parts": [
+          {
+            "t": "Kafka",
+            "g": "カフカ"
+          },
+          {
+            "t": "-esque",
+            "g": "〜風の"
+          }
+        ],
+        "how": "「カフカ風の」→「カフカ的な」",
+        "example": {
+          "en": "The paperwork felt Kafkaesque.",
+          "ja": "その事務手続きはカフカ的だった。"
+        },
+        "note": "抽象的でピクトグラム化しにくい"
+      },
+      {
+        "word": "Romanesque",
+        "meaning": "ロマネスク様式の",
+        "parts": [
+          {
+            "t": "Roman",
+            "g": "ローマの"
+          },
+          {
+            "t": "-esque",
+            "g": "〜風の"
+          }
+        ],
+        "how": "「ローマ風の」→「ロマネスク様式の」",
+        "example": {
+          "en": "The cathedral has Romanesque arches.",
+          "ja": "その大聖堂にはロマネスク様式のアーチがある。"
+        },
+        "note": ""
+      },
+      {
+        "word": "Disneyesque",
+        "meaning": "ディズニー風の",
+        "parts": [
+          {
+            "t": "Disney",
+            "g": "ディズニー"
+          },
+          {
+            "t": "-esque",
+            "g": "〜風の"
+          }
+        ],
+        "how": "「ディズニー風の」→「ディズニー風の」",
+        "example": {
+          "en": "The castle looked Disneyesque.",
+          "ja": "その城はディズニー風に見えた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "rembrandtesque",
+        "meaning": "レンブラント風の",
+        "parts": [
+          {
+            "t": "Rembrandt",
+            "g": "レンブラント"
+          },
+          {
+            "t": "-esque",
+            "g": "〜風の"
+          }
+        ],
+        "how": "「レンブラント風の」→「レンブラント風の」",
+        "example": {
+          "en": "Dramatic lighting gave a Rembrandtesque mood.",
+          "ja": "劇的な照明がレンブラント風の雰囲気を出した。"
+        },
+        "note": "まれな語（Reverso: Rare。WordNet に見出し語あり）。"
+      },
+      {
+        "word": "chaplinesque",
+        "meaning": "チャップリン風の",
+        "parts": [
+          {
+            "t": "Chaplin",
+            "g": "チャップリン"
+          },
+          {
+            "t": "-esque",
+            "g": "〜風の"
+          }
+        ],
+        "how": "「チャップリン風の」→「チャップリン風の」",
+        "example": {
+          "en": "His walk was slightly Chaplinesque.",
+          "ja": "彼の歩き方は少しチャップリン風だった。"
+        },
+        "note": ""
+      },
+      {
+        "word": "balladesque",
+        "meaning": "バラード風の",
+        "parts": [
+          {
+            "t": "ballad",
+            "g": "バラード"
+          },
+          {
+            "t": "-esque",
+            "g": "〜風の"
+          }
+        ],
+        "how": "「バラード風の」→「バラード風の」",
+        "example": {
+          "en": "The melody had a balladesque tone.",
+          "ja": "その旋律はバラード風の響きを持っていた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "cartoonesque",
+        "meaning": "漫画風の",
+        "parts": [
+          {
+            "t": "cartoon",
+            "g": "漫画"
+          },
+          {
+            "t": "-esque",
+            "g": "〜風の"
+          }
+        ],
+        "how": "「漫画風の」→「漫画風の」",
+        "example": {
+          "en": "The bounce felt cartoonesque.",
+          "ja": "その跳ね方は漫画風だった。"
+        },
+        "note": ""
+      }
+    ]
+  }
+]

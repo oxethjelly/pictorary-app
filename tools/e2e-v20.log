@@ -1,0 +1,348 @@
+  OK   home: 152 cards (140 packs: 88 prefix + 52 suffix, + 12 root cards)
+  OK   home: 152 thumbnails
+  OK   home: all thumbnails loaded
+  OK   home: 接頭辞 + 語根 + 接尾辞 sections
+  OK   home: no grade headings (star removal)
+  OK   home: no card stars
+  OK   home: no grade-stars elements
+  OK   home: no star characters in text
+  OK   home: star legend gone
+  OK   home: exactly 3 section headings (接頭辞 / 語根 / 接尾辞)
+  OK   home: 英検 filter tabs present (v1.13.0: all + 3級/準2級/準2級プラス/2級/準1級/1級/級未確認)
+  OK   home: title has no grade label
+  OK   home: footer count, no grade label
+  OK   home: start button present
+  OK   home: progress 0/2644 initially
+  OK   home: inter card count 0/23
+  OK   home: pre2-co card count 0/23
+  OK   home: pre2-with card count 0/12 (v1.9.0 top-up: 5 -> 12)
+  OK   home: pre2plus-ab card count 0/19
+  OK   home: pre2plus-photo card count 0/21
+  OK   home: grade2-in card count 0/23
+  OK   home: grade2-cent card count 0/11
+  OK   home: grade2-quadri card count 0/22
+  OK   home: pre1-ambi card count 0/7
+  OK   home: pre1-mega card count 0/23
+  OK   home: pre1-bio card count 0/22
+  OK   home: suf-ful card count 0/22
+  OK   home: suf-ive card count 0/23
+  OK   home: suf-ship card count 0/23
+  OK   home: footer count 2644
+  OK   home: pre2plus-age card count 0/20
+  OK   home: pre2plus-ian card count 0/22
+  OK   home: grade2-tion card count 0/23
+  OK   home: pre1-wise card count 0/22
+  OK   click pre2-co card
+  OK   prefix pre2-co: tree chip co-
+  OK   prefix pre2-co: 23 word rows
+  OK   prefix pre2-co: exactly 3 video badges
+  OK   prefix pre2-co: closing line present
+  OK   prefix pre2-co: vocab playlist link present
+  OK   prefix pre2-co: no 3級 playlist link (grade-aware video card)
+  OK   prefix pre2-co: no stars element
+  OK   prefix pre2-co: no grade-label text in UI
+  OK   back home
+  OK   click pre2-en card
+  OK   prefix pre2-en: 22 word rows
+  OK   prefix pre2-en: exactly 2 video badges (2-video prefix)
+  OK   prefix pre2-en: no 3級 playlist link
+  OK   back home
+  OK   click inter card
+  OK   prefix inter: 23 word rows
+  OK   prefix inter: exactly 3 video badges
+  OK   prefix inter: まとめ長編 playlist link present
+  OK   prefix inter: no old grade playlist label
+  OK   prefix inter: no grade-label text in UI
+  OK   prefix inter: vocab playlist link present
+  OK   prefix: no prefix-picto card mention
+  OK   back home
+  OK   click suf-ful card
+  OK   suffix suf-ful: tree chip -ful
+  OK   suffix suf-ful: 22 word rows
+  OK   suffix suf-ful: exactly 3 video badges
+  OK   suffix suf-ful: closing line present
+  OK   suffix suf-ful: まとめ長編 playlist link present (3級 video card)
+  OK   suffix suf-ful: vocab playlist link present
+  OK   suffix suf-ful: no stars element
+  OK   suffix suf-ful: no grade-label text in UI
+  OK   suffix suf-ful: next button goes to suf-less (suffix chain)
+  OK   click helpful row (suffix video word)
+  OK   suffix word: hero word
+  OK   suffix word: hero meaning
+  OK   suffix word: video badge on hero (video word)
+  OK   suffix word helpful: mark 頻度 中 · A2
+  OK   suffix word helpful: no stars element
+  OK   suffix word helpful: no grade-label text in UI
+  OK   suffix word: 1 example shown (word.examples)
+  OK   suffix word: own example text present
+  OK   suffix word: decomposition names the base help
+  OK   suffix word: back to suf-ful pack page
+  OK   back home before suf-ive
+  OK   click suf-ive card
+  OK   suffix suf-ive: tree chip -ive
+  OK   suffix suf-ive: 23 word rows
+  OK   suffix suf-ive: exactly 3 video badges
+  OK   suffix suf-ive: closing line present
+  OK   suffix suf-ive: no 3級 compilation playlist link (non-3級 pack shows vocab-only card)
+  OK   suffix suf-ive: vocab playlist link present
+  OK   suffix suf-ive: no stars element
+  OK   suffix suf-ive: no grade-label text in UI
+  OK   suffix suf-ive: next button goes to suf-ity (suffix chain)
+  OK   suf-ive next button goes to suf-ity
+  OK   suffix suf-ity: 21 word rows
+  OK   suffix suf-ity: exactly 3 video badges
+  OK   suffix suf-ity: no stars element
+  OK   suffix suf-ity: dropped city row is gone
+  OK   click electricity row (promoted video word)
+  OK   suffix word: hero word electricity
+  OK   suffix word: hero meaning 電気
+  OK   suffix word: video badge on hero (video word)
+  OK   suffix word electricity: mark 頻度 中 · B1
+  OK   suffix word electricity: no stars element
+  OK   suffix word electricity: no grade-label text in UI
+  OK   suffix word: 1 example shown (word.examples)
+  OK   suffix word: own example text present
+  OK   suffix word: decomposition names the base electric
+  OK   suffix word: back to suf-ity pack page
+  OK   back home before suf-ship
+  OK   click suf-ship card
+  OK   suffix suf-ship: 23 word rows
+  OK   suffix suf-ship: exactly 3 video badges
+  OK   suffix suf-ship: no stars element
+  OK   suffix suf-ship: next button goes to pre2plus-age (Batch 6 chain link)
+  OK   back home before pre2plus-ian
+  OK   click pre2plus-ian card
+  OK   suffix pre2plus-ian: tree chip -ian
+  OK   suffix pre2plus-ian: 22 word rows
+  OK   suffix pre2plus-ian: exactly 3 video badges
+  OK   suffix pre2plus-ian: dropped librarian row is gone
+  OK   suffix pre2plus-ian: dropped vegetarian row is gone
+  OK   suffix pre2plus-ian: no stars element
+  OK   suffix pre2plus-ian: next button goes to pre2plus-ure (Batch 6 chain)
+  OK   click historian row (promoted video word)
+  OK   suffix word: hero word historian
+  OK   suffix word: back to pre2plus-ian pack page
+  OK   back home before grade2-tion
+  OK   click grade2-tion card
+  OK   suffix grade2-tion: 23 word rows
+  OK   suffix grade2-tion: exactly 3 video badges
+  OK   suffix grade2-tion: first row is education (fixed video word)
+  OK   suffix grade2-tion: no stars element
+  OK   suffix grade2-tion: next button goes to grade2-able (Batch 6 chain)
+  OK   back home before pre1-wise
+  OK   click pre1-wise card
+  OK   suffix pre1-wise: 22 word rows
+  OK   suffix pre1-wise: exactly 3 video badges
+  OK   suffix pre1-wise: no stars element
+  OK   suffix pre1-wise: no next button (chain end)
+  OK   back home before suf-ous
+  OK   click suf-ous card
+  OK   suffix suf-ous: next button goes to suf-ive (new chain link)
+  OK   back home before pre2plus-ab
+  OK   click pre2plus-ab card
+  OK   prefix pre2plus-ab: tree chip ab-
+  OK   prefix pre2plus-ab: 19 word rows
+  OK   prefix pre2plus-ab: exactly 3 video badges
+  OK   prefix pre2plus-ab: closing line present
+  OK   prefix pre2plus-ab: no 3級 compilation playlist link (non-3級 pack shows vocab-only card)
+  OK   prefix pre2plus-ab: vocab playlist link present
+  OK   prefix pre2plus-ab: no stars element
+  OK   prefix pre2plus-ab: no grade-label text in UI
+  OK   prefix pre2plus-ab: next button goes to pre2plus-ad (pre2plus chain)
+  OK   click abnormal row (pre2plus video word)
+  OK   pre2plus word: hero word abnormal
+  OK   pre2plus word: hero meaning 異常な
+  OK   pre2plus word: video badge on hero (video word)
+  OK   pre2plus word abnormal: mark level-only (B1)
+  OK   pre2plus word abnormal: no stars element
+  OK   pre2plus word abnormal: no grade-label text in UI
+  OK   pre2plus word: 1 example shown (word.examples)
+  OK   pre2plus word: own example text present
+  OK   pre2plus word: decomposition names the base normal
+  OK   pre2plus word: back to pre2plus-ab pack page
+  OK   pre2plus-ab next button goes to pre2plus-ad
+  OK   prefix pre2plus-ad: 23 word rows
+  OK   prefix pre2plus-ad: exactly 3 video badges
+  OK   back home before pre2plus-photo
+  OK   click pre2plus-photo card
+  OK   prefix pre2plus-photo: 21 word rows
+  OK   prefix pre2plus-photo: exactly 2 video badges (2-video prefix)
+  OK   prefix pre2plus-photo: no stars element
+  OK   prefix pre2plus-photo: no next button (chain end)
+  OK   back home before grade2-in
+  OK   click grade2-in card
+  OK   prefix grade2-in: tree chip in-
+  OK   prefix grade2-in: 23 word rows
+  OK   prefix grade2-in: exactly 3 video badges
+  OK   prefix grade2-in: closing line present
+  OK   prefix grade2-in: no stars element
+  OK   prefix grade2-in: no grade-label text in UI
+  OK   prefix grade2-in: next button goes to grade2-dia (grade2 chain)
+  OK   click impossible row (grade2 video word)
+  OK   word impossible: hero word
+  OK   word impossible: hero meaning
+  OK   word impossible: video badge on hero (video word)
+  OK   word impossible: picto image loads
+  OK   word impossible: no stars element
+  OK   word impossible: no grade-label text in UI
+  OK   word impossible: back to grade2-in prefix page
+  OK   back home before grade2-cent
+  OK   click grade2-cent card
+  OK   prefix grade2-cent: 11 word rows
+  OK   prefix grade2-cent: exactly 1 video badge (centenarian promoted)
+  OK   prefix grade2-cent: first row is centenarian (video first)
+  OK   back home before grade2-vice
+  OK   click grade2-vice card
+  OK   click vice president row (space headword)
+  OK   word vice president: hero word
+  OK   word vice president: picto src is hyphenated vice-president.png
+  OK   word vice president: picto image loads
+  OK   word vice president: back to grade2-vice prefix page
+  OK   back home before grade2-quadri
+  OK   click grade2-quadri card
+  OK   prefix grade2-quadri: 22 word rows
+  OK   prefix grade2-quadri: exactly 3 video badges
+  OK   prefix grade2-quadri: no stars element
+  OK   prefix grade2-quadri: no next button (chain end)
+  OK   back home before pre1-ambi
+  OK   click pre1-ambi card
+  OK   prefix pre1-ambi: tree chip ambi-
+  OK   prefix pre1-ambi: 7 word rows
+  OK   prefix pre1-ambi: exactly 3 video badges
+  OK   prefix pre1-ambi: closing line present
+  OK   prefix pre1-ambi: no stars element
+  OK   prefix pre1-ambi: no grade-label text in UI
+  OK   prefix pre1-ambi: next button goes to pre1-arch (pre1 chain)
+  OK   click ambiguous row (pre1 video word)
+  OK   word ambiguous: hero word
+  OK   word ambiguous: hero meaning
+  OK   word ambiguous: video badge on hero (video word)
+  OK   word ambiguous: mark level-only (B2)
+  OK   word ambiguous: picto image loads
+  OK   word ambiguous: no stars element
+  OK   word ambiguous: no grade-label text in UI
+  OK   word ambiguous: 1 example shown (word.examples)
+  OK   word ambiguous: own example text present
+  OK   word ambiguous: back to pre1-ambi pack page
+  OK   back home before pre1-meso
+  OK   click pre1-meso card
+  OK   prefix pre1-meso: 13 word rows
+  OK   click Mesolithic row (capitalized headword)
+  OK   word Mesolithic: hero word
+  OK   word Mesolithic: picto src keeps the capital (Mesolithic.png)
+  OK   word Mesolithic: picto image loads
+  OK   word Mesolithic: own example text present
+  OK   word Mesolithic: back to pre1-meso pack page
+  OK   back home before pre1-bio
+  OK   click pre1-bio card
+  OK   prefix pre1-bio: 22 word rows
+  OK   prefix pre1-bio: exactly 3 video badges
+  OK   prefix pre1-bio: no stars element
+  OK   prefix pre1-bio: no next button (chain end)
+  OK   back home
+  OK   click pre2-co card
+  OK   click coworker row
+  OK   word: hero word
+  OK   word: hero meaning
+  OK   word: video badge on hero (video word)
+  OK   word coworker: no corpus mark (in neither list)
+  OK   word coworker: no stars element
+  OK   word coworker: no grade-label text in UI
+  OK   word: 1 example shown (word.examples)
+  OK   word: own example text present
+  OK   word: old own-example tag gone
+  OK   word: speak button clickable
+  OK   word: no banned word
+  OK   click learned toggle
+  OK   learned saved to localStorage
+  OK   learned button shows ✓
+  OK   back to prefix page
+  OK   click cooperate row (added word)
+  OK   added word: hero word
+  OK   added word: no video badge
+  OK   added word cooperate: corpus mark level-only (B2)
+  OK   added word: 1 example shown
+  OK   added word: own example text present
+  OK   back to pre2-co prefix page
+  OK   back home before inter
+  OK   open inter prefix page
+  OK   click international row (freq + level)
+  OK   both-mark word: hero word
+  OK   both-mark word international: mark 頻度 高 · A2
+  OK   both-mark word international: no stars element
+  OK   word international: no grade-label text in UI
+  OK   back to inter prefix page
+  OK   back home from inter prefix page
+  OK   back to prefix page
+  OK   start quiz
+  OK   quiz: question 1/6 shown
+  OK   quiz: progress line has no stars
+  OK   quiz: no grade-label text in UI
+  OK   quiz: 4 choices
+  OK   quiz Q1: 4 choices
+  OK   quiz Q1: picto alt does not leak the answer
+  OK   quiz Q1: answered (wrong on purpose)
+  OK   quiz: wrong-answer feedback shown
+  OK   quiz Q1: next button
+  OK   quiz Q2: 4 choices
+  OK   quiz Q2: picto alt does not leak the answer
+  OK   quiz Q2: answered (correct)
+  OK   quiz Q2: correct feedback shown
+  OK   quiz Q2: next button
+  OK   quiz Q3: 4 choices
+  OK   quiz Q3: answered (correct)
+  OK   quiz Q3: correct feedback shown
+  OK   quiz Q3: next button
+  OK   quiz Q4: 4 choices
+  OK   quiz Q4: answered (correct)
+  OK   quiz Q4: correct feedback shown
+  OK   quiz Q4: next button
+  OK   quiz Q5: 4 choices
+  OK   quiz Q5: picto alt does not leak the answer
+  OK   quiz Q5: answered (correct)
+  OK   quiz Q5: correct feedback shown
+  OK   quiz Q5: next button
+  OK   quiz Q6: 4 choices
+  OK   quiz Q6: answered (correct)
+  OK   quiz Q6: correct feedback shown
+  OK   quiz Q6: next button
+  OK   quiz result: score 5/6
+  OK   quiz result: heading has no stars
+  OK   quiz result: no grade-label text in UI
+  OK   quiz best 5 saved
+  OK   quiz result: new-best message
+  OK   quiz result: newly-learned words listed
+  OK   reload: learned count persisted (6, expected 5 or 6)
+  OK   reload: home shows persisted count
+  OK   reload: quiz best persisted on card
+  OK   open settings
+  OK   settings: import input present
+  OK   settings: dynamic word count
+  OK   settings: corpus sources shown
+  OK   settings: no grade-label text in UI
+  OK   settings: import ok (読み込みました。覚えた単語 2語、クイズ記録 1件。)
+  OK   settings: imported learned applied
+  OK   settings: import replaces (old data gone)
+  OK   settings: bad file rejected gracefully
+  OK   settings: export click does not throw
+  OK   mobile 390px: no horizontal overflow
+  OK   mobile: open pre2-uni prefix
+  OK   mobile prefix page (23 rows): no horizontal overflow
+  OK   mobile: open a word page
+  OK   mobile word page: no horizontal overflow
+  OK   mobile word uniform: mark 頻度 中 · A2
+  OK   mobile word uniform: no stars element
+  OK   mobile word page: no grade-label text in UI
+  OK   mobile: back to pre2-uni prefix page
+  OK   mobile: back home
+  OK   mobile: open suf-ful suffix page
+  OK   mobile suffix page (22 rows): no horizontal overflow
+  OK   mobile suffix page: 22 word rows
+  OK   mobile: back home from suf-ful
+  OK   mobile: open suf-ive suffix page
+  OK   mobile new suffix page (23 rows): no horizontal overflow
+  OK   mobile new suffix page: 23 word rows
+  OK   mobile new suffix page: no stars element
+  OK   no console/page errors (0)
+
+RESULT: ALL PASSED

@@ -1,0 +1,2584 @@
+[
+  {
+    "suffix": "some",
+    "video": [
+      {
+        "word": "lonesome",
+        "meaning": "寂しい",
+        "parts": [
+          {
+            "t": "lone",
+            "g": "孤独な"
+          },
+          {
+            "t": "-some",
+            "g": "〜しがち"
+          }
+        ],
+        "how": "孤独な → 寂しい",
+        "example": {
+          "en": "She felt lonesome in the new town.",
+          "ja": "彼女はその新しい町で寂しさを感じた。"
+        },
+        "note": "条件付きのまま：CEFR-J・NGSL ともに未収録。"
+      },
+      {
+        "word": "troublesome",
+        "meaning": "厄介な",
+        "parts": [
+          {
+            "t": "trouble",
+            "g": "困りごと"
+          },
+          {
+            "t": "-some",
+            "g": "〜が多い"
+          }
+        ],
+        "how": "困りごとが多い → 厄介な",
+        "example": {
+          "en": "That was a troublesome problem.",
+          "ja": "それは厄介な問題だった。"
+        },
+        "note": "条件付きのまま：CEFR-J B2（2級より1つ上。2級＝A1–B1 の範囲外のため条件付きを維持）。"
+      },
+      {
+        "word": "awesome",
+        "meaning": "素晴らしい",
+        "parts": [
+          {
+            "t": "awe",
+            "g": "畏敬"
+          },
+          {
+            "t": "-some",
+            "g": "〜が多い"
+          }
+        ],
+        "how": "畏敬を抱かせる → 素晴らしい",
+        "example": {
+          "en": "We had an awesome trip.",
+          "ja": "私たちは素晴らしい旅行をした。"
+        },
+        "note": "条件付きを解消：CEFR-J B1（2級レベル確認済み）。"
+      }
+    ],
+    "added": [
+      {
+        "word": "handsome",
+        "meaning": "ハンサムな",
+        "parts": [
+          {
+            "t": "hand",
+            "g": "手"
+          },
+          {
+            "t": "-some",
+            "g": "〜の特徴がある"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "He is a handsome actor.",
+          "ja": "彼はハンサムな俳優だ。"
+        },
+        "note": "意味の橋渡しが慣用的"
+      },
+      {
+        "word": "tiresome",
+        "meaning": "退屈させる",
+        "parts": [
+          {
+            "t": "tire",
+            "g": "疲れさせる"
+          },
+          {
+            "t": "-some",
+            "g": "〜を引き起こす"
+          }
+        ],
+        "how": "疲れさせる → 退屈させる",
+        "example": {
+          "en": "The long speech was tiresome.",
+          "ja": "その長いスピーチはうんざりするほどだった。"
+        },
+        "note": ""
+      },
+      {
+        "word": "wholesome",
+        "meaning": "健康的な",
+        "parts": [
+          {
+            "t": "whole",
+            "g": "完全な"
+          },
+          {
+            "t": "-some",
+            "g": "〜の特徴がある"
+          }
+        ],
+        "how": "完全な → 健康的な",
+        "example": {
+          "en": "Eat wholesome meals every day.",
+          "ja": "毎日健康的な食事をとりなさい。"
+        },
+        "note": ""
+      },
+      {
+        "word": "bothersome",
+        "meaning": "面倒な",
+        "parts": [
+          {
+            "t": "bother",
+            "g": "困らせる"
+          },
+          {
+            "t": "-some",
+            "g": "〜を引き起こす"
+          }
+        ],
+        "how": "困らせる → 面倒な",
+        "example": {
+          "en": "Mosquitoes are bothersome.",
+          "ja": "蚊は厄介だ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "fearsome",
+        "meaning": "恐ろしい",
+        "parts": [
+          {
+            "t": "fear",
+            "g": "恐れ"
+          },
+          {
+            "t": "-some",
+            "g": "〜が多い"
+          }
+        ],
+        "how": "恐れが多い → 恐ろしい",
+        "example": {
+          "en": "A fearsome dragon guarded the gate.",
+          "ja": "恐ろしいドラゴンが門を守っていた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "quarrelsome",
+        "meaning": "けんか早い",
+        "parts": [
+          {
+            "t": "quarrel",
+            "g": "けんか"
+          },
+          {
+            "t": "-some",
+            "g": "〜しがち"
+          }
+        ],
+        "how": "けんかしがち → けんか早い",
+        "example": {
+          "en": "He has a quarrelsome temper.",
+          "ja": "彼はけんか早い性格だ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "cumbersome",
+        "meaning": "扱いにくい",
+        "parts": [
+          {
+            "t": "cumber",
+            "g": "妨げる"
+          },
+          {
+            "t": "-some",
+            "g": "〜を引き起こす"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "The armor was too cumbersome.",
+          "ja": "その鎧は重くて扱いにくかった。"
+        },
+        "note": "基部が単独語としてまれ"
+      },
+      {
+        "word": "gruesome",
+        "meaning": "ぞっとする",
+        "parts": [
+          {
+            "t": "grue",
+            "g": "身震いする"
+          },
+          {
+            "t": "-some",
+            "g": "〜の特徴がある"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "It was a gruesome scene.",
+          "ja": "それはぞっとする光景だった。"
+        },
+        "note": "Etymonline・Oxford で確認：grue「身震いする」＋-some。分解の不確かさを解消。"
+      },
+      {
+        "word": "loathsome",
+        "meaning": "忌まわしい",
+        "parts": [
+          {
+            "t": "loath",
+            "g": "嫌悪する"
+          },
+          {
+            "t": "-some",
+            "g": "〜を引き起こす"
+          }
+        ],
+        "how": "嫌悪を引き起こす → 忌まわしい",
+        "example": {
+          "en": "They criticized the loathsome act.",
+          "ja": "彼らはその忌まわしい行為を非難した。"
+        },
+        "note": "抽象的で絵にしにくい loathe の e 脱落形 loath＋-some。"
+      },
+      {
+        "word": "noisome",
+        "meaning": "悪臭のする",
+        "parts": [
+          {
+            "t": "noy",
+            "g": "悩ます"
+          },
+          {
+            "t": "-some",
+            "g": "〜が多い"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Avoid the noisome alley.",
+          "ja": "悪臭のする路地は避けなさい。"
+        },
+        "note": "Merriam-Webster・Oxford で確認：中英語 noy「悩ます・害」＋-some。noise とは無関係。分解の不確かさを解消（中英語の綴りは noysome。表示分解のまま）。"
+      },
+      {
+        "word": "irksome",
+        "meaning": "いらだたせる",
+        "parts": [
+          {
+            "t": "irk",
+            "g": "いらだたせる"
+          },
+          {
+            "t": "-some",
+            "g": "〜を引き起こす"
+          }
+        ],
+        "how": "いらだたせる → いらだたせる",
+        "example": {
+          "en": "Waiting in line is irksome.",
+          "ja": "列に並ぶのはいらだたしい。"
+        },
+        "note": ""
+      },
+      {
+        "word": "fulsome",
+        "meaning": "見え透いた",
+        "parts": [
+          {
+            "t": "ful",
+            "g": "満ちた"
+          },
+          {
+            "t": "-some",
+            "g": "〜が多い"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "He offered fulsome praise.",
+          "ja": "彼は見え透いた賛辞を送った。"
+        },
+        "note": "抽象的で絵にしにくい full＋-some（l が1つに）。"
+      },
+      {
+        "word": "meddlesome",
+        "meaning": "おせっかいな",
+        "parts": [
+          {
+            "t": "meddle",
+            "g": "干渉する"
+          },
+          {
+            "t": "-some",
+            "g": "〜しがち"
+          }
+        ],
+        "how": "干渉しがち → おせっかいな",
+        "example": {
+          "en": "Don't be so meddlesome.",
+          "ja": "そんなにおせっかいを焼くな。"
+        },
+        "note": ""
+      },
+      {
+        "word": "winsome",
+        "meaning": "魅力的な",
+        "parts": [
+          {
+            "t": "wynn",
+            "g": "喜び"
+          },
+          {
+            "t": "-some",
+            "g": "〜の特徴がある"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "She has a winsome smile.",
+          "ja": "彼女には魅力的な笑顔がある。"
+        },
+        "note": "Merriam-Webster・Oxford で確認：古英語 wynn「喜び」＋-some。動詞 win「勝つ」とは無関係（Gemini の分解は誤りのため修正）。古英語 wynsum の綴り変化のため表示分解のまま。"
+      },
+      {
+        "word": "wearisome",
+        "meaning": "うんざりさせる",
+        "parts": [
+          {
+            "t": "weari",
+            "g": "疲れ果てた"
+          },
+          {
+            "t": "-some",
+            "g": "〜を引き起こす"
+          }
+        ],
+        "how": "疲れさせる → うんざりさせる",
+        "example": {
+          "en": "It was a wearisome journey.",
+          "ja": "それはうんざりする旅だった。"
+        },
+        "note": "weary の y→i 変化形 weari＋-some。"
+      },
+      {
+        "word": "lissome",
+        "meaning": "しなやかな",
+        "parts": [
+          {
+            "t": "lithe",
+            "g": "しなやかな"
+          },
+          {
+            "t": "-some",
+            "g": "〜の特徴がある"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "The dancer had a lissome figure.",
+          "ja": "そのダンサーはしなやかな体つきだった。"
+        },
+        "note": "基部との綴り対応がやや弱い lithe＋-some（lithesome の異形。th→ss の綴り変化。表示分解のまま。Batch 5 の biome と同じ扱い）。"
+      },
+      {
+        "word": "blithesome",
+        "meaning": "陽気な",
+        "parts": [
+          {
+            "t": "blithe",
+            "g": "陽気な"
+          },
+          {
+            "t": "-some",
+            "g": "〜の特徴がある"
+          }
+        ],
+        "how": "陽気な → 陽気な",
+        "example": {
+          "en": "They sang a blithesome tune.",
+          "ja": "彼らは陽気な曲を歌った。"
+        },
+        "note": ""
+      },
+      {
+        "word": "twosome",
+        "meaning": "2人組",
+        "parts": [
+          {
+            "t": "two",
+            "g": "2"
+          },
+          {
+            "t": "-some",
+            "g": "〜の組"
+          }
+        ],
+        "how": "2人の組 → 2人組",
+        "example": {
+          "en": "They played golf as a twosome.",
+          "ja": "彼らは2人組でゴルフをした。"
+        },
+        "note": "名詞用法で形容詞ルールと異なる"
+      },
+      {
+        "word": "foursome",
+        "meaning": "4人組",
+        "parts": [
+          {
+            "t": "four",
+            "g": "4"
+          },
+          {
+            "t": "-some",
+            "g": "〜の組"
+          }
+        ],
+        "how": "4人の組 → 4人組",
+        "example": {
+          "en": "A foursome teed off first.",
+          "ja": "4人組が最初にティーオフした。"
+        },
+        "note": "名詞用法で形容詞ルールと異なる"
+      }
+    ]
+  },
+  {
+    "suffix": "ory",
+    "video": [
+      {
+        "word": "laboratory",
+        "meaning": "実験室",
+        "parts": [
+          {
+            "t": "labor",
+            "g": "労働"
+          },
+          {
+            "t": "-atory",
+            "g": "〜の場所"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Students work in the science laboratory.",
+          "ja": "生徒たちは理科の実験室で作業する。"
+        },
+        "note": "条件付きを解消：CEFR-J B1・NGSL B1（2級レベル確認済み）。parts を labor＋-atory に修正。"
+      },
+      {
+        "word": "factory",
+        "meaning": "工場",
+        "parts": [
+          {
+            "t": "fact",
+            "g": "作る・行為"
+          },
+          {
+            "t": "-ory",
+            "g": "〜の場所"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Cars are made in this factory.",
+          "ja": "車はこの工場で作られる。"
+        },
+        "note": "条件付きを解消：CEFR-J A1・NGSL A2（2級の範囲内）。Merriam-Webster は fact(or)＋-ory と分析。"
+      },
+      {
+        "word": "memory",
+        "meaning": "記憶",
+        "parts": [
+          {
+            "t": "memor",
+            "g": "覚える"
+          },
+          {
+            "t": "-ory",
+            "g": "〜に関する"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "That photo brings back a happy memory.",
+          "ja": "その写真は楽しい記憶をよみがえらせる。"
+        },
+        "note": "条件付きを解消：CEFR-J A1・NGSL A2（2級の範囲内）。ただしラテン語 memoria（memor＋-ia）由来で、語尾の -ory は -ia によるもの（接尾辞 -ory そのものではない）。表示分解のまま維持（Batch 5 の biome と同じ扱い）。"
+      }
+    ],
+    "added": [
+      {
+        "word": "dormitory",
+        "meaning": "寮",
+        "parts": [
+          {
+            "t": "dormi",
+            "g": "眠る"
+          },
+          {
+            "t": "-tory",
+            "g": "〜の場所"
+          }
+        ],
+        "how": "眠る場所 → 寮",
+        "example": {
+          "en": "She lives in a college dormitory.",
+          "ja": "彼女は大学の寮に住んでいる。"
+        },
+        "note": ""
+      },
+      {
+        "word": "observatory",
+        "meaning": "天文台",
+        "parts": [
+          {
+            "t": "observ",
+            "g": "観察する"
+          },
+          {
+            "t": "-atory",
+            "g": "〜の場所"
+          }
+        ],
+        "how": "観察する場所 → 天文台",
+        "example": {
+          "en": "We visited the mountain observatory.",
+          "ja": "私たちは山の天文台を訪れた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "directory",
+        "meaning": "名簿",
+        "parts": [
+          {
+            "t": "direct",
+            "g": "案内する"
+          },
+          {
+            "t": "-ory",
+            "g": "〜に関する"
+          }
+        ],
+        "how": "案内するもの → 名簿",
+        "example": {
+          "en": "Check the phone directory.",
+          "ja": "電話帳を確認しなさい。"
+        },
+        "note": ""
+      },
+      {
+        "word": "inventory",
+        "meaning": "在庫",
+        "parts": [
+          {
+            "t": "invent",
+            "g": "見つける"
+          },
+          {
+            "t": "-ory",
+            "g": "〜に関する"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "The store takes inventory every month.",
+          "ja": "その店は毎月棚卸しをする。"
+        },
+        "note": "抽象的で絵にしにくい"
+      },
+      {
+        "word": "lavatory",
+        "meaning": "洗面所",
+        "parts": [
+          {
+            "t": "lav",
+            "g": "洗う"
+          },
+          {
+            "t": "-atory",
+            "g": "〜の場所"
+          }
+        ],
+        "how": "洗う場所 → 洗面所",
+        "example": {
+          "en": "The lavatory is down the hall.",
+          "ja": "洗面所は廊下の突き当たりにある。"
+        },
+        "note": ""
+      },
+      {
+        "word": "territory",
+        "meaning": "領土",
+        "parts": [
+          {
+            "t": "territ",
+            "g": "土地"
+          },
+          {
+            "t": "-ory",
+            "g": "〜の場所"
+          }
+        ],
+        "how": "土地 → 領土",
+        "example": {
+          "en": "Birds defend their territory.",
+          "ja": "鳥は縄張りを守る。"
+        },
+        "note": ""
+      },
+      {
+        "word": "sensory",
+        "meaning": "感覚の",
+        "parts": [
+          {
+            "t": "sens",
+            "g": "感覚"
+          },
+          {
+            "t": "-ory",
+            "g": "〜に関する"
+          }
+        ],
+        "how": "感覚に関する → 感覚の",
+        "example": {
+          "en": "Babies develop sensory skills.",
+          "ja": "赤ちゃんは感覚の力を発達させる。"
+        },
+        "note": "抽象的で絵にしにくい"
+      },
+      {
+        "word": "mandatory",
+        "meaning": "義務的な",
+        "parts": [
+          {
+            "t": "mandat",
+            "g": "命令"
+          },
+          {
+            "t": "-ory",
+            "g": "〜に関する"
+          }
+        ],
+        "how": "命令に関する → 義務的な",
+        "example": {
+          "en": "Attendance is mandatory.",
+          "ja": "出席は義務だ。"
+        },
+        "note": "抽象的で絵にしにくい"
+      },
+      {
+        "word": "advisory",
+        "meaning": "勧告の",
+        "parts": [
+          {
+            "t": "advis",
+            "g": "助言する"
+          },
+          {
+            "t": "-ory",
+            "g": "〜に関する"
+          }
+        ],
+        "how": "助言に関する → 勧告の",
+        "example": {
+          "en": "A storm advisory was issued.",
+          "ja": "暴風注意報が出された。"
+        },
+        "note": "抽象的で絵にしにくい"
+      },
+      {
+        "word": "refectory",
+        "meaning": "食堂",
+        "parts": [
+          {
+            "t": "refect",
+            "g": "回復させる"
+          },
+          {
+            "t": "-ory",
+            "g": "〜の場所"
+          }
+        ],
+        "how": "回復する場所 → 食堂",
+        "example": {
+          "en": "Monks eat in the refectory.",
+          "ja": "修道士たちは食堂で食事をする。"
+        },
+        "note": ""
+      },
+      {
+        "word": "conservatory",
+        "meaning": "温室",
+        "parts": [
+          {
+            "t": "conserv",
+            "g": "守る"
+          },
+          {
+            "t": "-atory",
+            "g": "〜の場所"
+          }
+        ],
+        "how": "守る場所 → 温室",
+        "example": {
+          "en": "Tropical plants grow in the conservatory.",
+          "ja": "温室で熱帯植物が育つ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "promissory",
+        "meaning": "約束の",
+        "parts": [
+          {
+            "t": "promiss",
+            "g": "約束"
+          },
+          {
+            "t": "-ory",
+            "g": "〜に関する"
+          }
+        ],
+        "how": "約束に関する → 約束の",
+        "example": {
+          "en": "He signed a promissory note.",
+          "ja": "彼は約束手形に署名した。"
+        },
+        "note": "抽象的で絵にしにくい"
+      },
+      {
+        "word": "explanatory",
+        "meaning": "説明的な",
+        "parts": [
+          {
+            "t": "explan",
+            "g": "説明する"
+          },
+          {
+            "t": "-atory",
+            "g": "〜に関する"
+          }
+        ],
+        "how": "説明する → 説明的な",
+        "example": {
+          "en": "Add an explanatory chart.",
+          "ja": "説明用の図表を追加しなさい。"
+        },
+        "note": "抽象的で絵にしにくい"
+      },
+      {
+        "word": "preparatory",
+        "meaning": "準備の",
+        "parts": [
+          {
+            "t": "prepar",
+            "g": "準備する"
+          },
+          {
+            "t": "-atory",
+            "g": "〜に関する"
+          }
+        ],
+        "how": "準備する → 準備の",
+        "example": {
+          "en": "We finished the preparatory work.",
+          "ja": "私たちは準備作業を終えた。"
+        },
+        "note": "抽象的で絵にしにくい"
+      }
+    ]
+  },
+  {
+    "suffix": "ese",
+    "video": [
+      {
+        "word": "Chinese",
+        "meaning": "中国語",
+        "parts": [
+          {
+            "t": "Chin",
+            "g": "中国"
+          },
+          {
+            "t": "-ese",
+            "g": "〜語・〜人"
+          }
+        ],
+        "how": "中国 → 中国語",
+        "example": {
+          "en": "Can you speak Chinese?",
+          "ja": "中国語を話せますか？"
+        },
+        "note": ""
+      },
+      {
+        "word": "Japanese",
+        "meaning": "日本語",
+        "parts": [
+          {
+            "t": "Japan",
+            "g": "日本"
+          },
+          {
+            "t": "-ese",
+            "g": "〜語・〜人"
+          }
+        ],
+        "how": "日本 → 日本語",
+        "example": {
+          "en": "Japanese food is popular worldwide.",
+          "ja": "日本食は世界中で人気がある。"
+        },
+        "note": ""
+      },
+      {
+        "word": "Portuguese",
+        "meaning": "ポルトガル語",
+        "parts": [
+          {
+            "t": "Portugu",
+            "g": "ポルトガル"
+          },
+          {
+            "t": "-ese",
+            "g": "〜語・〜人"
+          }
+        ],
+        "how": "ポルトガル → ポルトガル語",
+        "example": {
+          "en": "Portuguese is spoken in Brazil.",
+          "ja": "ブラジルではポルトガル語が話されている。"
+        },
+        "note": "条件付きのまま：CEFR-J・NGSL ともに未収録。"
+      }
+    ],
+    "added": [
+      {
+        "word": "Vietnamese",
+        "meaning": "ベトナム語",
+        "parts": [
+          {
+            "t": "Vietnam",
+            "g": "ベトナム"
+          },
+          {
+            "t": "-ese",
+            "g": "〜語・〜人"
+          }
+        ],
+        "how": "ベトナム → ベトナム語",
+        "example": {
+          "en": "She is learning Vietnamese.",
+          "ja": "彼女はベトナム語を学んでいる。"
+        },
+        "note": ""
+      },
+      {
+        "word": "Sudanese",
+        "meaning": "スーダン人",
+        "parts": [
+          {
+            "t": "Sudan",
+            "g": "スーダン"
+          },
+          {
+            "t": "-ese",
+            "g": "〜語・〜人"
+          }
+        ],
+        "how": "スーダン → スーダン人",
+        "example": {
+          "en": "The Sudanese team played well.",
+          "ja": "スーダンチームはよく戦った。"
+        },
+        "note": ""
+      },
+      {
+        "word": "Nepalese",
+        "meaning": "ネパール人",
+        "parts": [
+          {
+            "t": "Nepal",
+            "g": "ネパール"
+          },
+          {
+            "t": "-ese",
+            "g": "〜語・〜人"
+          }
+        ],
+        "how": "ネパール → ネパール人",
+        "example": {
+          "en": "Our guide was Nepalese.",
+          "ja": "私たちのガイドはネパール人だった。"
+        },
+        "note": ""
+      },
+      {
+        "word": "Burmese",
+        "meaning": "ビルマ語",
+        "parts": [
+          {
+            "t": "Burm",
+            "g": "ビルマ"
+          },
+          {
+            "t": "-ese",
+            "g": "〜語・〜人"
+          }
+        ],
+        "how": "ビルマ → ビルマ語",
+        "example": {
+          "en": "Burmese is written in its own script.",
+          "ja": "ビルマ語は独自の文字で書かれる。"
+        },
+        "note": ""
+      },
+      {
+        "word": "Taiwanese",
+        "meaning": "台湾人",
+        "parts": [
+          {
+            "t": "Taiwan",
+            "g": "台湾"
+          },
+          {
+            "t": "-ese",
+            "g": "〜語・〜人"
+          }
+        ],
+        "how": "台湾 → 台湾人",
+        "example": {
+          "en": "Taiwanese night markets are lively.",
+          "ja": "台湾の夜市は活気がある。"
+        },
+        "note": ""
+      },
+      {
+        "word": "Lebanese",
+        "meaning": "レバノン人",
+        "parts": [
+          {
+            "t": "Leban",
+            "g": "レバノン"
+          },
+          {
+            "t": "-ese",
+            "g": "〜語・〜人"
+          }
+        ],
+        "how": "レバノン → レバノン人",
+        "example": {
+          "en": "Lebanese cuisine uses fresh herbs.",
+          "ja": "レバノン料理は新鮮なハーブを使う。"
+        },
+        "note": ""
+      },
+      {
+        "word": "Maltese",
+        "meaning": "マルタ語",
+        "parts": [
+          {
+            "t": "Malt",
+            "g": "マルタ"
+          },
+          {
+            "t": "-ese",
+            "g": "〜語・〜人"
+          }
+        ],
+        "how": "マルタ → マルタ語",
+        "example": {
+          "en": "Maltese is an official language.",
+          "ja": "マルタ語は公用語だ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "Congolese",
+        "meaning": "コンゴ人",
+        "parts": [
+          {
+            "t": "Congol",
+            "g": "コンゴ"
+          },
+          {
+            "t": "-ese",
+            "g": "〜語・〜人"
+          }
+        ],
+        "how": "コンゴ → コンゴ人",
+        "example": {
+          "en": "They met Congolese musicians.",
+          "ja": "彼らはコンゴの音楽家に出会った。"
+        },
+        "note": ""
+      },
+      {
+        "word": "Senegalese",
+        "meaning": "セネガル人",
+        "parts": [
+          {
+            "t": "Senegal",
+            "g": "セネガル"
+          },
+          {
+            "t": "-ese",
+            "g": "〜語・〜人"
+          }
+        ],
+        "how": "セネガル → セネガル人",
+        "example": {
+          "en": "The Senegalese runner won gold.",
+          "ja": "セネガルの走者が金メダルをとった。"
+        },
+        "note": ""
+      },
+      {
+        "word": "Gabonese",
+        "meaning": "ガボン人",
+        "parts": [
+          {
+            "t": "Gabon",
+            "g": "ガボン"
+          },
+          {
+            "t": "-ese",
+            "g": "〜語・〜人"
+          }
+        ],
+        "how": "ガボン → ガボン人",
+        "example": {
+          "en": "Gabonese forests are rich in wildlife.",
+          "ja": "ガボンの森林は野生生物が豊かだ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "Togolese",
+        "meaning": "トーゴ人",
+        "parts": [
+          {
+            "t": "Togol",
+            "g": "トーゴ"
+          },
+          {
+            "t": "-ese",
+            "g": "〜語・〜人"
+          }
+        ],
+        "how": "トーゴ → トーゴ人",
+        "example": {
+          "en": "She has Togolese ancestry.",
+          "ja": "彼女はトーゴの血を引いている。"
+        },
+        "note": ""
+      },
+      {
+        "word": "Bhutanese",
+        "meaning": "ブータン人",
+        "parts": [
+          {
+            "t": "Bhutan",
+            "g": "ブータン"
+          },
+          {
+            "t": "-ese",
+            "g": "〜語・〜人"
+          }
+        ],
+        "how": "ブータン → ブータン人",
+        "example": {
+          "en": "Bhutanese textiles are colorful.",
+          "ja": "ブータンの織物は色鮮やかだ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "Guyanese",
+        "meaning": "ガイアナ人",
+        "parts": [
+          {
+            "t": "Guyan",
+            "g": "ガイアナ"
+          },
+          {
+            "t": "-ese",
+            "g": "〜語・〜人"
+          }
+        ],
+        "how": "ガイアナ → ガイアナ人",
+        "example": {
+          "en": "Guyanese culture blends many traditions.",
+          "ja": "ガイアナの文化は多くの伝統が混ざっている。"
+        },
+        "note": ""
+      },
+      {
+        "word": "Surinamese",
+        "meaning": "スリナム人",
+        "parts": [
+          {
+            "t": "Surinam",
+            "g": "スリナム"
+          },
+          {
+            "t": "-ese",
+            "g": "〜語・〜人"
+          }
+        ],
+        "how": "スリナム → スリナム人",
+        "example": {
+          "en": "She is Surinamese.",
+          "ja": "彼女はスリナム人だ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "journalese",
+        "meaning": "新聞文体",
+        "parts": [
+          {
+            "t": "journal",
+            "g": "新聞"
+          },
+          {
+            "t": "-ese",
+            "g": "〜風"
+          }
+        ],
+        "how": "新聞風 → 新聞文体",
+        "example": {
+          "en": "The article is full of journalese.",
+          "ja": "その記事は新聞文体にあふれている。"
+        },
+        "note": "抽象的で絵にしにくい Merriam-Webster に見出し語あり（informal。「〜風」の俗語）。"
+      },
+      {
+        "word": "officialese",
+        "meaning": "官僚用語",
+        "parts": [
+          {
+            "t": "official",
+            "g": "公的な"
+          },
+          {
+            "t": "-ese",
+            "g": "〜風"
+          }
+        ],
+        "how": "公的な風 → 官僚用語",
+        "example": {
+          "en": "Translate the officialese into plain words.",
+          "ja": "官僚用語をわかりやすい言葉に直しなさい。"
+        },
+        "note": "抽象的で絵にしにくい Merriam-Webster に見出し語あり（informal。「〜風」の俗語）。"
+      },
+      {
+        "word": "legalese",
+        "meaning": "法律用語",
+        "parts": [
+          {
+            "t": "legal",
+            "g": "法律の"
+          },
+          {
+            "t": "-ese",
+            "g": "〜風"
+          }
+        ],
+        "how": "法律風 → 法律用語",
+        "example": {
+          "en": "The contract is written in legalese.",
+          "ja": "その契約書は法律用語で書かれている。"
+        },
+        "note": "抽象的で絵にしにくい Merriam-Webster に見出し語あり（informal。「〜風」の俗語）。"
+      },
+      {
+        "word": "computerese",
+        "meaning": "コンピューター用語",
+        "parts": [
+          {
+            "t": "computer",
+            "g": "コンピューター"
+          },
+          {
+            "t": "-ese",
+            "g": "〜風"
+          }
+        ],
+        "how": "コンピューター風 → コンピューター用語",
+        "example": {
+          "en": "Avoid too much computerese.",
+          "ja": "コンピューター用語を使いすぎるな。"
+        },
+        "note": "抽象的で絵にしにくい Merriam-Webster に見出し語あり（informal。「〜風」の俗語）。"
+      },
+      {
+        "word": "Cantonese",
+        "meaning": "広東語",
+        "parts": [
+          {
+            "t": "Canton",
+            "g": "広東"
+          },
+          {
+            "t": "-ese",
+            "g": "〜語・〜人"
+          }
+        ],
+        "how": "広東 → 広東語",
+        "example": {
+          "en": "Many people in Hong Kong speak Cantonese.",
+          "ja": "香港の多くの人は広東語を話す。"
+        },
+        "note": ""
+      }
+    ]
+  },
+  {
+    "suffix": "ward",
+    "video": [
+      {
+        "word": "forward",
+        "meaning": "前へ",
+        "parts": [
+          {
+            "t": "fore",
+            "g": "前"
+          },
+          {
+            "t": "-ward",
+            "g": "〜の方へ"
+          }
+        ],
+        "how": "前の方へ → 前へ",
+        "example": {
+          "en": "Please step forward.",
+          "ja": "前に進んでください。"
+        },
+        "note": "fore＋-ward（e 脱落。表示分解のまま）。"
+      },
+      {
+        "word": "backward",
+        "meaning": "後ろへ",
+        "parts": [
+          {
+            "t": "back",
+            "g": "後ろ"
+          },
+          {
+            "t": "-ward",
+            "g": "〜の方へ"
+          }
+        ],
+        "how": "後ろの方へ → 後ろへ",
+        "example": {
+          "en": "He looked backward.",
+          "ja": "彼は後ろを振り返った。"
+        },
+        "note": ""
+      },
+      {
+        "word": "toward",
+        "meaning": "〜の方へ",
+        "parts": [
+          {
+            "t": "to",
+            "g": "〜へ"
+          },
+          {
+            "t": "-ward",
+            "g": "〜の方へ"
+          }
+        ],
+        "how": "〜の方へ → 〜の方へ",
+        "example": {
+          "en": "Walk toward the station.",
+          "ja": "駅の方へ歩きなさい。"
+        },
+        "note": ""
+      }
+    ],
+    "added": [
+      {
+        "word": "homeward",
+        "meaning": "家の方へ",
+        "parts": [
+          {
+            "t": "home",
+            "g": "家"
+          },
+          {
+            "t": "-ward",
+            "g": "〜の方へ"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "They turned homeward at dusk.",
+          "ja": "彼らは夕暮れに家路についた。"
+        },
+        "note": "意味を修正（Gemini の「帰途につく」は句の訳のため）。"
+      },
+      {
+        "word": "inward",
+        "meaning": "内向きの",
+        "parts": [
+          {
+            "t": "in",
+            "g": "中"
+          },
+          {
+            "t": "-ward",
+            "g": "〜の方へ"
+          }
+        ],
+        "how": "中の方へ → 内向きの",
+        "example": {
+          "en": "The doors open inward.",
+          "ja": "ドアは内側に開く。"
+        },
+        "note": ""
+      },
+      {
+        "word": "outward",
+        "meaning": "外向きの",
+        "parts": [
+          {
+            "t": "out",
+            "g": "外"
+          },
+          {
+            "t": "-ward",
+            "g": "〜の方へ"
+          }
+        ],
+        "how": "外の方へ → 外向きの",
+        "example": {
+          "en": "The window opens outward.",
+          "ja": "その窓は外側に開く。"
+        },
+        "note": ""
+      },
+      {
+        "word": "eastward",
+        "meaning": "東へ",
+        "parts": [
+          {
+            "t": "east",
+            "g": "東"
+          },
+          {
+            "t": "-ward",
+            "g": "〜の方へ"
+          }
+        ],
+        "how": "東の方へ → 東へ",
+        "example": {
+          "en": "The wind blew eastward.",
+          "ja": "風が東へ吹いた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "westward",
+        "meaning": "西へ",
+        "parts": [
+          {
+            "t": "west",
+            "g": "西"
+          },
+          {
+            "t": "-ward",
+            "g": "〜の方へ"
+          }
+        ],
+        "how": "西の方へ → 西へ",
+        "example": {
+          "en": "Pioneers traveled westward.",
+          "ja": "開拓者たちは西へ旅した。"
+        },
+        "note": ""
+      },
+      {
+        "word": "northward",
+        "meaning": "北へ",
+        "parts": [
+          {
+            "t": "north",
+            "g": "北"
+          },
+          {
+            "t": "-ward",
+            "g": "〜の方へ"
+          }
+        ],
+        "how": "北の方へ → 北へ",
+        "example": {
+          "en": "Birds fly northward in spring.",
+          "ja": "鳥は春に北へ飛ぶ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "southward",
+        "meaning": "南へ",
+        "parts": [
+          {
+            "t": "south",
+            "g": "南"
+          },
+          {
+            "t": "-ward",
+            "g": "〜の方へ"
+          }
+        ],
+        "how": "南の方へ → 南へ",
+        "example": {
+          "en": "The river flows southward.",
+          "ja": "その川は南へ流れている。"
+        },
+        "note": ""
+      },
+      {
+        "word": "skyward",
+        "meaning": "空へ向かって",
+        "parts": [
+          {
+            "t": "sky",
+            "g": "空"
+          },
+          {
+            "t": "-ward",
+            "g": "〜の方へ"
+          }
+        ],
+        "how": "空の方へ → 空へ向かって",
+        "example": {
+          "en": "The rocket shot skyward.",
+          "ja": "ロケットは空へ打ち上がった。"
+        },
+        "note": ""
+      },
+      {
+        "word": "seaward",
+        "meaning": "海へ向かって",
+        "parts": [
+          {
+            "t": "sea",
+            "g": "海"
+          },
+          {
+            "t": "-ward",
+            "g": "〜の方へ"
+          }
+        ],
+        "how": "海の方へ → 海へ向かって",
+        "example": {
+          "en": "The windows face seaward.",
+          "ja": "窓は海側を向いている。"
+        },
+        "note": ""
+      },
+      {
+        "word": "landward",
+        "meaning": "陸へ向かって",
+        "parts": [
+          {
+            "t": "land",
+            "g": "陸"
+          },
+          {
+            "t": "-ward",
+            "g": "〜の方へ"
+          }
+        ],
+        "how": "陸の方へ → 陸へ向かって",
+        "example": {
+          "en": "Waves rolled landward.",
+          "ja": "波が陸に向かって押し寄せた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "windward",
+        "meaning": "風上の",
+        "parts": [
+          {
+            "t": "wind",
+            "g": "風"
+          },
+          {
+            "t": "-ward",
+            "g": "〜の方へ"
+          }
+        ],
+        "how": "風の方へ → 風上の",
+        "example": {
+          "en": "They sailed on the windward side.",
+          "ja": "彼らは風上側を航行した。"
+        },
+        "note": ""
+      },
+      {
+        "word": "leeward",
+        "meaning": "風下の",
+        "parts": [
+          {
+            "t": "lee",
+            "g": "風下"
+          },
+          {
+            "t": "-ward",
+            "g": "〜の方へ"
+          }
+        ],
+        "how": "風下の方へ → 風下の",
+        "example": {
+          "en": "Anchor in the leeward bay.",
+          "ja": "風下の湾に停泊しなさい。"
+        },
+        "note": ""
+      },
+      {
+        "word": "rearward",
+        "meaning": "後方の",
+        "parts": [
+          {
+            "t": "rear",
+            "g": "後部"
+          },
+          {
+            "t": "-ward",
+            "g": "〜の方へ"
+          }
+        ],
+        "how": "後部の方へ → 後方の",
+        "example": {
+          "en": "The rearward seats were empty.",
+          "ja": "後方の席は空いていた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "onward",
+        "meaning": "前方へ",
+        "parts": [
+          {
+            "t": "on",
+            "g": "前へ"
+          },
+          {
+            "t": "-ward",
+            "g": "〜の方へ"
+          }
+        ],
+        "how": "前の方へ → 前方へ",
+        "example": {
+          "en": "The march moved onward.",
+          "ja": "行進は前へ進んだ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "afterward",
+        "meaning": "後に",
+        "parts": [
+          {
+            "t": "after",
+            "g": "後"
+          },
+          {
+            "t": "-ward",
+            "g": "〜の方へ"
+          }
+        ],
+        "how": "後の方向へ → 後に",
+        "example": {
+          "en": "We had coffee afterward.",
+          "ja": "私たちはその後コーヒーを飲んだ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "heavenward",
+        "meaning": "天へ向かって",
+        "parts": [
+          {
+            "t": "heaven",
+            "g": "天"
+          },
+          {
+            "t": "-ward",
+            "g": "〜の方へ"
+          }
+        ],
+        "how": "天の方へ → 天へ向かって",
+        "example": {
+          "en": "The spire pointed heavenward.",
+          "ja": "尖塔は天を指していた。"
+        },
+        "note": ""
+      },
+      {
+        "word": "earthward",
+        "meaning": "地上へ向かって",
+        "parts": [
+          {
+            "t": "earth",
+            "g": "地球"
+          },
+          {
+            "t": "-ward",
+            "g": "〜の方へ"
+          }
+        ],
+        "how": "地球の方へ → 地上へ向かって",
+        "example": {
+          "en": "Leaves drifted earthward.",
+          "ja": "葉が地上へ舞い降りた。"
+        },
+        "note": ""
+      }
+    ]
+  },
+  {
+    "suffix": "tion",
+    "video": [
+      {
+        "word": "education",
+        "meaning": "教育",
+        "parts": [
+          {
+            "t": "educate",
+            "g": "教育する"
+          },
+          {
+            "t": "-tion",
+            "g": "〜すること"
+          }
+        ],
+        "how": "教育すること → 教育",
+        "example": {
+          "en": "Education is important for our future.",
+          "ja": "教育は私たちの未来にとって重要だ。"
+        },
+        "note": "ブリーフ指定の動画の語（第1バッチ台本で固定）。例文はブリーフの記載を逐語で採用（和訳は新規作成）。ブリーフ指定の分解（educate＋-tion）のまま。結合形は educat＋-ion。"
+      },
+      {
+        "word": "action",
+        "meaning": "行動",
+        "parts": [
+          {
+            "t": "act",
+            "g": "行う"
+          },
+          {
+            "t": "-tion",
+            "g": "〜すること"
+          }
+        ],
+        "how": "行うこと → 行動",
+        "example": {
+          "en": "Take action now.",
+          "ja": "今すぐ行動しなさい。"
+        },
+        "note": "ブリーフ指定の動画の語（第1バッチ台本で固定）。例文はブリーフの記載を逐語で採用（和訳は新規作成）。ブリーフ指定の分解（act＋-tion）のまま。結合形は act＋-ion。"
+      },
+      {
+        "word": "decision",
+        "meaning": "決定",
+        "parts": [
+          {
+            "t": "decide",
+            "g": "決める"
+          },
+          {
+            "t": "-tion",
+            "g": "〜すること"
+          }
+        ],
+        "how": "決めること → 決定",
+        "example": {
+          "en": "It was a difficult decision.",
+          "ja": "それは難しい決定だった。"
+        },
+        "note": "ブリーフ指定の動画の語（第1バッチ台本で固定）。例文はブリーフではカットされていたため新規作成。ブリーフ指定の分解（decide＋-tion）のまま。結合形は decis＋-ion。"
+      }
+    ],
+    "added": [
+      {
+        "word": "information",
+        "meaning": "情報",
+        "parts": [
+          {
+            "t": "inform",
+            "g": "知らせる"
+          },
+          {
+            "t": "-ation",
+            "g": "〜すること"
+          }
+        ],
+        "how": "知らせること → 情報",
+        "example": {
+          "en": "We need more information.",
+          "ja": "私たちはもっと情報が必要だ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "invitation",
+        "meaning": "招待",
+        "parts": [
+          {
+            "t": "invitat",
+            "g": "招待する"
+          },
+          {
+            "t": "-ion",
+            "g": "〜すること"
+          }
+        ],
+        "how": "招待すること → 招待",
+        "example": {
+          "en": "Thank you for the invitation.",
+          "ja": "招待してくれてありがとう。"
+        },
+        "note": ""
+      },
+      {
+        "word": "collection",
+        "meaning": "収集",
+        "parts": [
+          {
+            "t": "collect",
+            "g": "集める"
+          },
+          {
+            "t": "-ion",
+            "g": "〜すること"
+          }
+        ],
+        "how": "集めること → 収集",
+        "example": {
+          "en": "He has a stamp collection.",
+          "ja": "彼は切手のコレクションを持っている。"
+        },
+        "note": ""
+      },
+      {
+        "word": "connection",
+        "meaning": "つながり",
+        "parts": [
+          {
+            "t": "connect",
+            "g": "つなぐ"
+          },
+          {
+            "t": "-ion",
+            "g": "〜すること"
+          }
+        ],
+        "how": "つなぐこと → つながり",
+        "example": {
+          "en": "Check your internet connection.",
+          "ja": "インターネット接続を確認してください。"
+        },
+        "note": ""
+      },
+      {
+        "word": "direction",
+        "meaning": "方向",
+        "parts": [
+          {
+            "t": "direct",
+            "g": "向ける"
+          },
+          {
+            "t": "-ion",
+            "g": "〜すること"
+          }
+        ],
+        "how": "向けること → 方向",
+        "example": {
+          "en": "Go in that direction.",
+          "ja": "その方向へ行きなさい。"
+        },
+        "note": ""
+      },
+      {
+        "word": "protection",
+        "meaning": "保護",
+        "parts": [
+          {
+            "t": "protect",
+            "g": "守る"
+          },
+          {
+            "t": "-ion",
+            "g": "〜すること"
+          }
+        ],
+        "how": "守ること → 保護",
+        "example": {
+          "en": "Wear a helmet for protection.",
+          "ja": "保護のためにヘルメットをかぶりなさい。"
+        },
+        "note": ""
+      },
+      {
+        "word": "construction",
+        "meaning": "建設",
+        "parts": [
+          {
+            "t": "construct",
+            "g": "建てる"
+          },
+          {
+            "t": "-ion",
+            "g": "〜すること"
+          }
+        ],
+        "how": "建てること → 建設",
+        "example": {
+          "en": "The bridge is under construction.",
+          "ja": "その橋は建設中だ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "invention",
+        "meaning": "発明",
+        "parts": [
+          {
+            "t": "invent",
+            "g": "発明する"
+          },
+          {
+            "t": "-ion",
+            "g": "〜すること"
+          }
+        ],
+        "how": "発明すること → 発明",
+        "example": {
+          "en": "The telephone was a great invention.",
+          "ja": "電話は偉大な発明だった。"
+        },
+        "note": ""
+      },
+      {
+        "word": "prediction",
+        "meaning": "予測",
+        "parts": [
+          {
+            "t": "predict",
+            "g": "予測する"
+          },
+          {
+            "t": "-ion",
+            "g": "〜すること"
+          }
+        ],
+        "how": "予測すること → 予測",
+        "example": {
+          "en": "Her prediction came true.",
+          "ja": "彼女の予測は的中した。"
+        },
+        "note": ""
+      },
+      {
+        "word": "discussion",
+        "meaning": "議論",
+        "parts": [
+          {
+            "t": "discuss",
+            "g": "話し合う"
+          },
+          {
+            "t": "-ion",
+            "g": "〜すること"
+          }
+        ],
+        "how": "話し合うこと → 議論",
+        "example": {
+          "en": "We had a long discussion.",
+          "ja": "私たちは長い議論をした。"
+        },
+        "note": ""
+      },
+      {
+        "word": "question",
+        "meaning": "質問",
+        "parts": [
+          {
+            "t": "quest",
+            "g": "尋ねる"
+          },
+          {
+            "t": "-ion",
+            "g": "〜すること"
+          }
+        ],
+        "how": "尋ねること → 質問",
+        "example": {
+          "en": "Do you have any questions?",
+          "ja": "何か質問はありますか？"
+        },
+        "note": "quest は question の語幹（ラテン語 quaerere「尋ねる」＋-tio）。"
+      },
+      {
+        "word": "suggestion",
+        "meaning": "提案",
+        "parts": [
+          {
+            "t": "suggest",
+            "g": "提案する"
+          },
+          {
+            "t": "-ion",
+            "g": "〜すること"
+          }
+        ],
+        "how": "提案すること → 提案",
+        "example": {
+          "en": "That is a good suggestion.",
+          "ja": "それはよい提案だ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "competition",
+        "meaning": "競争",
+        "parts": [
+          {
+            "t": "competit",
+            "g": "競う"
+          },
+          {
+            "t": "-ion",
+            "g": "〜すること"
+          }
+        ],
+        "how": "競うこと → 競争",
+        "example": {
+          "en": "She won the singing competition.",
+          "ja": "彼女は歌の大会で優勝した。"
+        },
+        "note": ""
+      },
+      {
+        "word": "preparation",
+        "meaning": "準備",
+        "parts": [
+          {
+            "t": "preparat",
+            "g": "準備する"
+          },
+          {
+            "t": "-ion",
+            "g": "〜すること"
+          }
+        ],
+        "how": "準備すること → 準備",
+        "example": {
+          "en": "Preparation is the key to success.",
+          "ja": "準備が成功の鍵だ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "translation",
+        "meaning": "翻訳",
+        "parts": [
+          {
+            "t": "translat",
+            "g": "翻訳する"
+          },
+          {
+            "t": "-ion",
+            "g": "〜すること"
+          }
+        ],
+        "how": "翻訳すること → 翻訳",
+        "example": {
+          "en": "This book has a good translation.",
+          "ja": "この本はよい翻訳がついている。"
+        },
+        "note": ""
+      },
+      {
+        "word": "celebration",
+        "meaning": "お祝い",
+        "parts": [
+          {
+            "t": "celebrat",
+            "g": "祝う"
+          },
+          {
+            "t": "-ion",
+            "g": "〜すること"
+          }
+        ],
+        "how": "祝うこと → お祝い",
+        "example": {
+          "en": "They planned a birthday celebration.",
+          "ja": "彼らは誕生祝いを計画した。"
+        },
+        "note": ""
+      },
+      {
+        "word": "decoration",
+        "meaning": "装飾",
+        "parts": [
+          {
+            "t": "decorat",
+            "g": "飾る"
+          },
+          {
+            "t": "-ion",
+            "g": "〜すること"
+          }
+        ],
+        "how": "飾ること → 装飾",
+        "example": {
+          "en": "Put up the holiday decorations.",
+          "ja": "休日の飾りつけをしなさい。"
+        },
+        "note": ""
+      },
+      {
+        "word": "graduation",
+        "meaning": "卒業",
+        "parts": [
+          {
+            "t": "graduat",
+            "g": "卒業する"
+          },
+          {
+            "t": "-ion",
+            "g": "〜すること"
+          }
+        ],
+        "how": "卒業すること → 卒業",
+        "example": {
+          "en": "Graduation is next month.",
+          "ja": "卒業式は来月だ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "donation",
+        "meaning": "寄付",
+        "parts": [
+          {
+            "t": "donat",
+            "g": "寄付する"
+          },
+          {
+            "t": "-ion",
+            "g": "〜すること"
+          }
+        ],
+        "how": "寄付すること → 寄付",
+        "example": {
+          "en": "Thank you for your donation.",
+          "ja": "ご寄付ありがとうございます。"
+        },
+        "note": ""
+      },
+      {
+        "word": "station",
+        "meaning": "駅",
+        "parts": [
+          {
+            "t": "stat",
+            "g": "立つ"
+          },
+          {
+            "t": "-ion",
+            "g": "〜すること"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Walk to the train station.",
+          "ja": "電車の駅まで歩きなさい。"
+        },
+        "note": "ラテン語 statio（stare「立つ」＋-tio）由来。基部の分解を補完。"
+      }
+    ]
+  },
+  {
+    "suffix": "able",
+    "video": [
+      {
+        "word": "comfortable",
+        "meaning": "快適な",
+        "parts": [
+          {
+            "t": "comfort",
+            "g": "快適さ"
+          },
+          {
+            "t": "-able",
+            "g": "〜な"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "This chair is very comfortable.",
+          "ja": "この椅子はとても快適だ。"
+        },
+        "note": "ブリーフ指定の動画の語（第1バッチ台本で固定）。例文はブリーフの記載を逐語で採用（和訳は新規作成）。名詞 comfort＋-able で「快適な」になる語で、「快適にできる」ではない（ブリーフの注意どおり）。"
+      },
+      {
+        "word": "acceptable",
+        "meaning": "受け入れられる",
+        "parts": [
+          {
+            "t": "accept",
+            "g": "受け入れる"
+          },
+          {
+            "t": "-able",
+            "g": "〜できる"
+          }
+        ],
+        "how": "受け入れられる → 受け入れられる",
+        "example": {
+          "en": "Your idea is acceptable to us.",
+          "ja": "あなたのアイデアは私たちに受け入れられる。"
+        },
+        "note": "ブリーフ指定の動画の語（第1バッチ台本で固定）。例文はブリーフの記載を逐語で採用（和訳は新規作成）。"
+      },
+      {
+        "word": "valuable",
+        "meaning": "価値のある",
+        "parts": [
+          {
+            "t": "value",
+            "g": "価値"
+          },
+          {
+            "t": "-able",
+            "g": "〜のある"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "This book is very valuable.",
+          "ja": "この本はとても価値がある。"
+        },
+        "note": "ブリーフ指定の動画の語（第1バッチ台本で固定）。例文はブリーフではカットされていたため新規作成。名詞 value＋-able で「価値のある」になる語。ブリーフ指定の分解（value＋-able）のまま。結合形は valu＋-able。"
+      }
+    ],
+    "added": [
+      {
+        "word": "available",
+        "meaning": "手に入る",
+        "parts": [
+          {
+            "t": "avail",
+            "g": "役立つ"
+          },
+          {
+            "t": "-able",
+            "g": "〜できる"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "Tickets are available online.",
+          "ja": "チケットはオンラインで購入できる。"
+        },
+        "note": "抽象的で単独の絵にしにくい"
+      },
+      {
+        "word": "readable",
+        "meaning": "読みやすい",
+        "parts": [
+          {
+            "t": "read",
+            "g": "読む"
+          },
+          {
+            "t": "-able",
+            "g": "〜できる"
+          }
+        ],
+        "how": "読める → 読みやすい",
+        "example": {
+          "en": "The font is small but readable.",
+          "ja": "そのフォントは小さいが読みやすい。"
+        },
+        "note": ""
+      },
+      {
+        "word": "washable",
+        "meaning": "洗える",
+        "parts": [
+          {
+            "t": "wash",
+            "g": "洗う"
+          },
+          {
+            "t": "-able",
+            "g": "〜できる"
+          }
+        ],
+        "how": "洗える → 洗える",
+        "example": {
+          "en": "This jacket is washable.",
+          "ja": "このジャケットは洗える。"
+        },
+        "note": ""
+      },
+      {
+        "word": "breakable",
+        "meaning": "壊れやすい",
+        "parts": [
+          {
+            "t": "break",
+            "g": "壊す"
+          },
+          {
+            "t": "-able",
+            "g": "〜できる"
+          }
+        ],
+        "how": "壊せる → 壊れやすい",
+        "example": {
+          "en": "Handle with care: breakable.",
+          "ja": "取り扱い注意：壊れ物。"
+        },
+        "note": ""
+      },
+      {
+        "word": "drinkable",
+        "meaning": "飲める",
+        "parts": [
+          {
+            "t": "drink",
+            "g": "飲む"
+          },
+          {
+            "t": "-able",
+            "g": "〜できる"
+          }
+        ],
+        "how": "飲める → 飲める",
+        "example": {
+          "en": "Is this water drinkable?",
+          "ja": "この水は飲めますか？"
+        },
+        "note": ""
+      },
+      {
+        "word": "eatable",
+        "meaning": "食べられる",
+        "parts": [
+          {
+            "t": "eat",
+            "g": "食べる"
+          },
+          {
+            "t": "-able",
+            "g": "〜できる"
+          }
+        ],
+        "how": "食べられる → 食べられる",
+        "example": {
+          "en": "Are these berries eatable?",
+          "ja": "これらの木の実も食べられる？"
+        },
+        "note": ""
+      },
+      {
+        "word": "portable",
+        "meaning": "持ち運びできる",
+        "parts": [
+          {
+            "t": "port",
+            "g": "運ぶ"
+          },
+          {
+            "t": "-able",
+            "g": "〜できる"
+          }
+        ],
+        "how": "運べる → 持ち運びできる",
+        "example": {
+          "en": "She bought a portable speaker.",
+          "ja": "彼女はポータブルスピーカーを買った。"
+        },
+        "note": ""
+      },
+      {
+        "word": "adjustable",
+        "meaning": "調節できる",
+        "parts": [
+          {
+            "t": "adjust",
+            "g": "調節する"
+          },
+          {
+            "t": "-able",
+            "g": "〜できる"
+          }
+        ],
+        "how": "調節できる → 調節できる",
+        "example": {
+          "en": "The chair has an adjustable height.",
+          "ja": "その椅子は高さが調節できる。"
+        },
+        "note": ""
+      },
+      {
+        "word": "removable",
+        "meaning": "取り外し可能な",
+        "parts": [
+          {
+            "t": "remov",
+            "g": "取り外す"
+          },
+          {
+            "t": "-able",
+            "g": "〜できる"
+          }
+        ],
+        "how": "取り外せる → 取り外し可能な",
+        "example": {
+          "en": "The cover is removable.",
+          "ja": "カバーは取り外し可能だ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "reusable",
+        "meaning": "再利用できる",
+        "parts": [
+          {
+            "t": "reus",
+            "g": "再利用する"
+          },
+          {
+            "t": "-able",
+            "g": "〜できる"
+          }
+        ],
+        "how": "再利用できる → 再利用できる",
+        "example": {
+          "en": "Bring a reusable shopping bag.",
+          "ja": "再利用できる買い物袋を持ってきなさい。"
+        },
+        "note": ""
+      },
+      {
+        "word": "recyclable",
+        "meaning": "リサイクルできる",
+        "parts": [
+          {
+            "t": "recycl",
+            "g": "リサイクルする"
+          },
+          {
+            "t": "-able",
+            "g": "〜できる"
+          }
+        ],
+        "how": "リサイクルできる → リサイクルできる",
+        "example": {
+          "en": "Glass bottles are recyclable.",
+          "ja": "ガラス瓶はリサイクルできる。"
+        },
+        "note": ""
+      },
+      {
+        "word": "visible",
+        "meaning": "見える",
+        "parts": [
+          {
+            "t": "vis",
+            "g": "見る"
+          },
+          {
+            "t": "-ible",
+            "g": "〜できる"
+          }
+        ],
+        "how": "見られる → 見える",
+        "example": {
+          "en": "The stars are visible tonight.",
+          "ja": "今夜は星が見える。"
+        },
+        "note": "語尾が -ible で基部が独立語ではない 語尾は -ible（ラテン語 -ibilis 由来）。Merriam-Webster は -able を「〜できる」の接尾辞とし -ible をその異形として扱うため、-able パックに収録（判断コール：厳密に -able 綴りの語だけにしたい場合は DROP）。"
+      },
+      {
+        "word": "audible",
+        "meaning": "聞こえる",
+        "parts": [
+          {
+            "t": "aud",
+            "g": "聞く"
+          },
+          {
+            "t": "-ible",
+            "g": "〜できる"
+          }
+        ],
+        "how": "聞ける → 聞こえる",
+        "example": {
+          "en": "Her voice was barely audible.",
+          "ja": "彼女の声はほとんど聞こえなかった。"
+        },
+        "note": "語尾が -ible で絵にしにくい 語尾は -ible（ラテン語 -ibilis 由来）。Merriam-Webster は -able を「〜できる」の接尾辞とし -ible をその異形として扱うため、-able パックに収録（判断コール：厳密に -able 綴りの語だけにしたい場合は DROP）。"
+      },
+      {
+        "word": "flexible",
+        "meaning": "柔軟な",
+        "parts": [
+          {
+            "t": "flex",
+            "g": "曲げる"
+          },
+          {
+            "t": "-ible",
+            "g": "〜できる"
+          }
+        ],
+        "how": "曲げられる → 柔軟な",
+        "example": {
+          "en": "We need a flexible schedule.",
+          "ja": "私たちは柔軟なスケジュールが必要だ。"
+        },
+        "note": "語尾が -ible 語尾は -ible（ラテン語 -ibilis 由来）。Merriam-Webster は -able を「〜できる」の接尾辞とし -ible をその異形として扱うため、-able パックに収録（判断コール：厳密に -able 綴りの語だけにしたい場合は DROP）。"
+      },
+      {
+        "word": "usable",
+        "meaning": "使える",
+        "parts": [
+          {
+            "t": "us",
+            "g": "使う"
+          },
+          {
+            "t": "-able",
+            "g": "〜できる"
+          }
+        ],
+        "how": "使える → 使える",
+        "example": {
+          "en": "Is this battery still usable?",
+          "ja": "この電池はまだ使えますか？"
+        },
+        "note": ""
+      },
+      {
+        "word": "lockable",
+        "meaning": "鍵をかけられる",
+        "parts": [
+          {
+            "t": "lock",
+            "g": "鍵をかける"
+          },
+          {
+            "t": "-able",
+            "g": "〜できる"
+          }
+        ],
+        "how": "鍵をかけられる → 鍵をかけられる",
+        "example": {
+          "en": "Keep passports in a lockable box.",
+          "ja": "パスポートは鍵のかかる箱に入れなさい。"
+        },
+        "note": ""
+      },
+      {
+        "word": "foldable",
+        "meaning": "折りたたみ式の",
+        "parts": [
+          {
+            "t": "fold",
+            "g": "折りたたむ"
+          },
+          {
+            "t": "-able",
+            "g": "〜できる"
+          }
+        ],
+        "how": "折りたためる → 折りたたみ式の",
+        "example": {
+          "en": "He rides a foldable bike.",
+          "ja": "彼は折りたたみ自転車に乗っている。"
+        },
+        "note": ""
+      },
+      {
+        "word": "playable",
+        "meaning": "再生できる",
+        "parts": [
+          {
+            "t": "play",
+            "g": "再生する"
+          },
+          {
+            "t": "-able",
+            "g": "〜できる"
+          }
+        ],
+        "how": "再生できる → 再生できる",
+        "example": {
+          "en": "This file is playable on phones.",
+          "ja": "このファイルはスマホで再生できる。"
+        },
+        "note": ""
+      },
+      {
+        "word": "countable",
+        "meaning": "数えられる",
+        "parts": [
+          {
+            "t": "count",
+            "g": "数える"
+          },
+          {
+            "t": "-able",
+            "g": "〜できる"
+          }
+        ],
+        "how": "数えられる → 数えられる",
+        "example": {
+          "en": "Apple is a countable noun.",
+          "ja": "apple は可算名詞だ。"
+        },
+        "note": ""
+      },
+      {
+        "word": "fashionable",
+        "meaning": "流行の",
+        "parts": [
+          {
+            "t": "fashion",
+            "g": "流行"
+          },
+          {
+            "t": "-able",
+            "g": "〜できる"
+          }
+        ],
+        "how": null,
+        "example": {
+          "en": "She wore a fashionable coat.",
+          "ja": "彼女は流行のコートを着ていた。"
+        },
+        "note": "名詞基部で意味がややずれる"
+      }
+    ]
+  }
+]
