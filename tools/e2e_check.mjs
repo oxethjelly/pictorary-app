@@ -4,6 +4,19 @@
  * v1.8.0: 18 new 2級 prefix packs (Batch 4) — home now has
  * 87 cards (65 prefix + 22 suffix), 1619 words total, plus the
  * grade2-in -> ... -> grade2-quadri chain and the quadri chain end.
+ * v1.16.0: comprehensive packs + per-word grade tags — home now has
+ * 149 cards (137 packs: 85 prefix + 52 suffix, + 12 root cards),
+ * 2616 words total. inter/pro/cent are merged packs (33/29/31 words,
+ * 6/6/4 video badges); old ids pre2-inter/pre2-pro/grade2-cent
+ * resolve to them (LEGACY_PACK_IDS). The Eiken tab now filters by
+ * word-level `grades` tags (3級 378 / 準2級 687 / 準2級プラス 542 /
+ * 2級 500 / 準1級 537 / 1級 0 / 級未確認 0 words). Chain relinks:
+ * pre2-with -> pre2-micro, pre2-post -> pre2-semi,
+ * grade2-step -> grade2-deca.
+ * v1.12.0: 30 new Batch 6 suffix packs — home now has
+ * 140 cards (88 prefix + 52 suffix) + 12 root cards = 152
+ * .prefix-card, 2644 words total, plus the suf-ship ->
+ * pre2plus-age chain link and the pre1-wise chain end.
  * v1.10.0: 23 new 準1級 prefix packs (Batch 5) — home now has
  * 110 cards (88 prefix + 22 suffix), 2028 words total, plus the
  * pre1-ambi -> ... -> pre1-bio chain and the bio chain end.
@@ -28,22 +41,32 @@
  *         node tools/e2e_check.mjs [http://localhost:8000/]
  * Screenshots -> tools/e2e-shots/*.png ; exits non-zero on any failure.
  *
- * Flow: home (110 cards: 88 prefix + 22 suffix, 2028 words) ->
- * prefix page pre2-co (23 rows, 3 video badges, vocab-only video card)
- * + pre2-en (22 rows, 2 video badges) + inter (3級 video card has both
- * playlists) -> suffix page suf-ful (22 rows, 3 video badges) -> word page
+ * Flow: home (149 cards: 137 packs: 85 prefix + 52 suffix, + 12 root
+ * cards, 2616 words) -> Eiken tabs (word-level grades: 3級 378,
+ * 準2級 687, 準2級プラス 542, 2級 500, 準1級 537, 1級 0, 級未確認 0)
+ * -> prefix page pre2-co (23 rows, 3 video badges, vocab-only video card)
+ * + pre2-en (22 rows, 2 video badges) + inter (33 rows, 6 video badges,
+ * merged pack, 3級 video card has both playlists) + cent (31 rows,
+ * 4 video badges, merged pack, centenarian is the g2 video word)
+ * -> suffix page suf-ful (22 rows, 3 video badges) -> word page
  * (video word + added word, word.examples) -> new suffix page suf-ive
  * (23 rows, 3 video badges, next suf-ity) -> word page electricity
- * (video word, promoted from added) -> suffix page suf-ship (chain end,
- * no next button) -> new prefix page pre2plus-ab (19 rows, 3 video
- * badges, next pre2plus-ad) -> word page abnormal (video word, B1) ->
+ * (video word, promoted from added) -> suffix page suf-ship (chain link
+ * to pre2plus-age, no longer the chain end) -> new suffix page
+ * pre2plus-ian (22 rows, 3 video badges, next pre2plus-ure) -> word page
+ * historian (video word, promoted from added) -> suffix page grade2-tion
+ * (23 rows, 3 video badges, next grade2-able) -> suffix page pre1-wise
+ * (22 rows, 3 video badges, chain end, no next button) -> new prefix
+ * page pre2plus-ab (19 rows, 3 video badges, next pre2plus-ad) -> word
+ * page abnormal (video word, B1) -> prefix page pre2plus-photo (21 rows,
  * prefix page pre2plus-photo (21 rows, 2 video badges, chain end,
  * no next button) -> new prefix page grade2-in (23 rows, 3 video
  * badges, next grade2-dia) -> word page impossible (video word) ->
- * prefix page grade2-cent (11 rows, 1 video badge: centenarian,
- * promoted from added) -> word page vice president (hyphenated picto
- * vice-president.png) -> prefix page grade2-quadri (22 rows, 3 video
- * badges, chain end, no next button) -> new prefix page pre1-ambi
+ * merged prefix page cent (31 rows, 4 video badges: century/
+ * centimeter/percent + centenarian, the g2 video word) -> word page
+ * vice president (hyphenated picto vice-president.png) -> prefix
+ * page grade2-quadri (22 rows, 3 video badges, chain end, no next
+ * button) -> new prefix page pre1-ambi
  * (7 rows, 3 video badges, next pre1-arch) -> word page ambiguous
  * (video word, B2) -> word page Mesolithic (capitalized picto
  * Mesolithic.png) -> prefix page pre1-bio (22 rows, 3 video badges,
@@ -143,28 +166,31 @@ async function main() {
     await sleep(1200);
 
     // ---- home ----
-    check(await evalJs(`document.querySelectorAll('.prefix-card').length === 110`), 'home: 110 pack cards (88 prefix + 22 suffix)');
-    check(await evalJs(`document.querySelectorAll('.p-thumb').length === 110`), 'home: 110 thumbnails');
+    check(await evalJs(`document.querySelectorAll('.prefix-card').length === 149`), 'home: 149 cards (137 packs: 85 prefix + 52 suffix, + 12 root cards)');
+    check(await evalJs(`document.querySelectorAll('.p-thumb').length === 149`), 'home: 149 thumbnails');
     check(await evalJs(`[...document.querySelectorAll('.p-thumb')].every(i => i.complete && i.naturalWidth > 0)`), 'home: all thumbnails loaded');
-    check(await evalJs(`[...document.querySelectorAll('h2')].map(h => h.textContent).filter(t => t === '接頭辞' || t === '接尾辞').join(',') === '接頭辞,接尾辞'`), 'home: 接頭辞 + 接尾辞 sections');
+    check(await evalJs(`[...document.querySelectorAll('h2')].map(h => h.textContent).filter(t => t === '接頭辞' || t === '語根' || t === '接尾辞').join(',') === '接頭辞,語根,接尾辞'`), 'home: 接頭辞 + 語根 + 接尾辞 sections');
     check(await evalJs(`document.querySelectorAll('.grade-heading').length === 0`), 'home: no grade headings (star removal)');
     check(await evalJs(`document.querySelectorAll('.p-stars').length === 0`), 'home: no card stars');
     check(await evalJs(`document.querySelectorAll('.grade-stars').length === 0`), 'home: no grade-stars elements');
     check(await evalJs(`!/[★☆]/.test(document.body.innerText)`), 'home: no star characters in text');
     check(await evalJs(`!document.body.innerText.includes('★は難易度です')`), 'home: star legend gone');
-    check(await evalJs(`document.querySelectorAll('h2').length === 2`), 'home: exactly 2 section headings (接頭辞 / 接尾辞)');
-    check(await evalJs(`!/(英検|3級|準2級)/.test(document.body.innerText)`), 'home: no grade-label text in UI');
+    check(await evalJs(`document.querySelectorAll('h2').length === 3`), 'home: exactly 3 section headings (接頭辞 / 語根 / 接尾辞)');
+    check(await evalJs(`document.querySelectorAll('[data-act="filter-eiken"]').length === 8`), 'home: 英検 filter tabs present (v1.13.0: all + 3級/準2級/準2級プラス/2級/準1級/1級/級未確認)');
     check(await evalJs(`document.title === 'Pictorary — ピクトグラムで覚える単語帳'`), 'home: title has no grade label');
-    check(await evalJs(`document.getElementById('footer-count')?.textContent.includes('接頭辞88つ・接尾辞22つ／2028語')`), 'home: footer count, no grade label');
+    check(await evalJs(`document.getElementById('footer-count')?.textContent.includes('接頭辞85つ・接尾辞52つ／2616語')`), 'home: footer count, no grade label');
     check(await evalJs(`document.body.innerText.includes('今日の3分をはじめる')`), 'home: start button present');
-    check(await evalJs(`document.body.innerText.includes('覚えた単語 0/2028')`), 'home: progress 0/2028 initially');
-    check(await evalJs(`document.body.innerText.includes('覚えた 0/23')`), 'home: inter card count 0/23');
+    check(await evalJs(`document.body.innerText.includes('覚えた単語 0/2616')`), 'home: progress 0/2616 initially');
+    check(await evalJs(`document.body.innerText.includes('覚えた 0/33')`), 'home: inter card count 0/33 (merged pack)');
+    check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'pro')?.textContent.includes('覚えた 0/29')`), 'home: pro card count 0/29 (merged pack)');
+    check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'cent')?.textContent.includes('覚えた 0/31')`), 'home: cent card count 0/31 (merged pack)');
+    check(await evalJs(`![...document.querySelectorAll('.prefix-card')].some(c => ['pre2-inter', 'pre2-pro', 'grade2-cent'].includes(c.dataset.arg))`), 'home: old pack ids have no cards (merged away)');
+    check(await evalJs(`packById('pre2-inter')?.id === 'inter' && packById('pre2-pro')?.id === 'pro' && packById('grade2-cent')?.id === 'cent'`), 'compat: old pack ids resolve to the merged packs');
     check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'pre2-co')?.textContent.includes('覚えた 0/23')`), 'home: pre2-co card count 0/23');
     check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'pre2-with')?.textContent.includes('覚えた 0/12')`), 'home: pre2-with card count 0/12 (v1.9.0 top-up: 5 -> 12)');
     check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'pre2plus-ab')?.textContent.includes('覚えた 0/19')`), 'home: pre2plus-ab card count 0/19');
     check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'pre2plus-photo')?.textContent.includes('覚えた 0/21')`), 'home: pre2plus-photo card count 0/21');
     check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'grade2-in')?.textContent.includes('覚えた 0/23')`), 'home: grade2-in card count 0/23');
-    check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'grade2-cent')?.textContent.includes('覚えた 0/11')`), 'home: grade2-cent card count 0/11');
     check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'grade2-quadri')?.textContent.includes('覚えた 0/22')`), 'home: grade2-quadri card count 0/22');
     check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'pre1-ambi')?.textContent.includes('覚えた 0/7')`), 'home: pre1-ambi card count 0/7');
     check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'pre1-mega')?.textContent.includes('覚えた 0/23')`), 'home: pre1-mega card count 0/23');
@@ -172,7 +198,43 @@ async function main() {
     check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'suf-ful')?.textContent.includes('覚えた 0/22')`), 'home: suf-ful card count 0/22');
     check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'suf-ive')?.textContent.includes('覚えた 0/23')`), 'home: suf-ive card count 0/23');
     check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'suf-ship')?.textContent.includes('覚えた 0/23')`), 'home: suf-ship card count 0/23');
-    check(await evalJs(`document.getElementById('footer-count')?.textContent.includes('2028語')`), 'home: footer count 2028');
+    check((await evalJs(`document.getElementById('footer-count')?.textContent.includes('2644語')`)) === false, 'home: footer count no longer 2644');
+    check(await evalJs(`document.getElementById('footer-count')?.textContent.includes('2616語')`), 'home: footer count 2616');
+    check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'pre2plus-age')?.textContent.includes('覚えた 0/20')`), 'home: pre2plus-age card count 0/20');
+    check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'pre2plus-ian')?.textContent.includes('覚えた 0/22')`), 'home: pre2plus-ian card count 0/22');
+    check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'grade2-tion')?.textContent.includes('覚えた 0/23')`), 'home: grade2-tion card count 0/23');
+    check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'pre1-wise')?.textContent.includes('覚えた 0/22')`), 'home: pre1-wise card count 0/22');
+    // ---- Eiken tabs: word-level grades (v1.16.0) ----
+    // Clicking a grade tab lists only words carrying that grade tag.
+    // Counts are per-tag totals (multi-grade words count in each tag).
+    const eikenCount = async (tab, expected) => {
+      const clicked = await click(`[data-act="filter-eiken"][data-arg="${tab}"]`);
+      await sleep(300);
+      return clicked === 'clicked'
+        && (await evalJs(`document.body.innerText.includes('${expected}語見つかりました')`));
+    };
+    check(await eikenCount('g3', 378), 'eiken tab 3級: 378 words');
+    check(await eikenCount('pre2', 687), 'eiken tab 準2級: 687 words');
+    check(await eikenCount('pre2plus', 542), 'eiken tab 準2級プラス: 542 words');
+    check(await eikenCount('g2', 500), 'eiken tab 2級: 500 words');
+    check(await eikenCount('pre1', 537), 'eiken tab 準1級: 537 words');
+    check((await click(`[data-act="filter-eiken"][data-arg="g1"]`)) === 'clicked', 'eiken tab 1級: click');
+    await sleep(300);
+    check(await evalJs(`document.body.innerText.includes('1級のパックはまだありません。')`), 'eiken tab 1級: no words yet (0)');
+    check((await click(`[data-act="filter-eiken"][data-arg="unknown"]`)) === 'clicked', 'eiken tab 級未確認: click');
+    await sleep(300);
+    check(await evalJs(`document.body.innerText.includes('条件に合う単語が見つかりませんでした。')`), 'eiken tab 級未確認: no untagged words (0)');
+    // A multi-grade word appears under each of its tags: interact
+    // (grades g3 + pre2) shows in both the 3級 and 準2級 results.
+    check((await click(`[data-act="filter-eiken"][data-arg="g3"]`)) === 'clicked', 'eiken tab 3級 again: click');
+    await sleep(300);
+    check(await evalJs(`!!document.querySelector('[data-act="word"][data-arg="inter:interact"]')`), 'eiken tab 3級: interact listed (multi-grade word)');
+    check((await click(`[data-act="filter-eiken"][data-arg="pre2"]`)) === 'clicked', 'eiken tab 準2級 again: click');
+    await sleep(300);
+    check(await evalJs(`!!document.querySelector('[data-act="word"][data-arg="inter:interact"]')`), 'eiken tab 準2級: interact listed (multi-grade word)');
+    check((await click(`[data-act="filter-reset"]`)) === 'clicked', 'filter reset: back to pack list');
+    await sleep(300);
+    check(await evalJs(`document.querySelectorAll('.prefix-card').length === 149`), 'filter reset: 149 cards again');
     await shot('01-home-desktop.png');
 
     // ---- prefix page (pre2-co, 23 words, 3 video badges) ----
@@ -202,8 +264,9 @@ async function main() {
     await sleep(300);
     check((await click(`[data-act="prefix"][data-arg="inter"]`)) === 'clicked', 'click inter card');
     await sleep(300);
-    check(await evalJs(`document.querySelectorAll('.word-row').length === 23`), 'prefix inter: 23 word rows');
-    check(await evalJs(`document.querySelectorAll('.video-badge').length === 3`), 'prefix inter: exactly 3 video badges');
+    check(await evalJs(`document.querySelectorAll('.word-row').length === 33`), 'prefix inter: 33 word rows (merged)');
+    check(await evalJs(`document.querySelectorAll('.video-badge').length === 6`), 'prefix inter: exactly 6 video badges (merged)');
+    check(await evalJs(`[...document.querySelectorAll('.word-row')].find(r => r.dataset.arg === 'inter:interpret')?.querySelector('.video-badge') != null`), 'prefix inter: interpret row has a video badge (pre2 video word)');
     check(await evalJs(`document.body.innerText.includes('まとめ長編プレイリスト')`), 'prefix inter: まとめ長編 playlist link present');
     check(await evalJs(`!document.body.innerText.includes('3級編プレイリスト')`), 'prefix inter: no old grade playlist label');
     check(await evalJs(`!/(英検|3級|準2級)/.test(document.body.innerText)`), 'prefix inter: no grade-label text in UI');
@@ -281,7 +344,7 @@ async function main() {
     check((await click(`[data-act="prefix"][data-arg="suf-ity"]`)) === 'clicked', 'suffix word: back to suf-ity pack page');
     await sleep(300);
 
-    // ---- suffix chain end (suf-ship): no next button ----
+    // ---- suffix chain link (suf-ship -> pre2plus-age, v1.12.0) ----
     check((await click(`[data-act="home"]`)) === 'clicked', 'back home before suf-ship');
     await sleep(300);
     check((await click(`[data-act="prefix"][data-arg="suf-ship"]`)) === 'clicked', 'click suf-ship card');
@@ -289,7 +352,47 @@ async function main() {
     check(await evalJs(`document.querySelectorAll('.word-row').length === 23`), 'suffix suf-ship: 23 word rows');
     check(await evalJs(`document.querySelectorAll('.video-badge').length === 3`), 'suffix suf-ship: exactly 3 video badges');
     check(await evalJs(`!document.querySelector('.grade-stars')`), 'suffix suf-ship: no stars element');
-    check(await evalJs(`![...document.querySelectorAll('.btn')].some(b => b.textContent.startsWith('つぎ：'))`), 'suffix suf-ship: no next button (chain end)');
+    check(await evalJs(`document.querySelector('[data-act="prefix"][data-arg="pre2plus-age"]')?.textContent.includes('つぎ：-age')`), 'suffix suf-ship: next button goes to pre2plus-age (Batch 6 chain link)');
+
+    // ---- new Batch 6 suffix page (pre2plus-ian, 22 words, 3 video badges) ----
+    check((await click(`[data-act="home"]`)) === 'clicked', 'back home before pre2plus-ian');
+    await sleep(300);
+    check((await click(`[data-act="prefix"][data-arg="pre2plus-ian"]`)) === 'clicked', 'click pre2plus-ian card');
+    await sleep(300);
+    check(await evalJs(`document.querySelector('.tree-chip')?.textContent.includes('-ian')`), 'suffix pre2plus-ian: tree chip -ian');
+    check(await evalJs(`document.querySelectorAll('.word-row').length === 22`), 'suffix pre2plus-ian: 22 word rows');
+    check(await evalJs(`document.querySelectorAll('.video-badge').length === 3`), 'suffix pre2plus-ian: exactly 3 video badges');
+    check(await evalJs(`!document.querySelector('[data-act="word"][data-arg="pre2plus-ian:librarian"]')`), 'suffix pre2plus-ian: dropped librarian row is gone');
+    check(await evalJs(`!document.querySelector('[data-act="word"][data-arg="pre2plus-ian:vegetarian"]')`), 'suffix pre2plus-ian: dropped vegetarian row is gone');
+    check(await evalJs(`!document.querySelector('.grade-stars')`), 'suffix pre2plus-ian: no stars element');
+    check(await evalJs(`document.querySelector('[data-act="prefix"][data-arg="pre2plus-ure"]')?.textContent.includes('つぎ：-ure')`), 'suffix pre2plus-ian: next button goes to pre2plus-ure (Batch 6 chain)');
+    check((await click(`[data-act="word"][data-arg="pre2plus-ian:historian"]`)) === 'clicked', 'click historian row (promoted video word)');
+    await sleep(300);
+    check(await evalJs(`document.querySelector('.word-hero .w-en')?.textContent === 'historian'`), 'suffix word: hero word historian');
+    await shot('03f-word-historian.png');
+    check((await click(`[data-act="prefix"][data-arg="pre2plus-ian"]`)) === 'clicked', 'suffix word: back to pre2plus-ian pack page');
+    await sleep(300);
+
+    // ---- new Batch 6 suffix page (grade2-tion, 23 words, 3 video badges) ----
+    check((await click(`[data-act="home"]`)) === 'clicked', 'back home before grade2-tion');
+    await sleep(300);
+    check((await click(`[data-act="prefix"][data-arg="grade2-tion"]`)) === 'clicked', 'click grade2-tion card');
+    await sleep(300);
+    check(await evalJs(`document.querySelectorAll('.word-row').length === 23`), 'suffix grade2-tion: 23 word rows');
+    check(await evalJs(`document.querySelectorAll('.video-badge').length === 3`), 'suffix grade2-tion: exactly 3 video badges');
+    check(await evalJs(`document.querySelector('.word-row .w-en')?.textContent === 'education'`), 'suffix grade2-tion: first row is education (fixed video word)');
+    check(await evalJs(`!document.querySelector('.grade-stars')`), 'suffix grade2-tion: no stars element');
+    check(await evalJs(`document.querySelector('[data-act="prefix"][data-arg="grade2-able"]')?.textContent.includes('つぎ：-able')`), 'suffix grade2-tion: next button goes to grade2-able (Batch 6 chain)');
+
+    // ---- suffix chain end (pre1-wise): no next button ----
+    check((await click(`[data-act="home"]`)) === 'clicked', 'back home before pre1-wise');
+    await sleep(300);
+    check((await click(`[data-act="prefix"][data-arg="pre1-wise"]`)) === 'clicked', 'click pre1-wise card');
+    await sleep(300);
+    check(await evalJs(`document.querySelectorAll('.word-row').length === 22`), 'suffix pre1-wise: 22 word rows');
+    check(await evalJs(`document.querySelectorAll('.video-badge').length === 3`), 'suffix pre1-wise: exactly 3 video badges');
+    check(await evalJs(`!document.querySelector('.grade-stars')`), 'suffix pre1-wise: no stars element');
+    check(await evalJs(`![...document.querySelectorAll('.btn')].some(b => b.textContent.startsWith('つぎ：'))`), 'suffix pre1-wise: no next button (chain end)');
 
     // ---- chain link suf-ous -> suf-ive ----
     check((await click(`[data-act="home"]`)) === 'clicked', 'back home before suf-ous');
@@ -369,16 +472,54 @@ async function main() {
     check(await evalJs(`!/(英検|3級|準2級)/.test(document.body.innerText)`), 'word impossible: no grade-label text in UI');
     await shot('02f-word-impossible.png');
 
-    // ---- grade2-cent (11 words, 1 video badge: centenarian promoted) ----
+    // ---- cent (merged pack: 31 words, 4 video badges) ----
+    // The old grade2-cent card is gone; its words live in cent.
+    // century/centimeter/percent are the 3級 video words, centenarian
+    // the 2級 video word. Old URL grade2-cent must still open it.
     check((await click(`[data-act="prefix"][data-arg="grade2-in"]`)) === 'clicked', 'word impossible: back to grade2-in prefix page');
     await sleep(300);
-    check((await click(`[data-act="home"]`)) === 'clicked', 'back home before grade2-cent');
+    check((await click(`[data-act="home"]`)) === 'clicked', 'back home before cent');
     await sleep(300);
-    check((await click(`[data-act="prefix"][data-arg="grade2-cent"]`)) === 'clicked', 'click grade2-cent card');
+    check((await click(`[data-act="prefix"][data-arg="cent"]`)) === 'clicked', 'click cent card');
     await sleep(300);
-    check(await evalJs(`document.querySelectorAll('.word-row').length === 11`), 'prefix grade2-cent: 11 word rows');
-    check(await evalJs(`document.querySelectorAll('.video-badge').length === 1`), 'prefix grade2-cent: exactly 1 video badge (centenarian promoted)');
-    check(await evalJs(`document.querySelector('.word-row .w-en')?.textContent === 'centenarian'`), 'prefix grade2-cent: first row is centenarian (video first)');
+    check(await evalJs(`document.querySelectorAll('.word-row').length === 31`), 'prefix cent: 31 word rows (merged)');
+    check(await evalJs(`document.querySelectorAll('.video-badge').length === 4`), 'prefix cent: exactly 4 video badges');
+    check(await evalJs(`document.querySelector('.word-row .w-en')?.textContent === 'century'`), 'prefix cent: first row is century (video first)');
+    check(await evalJs(`[...document.querySelectorAll('.word-row')].find(r => r.dataset.arg === 'cent:centenarian')?.querySelector('.video-badge') != null`), 'prefix cent: centenarian row has a video badge (g2 video word)');
+    // The app has no URL-based pack routing (History API + in-memory
+    // route state), so an old id reaches the pack through go()/packById:
+    // simulate a saved deep link calling go() with the old id.
+    check((await click(`[data-act="home"]`)) === 'clicked', 'back home before old-id cent');
+    await sleep(300);
+    await evalJs(`go({name:'prefix', prefixId:'grade2-cent'})`);
+    await sleep(500);
+    check(await evalJs(`document.querySelectorAll('.word-row').length === 31`), 'compat: old id grade2-cent opens the merged cent pack (31 rows)');
+    await evalJs(`go({name:'prefix', prefixId:'pre2-inter'})`);
+    await sleep(500);
+    check(await evalJs(`document.querySelectorAll('.word-row').length === 33`), 'compat: old id pre2-inter opens the merged inter pack (33 rows)');
+    await evalJs(`go({name:'prefix', prefixId:'pre2-pro'})`);
+    await sleep(500);
+    check(await evalJs(`document.querySelectorAll('.word-row').length === 29`), 'compat: old id pre2-pro opens the merged pro pack (29 rows)');
+    // ---- chain relinks (v1.16.0): pre2-with -> pre2-micro,
+    // pre2-post -> pre2-semi, grade2-step -> grade2-deca ----
+    check((await click(`[data-act="home"]`)) === 'clicked', 'back home before relink checks');
+    await sleep(300);
+    check((await click(`[data-act="prefix"][data-arg="pre2-with"]`)) === 'clicked', 'click pre2-with card');
+    await sleep(300);
+    check((await click(`[data-act="prefix"][data-arg="pre2-micro"]`)) === 'clicked', 'pre2-with next goes to pre2-micro');
+    await sleep(300);
+    check((await click(`[data-act="home"]`)) === 'clicked', 'back home before pre2-post');
+    await sleep(300);
+    check((await click(`[data-act="prefix"][data-arg="pre2-post"]`)) === 'clicked', 'click pre2-post card');
+    await sleep(300);
+    check((await click(`[data-act="prefix"][data-arg="pre2-semi"]`)) === 'clicked', 'pre2-post next goes to pre2-semi');
+    await sleep(300);
+    check((await click(`[data-act="home"]`)) === 'clicked', 'back home before grade2-step');
+    await sleep(300);
+    check((await click(`[data-act="prefix"][data-arg="grade2-step"]`)) === 'clicked', 'click grade2-step card');
+    await sleep(300);
+    check((await click(`[data-act="prefix"][data-arg="grade2-deca"]`)) === 'clicked', 'grade2-step next goes to grade2-deca');
+    await sleep(300);
 
     // ---- word page (vice president: hyphenated picto name) ----
     check((await click(`[data-act="home"]`)) === 'clicked', 'back home before grade2-vice');
@@ -583,14 +724,14 @@ async function main() {
     await sleep(1200);
     const learnedN = await evalJs(`Object.keys(JSON.parse(localStorage.getItem('pictorary.learned.v1') || '{}')).length`);
     check(learnedN === 5 || learnedN === 6, `reload: learned count persisted (${learnedN}, expected 5 or 6)`);
-    check(await evalJs(`document.body.innerText.includes('覚えた単語 ${learnedN}/2028')`), 'reload: home shows persisted count');
+    check(await evalJs(`document.body.innerText.includes('覚えた単語 ${learnedN}/2616')`), 'reload: home shows persisted count');
     check(await evalJs(`[...document.querySelectorAll('.prefix-card')].find(c => c.dataset.arg === 'pre2-co')?.textContent.includes('クイズ最高 5/6')`), 'reload: quiz best persisted on card');
 
     // ---- settings: export/import ----
     check((await click(`[data-act="settings"]`)) === 'clicked', 'open settings');
     await sleep(300);
     check(await evalJs(`!!document.querySelector('#import-file')`), 'settings: import input present');
-    check(await evalJs(`document.body.innerText.includes('2028語')`), 'settings: dynamic word count');
+    check(await evalJs(`document.body.innerText.includes('2616語')`), 'settings: dynamic word count');
     check(await evalJs(`document.body.innerText.includes('CEFR-J Wordlist v1.5')`), 'settings: corpus sources shown');
     check(await evalJs(`!/(英検|3級|準2級)/.test(document.body.innerText)`), 'settings: no grade-label text in UI');
     const imported = await evalJs(`(async () => {

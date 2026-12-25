@@ -1,0 +1,2795 @@
+あなたは英単語リストを作るアシスタントです。
+ピクトグラム単語帳アプリ「Pictorary」のために、英検
+2級の接尾辞6つについて、各接尾辞の単語リストを
+作ります。
+{
+"suffix": "ism",
+"video": [
+{
+"word": "tourism",
+"meaning": "観光、観光業",
+"parts": [{"t": "tour", "g": "旅行"}, {"t": "-ism", "g": "〜業・〜主義"}],
+"how": "旅行すること → 観光業",
+"example": {"en": "Tourism brings money to the town.", "ja": "観光はその町にお金を
+もたらす。"},
+"note": "条件付き"
+},
+{
+"word": "realism",
+"meaning": "現実主義、写実主義",
+"parts": [{"t": "real", "g": "現実の"}, {"t": "-ism", "g": "〜主義"}],
+"how": "現実であること → 現実主義",
+"example": {"en": "The painting shows strong realism.", "ja": "その絵は強い写実主義を
+示している。"},
+"note": "条件付き"
+},
+{
+"word": "optimism",
+"meaning": "楽観主義、前向きさ",
+"parts": [{"t": "optim-", "g": "最善"}, {"t": "-ism", "g": "〜主義"}],
+"how": "最善を信じる態度 → 楽観主義",
+"example": {"en": "Her optimism helped the team.", "ja": "彼女の楽観主義がチームを助けた。"},
+"note": "条件付き"
+}
+],
+"added": [
+{
+"word": "heroism",
+"meaning": "英雄的行為、勇気",
+"parts": [{"t": "hero", "g": "英雄"}, {"t": "-ism", "g": "〜の性質"}],
+"how": "英雄らしさ → 英雄的行為",
+"example": {"en": "Firefighters showed great heroism.", "ja": "消防士たちは大きな英雄的行為を
+示した。"},
+"note": ""
+},
+{
+"word": "patriotism",
+"meaning": "愛国心、愛国主義",
+"parts": [{"t": "patriot", "g": "愛国者"}, {"t": "-ism", "g": "〜主義"}],
+"how": "愛国者の考え → 愛国心",
+"example": {"en": "They sang with patriotism.", "ja": "彼らは愛国心をもって歌った。"},
+expand_more
+あなたは英単語リストを作るアシスタントです。
+ピクトグラム単語帳アプリ「Pictorary」のために、英検
+2級の接尾辞6つについて、各接尾辞の単語リストを
+作ります。
+{
+"suffix": "ism",
+"video": [
+{
+"word": "tourism",
+"meaning": "観光、観光業",
+"parts": [{"t": "tour", "g": "旅行"}, {"t": "-ism", "g": "〜業・〜主義"}],
+"how": "旅行すること → 観光業",
+"example": {"en": "Tourism brings money to the town.", "ja": "観光はその町にお金を
+もたらす。"},
+"note": "条件付き"
+},
+{
+"word": "realism",
+"meaning": "現実主義、写実主義",
+"parts": [{"t": "real", "g": "現実の"}, {"t": "-ism", "g": "〜主義"}],
+"how": "現実であること → 現実主義",
+"example": {"en": "The painting shows strong realism.", "ja": "その絵は強い写実主義を
+示している。"},
+"note": "条件付き"
+},
+{
+"word": "optimism",
+"meaning": "楽観主義、前向きさ",
+"parts": [{"t": "optim-", "g": "最善"}, {"t": "-ism", "g": "〜主義"}],
+"how": "最善を信じる態度 → 楽観主義",
+"example": {"en": "Her optimism helped the team.", "ja": "彼女の楽観主義がチームを助けた。"},
+"note": "条件付き"
+}
+],
+"added": [
+{
+"word": "heroism",
+"meaning": "英雄的行為、勇気",
+"parts": [{"t": "hero", "g": "英雄"}, {"t": "-ism", "g": "〜の性質"}],
+"how": "英雄らしさ → 英雄的行為",
+"example": {"en": "Firefighters showed great heroism.", "ja": "消防士たちは大きな英雄的行為を
+示した。"},
+"note": ""
+},
+{
+"word": "patriotism",
+"meaning": "愛国心、愛国主義",
+"parts": [{"t": "patriot", "g": "愛国者"}, {"t": "-ism", "g": "〜主義"}],
+"how": "愛国者の考え → 愛国心",
+"example": {"en": "They sang with patriotism.", "ja": "彼らは愛国心をもって歌った。"},
+expand_more
+
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "capitalism",
+"meaning": "資本主義",
+"parts": [{"t": "capital", "g": "資本"}, {"t": "-ism", "g": "〜主義"}],
+"how": "資本を中心とする仕組み → 資本主義",
+"example": {"en": "Capitalism encourages private business.", "ja": "資本主義は民間ビジネスを
+促す。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "socialism",
+"meaning": "社会主義",
+"parts": [{"t": "social", "g": "社会の"}, {"t": "-ism", "g": "〜主義"}],
+"how": "社会共有を重視する体制 → 社会主義",
+"example": {"en": "They studied socialism in history class.", "ja": "彼らは歴史の授業で
+社会主義を学んだ。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "communism",
+"meaning": "共産主義",
+"parts": [{"t": "commun-", "g": "共同の"}, {"t": "-ism", "g": "〜主義"}],
+"how": "共同所有の思想 → 共産主義",
+"example": {"en": "The book explains modern communism.", "ja": "その本は現代の共産主義を
+説明している。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "idealism",
+"meaning": "理想主義",
+"parts": [{"t": "ideal", "g": "理想"}, {"t": "-ism", "g": "〜主義"}],
+"how": "理想を重んじる姿勢 → 理想主義",
+"example": {"en": "Youth is often full of idealism.", "ja": "若さはしばしば理想主義に
+あふれている。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "pessimism",
+"meaning": "悲観主義",
+"parts": [{"t": "pessim-", "g": "最悪"}, {"t": "-ism", "g": "〜主義"}],
+"how": "最悪を想定する傾向 → 悲観主義",
+"example": {"en": "Avoid pessimism during hard times.", "ja": "困難な時期には悲観主義を
+避けよう。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "journalism",
+"meaning": "ジャーナリズム、報道",
+"parts": [{"t": "journal", "g": "新聞・日記"}, {"t": "-ism", "g": "〜業"}],
+"how": "記事を書く仕事 → ジャーナリズム",
+"example": {"en": "She majored in journalism.", "ja": "彼女はジャーナリズムを専攻した。"},
+"note": ""
+},
+{
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "capitalism",
+"meaning": "資本主義",
+"parts": [{"t": "capital", "g": "資本"}, {"t": "-ism", "g": "〜主義"}],
+"how": "資本を中心とする仕組み → 資本主義",
+"example": {"en": "Capitalism encourages private business.", "ja": "資本主義は民間ビジネスを
+促す。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "socialism",
+"meaning": "社会主義",
+"parts": [{"t": "social", "g": "社会の"}, {"t": "-ism", "g": "〜主義"}],
+"how": "社会共有を重視する体制 → 社会主義",
+"example": {"en": "They studied socialism in history class.", "ja": "彼らは歴史の授業で
+社会主義を学んだ。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "communism",
+"meaning": "共産主義",
+"parts": [{"t": "commun-", "g": "共同の"}, {"t": "-ism", "g": "〜主義"}],
+"how": "共同所有の思想 → 共産主義",
+"example": {"en": "The book explains modern communism.", "ja": "その本は現代の共産主義を
+説明している。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "idealism",
+"meaning": "理想主義",
+"parts": [{"t": "ideal", "g": "理想"}, {"t": "-ism", "g": "〜主義"}],
+"how": "理想を重んじる姿勢 → 理想主義",
+"example": {"en": "Youth is often full of idealism.", "ja": "若さはしばしば理想主義に
+あふれている。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "pessimism",
+"meaning": "悲観主義",
+"parts": [{"t": "pessim-", "g": "最悪"}, {"t": "-ism", "g": "〜主義"}],
+"how": "最悪を想定する傾向 → 悲観主義",
+"example": {"en": "Avoid pessimism during hard times.", "ja": "困難な時期には悲観主義を
+避けよう。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "journalism",
+"meaning": "ジャーナリズム、報道",
+"parts": [{"t": "journal", "g": "新聞・日記"}, {"t": "-ism", "g": "〜業"}],
+"how": "記事を書く仕事 → ジャーナリズム",
+"example": {"en": "She majored in journalism.", "ja": "彼女はジャーナリズムを専攻した。"},
+"note": ""
+},
+{
+
+"word": "criticism",
+"meaning": "批判、批評",
+"parts": [{"t": "critic", "g": "批評家"}, {"t": "-ism", "g": "〜行為"}],
+"how": "批評すること → 批判",
+"example": {"en": "He accepted the criticism calmly.", "ja": "彼はその批判を落ち着いて
+受け止めた。"},
+"note": ""
+},
+{
+"word": "racism",
+"meaning": "人種差別",
+"parts": [{"t": "race", "g": "人種"}, {"t": "-ism", "g": "〜主義"}],
+"how": "人種に基づく差別 → 人種差別",
+"example": {"en": "Schools teach against racism.", "ja": "学校は人種差別反対を教える。"},
+"note": ""
+},
+{
+"word": "sexism",
+"meaning": "性差別",
+"parts": [{"t": "sex", "g": "性別"}, {"t": "-ism", "g": "〜主義"}],
+"how": "性別に基づく差別 → 性差別",
+"example": {"en": "They spoke out against sexism.", "ja": "彼らは性差別に反対して声を
+上げた。"},
+"note": ""
+},
+{
+"word": "egoism",
+"meaning": "利己主義",
+"parts": [{"t": "ego", "g": "自己"}, {"t": "-ism", "g": "〜主義"}],
+"how": "自己中心の態度 → 利己主義",
+"example": {"en": "Egoism makes teamwork hard.", "ja": "利己主義はチームワークを難しく
+する。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "altruism",
+"meaning": "利他主義",
+"parts": [{"t": "altru-", "g": "他人"}, {"t": "-ism", "g": "〜主義"}],
+"how": "他人の利益を優先する姿勢 → 利他主義",
+"example": {"en": "Volunteering shows altruism.", "ja": "ボランティアは利他主義を示す。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "vegetarianism",
+"meaning": "菜食主義",
+"parts": [{"t": "vegetarian", "g": "菜食主義者"}, {"t": "-ism", "g": "〜主義"}],
+"how": "菜食を貫く生活 → 菜食主義",
+"example": {"en": "Vegetarianism is popular here.", "ja": "ここでは菜食主義が人気だ。"},
+"note": ""
+},
+{
+"word": "veganism",
+"meaning": "完全菜食主義",
+"parts": [{"t": "vegan", "g": "完全菜食者"}, {"t": "-ism", "g": "〜主義"}],
+"how": "動物性食品を避ける生活 → 完全菜食主義",
+"example": {"en": "Veganism excludes dairy and eggs.", "ja": "完全菜食主義は乳製品や卵を
+"word": "criticism",
+"meaning": "批判、批評",
+"parts": [{"t": "critic", "g": "批評家"}, {"t": "-ism", "g": "〜行為"}],
+"how": "批評すること → 批判",
+"example": {"en": "He accepted the criticism calmly.", "ja": "彼はその批判を落ち着いて
+受け止めた。"},
+"note": ""
+},
+{
+"word": "racism",
+"meaning": "人種差別",
+"parts": [{"t": "race", "g": "人種"}, {"t": "-ism", "g": "〜主義"}],
+"how": "人種に基づく差別 → 人種差別",
+"example": {"en": "Schools teach against racism.", "ja": "学校は人種差別反対を教える。"},
+"note": ""
+},
+{
+"word": "sexism",
+"meaning": "性差別",
+"parts": [{"t": "sex", "g": "性別"}, {"t": "-ism", "g": "〜主義"}],
+"how": "性別に基づく差別 → 性差別",
+"example": {"en": "They spoke out against sexism.", "ja": "彼らは性差別に反対して声を
+上げた。"},
+"note": ""
+},
+{
+"word": "egoism",
+"meaning": "利己主義",
+"parts": [{"t": "ego", "g": "自己"}, {"t": "-ism", "g": "〜主義"}],
+"how": "自己中心の態度 → 利己主義",
+"example": {"en": "Egoism makes teamwork hard.", "ja": "利己主義はチームワークを難しく
+する。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "altruism",
+"meaning": "利他主義",
+"parts": [{"t": "altru-", "g": "他人"}, {"t": "-ism", "g": "〜主義"}],
+"how": "他人の利益を優先する姿勢 → 利他主義",
+"example": {"en": "Volunteering shows altruism.", "ja": "ボランティアは利他主義を示す。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "vegetarianism",
+"meaning": "菜食主義",
+"parts": [{"t": "vegetarian", "g": "菜食主義者"}, {"t": "-ism", "g": "〜主義"}],
+"how": "菜食を貫く生活 → 菜食主義",
+"example": {"en": "Vegetarianism is popular here.", "ja": "ここでは菜食主義が人気だ。"},
+"note": ""
+},
+{
+"word": "veganism",
+"meaning": "完全菜食主義",
+"parts": [{"t": "vegan", "g": "完全菜食者"}, {"t": "-ism", "g": "〜主義"}],
+"how": "動物性食品を避ける生活 → 完全菜食主義",
+"example": {"en": "Veganism excludes dairy and eggs.", "ja": "完全菜食主義は乳製品や卵を
+
+除く。"},
+"note": ""
+},
+{
+"word": "terrorism",
+"meaning": "テロリズム",
+"parts": [{"t": "terror", "g": "恐怖"}, {"t": "-ism", "g": "〜主義"}],
+"how": "恐怖を用いる行為 → テロリズム",
+"example": {"en": "Nations cooperate against terrorism.", "ja": "各国はテロリズム対策で
+協力する。"},
+"note": ""
+},
+{
+"word": "vandalism",
+"meaning": "器物損壊、公共物破壊",
+"parts": [{"t": "vandal", "g": "破壊者"}, {"t": "-ism", "g": "〜行為"}],
+"how": "公共物を壊す行為 → 器物損壊",
+"example": {"en": "Vandalism damaged the station.", "ja": "器物損壊で駅が傷ついた。"},
+"note": ""
+},
+{
+"word": "organism",
+"meaning": "生物、有機体",
+"parts": [{"t": "organ", "g": "器官"}, {"t": "-ism", "g": "〜体"}],
+"how": "器官を備えたもの → 生物",
+"example": {"en": "Every organism needs water.", "ja": "すべての生物は水を必要とする。"},
+"note": ""
+},
+{
+"word": "mechanism",
+"meaning": "仕組み、機構",
+"parts": [{"t": "mechan-", "g": "機械"}, {"t": "-ism", "g": "〜装置"}],
+"how": "機械的な働き → 仕組み",
+"example": {"en": "Check the locking mechanism.", "ja": "施錠の仕組みを確認して。"},
+"note": ""
+},
+{
+"word": "prism",
+"meaning": "プリズム、角柱",
+"parts": [{"t": "prism", "g": "切り分けたもの"}, {"t": "-ism", "g": "不明"}],
+"how": null,
+"example": {"en": "Sunlight split through the prism.", "ja": "太陽光がプリズムを通って
+分かれた。"},
+"note": "分解が不確か"
+}
+]
+}
+{
+"suffix": "ist",
+"video": [
+{
+"word": "artist",
+"meaning": "芸術家、画家",
+"parts": [{"t": "art", "g": "芸術"}, {"t": "-ist", "g": "〜する人"}],
+"how": "芸術を作る人 → 芸術家",
+"example": {"en": "She is a talented artist.", "ja": "彼女は才能ある芸術家だ。"},
+除く。"},
+"note": ""
+},
+{
+"word": "terrorism",
+"meaning": "テロリズム",
+"parts": [{"t": "terror", "g": "恐怖"}, {"t": "-ism", "g": "〜主義"}],
+"how": "恐怖を用いる行為 → テロリズム",
+"example": {"en": "Nations cooperate against terrorism.", "ja": "各国はテロリズム対策で
+協力する。"},
+"note": ""
+},
+{
+"word": "vandalism",
+"meaning": "器物損壊、公共物破壊",
+"parts": [{"t": "vandal", "g": "破壊者"}, {"t": "-ism", "g": "〜行為"}],
+"how": "公共物を壊す行為 → 器物損壊",
+"example": {"en": "Vandalism damaged the station.", "ja": "器物損壊で駅が傷ついた。"},
+"note": ""
+},
+{
+"word": "organism",
+"meaning": "生物、有機体",
+"parts": [{"t": "organ", "g": "器官"}, {"t": "-ism", "g": "〜体"}],
+"how": "器官を備えたもの → 生物",
+"example": {"en": "Every organism needs water.", "ja": "すべての生物は水を必要とする。"},
+"note": ""
+},
+{
+"word": "mechanism",
+"meaning": "仕組み、機構",
+"parts": [{"t": "mechan-", "g": "機械"}, {"t": "-ism", "g": "〜装置"}],
+"how": "機械的な働き → 仕組み",
+"example": {"en": "Check the locking mechanism.", "ja": "施錠の仕組みを確認して。"},
+"note": ""
+},
+{
+"word": "prism",
+"meaning": "プリズム、角柱",
+"parts": [{"t": "prism", "g": "切り分けたもの"}, {"t": "-ism", "g": "不明"}],
+"how": null,
+"example": {"en": "Sunlight split through the prism.", "ja": "太陽光がプリズムを通って
+分かれた。"},
+"note": "分解が不確か"
+}
+]
+}
+{
+"suffix": "ist",
+"video": [
+{
+"word": "artist",
+"meaning": "芸術家、画家",
+"parts": [{"t": "art", "g": "芸術"}, {"t": "-ist", "g": "〜する人"}],
+"how": "芸術を作る人 → 芸術家",
+"example": {"en": "She is a talented artist.", "ja": "彼女は才能ある芸術家だ。"},
+
+"note": "条件付き"
+},
+{
+"word": "scientist",
+"meaning": "科学者",
+"parts": [{"t": "science", "g": "科学"}, {"t": "-ist", "g": "〜する人"}],
+"how": "科学を研究する人 → 科学者",
+"example": {"en": "The scientist published a paper.", "ja": "その科学者は論文を発表した。"},
+"note": "条件付き"
+},
+{
+"word": "tourist",
+"meaning": "観光客",
+"parts": [{"t": "tour", "g": "旅行"}, {"t": "-ist", "g": "〜する人"}],
+"how": "旅行する人 → 観光客",
+"example": {"en": "Tourists take photos by the lake.", "ja": "観光客は湖のそばで写真を撮る。"},
+"note": "条件付き"
+}
+],
+"added": [
+{
+"word": "dentist",
+"meaning": "歯医者",
+"parts": [{"t": "dent-", "g": "歯"}, {"t": "-ist", "g": "〜の専門家"}],
+"how": "歯を治療する人 → 歯医者",
+"example": {"en": "I have a dentist appointment.", "ja": "歯医者の予約がある。"},
+"note": ""
+},
+{
+"word": "pianist",
+"meaning": "ピアニスト",
+"parts": [{"t": "piano", "g": "ピアノ"}, {"t": "-ist", "g": "〜奏者"}],
+"how": "ピアノを弾く人 → ピアニスト",
+"example": {"en": "The pianist played Chopin.", "ja": "そのピアニストはショパンを弾いた。"},
+"note": ""
+},
+{
+"word": "guitarist",
+"meaning": "ギタリスト",
+"parts": [{"t": "guitar", "g": "ギター"}, {"t": "-ist", "g": "〜奏者"}],
+"how": "ギターを弾く人 → ギタリスト",
+"example": {"en": "Our guitarist writes songs.", "ja": "私たちのギタリストは曲を書く。"},
+"note": ""
+},
+{
+"word": "cyclist",
+"meaning": "自転車に乗る人、サイクリスト",
+"parts": [{"t": "cycle", "g": "自転車"}, {"t": "-ist", "g": "〜する人"}],
+"how": "自転車に乗る人 → サイクリスト",
+"example": {"en": "Cyclists use the bike lane.", "ja": "サイクリストは自転車レーンを使う。"},
+"note": ""
+},
+{
+"word": "journalist",
+"meaning": "ジャーナリスト、記者",
+"parts": [{"t": "journal", "g": "新聞・記事"}, {"t": "-ist", "g": "〜従事者"}],
+"note": "条件付き"
+},
+{
+"word": "scientist",
+"meaning": "科学者",
+"parts": [{"t": "science", "g": "科学"}, {"t": "-ist", "g": "〜する人"}],
+"how": "科学を研究する人 → 科学者",
+"example": {"en": "The scientist published a paper.", "ja": "その科学者は論文を発表した。"},
+"note": "条件付き"
+},
+{
+"word": "tourist",
+"meaning": "観光客",
+"parts": [{"t": "tour", "g": "旅行"}, {"t": "-ist", "g": "〜する人"}],
+"how": "旅行する人 → 観光客",
+"example": {"en": "Tourists take photos by the lake.", "ja": "観光客は湖のそばで写真を撮る。"},
+"note": "条件付き"
+}
+],
+"added": [
+{
+"word": "dentist",
+"meaning": "歯医者",
+"parts": [{"t": "dent-", "g": "歯"}, {"t": "-ist", "g": "〜の専門家"}],
+"how": "歯を治療する人 → 歯医者",
+"example": {"en": "I have a dentist appointment.", "ja": "歯医者の予約がある。"},
+"note": ""
+},
+{
+"word": "pianist",
+"meaning": "ピアニスト",
+"parts": [{"t": "piano", "g": "ピアノ"}, {"t": "-ist", "g": "〜奏者"}],
+"how": "ピアノを弾く人 → ピアニスト",
+"example": {"en": "The pianist played Chopin.", "ja": "そのピアニストはショパンを弾いた。"},
+"note": ""
+},
+{
+"word": "guitarist",
+"meaning": "ギタリスト",
+"parts": [{"t": "guitar", "g": "ギター"}, {"t": "-ist", "g": "〜奏者"}],
+"how": "ギターを弾く人 → ギタリスト",
+"example": {"en": "Our guitarist writes songs.", "ja": "私たちのギタリストは曲を書く。"},
+"note": ""
+},
+{
+"word": "cyclist",
+"meaning": "自転車に乗る人、サイクリスト",
+"parts": [{"t": "cycle", "g": "自転車"}, {"t": "-ist", "g": "〜する人"}],
+"how": "自転車に乗る人 → サイクリスト",
+"example": {"en": "Cyclists use the bike lane.", "ja": "サイクリストは自転車レーンを使う。"},
+"note": ""
+},
+{
+"word": "journalist",
+"meaning": "ジャーナリスト、記者",
+"parts": [{"t": "journal", "g": "新聞・記事"}, {"t": "-ist", "g": "〜従事者"}],
+
+"how": "記事を書く人 → 記者",
+"example": {"en": "A journalist interviewed the mayor.", "ja": "記者が市長に
+インタビューした。"},
+"note": ""
+},
+{
+"word": "novelist",
+"meaning": "小説家",
+"parts": [{"t": "novel", "g": "小説"}, {"t": "-ist", "g": "〜を書く人"}],
+"how": "小説を書く人 → 小説家",
+"example": {"en": "He is a famous novelist.", "ja": "彼は有名な小説家だ。"},
+"note": ""
+},
+{
+"word": "chemist",
+"meaning": "化学者、薬剤師",
+"parts": [{"t": "chem-", "g": "化学"}, {"t": "-ist", "g": "〜の専門家"}],
+"how": "化学を扱う人 → 化学者",
+"example": {"en": "The chemist tested the liquid.", "ja": "化学者はその液体を調べた。"},
+"note": ""
+},
+{
+"word": "physicist",
+"meaning": "物理学者",
+"parts": [{"t": "physics", "g": "物理学"}, {"t": "-ist", "g": "〜の専門家"}],
+"how": "物理学を研究する人 → 物理学者",
+"example": {"en": "Physicists study matter and energy.", "ja": "物理学者は物質とエネルギーを
+研究する。"},
+"note": ""
+},
+{
+"word": "biologist",
+"meaning": "生物学者",
+"parts": [{"t": "biology", "g": "生物学"}, {"t": "-ist", "g": "〜の専門家"}],
+"how": "生物学を研究する人 → 生物学者",
+"example": {"en": "A biologist tracked the whales.", "ja": "生物学者がクジラを追跡した。"},
+"note": ""
+},
+{
+"word": "psychologist",
+"meaning": "心理学者",
+"parts": [{"t": "psychology", "g": "心理学"}, {"t": "-ist", "g": "〜の専門家"}],
+"how": "心理学を扱う人 → 心理学者",
+"example": {"en": "She works as a psychologist.", "ja": "彼女は心理学者として働いている。"},
+"note": ""
+},
+{
+"word": "economist",
+"meaning": "経済学者",
+"parts": [{"t": "economy", "g": "経済"}, {"t": "-ist", "g": "〜の専門家"}],
+"how": "経済を分析する人 → 経済学者",
+"example": {"en": "Economists forecast inflation.", "ja": "経済学者はインフレを予測する。"},
+"note": ""
+},
+{
+"word": "receptionist",
+"how": "記事を書く人 → 記者",
+"example": {"en": "A journalist interviewed the mayor.", "ja": "記者が市長に
+インタビューした。"},
+"note": ""
+},
+{
+"word": "novelist",
+"meaning": "小説家",
+"parts": [{"t": "novel", "g": "小説"}, {"t": "-ist", "g": "〜を書く人"}],
+"how": "小説を書く人 → 小説家",
+"example": {"en": "He is a famous novelist.", "ja": "彼は有名な小説家だ。"},
+"note": ""
+},
+{
+"word": "chemist",
+"meaning": "化学者、薬剤師",
+"parts": [{"t": "chem-", "g": "化学"}, {"t": "-ist", "g": "〜の専門家"}],
+"how": "化学を扱う人 → 化学者",
+"example": {"en": "The chemist tested the liquid.", "ja": "化学者はその液体を調べた。"},
+"note": ""
+},
+{
+"word": "physicist",
+"meaning": "物理学者",
+"parts": [{"t": "physics", "g": "物理学"}, {"t": "-ist", "g": "〜の専門家"}],
+"how": "物理学を研究する人 → 物理学者",
+"example": {"en": "Physicists study matter and energy.", "ja": "物理学者は物質とエネルギーを
+研究する。"},
+"note": ""
+},
+{
+"word": "biologist",
+"meaning": "生物学者",
+"parts": [{"t": "biology", "g": "生物学"}, {"t": "-ist", "g": "〜の専門家"}],
+"how": "生物学を研究する人 → 生物学者",
+"example": {"en": "A biologist tracked the whales.", "ja": "生物学者がクジラを追跡した。"},
+"note": ""
+},
+{
+"word": "psychologist",
+"meaning": "心理学者",
+"parts": [{"t": "psychology", "g": "心理学"}, {"t": "-ist", "g": "〜の専門家"}],
+"how": "心理学を扱う人 → 心理学者",
+"example": {"en": "She works as a psychologist.", "ja": "彼女は心理学者として働いている。"},
+"note": ""
+},
+{
+"word": "economist",
+"meaning": "経済学者",
+"parts": [{"t": "economy", "g": "経済"}, {"t": "-ist", "g": "〜の専門家"}],
+"how": "経済を分析する人 → 経済学者",
+"example": {"en": "Economists forecast inflation.", "ja": "経済学者はインフレを予測する。"},
+"note": ""
+},
+{
+"word": "receptionist",
+
+"meaning": "受付係",
+"parts": [{"t": "reception", "g": "受付"}, {"t": "-ist", "g": "〜担当者"}],
+"how": "受付をする人 → 受付係",
+"example": {"en": "The receptionist gave me a badge.", "ja": "受付係がバッジをくれた。"},
+"note": ""
+},
+{
+"word": "typist",
+"meaning": "タイピスト",
+"parts": [{"t": "type", "g": "打つ"}, {"t": "-ist", "g": "〜する人"}],
+"how": "文字を打つ人 → タイピスト",
+"example": {"en": "She was a fast typist.", "ja": "彼女は速いタイピストだった。"},
+"note": ""
+},
+{
+"word": "florist",
+"meaning": "花屋、花商人",
+"parts": [{"t": "flor-", "g": "花"}, {"t": "-ist", "g": "〜を扱う人"}],
+"how": "花を扱う人 → 花屋",
+"example": {"en": "Buy roses at the florist.", "ja": "花屋でバラを買って。"},
+"note": ""
+},
+{
+"word": "optometrist",
+"meaning": "検眼士",
+"parts": [{"t": "optometr-", "g": "視力測定"}, {"t": "-ist", "g": "〜の専門家"}],
+"how": "視力を測る人 → 検眼士",
+"example": {"en": "An optometrist checked my eyes.", "ja": "検眼士が私の目を検査した。"},
+"note": ""
+},
+{
+"word": "specialist",
+"meaning": "専門家、スペシャリスト",
+"parts": [{"t": "special", "g": "特殊な"}, {"t": "-ist", "g": "〜に従事する人"}],
+"how": "特定分野に詳しい人 → 専門家",
+"example": {"en": "Consult a sleep specialist.", "ja": "睡眠の専門家に相談して。"},
+"note": ""
+},
+{
+"word": "optimist",
+"meaning": "楽観主義者",
+"parts": [{"t": "optim-", "g": "最善"}, {"t": "-ist", "g": "〜主義者"}],
+"how": "前向きに考える人 → 楽観主義者",
+"example": {"en": "He stays an optimist.", "ja": "彼は楽観主義者のままだ。"},
+"note": ""
+},
+{
+"word": "pessimist",
+"meaning": "悲観主義者",
+"parts": [{"t": "pessim-", "g": "最悪"}, {"t": "-ist", "g": "〜主義者"}],
+"how": "否定的になりやすい人 → 悲観主義者",
+"example": {"en": "A pessimist expects rain.", "ja": "悲観主義者は雨を予想する。"},
+"note": ""
+},
+{
+"word": "realist",
+"meaning": "受付係",
+"parts": [{"t": "reception", "g": "受付"}, {"t": "-ist", "g": "〜担当者"}],
+"how": "受付をする人 → 受付係",
+"example": {"en": "The receptionist gave me a badge.", "ja": "受付係がバッジをくれた。"},
+"note": ""
+},
+{
+"word": "typist",
+"meaning": "タイピスト",
+"parts": [{"t": "type", "g": "打つ"}, {"t": "-ist", "g": "〜する人"}],
+"how": "文字を打つ人 → タイピスト",
+"example": {"en": "She was a fast typist.", "ja": "彼女は速いタイピストだった。"},
+"note": ""
+},
+{
+"word": "florist",
+"meaning": "花屋、花商人",
+"parts": [{"t": "flor-", "g": "花"}, {"t": "-ist", "g": "〜を扱う人"}],
+"how": "花を扱う人 → 花屋",
+"example": {"en": "Buy roses at the florist.", "ja": "花屋でバラを買って。"},
+"note": ""
+},
+{
+"word": "optometrist",
+"meaning": "検眼士",
+"parts": [{"t": "optometr-", "g": "視力測定"}, {"t": "-ist", "g": "〜の専門家"}],
+"how": "視力を測る人 → 検眼士",
+"example": {"en": "An optometrist checked my eyes.", "ja": "検眼士が私の目を検査した。"},
+"note": ""
+},
+{
+"word": "specialist",
+"meaning": "専門家、スペシャリスト",
+"parts": [{"t": "special", "g": "特殊な"}, {"t": "-ist", "g": "〜に従事する人"}],
+"how": "特定分野に詳しい人 → 専門家",
+"example": {"en": "Consult a sleep specialist.", "ja": "睡眠の専門家に相談して。"},
+"note": ""
+},
+{
+"word": "optimist",
+"meaning": "楽観主義者",
+"parts": [{"t": "optim-", "g": "最善"}, {"t": "-ist", "g": "〜主義者"}],
+"how": "前向きに考える人 → 楽観主義者",
+"example": {"en": "He stays an optimist.", "ja": "彼は楽観主義者のままだ。"},
+"note": ""
+},
+{
+"word": "pessimist",
+"meaning": "悲観主義者",
+"parts": [{"t": "pessim-", "g": "最悪"}, {"t": "-ist", "g": "〜主義者"}],
+"how": "否定的になりやすい人 → 悲観主義者",
+"example": {"en": "A pessimist expects rain.", "ja": "悲観主義者は雨を予想する。"},
+"note": ""
+},
+{
+"word": "realist",
+
+"meaning": "現実主義者",
+"parts": [{"t": "real", "g": "現実"}, {"t": "-ist", "g": "〜主義者"}],
+"how": "現実を見る人 → 現実主義者",
+"example": {"en": "Be a realist about the budget.", "ja": "予算については現実主義者でいよう。"},
+"note": ""
+},
+{
+"word": "idealists",
+"meaning": "理想主義者たち",
+"parts": [{"t": "ideal", "g": "理想"}, {"t": "-ist", "g": "〜主義者"}],
+"how": "理想を掲げる人々 → 理想主義者たち",
+"example": {"en": "Idealists often start reforms.", "ja": "理想主義者たちが改革を始めることが
+多い。"},
+"note": "複数形表記のため原形idealistへの統一推奨"
+}
+]
+}
+確認表（第1回：ism / ist）
+接尾
+辞
+video 3語
+追加
+語数
+video の「条件付
+き」
+追加語で絵にしにくい語
+分解が不確かな語
+ism
+tourism,
+realism,
+optimism
+20
+3語すべて（辞書で
+の2級級別確認未了
+のため）
+patriotism, capitalism, socialism,
+communism, idealism, pessimism,
+egoism, altruism
+prism
+ist
+artist, scientist,
+20
+3語すべて（辞書で
+なし（特記なし）
+なし（idealists は複
+Pictorary向けに英検2級の接尾辞 ology と ess の
+単語リストと確認表をプレーンテキストのJSONで
+作成してください。
+{
+"suffix": "ology",
+"video": [
+{
+"word": "biology",
+"meaning": "生物学",
+"parts": [{"t": "bio-", "g": "生命"}, {"t": "-logy", "g": "〜学"}],
+"how": "生命の研究 → 生物学",
+"example": {"en": "She is studying biology at university.", "ja": "彼女は大学で生物学を
+学んでいる。"},
+"note": "条件付き"
+},
+{
+"word": "ecology",
+"meaning": "生態学",
+"parts": [{"t": "eco-", "g": "環境・住まい"}, {"t": "-logy", "g": "〜学"}],
+"how": "環境と生物の関係の研究 → 生態学",
+"meaning": "現実主義者",
+"parts": [{"t": "real", "g": "現実"}, {"t": "-ist", "g": "〜主義者"}],
+"how": "現実を見る人 → 現実主義者",
+"example": {"en": "Be a realist about the budget.", "ja": "予算については現実主義者でいよう。"},
+"note": ""
+},
+{
+"word": "idealists",
+"meaning": "理想主義者たち",
+"parts": [{"t": "ideal", "g": "理想"}, {"t": "-ist", "g": "〜主義者"}],
+"how": "理想を掲げる人々 → 理想主義者たち",
+"example": {"en": "Idealists often start reforms.", "ja": "理想主義者たちが改革を始めることが
+多い。"},
+"note": "複数形表記のため原形idealistへの統一推奨"
+}
+]
+}
+確認表（第1回：ism / ist）
+接尾
+辞
+video 3語
+追加
+語数
+video の「条件付
+き」
+追加語で絵にしにくい語
+分解が不確かな語
+ism
+tourism,
+realism,
+optimism
+20
+3語すべて（辞書で
+の2級級別確認未了
+のため）
+patriotism, capitalism, socialism,
+communism, idealism, pessimism,
+egoism, altruism
+prism
+ist
+artist, scientist,
+20
+3語すべて（辞書で
+なし（特記なし）
+なし（idealists は複
+Pictorary向けに英検2級の接尾辞 ology と ess の
+単語リストと確認表をプレーンテキストのJSONで
+作成してください。
+{
+"suffix": "ology",
+"video": [
+{
+"word": "biology",
+"meaning": "生物学",
+"parts": [{"t": "bio-", "g": "生命"}, {"t": "-logy", "g": "〜学"}],
+"how": "生命の研究 → 生物学",
+"example": {"en": "She is studying biology at university.", "ja": "彼女は大学で生物学を
+学んでいる。"},
+"note": "条件付き"
+},
+{
+"word": "ecology",
+"meaning": "生態学",
+"parts": [{"t": "eco-", "g": "環境・住まい"}, {"t": "-logy", "g": "〜学"}],
+"how": "環境と生物の関係の研究 → 生態学",
+
+"example": {"en": "Ecology helps us protect forests.", "ja": "生態学は森林を守るのに役立つ。"},
+"note": "条件付き"
+},
+{
+"word": "psychology",
+"meaning": "心理学",
+"parts": [{"t": "psych-", "g": "心・精神"}, {"t": "-logy", "g": "〜学"}],
+"how": "心や行動の研究 → 心理学",
+"example": {"en": "He has an interest in psychology.", "ja": "彼は心理学に関心がある。"},
+"note": "条件付き"
+}
+],
+"added": [
+{
+"word": "geology",
+"meaning": "地質学",
+"parts": [{"t": "geo-", "g": "地球・大地"}, {"t": "-logy", "g": "〜学"}],
+"how": "地球の構造や歴史の研究 → 地質学",
+"example": {"en": "Geology explains how mountains form.", "ja": "地質学は山がどのように
+できるかを説明する。"},
+"note": ""
+},
+{
+"word": "zoology",
+"meaning": "動物学",
+"parts": [{"t": "zoo-", "g": "動物"}, {"t": "-logy", "g": "〜学"}],
+"how": "動物の研究 → 動物学",
+"example": {"en": "Her research is in marine zoology.", "ja": "彼女の研究は海洋動物学にある。"},
+"note": ""
+},
+{
+"word": "archaeology",
+"meaning": "考古学",
+"parts": [{"t": "archaeo-", "g": "古代"}, {"t": "-logy", "g": "〜学"}],
+"how": "古代の遺物や遺跡の研究 → 考古学",
+"example": {"en": "Archaeology uncovered the ancient city.", "ja": "考古学がその古代都市を
+発掘した。"},
+"note": ""
+},
+{
+"word": "meteorology",
+"meaning": "気象学",
+"parts": [{"t": "meteor-", "g": "大気現象"}, {"t": "-logy", "g": "〜学"}],
+"how": "天気や大気の研究 → 気象学",
+"example": {"en": "Meteorology improves weather forecasts.", "ja": "気象学は天気予報の精度を
+高める。"},
+"note": ""
+},
+{
+"word": "sociology",
+"meaning": "社会学",
+"parts": [{"t": "socio-", "g": "社会"}, {"t": "-logy", "g": "〜学"}],
+"how": "社会集団や制度の研究 → 社会学",
+"example": {"en": "Sociology looks at family trends.", "ja": "社会学は家族の傾向を見る。"},
+"note": "抽象的で絵にしにくい"
+},
+"example": {"en": "Ecology helps us protect forests.", "ja": "生態学は森林を守るのに役立つ。"},
+"note": "条件付き"
+},
+{
+"word": "psychology",
+"meaning": "心理学",
+"parts": [{"t": "psych-", "g": "心・精神"}, {"t": "-logy", "g": "〜学"}],
+"how": "心や行動の研究 → 心理学",
+"example": {"en": "He has an interest in psychology.", "ja": "彼は心理学に関心がある。"},
+"note": "条件付き"
+}
+],
+"added": [
+{
+"word": "geology",
+"meaning": "地質学",
+"parts": [{"t": "geo-", "g": "地球・大地"}, {"t": "-logy", "g": "〜学"}],
+"how": "地球の構造や歴史の研究 → 地質学",
+"example": {"en": "Geology explains how mountains form.", "ja": "地質学は山がどのように
+できるかを説明する。"},
+"note": ""
+},
+{
+"word": "zoology",
+"meaning": "動物学",
+"parts": [{"t": "zoo-", "g": "動物"}, {"t": "-logy", "g": "〜学"}],
+"how": "動物の研究 → 動物学",
+"example": {"en": "Her research is in marine zoology.", "ja": "彼女の研究は海洋動物学にある。"},
+"note": ""
+},
+{
+"word": "archaeology",
+"meaning": "考古学",
+"parts": [{"t": "archaeo-", "g": "古代"}, {"t": "-logy", "g": "〜学"}],
+"how": "古代の遺物や遺跡の研究 → 考古学",
+"example": {"en": "Archaeology uncovered the ancient city.", "ja": "考古学がその古代都市を
+発掘した。"},
+"note": ""
+},
+{
+"word": "meteorology",
+"meaning": "気象学",
+"parts": [{"t": "meteor-", "g": "大気現象"}, {"t": "-logy", "g": "〜学"}],
+"how": "天気や大気の研究 → 気象学",
+"example": {"en": "Meteorology improves weather forecasts.", "ja": "気象学は天気予報の精度を
+高める。"},
+"note": ""
+},
+{
+"word": "sociology",
+"meaning": "社会学",
+"parts": [{"t": "socio-", "g": "社会"}, {"t": "-logy", "g": "〜学"}],
+"how": "社会集団や制度の研究 → 社会学",
+"example": {"en": "Sociology looks at family trends.", "ja": "社会学は家族の傾向を見る。"},
+"note": "抽象的で絵にしにくい"
+},
+
+{
+"word": "anthropology",
+"meaning": "人類学",
+"parts": [{"t": "anthropo-", "g": "人間"}, {"t": "-logy", "g": "〜学"}],
+"how": "人間の文化や進化の研究 → 人類学",
+"example": {"en": "Cultural anthropology compares traditions.", "ja": "文化人類学は伝統を
+比較する。"},
+"note": ""
+},
+{
+"word": "astronomy",
+"meaning": "天文学",
+"parts": [{"t": "astro-", "g": "星・天体"}, {"t": "-nomy", "g": "法則・学"}],
+"how": "天体の観測と研究 → 天文学",
+"example": {"en": "Astronomy fascinates stargazers.", "ja": "天文学は星空観察者を魅了する。"},
+"note": "語尾が -nomy であり厳密な -ology ではない"
+},
+{
+"word": "technology",
+"meaning": "科学技術、工学",
+"parts": [{"t": "techno-", "g": "技術・技能"}, {"t": "-logy", "g": "〜学"}],
+"how": "技術の体系・研究 → 科学技術",
+"example": {"en": "Digital technology changes classrooms.", "ja": "デジタル技術は教室を
+変える。"},
+"note": ""
+},
+{
+"word": "mythology",
+"meaning": "神話、神話学",
+"parts": [{"t": "mytho-", "g": "神話・物語"}, {"t": "-logy", "g": "〜学"}],
+"how": "神話の研究や体系 → 神話学",
+"example": {"en": "Greek mythology features many gods.", "ja": "ギリシャ神話には多くの神が
+登場する。"},
+"note": ""
+},
+{
+"word": "pathology",
+"meaning": "病理学",
+"parts": [{"t": "patho-", "g": "病気・苦痛"}, {"t": "-logy", "g": "〜学"}],
+"how": "病気の原因や性質の研究 → 病理学",
+"example": {"en": "Pathology helps diagnose diseases.", "ja": "病理学は病気の診断に役立つ。"},
+"note": ""
+},
+{
+"word": "hydrology",
+"meaning": "水文学",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "-logy", "g": "〜学"}],
+"how": "地球上の水の循環の研究 → 水文学",
+"example": {"en": "Hydrology tracks river flow.", "ja": "水文学は河川の流れを追う。"},
+"note": ""
+},
+{
+"word": "botany",
+"meaning": "植物学",
+"parts": [{"t": "botan-", "g": "草木"}, {"t": "-y", "g": "〜学"}],
+"how": "植物の研究 → 植物学",
+{
+"word": "anthropology",
+"meaning": "人類学",
+"parts": [{"t": "anthropo-", "g": "人間"}, {"t": "-logy", "g": "〜学"}],
+"how": "人間の文化や進化の研究 → 人類学",
+"example": {"en": "Cultural anthropology compares traditions.", "ja": "文化人類学は伝統を
+比較する。"},
+"note": ""
+},
+{
+"word": "astronomy",
+"meaning": "天文学",
+"parts": [{"t": "astro-", "g": "星・天体"}, {"t": "-nomy", "g": "法則・学"}],
+"how": "天体の観測と研究 → 天文学",
+"example": {"en": "Astronomy fascinates stargazers.", "ja": "天文学は星空観察者を魅了する。"},
+"note": "語尾が -nomy であり厳密な -ology ではない"
+},
+{
+"word": "technology",
+"meaning": "科学技術、工学",
+"parts": [{"t": "techno-", "g": "技術・技能"}, {"t": "-logy", "g": "〜学"}],
+"how": "技術の体系・研究 → 科学技術",
+"example": {"en": "Digital technology changes classrooms.", "ja": "デジタル技術は教室を
+変える。"},
+"note": ""
+},
+{
+"word": "mythology",
+"meaning": "神話、神話学",
+"parts": [{"t": "mytho-", "g": "神話・物語"}, {"t": "-logy", "g": "〜学"}],
+"how": "神話の研究や体系 → 神話学",
+"example": {"en": "Greek mythology features many gods.", "ja": "ギリシャ神話には多くの神が
+登場する。"},
+"note": ""
+},
+{
+"word": "pathology",
+"meaning": "病理学",
+"parts": [{"t": "patho-", "g": "病気・苦痛"}, {"t": "-logy", "g": "〜学"}],
+"how": "病気の原因や性質の研究 → 病理学",
+"example": {"en": "Pathology helps diagnose diseases.", "ja": "病理学は病気の診断に役立つ。"},
+"note": ""
+},
+{
+"word": "hydrology",
+"meaning": "水文学",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "-logy", "g": "〜学"}],
+"how": "地球上の水の循環の研究 → 水文学",
+"example": {"en": "Hydrology tracks river flow.", "ja": "水文学は河川の流れを追う。"},
+"note": ""
+},
+{
+"word": "botany",
+"meaning": "植物学",
+"parts": [{"t": "botan-", "g": "草木"}, {"t": "-y", "g": "〜学"}],
+"how": "植物の研究 → 植物学",
+
+"example": {"en": "She loves botany and gardening.", "ja": "彼女は植物学と園芸が好きだ。"},
+"note": "語尾が -y であり -ology ではない"
+},
+{
+"word": "physiology",
+"meaning": "生理学",
+"parts": [{"t": "physio-", "g": "自然・身体機能"}, {"t": "-logy", "g": "〜学"}],
+"how": "生体の働きの研究 → 生理学",
+"example": {"en": "Exercise physiology studies stamina.", "ja": "運動生理学は持久力を
+研究する。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "pharmacology",
+"meaning": "薬理学",
+"parts": [{"t": "pharmaco-", "g": "薬"}, {"t": "-logy", "g": "〜学"}],
+"how": "薬の作用の研究 → 薬理学",
+"example": {"en": "Pharmacology tests drug safety.", "ja": "薬理学は薬の安全性を検証する。"},
+"note": ""
+},
+{
+"word": "criminology",
+"meaning": "犯罪学",
+"parts": [{"t": "crimino-", "g": "犯罪"}, {"t": "-logy", "g": "〜学"}],
+"how": "犯罪の原因や対策の研究 → 犯罪学",
+"example": {"en": "Criminology examines legal systems.", "ja": "犯罪学は法制度を調べる。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "mineralogy",
+"meaning": "鉱物学",
+"parts": [{"t": "mineral", "g": "鉱物"}, {"t": "-logy", "g": "〜学"}],
+"how": "鉱物の分類や性質の研究 → 鉱物学",
+"example": {"en": "Mineralogy classifies crystals.", "ja": "鉱物学は結晶を分類する。"},
+"note": ""
+},
+{
+"word": "immunology",
+"meaning": "免疫学",
+"parts": [{"t": "immuno-", "g": "免疫"}, {"t": "-logy", "g": "〜学"}],
+"how": "免疫系の研究 → 免疫学",
+"example": {"en": "Immunology guides vaccine design.", "ja": "免疫学はワクチン設計を
+支える。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "entomology",
+"meaning": "昆虫学",
+"parts": [{"t": "entomo-", "g": "昆虫"}, {"t": "-logy", "g": "〜学"}],
+"how": "昆虫の研究 → 昆虫学",
+"example": {"en": "Entomology studies beetles and ants.", "ja": "昆虫学は甲虫やアリを
+研究する。"},
+"note": ""
+},
+{
+"word": "ontology",
+"example": {"en": "She loves botany and gardening.", "ja": "彼女は植物学と園芸が好きだ。"},
+"note": "語尾が -y であり -ology ではない"
+},
+{
+"word": "physiology",
+"meaning": "生理学",
+"parts": [{"t": "physio-", "g": "自然・身体機能"}, {"t": "-logy", "g": "〜学"}],
+"how": "生体の働きの研究 → 生理学",
+"example": {"en": "Exercise physiology studies stamina.", "ja": "運動生理学は持久力を
+研究する。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "pharmacology",
+"meaning": "薬理学",
+"parts": [{"t": "pharmaco-", "g": "薬"}, {"t": "-logy", "g": "〜学"}],
+"how": "薬の作用の研究 → 薬理学",
+"example": {"en": "Pharmacology tests drug safety.", "ja": "薬理学は薬の安全性を検証する。"},
+"note": ""
+},
+{
+"word": "criminology",
+"meaning": "犯罪学",
+"parts": [{"t": "crimino-", "g": "犯罪"}, {"t": "-logy", "g": "〜学"}],
+"how": "犯罪の原因や対策の研究 → 犯罪学",
+"example": {"en": "Criminology examines legal systems.", "ja": "犯罪学は法制度を調べる。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "mineralogy",
+"meaning": "鉱物学",
+"parts": [{"t": "mineral", "g": "鉱物"}, {"t": "-logy", "g": "〜学"}],
+"how": "鉱物の分類や性質の研究 → 鉱物学",
+"example": {"en": "Mineralogy classifies crystals.", "ja": "鉱物学は結晶を分類する。"},
+"note": ""
+},
+{
+"word": "immunology",
+"meaning": "免疫学",
+"parts": [{"t": "immuno-", "g": "免疫"}, {"t": "-logy", "g": "〜学"}],
+"how": "免疫系の研究 → 免疫学",
+"example": {"en": "Immunology guides vaccine design.", "ja": "免疫学はワクチン設計を
+支える。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "entomology",
+"meaning": "昆虫学",
+"parts": [{"t": "entomo-", "g": "昆虫"}, {"t": "-logy", "g": "〜学"}],
+"how": "昆虫の研究 → 昆虫学",
+"example": {"en": "Entomology studies beetles and ants.", "ja": "昆虫学は甲虫やアリを
+研究する。"},
+"note": ""
+},
+{
+"word": "ontology",
+
+"meaning": "存在論",
+"parts": [{"t": "onto-", "g": "存在"}, {"t": "-logy", "g": "〜学"}],
+"how": "存在の本質についての学問 → 存在論",
+"example": {"en": "Ontology is a branch of philosophy.", "ja": "存在論は哲学の一分野だ。"},
+"note": "抽象的で絵にしにくく、やや専門的"
+},
+{
+"word": "terminology",
+"meaning": "専門用語、用語法",
+"parts": [{"t": "termin-", "g": "境界・語"}, {"t": "-ology", "g": "〜学・体系"}],
+"how": "分野ごとの語彙体系 → 専門用語",
+"example": {"en": "Learn the medical terminology first.", "ja": "まず医学用語を覚えよう。"},
+"note": "抽象的で絵にしにくい"
+}
+]
+}
+{
+"suffix": "ess",
+"video": [
+{
+"word": "actress",
+"meaning": "女優",
+"parts": [{"t": "actor", "g": "俳優"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "演技をする女性 → 女優",
+"example": {"en": "She became a famous actress.", "ja": "彼女は有名な女優になった。"},
+"note": "条件付き"
+},
+{
+"word": "waitress",
+"meaning": "ウェイトレス",
+"parts": [{"t": "waiter", "g": "給仕"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "接客をする女性 → ウェイトレス",
+"example": {"en": "The waitress brought our coffee.", "ja": "ウェイトレスがコーヒーを
+持ってきてくれた。"},
+"note": "条件付き"
+},
+{
+"word": "princess",
+"meaning": "王女、プリンセス",
+"parts": [{"t": "prince", "g": "王子"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "王族の女性 → 王女",
+"example": {"en": "The princess waved from the balcony.", "ja": "王女はバルコニーから手を
+振った。"},
+"note": "条件付き"
+}
+],
+"added": [
+{
+"word": "lioness",
+"meaning": "雌ライオン",
+"parts": [{"t": "lion", "g": "ライオン"}, {"t": "-ess", "g": "雌の〜"}],
+"how": "雌のライオン → 雌ライオン",
+"example": {"en": "A lioness watched the cubs.", "ja": "雌ライオンが子たちを見守っていた。"},
+"note": ""
+},
+{
+"meaning": "存在論",
+"parts": [{"t": "onto-", "g": "存在"}, {"t": "-logy", "g": "〜学"}],
+"how": "存在の本質についての学問 → 存在論",
+"example": {"en": "Ontology is a branch of philosophy.", "ja": "存在論は哲学の一分野だ。"},
+"note": "抽象的で絵にしにくく、やや専門的"
+},
+{
+"word": "terminology",
+"meaning": "専門用語、用語法",
+"parts": [{"t": "termin-", "g": "境界・語"}, {"t": "-ology", "g": "〜学・体系"}],
+"how": "分野ごとの語彙体系 → 専門用語",
+"example": {"en": "Learn the medical terminology first.", "ja": "まず医学用語を覚えよう。"},
+"note": "抽象的で絵にしにくい"
+}
+]
+}
+{
+"suffix": "ess",
+"video": [
+{
+"word": "actress",
+"meaning": "女優",
+"parts": [{"t": "actor", "g": "俳優"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "演技をする女性 → 女優",
+"example": {"en": "She became a famous actress.", "ja": "彼女は有名な女優になった。"},
+"note": "条件付き"
+},
+{
+"word": "waitress",
+"meaning": "ウェイトレス",
+"parts": [{"t": "waiter", "g": "給仕"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "接客をする女性 → ウェイトレス",
+"example": {"en": "The waitress brought our coffee.", "ja": "ウェイトレスがコーヒーを
+持ってきてくれた。"},
+"note": "条件付き"
+},
+{
+"word": "princess",
+"meaning": "王女、プリンセス",
+"parts": [{"t": "prince", "g": "王子"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "王族の女性 → 王女",
+"example": {"en": "The princess waved from the balcony.", "ja": "王女はバルコニーから手を
+振った。"},
+"note": "条件付き"
+}
+],
+"added": [
+{
+"word": "lioness",
+"meaning": "雌ライオン",
+"parts": [{"t": "lion", "g": "ライオン"}, {"t": "-ess", "g": "雌の〜"}],
+"how": "雌のライオン → 雌ライオン",
+"example": {"en": "A lioness watched the cubs.", "ja": "雌ライオンが子たちを見守っていた。"},
+"note": ""
+},
+{
+
+"word": "tigress",
+"meaning": "雌トラ",
+"parts": [{"t": "tiger", "g": "トラ"}, {"t": "-ess", "g": "雌の〜"}],
+"how": "雌のトラ → 雌トラ",
+"example": {"en": "The tigress moved silently.", "ja": "雌トラは静かに動いた。"},
+"note": ""
+},
+{
+"word": "duchess",
+"meaning": "公爵夫人、女公爵",
+"parts": [{"t": "duke", "g": "公爵"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "公爵の妻または女性公爵 → 公爵夫人",
+"example": {"en": "The duchess opened the charity.", "ja": "公爵夫人がチャリティを
+開会した。"},
+"note": ""
+},
+{
+"word": "empress",
+"meaning": "女帝、皇后",
+"parts": [{"t": "emperor", "g": "皇帝"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "女性の皇帝 → 女帝",
+"example": {"en": "History records the empress.", "ja": "歴史はその女帝を記録している。"},
+"note": ""
+},
+{
+"word": "goddess",
+"meaning": "女神",
+"parts": [{"t": "god", "g": "神"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "女性の神 → 女神",
+"example": {"en": "Athena is a Greek goddess.", "ja": "アテナはギリシャの女神だ。"},
+"note": ""
+},
+{
+"word": "hostess",
+"meaning": "女主人、ホステス",
+"parts": [{"t": "host", "g": "主人"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "客をもてなす女性 → 女主人",
+"example": {"en": "She was a warm hostess.", "ja": "彼女は温かい女主人だった。"},
+"note": ""
+},
+{
+"word": "poetess",
+"meaning": "女性詩人",
+"parts": [{"t": "poet", "g": "詩人"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "詩を書く女性 → 女性詩人",
+"example": {"en": "She is a noted poetess.", "ja": "彼女は著名な女性詩人だ。"},
+"note": "現代英語ではやや古風・使用控えめ"
+},
+{
+"word": "heiress",
+"meaning": "女性相続人",
+"parts": [{"t": "heir", "g": "相続人"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "財産を受け継ぐ女性 → 女性相続人",
+"example": {"en": "The heiress donated the estate.", "ja": "その女性相続人は屋敷を寄付した。"},
+"note": ""
+},
+"word": "tigress",
+"meaning": "雌トラ",
+"parts": [{"t": "tiger", "g": "トラ"}, {"t": "-ess", "g": "雌の〜"}],
+"how": "雌のトラ → 雌トラ",
+"example": {"en": "The tigress moved silently.", "ja": "雌トラは静かに動いた。"},
+"note": ""
+},
+{
+"word": "duchess",
+"meaning": "公爵夫人、女公爵",
+"parts": [{"t": "duke", "g": "公爵"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "公爵の妻または女性公爵 → 公爵夫人",
+"example": {"en": "The duchess opened the charity.", "ja": "公爵夫人がチャリティを
+開会した。"},
+"note": ""
+},
+{
+"word": "empress",
+"meaning": "女帝、皇后",
+"parts": [{"t": "emperor", "g": "皇帝"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "女性の皇帝 → 女帝",
+"example": {"en": "History records the empress.", "ja": "歴史はその女帝を記録している。"},
+"note": ""
+},
+{
+"word": "goddess",
+"meaning": "女神",
+"parts": [{"t": "god", "g": "神"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "女性の神 → 女神",
+"example": {"en": "Athena is a Greek goddess.", "ja": "アテナはギリシャの女神だ。"},
+"note": ""
+},
+{
+"word": "hostess",
+"meaning": "女主人、ホステス",
+"parts": [{"t": "host", "g": "主人"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "客をもてなす女性 → 女主人",
+"example": {"en": "She was a warm hostess.", "ja": "彼女は温かい女主人だった。"},
+"note": ""
+},
+{
+"word": "poetess",
+"meaning": "女性詩人",
+"parts": [{"t": "poet", "g": "詩人"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "詩を書く女性 → 女性詩人",
+"example": {"en": "She is a noted poetess.", "ja": "彼女は著名な女性詩人だ。"},
+"note": "現代英語ではやや古風・使用控えめ"
+},
+{
+"word": "heiress",
+"meaning": "女性相続人",
+"parts": [{"t": "heir", "g": "相続人"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "財産を受け継ぐ女性 → 女性相続人",
+"example": {"en": "The heiress donated the estate.", "ja": "その女性相続人は屋敷を寄付した。"},
+"note": ""
+},
+
+{
+"word": "stewardess",
+"meaning": "客室乗務員（女性）",
+"parts": [{"t": "steward", "g": "乗務員・管理人"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "機内で案内する女性 → 女性客室乗務員",
+"example": {"en": "A stewardess checked seatbelts.", "ja": "客室乗務員がシートベルトを
+確認した。"},
+"note": "現代では flight attendant が一般的"
+},
+{
+"word": "countess",
+"meaning": "伯爵夫人、女伯爵",
+"parts": [{"t": "count", "g": "伯爵"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "伯爵の妻または女性伯爵 → 伯爵夫人",
+"example": {"en": "The countess hosted the dinner.", "ja": "伯爵夫人が夕食会を主催した。"},
+"note": ""
+},
+{
+"word": "baroness",
+"meaning": "男爵夫人、女男爵",
+"parts": [{"t": "baron", "g": "男爵"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "男爵の妻または女性男爵 → 男爵夫人",
+"example": {"en": "The baroness spoke at the hall.", "ja": "男爵夫人がホールで話した。"},
+"note": ""
+},
+{
+"word": "abbess",
+"meaning": "女子修道院長",
+"parts": [{"t": "abbot", "g": "修道院長"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "女子修道院の長 → 女子修道院長",
+"example": {"en": "The abbess led morning prayer.", "ja": "女子修道院長が朝の祈りを導いた。"},
+"note": "やや専門的・歴史的"
+},
+{
+"word": "governess",
+"meaning": "家庭教師（住み込み女性）",
+"parts": [{"t": "govern", "g": "統治する・指導する"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "家庭で子どもを教える女性 → 家庭教師",
+"example": {"en": "The novel follows a governess.", "ja": "その小説は家庭教師を描く。"},
+"note": "歴史的・文学的ニュアンスが強い"
+},
+{
+"word": "seamstress",
+"meaning": "裁縫師（女性）",
+"parts": [{"t": "seamster", "g": "裁縫師"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "縫い物をする女性 → 女性裁縫師",
+"example": {"en": "A seamstress repaired the coat.", "ja": "裁縫師がコートを修繕した。"},
+"note": "分解が不確か（seam + -stress の慣用的形）"
+},
+{
+"word": "huntress",
+"meaning": "女狩人",
+"parts": [{"t": "hunter", "g": "狩人"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "狩りをする女性 → 女狩人",
+"example": {"en": "Artemis is famed as a huntress.", "ja": "アルテミスは女狩人として名高い。"},
+"note": ""
+{
+"word": "stewardess",
+"meaning": "客室乗務員（女性）",
+"parts": [{"t": "steward", "g": "乗務員・管理人"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "機内で案内する女性 → 女性客室乗務員",
+"example": {"en": "A stewardess checked seatbelts.", "ja": "客室乗務員がシートベルトを
+確認した。"},
+"note": "現代では flight attendant が一般的"
+},
+{
+"word": "countess",
+"meaning": "伯爵夫人、女伯爵",
+"parts": [{"t": "count", "g": "伯爵"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "伯爵の妻または女性伯爵 → 伯爵夫人",
+"example": {"en": "The countess hosted the dinner.", "ja": "伯爵夫人が夕食会を主催した。"},
+"note": ""
+},
+{
+"word": "baroness",
+"meaning": "男爵夫人、女男爵",
+"parts": [{"t": "baron", "g": "男爵"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "男爵の妻または女性男爵 → 男爵夫人",
+"example": {"en": "The baroness spoke at the hall.", "ja": "男爵夫人がホールで話した。"},
+"note": ""
+},
+{
+"word": "abbess",
+"meaning": "女子修道院長",
+"parts": [{"t": "abbot", "g": "修道院長"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "女子修道院の長 → 女子修道院長",
+"example": {"en": "The abbess led morning prayer.", "ja": "女子修道院長が朝の祈りを導いた。"},
+"note": "やや専門的・歴史的"
+},
+{
+"word": "governess",
+"meaning": "家庭教師（住み込み女性）",
+"parts": [{"t": "govern", "g": "統治する・指導する"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "家庭で子どもを教える女性 → 家庭教師",
+"example": {"en": "The novel follows a governess.", "ja": "その小説は家庭教師を描く。"},
+"note": "歴史的・文学的ニュアンスが強い"
+},
+{
+"word": "seamstress",
+"meaning": "裁縫師（女性）",
+"parts": [{"t": "seamster", "g": "裁縫師"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "縫い物をする女性 → 女性裁縫師",
+"example": {"en": "A seamstress repaired the coat.", "ja": "裁縫師がコートを修繕した。"},
+"note": "分解が不確か（seam + -stress の慣用的形）"
+},
+{
+"word": "huntress",
+"meaning": "女狩人",
+"parts": [{"t": "hunter", "g": "狩人"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "狩りをする女性 → 女狩人",
+"example": {"en": "Artemis is famed as a huntress.", "ja": "アルテミスは女狩人として名高い。"},
+"note": ""
+
+},
+{
+"word": "authoress",
+"meaning": "女性著者",
+"parts": [{"t": "author", "g": "著者"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "本を書く女性 → 女性著者",
+"example": {"en": "The authoress signed copies.", "ja": "女性著者が本にサインをした。"},
+"note": "現代英語では author に統一されることが多い"
+},
+{
+"word": "patroness",
+"meaning": "女性後援者",
+"parts": [{"t": "patron", "g": "後援者"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "支援する女性 → 女性後援者",
+"example": {"en": "She is a patroness of music.", "ja": "彼女は音楽の女性後援者だ。"},
+"note": ""
+},
+{
+"word": "prophetess",
+"meaning": "女預言者",
+"parts": [{"t": "prophet", "g": "預言者"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "予言する女性 → 女預言者",
+"example": {"en": "The legend tells of a prophetess.", "ja": "その伝説は女預言者を語る。"},
+"note": ""
+},
+{
+"word": "priestess",
+"meaning": "巫女、女性司祭",
+"parts": [{"t": "priest", "g": "司祭"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "祭祀を行う女性 → 巫女・女性司祭",
+"example": {"en": "A priestess lit the lamp.", "ja": "巫女がランプに火を灯した。"},
+"note": ""
+},
+{
+"word": "duchesses",
+"meaning": "公爵夫人たち",
+"parts": [{"t": "duchess", "g": "公爵夫人"}, {"t": "-es", "g": "複数形"}],
+"how": "公爵夫人の複数 → 公爵夫人たち",
+"example": {"en": "Two duchesses attended the gala.", "ja": "二人の公爵夫人が祝賀会に
+出席した。"},
+"note": "複数形表記のため単数形 duchess への差し替え推奨"
+}
+]
+}
+確認表（第2回：ology / ess）
+接尾
+辞
+video 3語
+追加
+語数
+video の「条件付
+き」
+追加語で絵にしにくい語
+分解が不確かな語
+ology
+biology, ecology,
+psychology
+20
+3語すべて（辞書で
+の2級級別確認未
+了のため）
+sociology, physiology,
+criminology, immunology,
+ontology, terminology
+astronomy（-nomy）、
+botany（-y）
+ess
+actress,
+20
+3語すべて（辞書で
+abbess, governess（抽象度・
+seamstress（慣用的派
+},
+{
+"word": "authoress",
+"meaning": "女性著者",
+"parts": [{"t": "author", "g": "著者"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "本を書く女性 → 女性著者",
+"example": {"en": "The authoress signed copies.", "ja": "女性著者が本にサインをした。"},
+"note": "現代英語では author に統一されることが多い"
+},
+{
+"word": "patroness",
+"meaning": "女性後援者",
+"parts": [{"t": "patron", "g": "後援者"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "支援する女性 → 女性後援者",
+"example": {"en": "She is a patroness of music.", "ja": "彼女は音楽の女性後援者だ。"},
+"note": ""
+},
+{
+"word": "prophetess",
+"meaning": "女預言者",
+"parts": [{"t": "prophet", "g": "預言者"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "予言する女性 → 女預言者",
+"example": {"en": "The legend tells of a prophetess.", "ja": "その伝説は女預言者を語る。"},
+"note": ""
+},
+{
+"word": "priestess",
+"meaning": "巫女、女性司祭",
+"parts": [{"t": "priest", "g": "司祭"}, {"t": "-ess", "g": "女性の〜"}],
+"how": "祭祀を行う女性 → 巫女・女性司祭",
+"example": {"en": "A priestess lit the lamp.", "ja": "巫女がランプに火を灯した。"},
+"note": ""
+},
+{
+"word": "duchesses",
+"meaning": "公爵夫人たち",
+"parts": [{"t": "duchess", "g": "公爵夫人"}, {"t": "-es", "g": "複数形"}],
+"how": "公爵夫人の複数 → 公爵夫人たち",
+"example": {"en": "Two duchesses attended the gala.", "ja": "二人の公爵夫人が祝賀会に
+出席した。"},
+"note": "複数形表記のため単数形 duchess への差し替え推奨"
+}
+]
+}
+確認表（第2回：ology / ess）
+接尾
+辞
+video 3語
+追加
+語数
+video の「条件付
+き」
+追加語で絵にしにくい語
+分解が不確かな語
+ology
+biology, ecology,
+psychology
+20
+3語すべて（辞書で
+の2級級別確認未
+了のため）
+sociology, physiology,
+criminology, immunology,
+ontology, terminology
+astronomy（-nomy）、
+botany（-y）
+ess
+actress,
+20
+3語すべて（辞書で
+abbess, governess（抽象度・
+seamstress（慣用的派
+
+Pictorary向けに英検2級の接尾辞 th と ile の単語リストと
+確認表をプレーンテキストのJSONで作成してください。
+{
+"suffix": "th",
+"video": [
+{
+"word": "strength",
+"meaning": "強さ、力",
+"parts": [{"t": "strong", "g": "強い"}, {"t": "-th", "g": "〜であること・状態"}],
+"how": "強いこと → 強さ・力",
+"example": {"en": "He does not have the strength to lift it.", "ja": "彼にはそれを持ち上げる力が
+ない。"},
+"note": "条件付き"
+},
+{
+"word": "growth",
+"meaning": "成長、増加",
+"parts": [{"t": "grow", "g": "成長する"}, {"t": "-th", "g": "〜すること・状態"}],
+"how": "成長すること → 成長・増加",
+"example": {"en": "Good soil helps plant growth.", "ja": "良い土は植物の成長を助ける。"},
+"note": "条件付き"
+},
+{
+"word": "length",
+"meaning": "長さ",
+"parts": [{"t": "long", "g": "長い"}, {"t": "-th", "g": "〜であること・状態"}],
+"how": "長いこと → 長さ",
+"example": {"en": "Measure the length of the table.", "ja": "テーブルの長さを測ってください。"},
+"note": "条件付き"
+}
+],
+"added": [
+{
+"word": "width",
+"meaning": "幅",
+"parts": [{"t": "wide", "g": "広い"}, {"t": "-th", "g": "〜であること・状態"}],
+"how": "広いこと → 幅",
+"example": {"en": "The width of the river is fifty meters.", "ja": "その川の幅は50メートルだ。"},
+"note": ""
+},
+{
+"word": "depth",
+"meaning": "深さ",
+"parts": [{"t": "deep", "g": "深い"}, {"t": "-th", "g": "〜であること・状態"}],
+"how": "深いこと → 深さ",
+"example": {"en": "They checked the depth of the pool.", "ja": "彼らはプールの深さを調べた。"},
+"note": ""
+},
+{
+"word": "warmth",
+"meaning": "暖かさ",
+"parts": [{"t": "warm", "g": "暖かい"}, {"t": "-th", "g": "〜であること・状態"}],
+"how": "暖かいこと → 暖かさ",
+Pictorary向けに英検2級の接尾辞 th と ile の単語リストと
+確認表をプレーンテキストのJSONで作成してください。
+{
+"suffix": "th",
+"video": [
+{
+"word": "strength",
+"meaning": "強さ、力",
+"parts": [{"t": "strong", "g": "強い"}, {"t": "-th", "g": "〜であること・状態"}],
+"how": "強いこと → 強さ・力",
+"example": {"en": "He does not have the strength to lift it.", "ja": "彼にはそれを持ち上げる力が
+ない。"},
+"note": "条件付き"
+},
+{
+"word": "growth",
+"meaning": "成長、増加",
+"parts": [{"t": "grow", "g": "成長する"}, {"t": "-th", "g": "〜すること・状態"}],
+"how": "成長すること → 成長・増加",
+"example": {"en": "Good soil helps plant growth.", "ja": "良い土は植物の成長を助ける。"},
+"note": "条件付き"
+},
+{
+"word": "length",
+"meaning": "長さ",
+"parts": [{"t": "long", "g": "長い"}, {"t": "-th", "g": "〜であること・状態"}],
+"how": "長いこと → 長さ",
+"example": {"en": "Measure the length of the table.", "ja": "テーブルの長さを測ってください。"},
+"note": "条件付き"
+}
+],
+"added": [
+{
+"word": "width",
+"meaning": "幅",
+"parts": [{"t": "wide", "g": "広い"}, {"t": "-th", "g": "〜であること・状態"}],
+"how": "広いこと → 幅",
+"example": {"en": "The width of the river is fifty meters.", "ja": "その川の幅は50メートルだ。"},
+"note": ""
+},
+{
+"word": "depth",
+"meaning": "深さ",
+"parts": [{"t": "deep", "g": "深い"}, {"t": "-th", "g": "〜であること・状態"}],
+"how": "深いこと → 深さ",
+"example": {"en": "They checked the depth of the pool.", "ja": "彼らはプールの深さを調べた。"},
+"note": ""
+},
+{
+"word": "warmth",
+"meaning": "暖かさ",
+"parts": [{"t": "warm", "g": "暖かい"}, {"t": "-th", "g": "〜であること・状態"}],
+"how": "暖かいこと → 暖かさ",
+
+"example": {"en": "I felt the warmth of the sun.", "ja": "太陽の暖かさを感じた。"},
+"note": ""
+},
+{
+"word": "health",
+"meaning": "健康",
+"parts": [{"t": "heal", "g": "癒やす・元気になる"}, {"t": "-th", "g": "〜であること・状態"}],
+"how": "健やかであること → 健康",
+"example": {"en": "Exercise is good for your health.", "ja": "運動は健康に良い。"},
+"note": ""
+},
+{
+"word": "wealth",
+"meaning": "富、財産",
+"parts": [{"t": "weal", "g": "幸福・繁栄（古語）"}, {"t": "-th", "g": "〜であること・状態"}],
+"how": "繁栄していること → 富・財産",
+"example": {"en": "He used his wealth to build a hospital.", "ja": "彼は財産を使って病院を
+建てた。"},
+"note": ""
+},
+{
+"word": "truth",
+"meaning": "真実",
+"parts": [{"t": "true", "g": "真の"}, {"t": "-th", "g": "〜であること・状態"}],
+"how": "真であること → 真実",
+"example": {"en": "Please tell me the truth.", "ja": "私に真実を話してください。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "youth",
+"meaning": "若さ、若者",
+"parts": [{"t": "young", "g": "若い"}, {"t": "-th", "g": "〜であること・状態"}],
+"how": "若いこと → 若さ・若者",
+"example": {"en": "She spent her youth in Kyoto.", "ja": "彼女は若き日を京都で過ごした。"},
+"note": ""
+},
+{
+"word": "death",
+"meaning": "死",
+"parts": [{"t": "die", "g": "死ぬ"}, {"t": "-th", "g": "〜すること・状態"}],
+"how": "死ぬこと → 死",
+"example": {"en": "His death shocked everyone.", "ja": "彼の死はみんなに衝撃を与えた。"},
+"note": ""
+},
+{
+"word": "birth",
+"meaning": "誕生、出産",
+"parts": [{"t": "bear", "g": "産む"}, {"t": "-th", "g": "〜すること・状態"}],
+"how": "生まれること → 誕生",
+"example": {"en": "We celebrated the birth of the baby.", "ja": "私たちは赤ちゃんの誕生を
+祝った。"},
+"note": ""
+},
+{
+"word": "breadth",
+"meaning": "幅、広さ",
+"example": {"en": "I felt the warmth of the sun.", "ja": "太陽の暖かさを感じた。"},
+"note": ""
+},
+{
+"word": "health",
+"meaning": "健康",
+"parts": [{"t": "heal", "g": "癒やす・元気になる"}, {"t": "-th", "g": "〜であること・状態"}],
+"how": "健やかであること → 健康",
+"example": {"en": "Exercise is good for your health.", "ja": "運動は健康に良い。"},
+"note": ""
+},
+{
+"word": "wealth",
+"meaning": "富、財産",
+"parts": [{"t": "weal", "g": "幸福・繁栄（古語）"}, {"t": "-th", "g": "〜であること・状態"}],
+"how": "繁栄していること → 富・財産",
+"example": {"en": "He used his wealth to build a hospital.", "ja": "彼は財産を使って病院を
+建てた。"},
+"note": ""
+},
+{
+"word": "truth",
+"meaning": "真実",
+"parts": [{"t": "true", "g": "真の"}, {"t": "-th", "g": "〜であること・状態"}],
+"how": "真であること → 真実",
+"example": {"en": "Please tell me the truth.", "ja": "私に真実を話してください。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "youth",
+"meaning": "若さ、若者",
+"parts": [{"t": "young", "g": "若い"}, {"t": "-th", "g": "〜であること・状態"}],
+"how": "若いこと → 若さ・若者",
+"example": {"en": "She spent her youth in Kyoto.", "ja": "彼女は若き日を京都で過ごした。"},
+"note": ""
+},
+{
+"word": "death",
+"meaning": "死",
+"parts": [{"t": "die", "g": "死ぬ"}, {"t": "-th", "g": "〜すること・状態"}],
+"how": "死ぬこと → 死",
+"example": {"en": "His death shocked everyone.", "ja": "彼の死はみんなに衝撃を与えた。"},
+"note": ""
+},
+{
+"word": "birth",
+"meaning": "誕生、出産",
+"parts": [{"t": "bear", "g": "産む"}, {"t": "-th", "g": "〜すること・状態"}],
+"how": "生まれること → 誕生",
+"example": {"en": "We celebrated the birth of the baby.", "ja": "私たちは赤ちゃんの誕生を
+祝った。"},
+"note": ""
+},
+{
+"word": "breadth",
+"meaning": "幅、広さ",
+
+"parts": [{"t": "broad", "g": "広い"}, {"t": "-th", "g": "〜であること・状態"}],
+"how": "広いこと → 幅・広さ",
+"example": {"en": "The breadth of his knowledge amazed us.", "ja": "彼の知識の広さに私たちは
+驚いた。"},
+"note": "width と意味が重なりやすいためクイズでは注意"
+},
+{
+"word": "truthfulness",
+"meaning": "誠実さ、正直さ",
+"parts": [{"t": "true", "g": "真の"}, {"t": "-th", "g": "状態"}],
+"how": null,
+"example": {"en": "I trust her truthfulness.", "ja": "私は彼女の誠実さを信じている。"},
+"note": "抽象的で絵にしにくく、語尾が -ness で複合的"
+},
+{
+"word": "stealth",
+"meaning": "秘密裏の行動、こっそり動くこと",
+"parts": [{"t": "steal", "g": "盗む・忍び込む"}, {"t": "-th", "g": "〜すること・状態"}],
+"how": "こっそり動くこと → 隠密・ステルス",
+"example": {"en": "The cat moved with stealth.", "ja": "その猫はこっそりと動いた。"},
+"note": ""
+},
+{
+"word": "filth",
+"meaning": "汚れ、汚物",
+"parts": [{"t": "foul", "g": "汚い"}, {"t": "-th", "g": "〜であること・状態"}],
+"how": "汚いこと → 汚れ・汚物",
+"example": {"en": "The floor was covered in filth.", "ja": "床は汚れに覆われていた。"},
+"note": ""
+},
+{
+"word": "mirth",
+"meaning": "陽気さ、笑い",
+"parts": [{"t": "merry", "g": "陽気な"}, {"t": "-th", "g": "〜であること・状態"}],
+"how": "陽気であること → 陽気さ・笑い",
+"example": {"en": "The room was filled with mirth.", "ja": "部屋は陽気な笑いで満ちていた。"},
+"note": "やや古風・文学的"
+},
+{
+"word": "sloth",
+"meaning": "怠惰、ナマケモノ",
+"parts": [{"t": "slow", "g": "遅い"}, {"t": "-th", "g": "〜であること・状態"}],
+"how": "動きが遅いこと → 怠惰・ナマケモノ",
+"example": {"en": "A sloth hangs from a tree branch.", "ja": "ナマケモノが木の枝に
+ぶら下がっている。"},
+"note": "動物の「ナマケモノ」なら絵にしやすい"
+},
+{
+"word": "dearth",
+"meaning": "不足、欠乏",
+"parts": [{"t": "dear", "g": "高価な・希少な"}, {"t": "-th", "g": "〜であること・状態"}],
+"how": "希少であること → 不足・欠乏",
+"example": {"en": "There is a dearth of clean water.", "ja": "きれいな水が不足している。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"parts": [{"t": "broad", "g": "広い"}, {"t": "-th", "g": "〜であること・状態"}],
+"how": "広いこと → 幅・広さ",
+"example": {"en": "The breadth of his knowledge amazed us.", "ja": "彼の知識の広さに私たちは
+驚いた。"},
+"note": "width と意味が重なりやすいためクイズでは注意"
+},
+{
+"word": "truthfulness",
+"meaning": "誠実さ、正直さ",
+"parts": [{"t": "true", "g": "真の"}, {"t": "-th", "g": "状態"}],
+"how": null,
+"example": {"en": "I trust her truthfulness.", "ja": "私は彼女の誠実さを信じている。"},
+"note": "抽象的で絵にしにくく、語尾が -ness で複合的"
+},
+{
+"word": "stealth",
+"meaning": "秘密裏の行動、こっそり動くこと",
+"parts": [{"t": "steal", "g": "盗む・忍び込む"}, {"t": "-th", "g": "〜すること・状態"}],
+"how": "こっそり動くこと → 隠密・ステルス",
+"example": {"en": "The cat moved with stealth.", "ja": "その猫はこっそりと動いた。"},
+"note": ""
+},
+{
+"word": "filth",
+"meaning": "汚れ、汚物",
+"parts": [{"t": "foul", "g": "汚い"}, {"t": "-th", "g": "〜であること・状態"}],
+"how": "汚いこと → 汚れ・汚物",
+"example": {"en": "The floor was covered in filth.", "ja": "床は汚れに覆われていた。"},
+"note": ""
+},
+{
+"word": "mirth",
+"meaning": "陽気さ、笑い",
+"parts": [{"t": "merry", "g": "陽気な"}, {"t": "-th", "g": "〜であること・状態"}],
+"how": "陽気であること → 陽気さ・笑い",
+"example": {"en": "The room was filled with mirth.", "ja": "部屋は陽気な笑いで満ちていた。"},
+"note": "やや古風・文学的"
+},
+{
+"word": "sloth",
+"meaning": "怠惰、ナマケモノ",
+"parts": [{"t": "slow", "g": "遅い"}, {"t": "-th", "g": "〜であること・状態"}],
+"how": "動きが遅いこと → 怠惰・ナマケモノ",
+"example": {"en": "A sloth hangs from a tree branch.", "ja": "ナマケモノが木の枝に
+ぶら下がっている。"},
+"note": "動物の「ナマケモノ」なら絵にしやすい"
+},
+{
+"word": "dearth",
+"meaning": "不足、欠乏",
+"parts": [{"t": "dear", "g": "高価な・希少な"}, {"t": "-th", "g": "〜であること・状態"}],
+"how": "希少であること → 不足・欠乏",
+"example": {"en": "There is a dearth of clean water.", "ja": "きれいな水が不足している。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+
+"word": "breath",
+"meaning": "息、呼吸",
+"parts": [{"t": "breath", "g": "呼吸（古英語由来）"}, {"t": "-th", "g": "状態"}],
+"how": null,
+"example": {"en": "Take a deep breath.", "ja": "深呼吸をしてください。"},
+"note": "分解が不確か（独立した語根に近い）"
+},
+{
+"word": "path",
+"meaning": "小道、通り道",
+"parts": [{"t": "path", "g": "道"}, {"t": "-th", "g": "不明"}],
+"how": null,
+"example": {"en": "Follow this path through the woods.", "ja": "森を抜けるこの小道を
+進んでください。"},
+"note": "接尾辞 -th ではなく語根そのもの（分解不可）"
+},
+{
+"word": "cloth",
+"meaning": "布",
+"parts": [{"t": "cloth", "g": "布"}, {"t": "-th", "g": "不明"}],
+"how": null,
+"example": {"en": "Wipe the desk with a damp cloth.", "ja": "湿らせた布で机を
+拭いてください。"},
+"note": "接尾辞 -th ではなく語根そのもの（分解不可）"
+},
+{
+"word": "earth",
+"meaning": "地球、土",
+"parts": [{"t": "earth", "g": "大地"}, {"t": "-th", "g": "不明"}],
+"how": null,
+"example": {"en": "The earth moves around the sun.", "ja": "地球は太陽の周りを回る。"},
+"note": "接尾辞 -th ではなく語根そのもの（分解不可）"
+}
+]
+}
+{
+"suffix": "ile",
+"video": [
+{
+"word": "fragile",
+"meaning": "壊れやすい、もろい",
+"parts": [{"t": "frag-", "g": "壊れる"}, {"t": "-ile", "g": "〜できる・〜されやすい"}],
+"how": "壊れやすい性質 → 壊れやすい・もろい",
+"example": {"en": "Be careful, this glass is fragile.", "ja": "気をつけて、このガラスは
+壊れやすいよ。"},
+"note": "条件付き"
+},
+{
+"word": "mobile",
+"meaning": "動かせる、移動式の",
+"parts": [{"t": "mob-", "g": "動く"}, {"t": "-ile", "g": "〜できる"}],
+"how": "動くことができる → 移動式の",
+"example": {"en": "Most people use mobile phones now.", "ja": "今ではほとんどの人が
+携帯電話を使う。"},
+"note": "条件付き"
+},
+"word": "breath",
+"meaning": "息、呼吸",
+"parts": [{"t": "breath", "g": "呼吸（古英語由来）"}, {"t": "-th", "g": "状態"}],
+"how": null,
+"example": {"en": "Take a deep breath.", "ja": "深呼吸をしてください。"},
+"note": "分解が不確か（独立した語根に近い）"
+},
+{
+"word": "path",
+"meaning": "小道、通り道",
+"parts": [{"t": "path", "g": "道"}, {"t": "-th", "g": "不明"}],
+"how": null,
+"example": {"en": "Follow this path through the woods.", "ja": "森を抜けるこの小道を
+進んでください。"},
+"note": "接尾辞 -th ではなく語根そのもの（分解不可）"
+},
+{
+"word": "cloth",
+"meaning": "布",
+"parts": [{"t": "cloth", "g": "布"}, {"t": "-th", "g": "不明"}],
+"how": null,
+"example": {"en": "Wipe the desk with a damp cloth.", "ja": "湿らせた布で机を
+拭いてください。"},
+"note": "接尾辞 -th ではなく語根そのもの（分解不可）"
+},
+{
+"word": "earth",
+"meaning": "地球、土",
+"parts": [{"t": "earth", "g": "大地"}, {"t": "-th", "g": "不明"}],
+"how": null,
+"example": {"en": "The earth moves around the sun.", "ja": "地球は太陽の周りを回る。"},
+"note": "接尾辞 -th ではなく語根そのもの（分解不可）"
+}
+]
+}
+{
+"suffix": "ile",
+"video": [
+{
+"word": "fragile",
+"meaning": "壊れやすい、もろい",
+"parts": [{"t": "frag-", "g": "壊れる"}, {"t": "-ile", "g": "〜できる・〜されやすい"}],
+"how": "壊れやすい性質 → 壊れやすい・もろい",
+"example": {"en": "Be careful, this glass is fragile.", "ja": "気をつけて、このガラスは
+壊れやすいよ。"},
+"note": "条件付き"
+},
+{
+"word": "mobile",
+"meaning": "動かせる、移動式の",
+"parts": [{"t": "mob-", "g": "動く"}, {"t": "-ile", "g": "〜できる"}],
+"how": "動くことができる → 移動式の",
+"example": {"en": "Most people use mobile phones now.", "ja": "今ではほとんどの人が
+携帯電話を使う。"},
+"note": "条件付き"
+},
+
+{
+"word": "fertile",
+"meaning": "肥沃な、実り豊かな",
+"parts": [{"t": "fert-", "g": "運ぶ・生む"}, {"t": "-ile", "g": "〜できる・性質"}],
+"how": "作物を多く生み出せる → 肥沃な",
+"example": {"en": "The valley has fertile soil.", "ja": "その谷は肥沃な土壌を持っている。"},
+"note": "条件付き"
+}
+],
+"added": [
+{
+"word": "agile",
+"meaning": "機敏な、素早い",
+"parts": [{"t": "ag-", "g": "動かす・行う"}, {"t": "-ile", "g": "〜できる"}],
+"how": "素早く動ける → 機敏な",
+"example": {"en": "Monkeys are very agile climbers.", "ja": "サルはとても機敏に木に登る。"},
+"note": ""
+},
+{
+"word": "hostile",
+"meaning": "敵意のある、敵対的な",
+"parts": [{"t": "host-", "g": "敵"}, {"t": "-ile", "g": "〜の性質の"}],
+"how": "敵のような性質 → 敵意のある",
+"example": {"en": "The crowd became hostile.", "ja": "群衆は敵対的になった。"},
+"note": ""
+},
+{
+"word": "docile",
+"meaning": "従順な、おとなしい",
+"parts": [{"t": "doc-", "g": "教える"}, {"t": "-ile", "g": "〜できる・されやすい"}],
+"how": "教えやすい・素直に従う → 従順な",
+"example": {"en": "That dog is calm and docile.", "ja": "その犬は穏やかでおとなしい。"},
+"note": ""
+},
+{
+"word": "juvenile",
+"meaning": "青少年の、子どもっぽい",
+"parts": [{"t": "juven-", "g": "若い"}, {"t": "-ile", "g": "〜に関する"}],
+"how": "若者に関する → 青少年の",
+"example": {"en": "The library has a juvenile section.", "ja": "図書館には児童・青少年コーナーが
+ある。"},
+"note": ""
+},
+{
+"word": "senile",
+"meaning": "老衰した、高齢による衰えのある",
+"parts": [{"t": "sen-", "g": "年老いた"}, {"t": "-ile", "g": "〜の性質の"}],
+"how": "年老いた状態に関する → 老衰した",
+"example": {"en": "The word describes senile decline.", "ja": "その語は高齢による衰えを
+表す。"},
+"note": "絵にする際の表現に配慮が必要"
+},
+{
+"word": "ductile",
+"meaning": "延性のある、引き伸ばせる",
+"parts": [{"t": "duct-", "g": "引く・導く"}, {"t": "-ile", "g": "〜できる"}],
+{
+"word": "fertile",
+"meaning": "肥沃な、実り豊かな",
+"parts": [{"t": "fert-", "g": "運ぶ・生む"}, {"t": "-ile", "g": "〜できる・性質"}],
+"how": "作物を多く生み出せる → 肥沃な",
+"example": {"en": "The valley has fertile soil.", "ja": "その谷は肥沃な土壌を持っている。"},
+"note": "条件付き"
+}
+],
+"added": [
+{
+"word": "agile",
+"meaning": "機敏な、素早い",
+"parts": [{"t": "ag-", "g": "動かす・行う"}, {"t": "-ile", "g": "〜できる"}],
+"how": "素早く動ける → 機敏な",
+"example": {"en": "Monkeys are very agile climbers.", "ja": "サルはとても機敏に木に登る。"},
+"note": ""
+},
+{
+"word": "hostile",
+"meaning": "敵意のある、敵対的な",
+"parts": [{"t": "host-", "g": "敵"}, {"t": "-ile", "g": "〜の性質の"}],
+"how": "敵のような性質 → 敵意のある",
+"example": {"en": "The crowd became hostile.", "ja": "群衆は敵対的になった。"},
+"note": ""
+},
+{
+"word": "docile",
+"meaning": "従順な、おとなしい",
+"parts": [{"t": "doc-", "g": "教える"}, {"t": "-ile", "g": "〜できる・されやすい"}],
+"how": "教えやすい・素直に従う → 従順な",
+"example": {"en": "That dog is calm and docile.", "ja": "その犬は穏やかでおとなしい。"},
+"note": ""
+},
+{
+"word": "juvenile",
+"meaning": "青少年の、子どもっぽい",
+"parts": [{"t": "juven-", "g": "若い"}, {"t": "-ile", "g": "〜に関する"}],
+"how": "若者に関する → 青少年の",
+"example": {"en": "The library has a juvenile section.", "ja": "図書館には児童・青少年コーナーが
+ある。"},
+"note": ""
+},
+{
+"word": "senile",
+"meaning": "老衰した、高齢による衰えのある",
+"parts": [{"t": "sen-", "g": "年老いた"}, {"t": "-ile", "g": "〜の性質の"}],
+"how": "年老いた状態に関する → 老衰した",
+"example": {"en": "The word describes senile decline.", "ja": "その語は高齢による衰えを
+表す。"},
+"note": "絵にする際の表現に配慮が必要"
+},
+{
+"word": "ductile",
+"meaning": "延性のある、引き伸ばせる",
+"parts": [{"t": "duct-", "g": "引く・導く"}, {"t": "-ile", "g": "〜できる"}],
+
+"how": "細く引き伸ばせる → 延性のある",
+"example": {"en": "Copper is a ductile metal.", "ja": "銅は延性のある金属だ。"},
+"note": ""
+},
+{
+"word": "tactile",
+"meaning": "触覚の、触ってわかる",
+"parts": [{"t": "tact-", "g": "触れる"}, {"t": "-ile", "g": "〜に関する"}],
+"how": "触れることに関する → 触覚の",
+"example": {"en": "Children enjoy tactile toys.", "ja": "子どもたちは手触りを楽しむおもちゃが
+好きだ。"},
+"note": ""
+},
+{
+"word": "textile",
+"meaning": "織物、繊維",
+"parts": [{"t": "text-", "g": "織る"}, {"t": "-ile", "g": "〜できる・もの"}],
+"how": "織ることができるもの → 織物",
+"example": {"en": "The region produces cotton textiles.", "ja": "その地域は綿織物を
+生産している。"},
+"note": "名詞としての用法が一般的"
+},
+{
+"word": "missile",
+"meaning": "ミサイル、飛び道具",
+"parts": [{"t": "miss-", "g": "送る・投げる"}, {"t": "-ile", "g": "〜できる・もの"}],
+"how": "投げ送られるもの → 飛び道具・ミサイル",
+"example": {"en": "They launched a test missile.", "ja": "彼らは試験ミサイルを発射した。"},
+"note": "名詞としての用法が一般的"
+},
+{
+"word": "projectile",
+"meaning": "発射体、投げられた物",
+"parts": [{"t": "pro-ject-", "g": "前へ投げる"}, {"t": "-ile", "g": "〜できる・もの"}],
+"how": "前へ投げ出されるもの → 発射体",
+"example": {"en": "A stone can act as a projectile.", "ja": "石は発射体になり得る。"},
+"note": ""
+},
+{
+"word": "versatile",
+"meaning": "多用途の、多才な",
+"parts": [{"t": "versat-", "g": "回る・変わる"}, {"t": "-ile", "g": "〜できる"}],
+"how": "自在に変えられる → 多用途の・多才な",
+"example": {"en": "This knife is a versatile tool.", "ja": "このナイフは多用途な道具だ。"},
+"note": ""
+},
+{
+"word": "volatile",
+"meaning": "揮発性の、変わりやすい",
+"parts": [{"t": "volat-", "g": "飛ぶ"}, {"t": "-ile", "g": "〜しやすい"}],
+"how": "飛んで蒸発しやすい → 揮発性の・変わりやすい",
+"example": {"en": "Gasoline is a volatile liquid.", "ja": "ガソリンは揮発性の液体だ。"},
+"note": ""
+},
+{
+"word": "futile",
+"how": "細く引き伸ばせる → 延性のある",
+"example": {"en": "Copper is a ductile metal.", "ja": "銅は延性のある金属だ。"},
+"note": ""
+},
+{
+"word": "tactile",
+"meaning": "触覚の、触ってわかる",
+"parts": [{"t": "tact-", "g": "触れる"}, {"t": "-ile", "g": "〜に関する"}],
+"how": "触れることに関する → 触覚の",
+"example": {"en": "Children enjoy tactile toys.", "ja": "子どもたちは手触りを楽しむおもちゃが
+好きだ。"},
+"note": ""
+},
+{
+"word": "textile",
+"meaning": "織物、繊維",
+"parts": [{"t": "text-", "g": "織る"}, {"t": "-ile", "g": "〜できる・もの"}],
+"how": "織ることができるもの → 織物",
+"example": {"en": "The region produces cotton textiles.", "ja": "その地域は綿織物を
+生産している。"},
+"note": "名詞としての用法が一般的"
+},
+{
+"word": "missile",
+"meaning": "ミサイル、飛び道具",
+"parts": [{"t": "miss-", "g": "送る・投げる"}, {"t": "-ile", "g": "〜できる・もの"}],
+"how": "投げ送られるもの → 飛び道具・ミサイル",
+"example": {"en": "They launched a test missile.", "ja": "彼らは試験ミサイルを発射した。"},
+"note": "名詞としての用法が一般的"
+},
+{
+"word": "projectile",
+"meaning": "発射体、投げられた物",
+"parts": [{"t": "pro-ject-", "g": "前へ投げる"}, {"t": "-ile", "g": "〜できる・もの"}],
+"how": "前へ投げ出されるもの → 発射体",
+"example": {"en": "A stone can act as a projectile.", "ja": "石は発射体になり得る。"},
+"note": ""
+},
+{
+"word": "versatile",
+"meaning": "多用途の、多才な",
+"parts": [{"t": "versat-", "g": "回る・変わる"}, {"t": "-ile", "g": "〜できる"}],
+"how": "自在に変えられる → 多用途の・多才な",
+"example": {"en": "This knife is a versatile tool.", "ja": "このナイフは多用途な道具だ。"},
+"note": ""
+},
+{
+"word": "volatile",
+"meaning": "揮発性の、変わりやすい",
+"parts": [{"t": "volat-", "g": "飛ぶ"}, {"t": "-ile", "g": "〜しやすい"}],
+"how": "飛んで蒸発しやすい → 揮発性の・変わりやすい",
+"example": {"en": "Gasoline is a volatile liquid.", "ja": "ガソリンは揮発性の液体だ。"},
+"note": ""
+},
+{
+"word": "futile",
+
+"meaning": "無駄な、無益な",
+"parts": [{"t": "fut-", "g": "注ぐ・流れ出る"}, {"t": "-ile", "g": "〜しやすい"}],
+"how": "流れ出て残らない → 無駄な",
+"example": {"en": "It was futile to argue further.", "ja": "これ以上議論するのは無駄だった。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "sterile",
+"meaning": "不妊の、無菌の、不毛な",
+"parts": [{"t": "ster-", "g": "固い・実らない"}, {"t": "-ile", "g": "〜の性質の"}],
+"how": "実らない・菌がいない → 不毛な・無菌の",
+"example": {"en": "Doctors use sterile tools.", "ja": "医師は無菌の器具を使う。"},
+"note": ""
+},
+{
+"word": "infantile",
+"meaning": "幼児の、幼稚な",
+"parts": [{"t": "infant", "g": "幼児"}, {"t": "-ile", "g": "〜に関する"}],
+"how": "幼児のような → 幼児の・幼稚な",
+"example": {"en": "Stop that infantile behavior.", "ja": "その幼稚な振る舞いをやめなさい。"},
+"note": ""
+},
+{
+"word": "febrile",
+"meaning": "熱性の、発熱を伴う",
+"parts": [{"t": "febr-", "g": "熱"}, {"t": "-ile", "g": "〜に関する"}],
+"how": "熱に関する → 発熱の",
+"example": {"en": "The patient showed febrile symptoms.", "ja": "その患者は発熱症状を
+示した。"},
+"note": "やや専門的（医療用語）"
+},
+{
+"word": "virile",
+"meaning": "男らしい、精力的な",
+"parts": [{"t": "vir-", "g": "男・力"}, {"t": "-ile", "g": "〜の性質の"}],
+"how": "男性的な力を持つ → 精力的な",
+"example": {"en": "He gave a virile performance.", "ja": "彼は力強い演技を見せた。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "servile",
+"meaning": "奴隷的な、卑屈な",
+"parts": [{"t": "serv-", "g": "仕える・奴隷"}, {"t": "-ile", "g": "〜の性質の"}],
+"how": "奴隷のように仕える → 卑屈な",
+"example": {"en": "He refused to take a servile tone.", "ja": "彼は卑屈な態度を取るのを
+拒んだ。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "reptile",
+"meaning": "爬虫類",
+"parts": [{"t": "rept-", "g": "這う"}, {"t": "-ile", "g": "〜する・もの"}],
+"how": "地面を這う動物 → 爬虫類",
+"example": {"en": "A snake is a reptile.", "ja": "ヘビは爬虫類だ。"},
+"note": "名詞としての用法が一般的"
+},
+"meaning": "無駄な、無益な",
+"parts": [{"t": "fut-", "g": "注ぐ・流れ出る"}, {"t": "-ile", "g": "〜しやすい"}],
+"how": "流れ出て残らない → 無駄な",
+"example": {"en": "It was futile to argue further.", "ja": "これ以上議論するのは無駄だった。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "sterile",
+"meaning": "不妊の、無菌の、不毛な",
+"parts": [{"t": "ster-", "g": "固い・実らない"}, {"t": "-ile", "g": "〜の性質の"}],
+"how": "実らない・菌がいない → 不毛な・無菌の",
+"example": {"en": "Doctors use sterile tools.", "ja": "医師は無菌の器具を使う。"},
+"note": ""
+},
+{
+"word": "infantile",
+"meaning": "幼児の、幼稚な",
+"parts": [{"t": "infant", "g": "幼児"}, {"t": "-ile", "g": "〜に関する"}],
+"how": "幼児のような → 幼児の・幼稚な",
+"example": {"en": "Stop that infantile behavior.", "ja": "その幼稚な振る舞いをやめなさい。"},
+"note": ""
+},
+{
+"word": "febrile",
+"meaning": "熱性の、発熱を伴う",
+"parts": [{"t": "febr-", "g": "熱"}, {"t": "-ile", "g": "〜に関する"}],
+"how": "熱に関する → 発熱の",
+"example": {"en": "The patient showed febrile symptoms.", "ja": "その患者は発熱症状を
+示した。"},
+"note": "やや専門的（医療用語）"
+},
+{
+"word": "virile",
+"meaning": "男らしい、精力的な",
+"parts": [{"t": "vir-", "g": "男・力"}, {"t": "-ile", "g": "〜の性質の"}],
+"how": "男性的な力を持つ → 精力的な",
+"example": {"en": "He gave a virile performance.", "ja": "彼は力強い演技を見せた。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "servile",
+"meaning": "奴隷的な、卑屈な",
+"parts": [{"t": "serv-", "g": "仕える・奴隷"}, {"t": "-ile", "g": "〜の性質の"}],
+"how": "奴隷のように仕える → 卑屈な",
+"example": {"en": "He refused to take a servile tone.", "ja": "彼は卑屈な態度を取るのを
+拒んだ。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "reptile",
+"meaning": "爬虫類",
+"parts": [{"t": "rept-", "g": "這う"}, {"t": "-ile", "g": "〜する・もの"}],
+"how": "地面を這う動物 → 爬虫類",
+"example": {"en": "A snake is a reptile.", "ja": "ヘビは爬虫類だ。"},
+"note": "名詞としての用法が一般的"
+},
+
+{
+"word": "smile",
+"meaning": "笑顔、微笑む",
+"parts": [{"t": "smile", "g": "微笑む"}, {"t": "-ile", "g": "不明"}],
+"how": null,
+"example": {"en": "She greeted us with a warm smile.", "ja": "彼女は温かい笑顔で私たちを
+迎えてくれた。"},
+"note": "接尾辞 -ile ではなく語根そのもの（分解不可）"
+}
+]
+}
+確認表（第3回：th / ile）
+接
+尾
+辞
+video 3語
+追加
+語数
+video の「条件付き」
+追加語で絵にしにくい語
+分解が不確かな語
+th
+strength,
+growth,
+length
+20
+3語すべて（辞書で
+の2級級別確認未了
+のため）
+truth, truthfulness, dearth
+breath（語根に近い）、path・
+cloth・earth（接尾辞 -th では
+ない語根）
+ile
+fragile,
+20
+3語すべて（辞書で
+futile, virile, servile（抽象
+smile（接尾辞-ile ではない語
+ism, ist, ology, ess, th, ile の全6接尾辞について、video 3語と
+追加語数・注意点・重複チェックをまとめた統合確認表を
+作成してください。
+全6接尾辞（ism , ist , ology , ess , th , ile ）について、video 3語、追加語数、
+注意点、および重複チェックをまとめた統合確認表を作成しました。
+統合確認表（英検2級 接尾辞パック全6種）
+接尾辞
+video 3語
+追加語数
+video の「条件付き」確認
+追加語で絵にしにくい語
+分解が不確
+（ノイズ
+ism
+tourism, realism, optimism
+20
+3語すべて（辞書での2級級別
+確認未了のため）
+patriotism, capitalism,
+socialism, communism,
+idealism, pessimism, egoism,
+altruism
+prism（接
+来で分解不
+ist
+artist, scientist, tourist
+20
+3語すべて（辞書での2級級別
+確認未了のため）
+なし（特記なし）
+idealists
+形 ideal
+ology
+biology, ecology, psychology
+20
+3語すべて（辞書での2級級別
+確認未了のため）
+sociology, physiology,
+criminology, immunology,
+ontology, terminology
+astronom
+）、botany
+{
+"word": "smile",
+"meaning": "笑顔、微笑む",
+"parts": [{"t": "smile", "g": "微笑む"}, {"t": "-ile", "g": "不明"}],
+"how": null,
+"example": {"en": "She greeted us with a warm smile.", "ja": "彼女は温かい笑顔で私たちを
+迎えてくれた。"},
+"note": "接尾辞 -ile ではなく語根そのもの（分解不可）"
+}
+]
+}
+確認表（第3回：th / ile）
+接
+尾
+辞
+video 3語
+追加
+語数
+video の「条件付き」
+追加語で絵にしにくい語
+分解が不確かな語
+th
+strength,
+growth,
+length
+20
+3語すべて（辞書で
+の2級級別確認未了
+のため）
+truth, truthfulness, dearth
+breath（語根に近い）、path・
+cloth・earth（接尾辞 -th では
+ない語根）
+ile
+fragile,
+20
+3語すべて（辞書で
+futile, virile, servile（抽象
+smile（接尾辞-ile ではない語
+ism, ist, ology, ess, th, ile の全6接尾辞について、video 3語と
+追加語数・注意点・重複チェックをまとめた統合確認表を
+作成してください。
+全6接尾辞（ism , ist , ology , ess , th , ile ）について、video 3語、追加語数、
+注意点、および重複チェックをまとめた統合確認表を作成しました。
+統合確認表（英検2級 接尾辞パック全6種）
+接尾辞
+video 3語
+追加語数
+video の「条件付き」確認
+追加語で絵にしにくい語
+分解が不確
+（ノイズ
+ism
+tourism, realism, optimism
+20
+3語すべて（辞書での2級級別
+確認未了のため）
+patriotism, capitalism,
+socialism, communism,
+idealism, pessimism, egoism,
+altruism
+prism（接
+来で分解不
+ist
+artist, scientist, tourist
+20
+3語すべて（辞書での2級級別
+確認未了のため）
+なし（特記なし）
+idealists
+形 ideal
+ology
+biology, ecology, psychology
+20
+3語すべて（辞書での2級級別
+確認未了のため）
+sociology, physiology,
+criminology, immunology,
+ontology, terminology
+astronom
+）、botany
+
+全体の重複・品質チェック結果
+データ確定に向けて、さらに精査を進められます：
+接尾辞
+video 3語
+追加語数
+video の「条件付き」確認
+追加語で絵にしにくい語
+分解が不確
+（ノイズ
+ess
+actress, waitress, princess
+20
+3語すべて（辞書での2級級別
+確認未了のため）
+abbess, governess（抽象度・
+時代背景のため絵案が限定）
+seamstres
+duchesse
+形 duche
+意）
+th
+strength, growth, length
+20
+3語すべて（辞書での2級級別
+確認未了のため）
+truth, truthfulness, dearth
+breath（語
+cloth / ear
+はない語根
+-ness を
+ile
+fragile, mobile, fertile
+20
+3語すべて（辞書での2級級別
+確認未了のため）
+futile, virile, servile（抽象的）、
+febrile（医療用語寄り）
+smile（接
+語根）、te
+（名詞用法
+video と added の重複： 全6接尾辞において、同一接尾辞内での video 3語と added
+20語の直接的な重複はありません。
+接尾辞をまたぐ関連語： 学習上の相乗効果があるペアとして、ism と ist の間で 
+tourism / tourist 、realism / realist 、optimism / optimist 、
+journalism / journalist 、pessimism / pessimist 、idealism / idealists
+が対応しています。クイズの選択肢は接尾辞ごとに出題されるため問題ありません。
+修正・差し替え推奨語（合計10語）：
+ノイズ語（接尾辞ではない語）：prism （ism）、astronomy ・botany
+（ology）、path ・cloth ・earth （th）、smile （ile）
+表記ゆれ・内部重複：idealists （ist → 原形 idealist へ）、duchesses
+（ess → 単数形 duchess と実質重複のため別語へ差し替え推奨）
+複合語：truthfulness （th）
+修正推奨10語の差し替え候補を出す
+prompt_suggestion
+全6接尾辞のvideo候補の級を精査する
+prompt_suggestion
+全体の重複・品質チェック結果
+データ確定に向けて、さらに精査を進められます：
+接尾辞
+video 3語
+追加語数
+video の「条件付き」確認
+追加語で絵にしにくい語
+分解が不確
+（ノイズ
+ess
+actress, waitress, princess
+20
+3語すべて（辞書での2級級別
+確認未了のため）
+abbess, governess（抽象度・
+時代背景のため絵案が限定）
+seamstres
+duchesse
+形 duche
+意）
+th
+strength, growth, length
+20
+3語すべて（辞書での2級級別
+確認未了のため）
+truth, truthfulness, dearth
+breath（語
+cloth / ear
+はない語根
+-ness を
+ile
+fragile, mobile, fertile
+20
+3語すべて（辞書での2級級別
+確認未了のため）
+futile, virile, servile（抽象的）、
+febrile（医療用語寄り）
+smile（接
+語根）、te
+（名詞用法
+video と added の重複： 全6接尾辞において、同一接尾辞内での video 3語と added
+20語の直接的な重複はありません。
+接尾辞をまたぐ関連語： 学習上の相乗効果があるペアとして、ism と ist の間で 
+tourism / tourist 、realism / realist 、optimism / optimist 、
+journalism / journalist 、pessimism / pessimist 、idealism / idealists
+が対応しています。クイズの選択肢は接尾辞ごとに出題されるため問題ありません。
+修正・差し替え推奨語（合計10語）：
+ノイズ語（接尾辞ではない語）：prism （ism）、astronomy ・botany
+（ology）、path ・cloth ・earth （th）、smile （ile）
+表記ゆれ・内部重複：idealists （ist → 原形 idealist へ）、duchesses
+（ess → 単数形 duchess と実質重複のため別語へ差し替え推奨）
+複合語：truthfulness （th）
+修正推奨10語の差し替え候補を出す
+prompt_suggestion
+全6接尾辞のvideo候補の級を精査する
+prompt_suggestion

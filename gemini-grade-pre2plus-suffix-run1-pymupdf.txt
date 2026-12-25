@@ -1,0 +1,3135 @@
+あなたは英単語リストを作るアシスタントです。
+ピクトグラム単語帳アプリ「Pictorary」のために、英検準
+2級プラスの接尾辞6つについて、各接尾辞の単語リストを
+作ります。
+{
+"suffix": "age",
+"video": [
+{
+"word": "marriage",
+"meaning": "結婚",
+"parts": [{"t": "marry", "g": "結婚する"}, {"t": "-age", "g": "〜すること"}],
+"how": "結婚すること → 結婚",
+"example": {"en": "Their marriage lasted thirty years.", "ja": "彼らの結婚生活は
+30年続いた。"},
+"note": "条件付き"
+},
+{
+"word": "baggage",
+"meaning": "手荷物",
+"parts": [{"t": "bag", "g": "かばん"}, {"t": "-age", "g": "〜の集合"}],
+"how": "かばんの集合 → 手荷物",
+"example": {"en": "Please claim your baggage at Gate 3.", "ja": "3番ゲートで手荷物をお受け
+取りください。"},
+"note": "条件付き"
+},
+{
+"word": "orphanage",
+"meaning": "孤児院",
+"parts": [{"t": "orphan", "g": "孤児"}, {"t": "-age", "g": "〜の場所"}],
+"how": "孤児の場所 → 孤児院",
+"example": {"en": "She volunteered at the local orphanage.", "ja": "彼女は地元の孤児院で
+expand_more
+あなたは英単語リストを作るアシスタントです。
+ピクトグラム単語帳アプリ「Pictorary」のために、英検準
+2級プラスの接尾辞6つについて、各接尾辞の単語リストを
+作ります。
+{
+"suffix": "age",
+"video": [
+{
+"word": "marriage",
+"meaning": "結婚",
+"parts": [{"t": "marry", "g": "結婚する"}, {"t": "-age", "g": "〜すること"}],
+"how": "結婚すること → 結婚",
+"example": {"en": "Their marriage lasted thirty years.", "ja": "彼らの結婚生活は
+30年続いた。"},
+"note": "条件付き"
+},
+{
+"word": "baggage",
+"meaning": "手荷物",
+"parts": [{"t": "bag", "g": "かばん"}, {"t": "-age", "g": "〜の集合"}],
+"how": "かばんの集合 → 手荷物",
+"example": {"en": "Please claim your baggage at Gate 3.", "ja": "3番ゲートで手荷物をお受け
+取りください。"},
+"note": "条件付き"
+},
+{
+"word": "orphanage",
+"meaning": "孤児院",
+"parts": [{"t": "orphan", "g": "孤児"}, {"t": "-age", "g": "〜の場所"}],
+"how": "孤児の場所 → 孤児院",
+"example": {"en": "She volunteered at the local orphanage.", "ja": "彼女は地元の孤児院で
+expand_more
+
+ボランティアをした。"},
+"note": "条件付き"
+}
+],
+"added": [
+{
+"word": "breakage",
+"meaning": "破損",
+"parts": [{"t": "break", "g": "壊す"}, {"t": "-age", "g": "〜すること"}],
+"how": "壊すこと → 破損",
+"example": {"en": "Handle the glass carefully to avoid breakage.", "ja": "破損を防ぐ
+ためガラスは慎重に扱ってください。"},
+"note": ""
+},
+{
+"word": "package",
+"meaning": "包み、小包",
+"parts": [{"t": "pack", "g": "詰める"}, {"t": "-age", "g": "〜のもの"}],
+"how": "詰めたもの → 小包",
+"example": {"en": "A package arrived for you this morning.", "ja": "今朝あなた宛ての小包が
+届いた。"},
+"note": ""
+},
+{
+"word": "carriage",
+"meaning": "客車、馬車",
+"parts": [{"t": "carry", "g": "運ぶ"}, {"t": "-age", "g": "〜する道具"}],
+"how": "運ぶ道具 → 馬車・客車",
+"example": {"en": "They boarded the first-class carriage.", "ja": "彼らは一等客車に
+乗り込んだ。"},
+"note": ""
+},
+{
+"word": "damage",
+"meaning": "損害、損傷",
+"parts": [{"t": "dam-", "g": "分からない"}, {"t": "-age", "g": "名詞化"}],
+"how": null,
+ボランティアをした。"},
+"note": "条件付き"
+}
+],
+"added": [
+{
+"word": "breakage",
+"meaning": "破損",
+"parts": [{"t": "break", "g": "壊す"}, {"t": "-age", "g": "〜すること"}],
+"how": "壊すこと → 破損",
+"example": {"en": "Handle the glass carefully to avoid breakage.", "ja": "破損を防ぐ
+ためガラスは慎重に扱ってください。"},
+"note": ""
+},
+{
+"word": "package",
+"meaning": "包み、小包",
+"parts": [{"t": "pack", "g": "詰める"}, {"t": "-age", "g": "〜のもの"}],
+"how": "詰めたもの → 小包",
+"example": {"en": "A package arrived for you this morning.", "ja": "今朝あなた宛ての小包が
+届いた。"},
+"note": ""
+},
+{
+"word": "carriage",
+"meaning": "客車、馬車",
+"parts": [{"t": "carry", "g": "運ぶ"}, {"t": "-age", "g": "〜する道具"}],
+"how": "運ぶ道具 → 馬車・客車",
+"example": {"en": "They boarded the first-class carriage.", "ja": "彼らは一等客車に
+乗り込んだ。"},
+"note": ""
+},
+{
+"word": "damage",
+"meaning": "損害、損傷",
+"parts": [{"t": "dam-", "g": "分からない"}, {"t": "-age", "g": "名詞化"}],
+"how": null,
+
+"example": {"en": "The storm caused severe damage to the roof.", "ja": "嵐は屋根に深刻な
+被害を与えた。"},
+"note": "分解が不確か"
+},
+{
+"word": "cottage",
+"meaning": "コテージ、小さな家",
+"parts": [{"t": "cot", "g": "小屋・寝台"}, {"t": "-age", "g": "〜の場所"}],
+"how": "小屋のある場所 → コテージ",
+"example": {"en": "We rented a stone cottage by the lake.", "ja": "私たちは湖畔の石造りの
+コテージを借りた。"},
+"note": ""
+},
+{
+"word": "village",
+"meaning": "村",
+"parts": [{"t": "vill-", "g": "農園・屋敷"}, {"t": "-age", "g": "〜の場所"}],
+"how": "屋敷の集まり → 村",
+"example": {"en": "The village is surrounded by mountains.", "ja": "その村は山々に
+囲まれている。"},
+"note": ""
+},
+{
+"word": "voyage",
+"meaning": "航海",
+"parts": [{"t": "voy-", "g": "旅"}, {"t": "-age", "g": "〜すること"}],
+"how": "旅すること → 航海",
+"example": {"en": "The ship set sail on a long voyage.", "ja": "船は長い航海に出航した。"},
+"note": ""
+},
+{
+"word": "passage",
+"meaning": "通行、通路",
+"parts": [{"t": "pass", "g": "通る"}, {"t": "-age", "g": "〜すること"}],
+"how": "通ること → 通行・通路",
+"example": {"en": "Snow blocked the mountain passage.", "ja": "雪が山の通路をふさいだ。"},
+"note": ""
+"example": {"en": "The storm caused severe damage to the roof.", "ja": "嵐は屋根に深刻な
+被害を与えた。"},
+"note": "分解が不確か"
+},
+{
+"word": "cottage",
+"meaning": "コテージ、小さな家",
+"parts": [{"t": "cot", "g": "小屋・寝台"}, {"t": "-age", "g": "〜の場所"}],
+"how": "小屋のある場所 → コテージ",
+"example": {"en": "We rented a stone cottage by the lake.", "ja": "私たちは湖畔の石造りの
+コテージを借りた。"},
+"note": ""
+},
+{
+"word": "village",
+"meaning": "村",
+"parts": [{"t": "vill-", "g": "農園・屋敷"}, {"t": "-age", "g": "〜の場所"}],
+"how": "屋敷の集まり → 村",
+"example": {"en": "The village is surrounded by mountains.", "ja": "その村は山々に
+囲まれている。"},
+"note": ""
+},
+{
+"word": "voyage",
+"meaning": "航海",
+"parts": [{"t": "voy-", "g": "旅"}, {"t": "-age", "g": "〜すること"}],
+"how": "旅すること → 航海",
+"example": {"en": "The ship set sail on a long voyage.", "ja": "船は長い航海に出航した。"},
+"note": ""
+},
+{
+"word": "passage",
+"meaning": "通行、通路",
+"parts": [{"t": "pass", "g": "通る"}, {"t": "-age", "g": "〜すること"}],
+"how": "通ること → 通行・通路",
+"example": {"en": "Snow blocked the mountain passage.", "ja": "雪が山の通路をふさいだ。"},
+"note": ""
+
+},
+{
+"word": "storage",
+"meaning": "保管、貯蔵",
+"parts": [{"t": "store", "g": "蓄える"}, {"t": "-age", "g": "〜すること"}],
+"how": "蓄えること → 保管",
+"example": {"en": "We need more storage space in the garage.", "ja": "ガレージにもっと
+保管スペースが必要だ。"},
+"note": ""
+},
+{
+"word": "drainage",
+"meaning": "排水、排水設備",
+"parts": [{"t": "drain", "g": "水を抜く"}, {"t": "-age", "g": "〜すること・設備"}],
+"how": "水を抜く設備 → 排水設備",
+"example": {"en": "Good drainage prevents flooding.", "ja": "良好な排水設備は浸水を
+防ぐ。"},
+"note": ""
+},
+{
+"word": "leakage",
+"meaning": "漏出、漏れ",
+"parts": [{"t": "leak", "g": "漏れる"}, {"t": "-age", "g": "〜すること"}],
+"how": "漏れること → 漏れ",
+"example": {"en": "Engineers fixed the gas leakage quickly.", "ja": "技術者たちはガス漏れを
+素早く直した。"},
+"note": ""
+},
+{
+"word": "bandage",
+"meaning": "包帯",
+"parts": [{"t": "band", "g": "帯"}, {"t": "-age", "g": "〜のもの"}],
+"how": "帯状のもの → 包帯",
+"example": {"en": "Wrap a clean bandage around the cut.", "ja": "切り傷に清潔な包帯を
+巻いてください。"},
+"note": ""
+},
+},
+{
+"word": "storage",
+"meaning": "保管、貯蔵",
+"parts": [{"t": "store", "g": "蓄える"}, {"t": "-age", "g": "〜すること"}],
+"how": "蓄えること → 保管",
+"example": {"en": "We need more storage space in the garage.", "ja": "ガレージにもっと
+保管スペースが必要だ。"},
+"note": ""
+},
+{
+"word": "drainage",
+"meaning": "排水、排水設備",
+"parts": [{"t": "drain", "g": "水を抜く"}, {"t": "-age", "g": "〜すること・設備"}],
+"how": "水を抜く設備 → 排水設備",
+"example": {"en": "Good drainage prevents flooding.", "ja": "良好な排水設備は浸水を
+防ぐ。"},
+"note": ""
+},
+{
+"word": "leakage",
+"meaning": "漏出、漏れ",
+"parts": [{"t": "leak", "g": "漏れる"}, {"t": "-age", "g": "〜すること"}],
+"how": "漏れること → 漏れ",
+"example": {"en": "Engineers fixed the gas leakage quickly.", "ja": "技術者たちはガス漏れを
+素早く直した。"},
+"note": ""
+},
+{
+"word": "bandage",
+"meaning": "包帯",
+"parts": [{"t": "band", "g": "帯"}, {"t": "-age", "g": "〜のもの"}],
+"how": "帯状のもの → 包帯",
+"example": {"en": "Wrap a clean bandage around the cut.", "ja": "切り傷に清潔な包帯を
+巻いてください。"},
+"note": ""
+},
+
+{
+"word": "cabbage",
+"meaning": "キャベツ",
+"parts": [{"t": "cabb-", "g": "分からない"}, {"t": "-age", "g": "名詞化"}],
+"how": null,
+"example": {"en": "She shredded cabbage for the salad.", "ja": "彼女はサラダ用にキャベツを
+千切りにした。"},
+"note": "分解が不確か"
+},
+{
+"word": "sausage",
+"meaning": "ソーセージ",
+"parts": [{"t": "saus-", "g": "塩漬け"}, {"t": "-age", "g": "名詞化"}],
+"how": null,
+"example": {"en": "We grilled sausages over the campfire.", "ja": "たき火でソーセージを
+焼いた。"},
+"note": "分解が不確か"
+},
+{
+"word": "foliage",
+"meaning": "葉、植物の葉群",
+"parts": [{"t": "foil/foli-", "g": "葉"}, {"t": "-age", "g": "〜の集合"}],
+"how": "葉の集合 → 葉群",
+"example": {"en": "Autumn foliage turned bright red.", "ja": "秋の葉群が鮮やかな赤に
+変わった。"},
+"note": ""
+},
+{
+"word": "plumage",
+"meaning": "羽毛、鳥の羽衣",
+"parts": [{"t": "plum-", "g": "羽"}, {"t": "-age", "g": "〜の集合"}],
+"how": "羽の集合 → 羽毛",
+"example": {"en": "The peacock spread its colorful plumage.", "ja": "クジャクは色鮮やかな
+羽毛を広げた。"},
+"note": ""
+},
+{
+{
+"word": "cabbage",
+"meaning": "キャベツ",
+"parts": [{"t": "cabb-", "g": "分からない"}, {"t": "-age", "g": "名詞化"}],
+"how": null,
+"example": {"en": "She shredded cabbage for the salad.", "ja": "彼女はサラダ用にキャベツを
+千切りにした。"},
+"note": "分解が不確か"
+},
+{
+"word": "sausage",
+"meaning": "ソーセージ",
+"parts": [{"t": "saus-", "g": "塩漬け"}, {"t": "-age", "g": "名詞化"}],
+"how": null,
+"example": {"en": "We grilled sausages over the campfire.", "ja": "たき火でソーセージを
+焼いた。"},
+"note": "分解が不確か"
+},
+{
+"word": "foliage",
+"meaning": "葉、植物の葉群",
+"parts": [{"t": "foil/foli-", "g": "葉"}, {"t": "-age", "g": "〜の集合"}],
+"how": "葉の集合 → 葉群",
+"example": {"en": "Autumn foliage turned bright red.", "ja": "秋の葉群が鮮やかな赤に
+変わった。"},
+"note": ""
+},
+{
+"word": "plumage",
+"meaning": "羽毛、鳥の羽衣",
+"parts": [{"t": "plum-", "g": "羽"}, {"t": "-age", "g": "〜の集合"}],
+"how": "羽の集合 → 羽毛",
+"example": {"en": "The peacock spread its colorful plumage.", "ja": "クジャクは色鮮やかな
+羽毛を広げた。"},
+"note": ""
+},
+{
+
+"word": "mileage",
+"meaning": "走行距離、マイル数",
+"parts": [{"t": "mile", "g": "マイル"}, {"t": "-age", "g": "〜の量"}],
+"how": "マイルで表した量 → 走行距離",
+"example": {"en": "This used car has low mileage.", "ja": "この中古車は走行距離が少ない。"},
+"note": ""
+},
+{
+"word": "voltage",
+"meaning": "電圧",
+"parts": [{"t": "volt", "g": "ボルト"}, {"t": "-age", "g": "〜の度合い"}],
+"how": "ボルトの度合い → 電圧",
+"example": {"en": "Check the voltage before plugging it in.", "ja": "差し込む前に電圧を
+確認してください。"},
+"note": "抽象的でメーターや数値表示に頼りやすい"
+},
+{
+"word": "shortage",
+"meaning": "不足、欠乏",
+"parts": [{"t": "short", "g": "足りない"}, {"t": "-age", "g": "〜の状態"}],
+"how": "足りない状態 → 不足",
+"example": {"en": "There is a shortage of nurses.", "ja": "看護師が不足している。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "coverage",
+"meaning": "報道、範囲",
+"parts": [{"t": "cover", "g": "覆う"}, {"t": "-age", "g": "〜すること"}],
+"how": "覆うこと → 報道・適用範囲",
+"example": {"en": "Live coverage begins at noon.", "ja": "生中継は正午に始まる。"},
+"note": "抽象的で絵にしにくい"
+}
+]
+}
+{
+"suffix": "arian",
+"video": [
+"word": "mileage",
+"meaning": "走行距離、マイル数",
+"parts": [{"t": "mile", "g": "マイル"}, {"t": "-age", "g": "〜の量"}],
+"how": "マイルで表した量 → 走行距離",
+"example": {"en": "This used car has low mileage.", "ja": "この中古車は走行距離が少ない。"},
+"note": ""
+},
+{
+"word": "voltage",
+"meaning": "電圧",
+"parts": [{"t": "volt", "g": "ボルト"}, {"t": "-age", "g": "〜の度合い"}],
+"how": "ボルトの度合い → 電圧",
+"example": {"en": "Check the voltage before plugging it in.", "ja": "差し込む前に電圧を
+確認してください。"},
+"note": "抽象的でメーターや数値表示に頼りやすい"
+},
+{
+"word": "shortage",
+"meaning": "不足、欠乏",
+"parts": [{"t": "short", "g": "足りない"}, {"t": "-age", "g": "〜の状態"}],
+"how": "足りない状態 → 不足",
+"example": {"en": "There is a shortage of nurses.", "ja": "看護師が不足している。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "coverage",
+"meaning": "報道、範囲",
+"parts": [{"t": "cover", "g": "覆う"}, {"t": "-age", "g": "〜すること"}],
+"how": "覆うこと → 報道・適用範囲",
+"example": {"en": "Live coverage begins at noon.", "ja": "生中継は正午に始まる。"},
+"note": "抽象的で絵にしにくい"
+}
+]
+}
+{
+"suffix": "arian",
+"video": [
+
+{
+"word": "vegetarian",
+"meaning": "菜食主義者",
+"parts": [{"t": "veget-", "g": "植物"}, {"t": "-arian", "g": "〜主義の人"}],
+"how": "植物中心の食生活をする人 → 菜食主義者",
+"example": {"en": "My sister has been a vegetarian for years.", "ja": "妹は何年も
+菜食主義者だ。"},
+"note": "条件付き"
+},
+{
+"word": "humanitarian",
+"meaning": "人道主義者",
+"parts": [{"t": "human-", "g": "人間"}, {"t": "-arian", "g": "〜主義の人"}],
+"how": "人間愛を重んじる人 → 人道主義者",
+"example": {"en": "She received an award for humanitarian work.", "ja": "彼女は人道支援の
+功績で賞を受けた。"},
+"note": "条件付き"
+},
+{
+"word": "librarian",
+"meaning": "司書",
+"parts": [{"t": "library", "g": "図書館"}, {"t": "-arian", "g": "〜に関わる人"}],
+"how": "図書館に関わる人 → 司書",
+"example": {"en": "Ask the librarian where to find the atlas.", "ja": "地図帳がどこにあるか
+司書に聞いてください。"},
+"note": "条件付き"
+}
+],
+"added": [
+{
+"word": "vegan",
+"meaning": "完全菜食主義者",
+"parts": [{"t": "veg-", "g": "分からない"}, {"t": "-an", "g": "〜の人"}],
+"how": null,
+"example": {"en": "The cafe offers vegan pastries.", "ja": "そのカフェは完全菜食向けの
+焼き菓子を出している。"},
+"note": "分解が不確か（-arian ではなく -an 由来）"
+{
+"word": "vegetarian",
+"meaning": "菜食主義者",
+"parts": [{"t": "veget-", "g": "植物"}, {"t": "-arian", "g": "〜主義の人"}],
+"how": "植物中心の食生活をする人 → 菜食主義者",
+"example": {"en": "My sister has been a vegetarian for years.", "ja": "妹は何年も
+菜食主義者だ。"},
+"note": "条件付き"
+},
+{
+"word": "humanitarian",
+"meaning": "人道主義者",
+"parts": [{"t": "human-", "g": "人間"}, {"t": "-arian", "g": "〜主義の人"}],
+"how": "人間愛を重んじる人 → 人道主義者",
+"example": {"en": "She received an award for humanitarian work.", "ja": "彼女は人道支援の
+功績で賞を受けた。"},
+"note": "条件付き"
+},
+{
+"word": "librarian",
+"meaning": "司書",
+"parts": [{"t": "library", "g": "図書館"}, {"t": "-arian", "g": "〜に関わる人"}],
+"how": "図書館に関わる人 → 司書",
+"example": {"en": "Ask the librarian where to find the atlas.", "ja": "地図帳がどこにあるか
+司書に聞いてください。"},
+"note": "条件付き"
+}
+],
+"added": [
+{
+"word": "vegan",
+"meaning": "完全菜食主義者",
+"parts": [{"t": "veg-", "g": "分からない"}, {"t": "-an", "g": "〜の人"}],
+"how": null,
+"example": {"en": "The cafe offers vegan pastries.", "ja": "そのカフェは完全菜食向けの
+焼き菓子を出している。"},
+"note": "分解が不確か（-arian ではなく -an 由来）"
+
+},
+{
+"word": "authoritarian",
+"meaning": "権威主義的な",
+"parts": [{"t": "authority", "g": "権威"}, {"t": "-arian", "g": "〜主義の"}],
+"how": "権威を重んじる → 権威主義的な",
+"example": {"en": "He rejected authoritarian rules.", "ja": "彼は権威主義的な規則を
+退けた。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "egalitarian",
+"meaning": "平等主義の",
+"parts": [{"t": "equal", "g": "等しい"}, {"t": "-arian", "g": "〜主義の"}],
+"how": "平等を重んじる → 平等主義の",
+"example": {"en": "They aim for an egalitarian workplace.", "ja": "彼らは平等主義的な職場を
+目指している。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "utilitarian",
+"meaning": "実用的な、功利主義の",
+"parts": [{"t": "utility", "g": "有用性"}, {"t": "-arian", "g": "〜主義の"}],
+"how": "有用性を重視する → 実用的な",
+"example": {"en": "The furniture has a utilitarian design.", "ja": "その家具は実用的な
+デザインだ。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "disciplinarian",
+"meaning": "規律に厳しい人",
+"parts": [{"t": "discipline", "g": "規律"}, {"t": "-arian", "g": "〜の人"}],
+"how": "規律を重んじる人 → 規律に厳しい人",
+"example": {"en": "Our coach is a strict disciplinarian.", "ja": "私たちのコーチは規律に厳しい
+人だ。"},
+"note": ""
+},
+},
+{
+"word": "authoritarian",
+"meaning": "権威主義的な",
+"parts": [{"t": "authority", "g": "権威"}, {"t": "-arian", "g": "〜主義の"}],
+"how": "権威を重んじる → 権威主義的な",
+"example": {"en": "He rejected authoritarian rules.", "ja": "彼は権威主義的な規則を
+退けた。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "egalitarian",
+"meaning": "平等主義の",
+"parts": [{"t": "equal", "g": "等しい"}, {"t": "-arian", "g": "〜主義の"}],
+"how": "平等を重んじる → 平等主義の",
+"example": {"en": "They aim for an egalitarian workplace.", "ja": "彼らは平等主義的な職場を
+目指している。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "utilitarian",
+"meaning": "実用的な、功利主義の",
+"parts": [{"t": "utility", "g": "有用性"}, {"t": "-arian", "g": "〜主義の"}],
+"how": "有用性を重視する → 実用的な",
+"example": {"en": "The furniture has a utilitarian design.", "ja": "その家具は実用的な
+デザインだ。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "disciplinarian",
+"meaning": "規律に厳しい人",
+"parts": [{"t": "discipline", "g": "規律"}, {"t": "-arian", "g": "〜の人"}],
+"how": "規律を重んじる人 → 規律に厳しい人",
+"example": {"en": "Our coach is a strict disciplinarian.", "ja": "私たちのコーチは規律に厳しい
+人だ。"},
+"note": ""
+},
+
+{
+"word": "parliamentarian",
+"meaning": "議会人、議事通",
+"parts": [{"t": "parliament", "g": "議会"}, {"t": "-arian", "g": "〜に関わる人"}],
+"how": "議会に関わる人 → 議会人",
+"example": {"en": "She was a respected parliamentarian.", "ja": "彼女は尊敬される
+議会人だった。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "sectarian",
+"meaning": "宗派的な、党派的な",
+"parts": [{"t": "sect", "g": "宗派"}, {"t": "-arian", "g": "〜の"}],
+"how": "宗派に関わる → 宗派的な",
+"example": {"en": "The region suffered from sectarian violence.", "ja": "その地域は宗派間の
+暴力に苦しんだ。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "octogenarian",
+"meaning": "80代の人",
+"parts": [{"t": "octo-", "g": "8"}, {"t": "-genarian", "g": "〜代の老人"}],
+"how": "80代の人 → 80代の人",
+"example": {"en": "Her grandfather is a spry octogenarian.", "ja": "彼女の祖父は元気な
+80代だ。"},
+"note": "分解が不確か（-arian 単独ではない）"
+},
+{
+"word": "nonagenarian",
+"meaning": "90代の人",
+"parts": [{"t": "nona-", "g": "9"}, {"t": "-genarian", "g": "〜代の老人"}],
+"how": "90代の人 → 90代の人",
+"example": {"en": "The nonagenarian still swims every morning.", "ja": "その90代の人は今も
+毎朝泳いでいる。"},
+"note": "分解が不確か（-arian 単独ではない）"
+},
+{
+{
+"word": "parliamentarian",
+"meaning": "議会人、議事通",
+"parts": [{"t": "parliament", "g": "議会"}, {"t": "-arian", "g": "〜に関わる人"}],
+"how": "議会に関わる人 → 議会人",
+"example": {"en": "She was a respected parliamentarian.", "ja": "彼女は尊敬される
+議会人だった。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "sectarian",
+"meaning": "宗派的な、党派的な",
+"parts": [{"t": "sect", "g": "宗派"}, {"t": "-arian", "g": "〜の"}],
+"how": "宗派に関わる → 宗派的な",
+"example": {"en": "The region suffered from sectarian violence.", "ja": "その地域は宗派間の
+暴力に苦しんだ。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "octogenarian",
+"meaning": "80代の人",
+"parts": [{"t": "octo-", "g": "8"}, {"t": "-genarian", "g": "〜代の老人"}],
+"how": "80代の人 → 80代の人",
+"example": {"en": "Her grandfather is a spry octogenarian.", "ja": "彼女の祖父は元気な
+80代だ。"},
+"note": "分解が不確か（-arian 単独ではない）"
+},
+{
+"word": "nonagenarian",
+"meaning": "90代の人",
+"parts": [{"t": "nona-", "g": "9"}, {"t": "-genarian", "g": "〜代の老人"}],
+"how": "90代の人 → 90代の人",
+"example": {"en": "The nonagenarian still swims every morning.", "ja": "その90代の人は今も
+毎朝泳いでいる。"},
+"note": "分解が不確か（-arian 単独ではない）"
+},
+{
+
+"word": "centenarian",
+"meaning": "100歳以上の人",
+"parts": [{"t": "cent-", "g": "100"}, {"t": "-enarian", "g": "〜歳の老人"}],
+"how": "100歳以上の人 → 100歳以上の人",
+"example": {"en": "The town celebrated its oldest centenarian.", "ja": "町は最高齢の
+100歳以上の人を祝った。"},
+"note": "分解が不確か"
+},
+{
+"word": "libertarian",
+"meaning": "自由至上主義者",
+"parts": [{"t": "liberty", "g": "自由"}, {"t": "-arian", "g": "〜主義の人"}],
+"how": "自由を最優先する人 → 自由至上主義者",
+"example": {"en": "He describes himself as a libertarian.", "ja": "彼は自分を
+自由至上主義者だと言う。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "egalitarianism",
+"meaning": "平等主義",
+"parts": [{"t": "equal", "g": "等しい"}, {"t": "-arian", "g": "〜主義の"}],
+"how": null,
+"example": {"en": "Egalitarianism shaped the new constitution.", "ja": "平等主義が新憲法を
+形作った。"},
+"note": "接尾辞が -arianism で抽象的"
+},
+{
+"word": "itarian",
+"meaning": "分からない",
+"parts": [{"t": "分からない", "g": "分からない"}],
+"how": null,
+"example": {"en": "N/A", "ja": "該当なし"},
+"note": "単独語ではないため除外対象相当"
+},
+{
+"word": "totalitarian",
+"meaning": "全体主義の",
+"word": "centenarian",
+"meaning": "100歳以上の人",
+"parts": [{"t": "cent-", "g": "100"}, {"t": "-enarian", "g": "〜歳の老人"}],
+"how": "100歳以上の人 → 100歳以上の人",
+"example": {"en": "The town celebrated its oldest centenarian.", "ja": "町は最高齢の
+100歳以上の人を祝った。"},
+"note": "分解が不確か"
+},
+{
+"word": "libertarian",
+"meaning": "自由至上主義者",
+"parts": [{"t": "liberty", "g": "自由"}, {"t": "-arian", "g": "〜主義の人"}],
+"how": "自由を最優先する人 → 自由至上主義者",
+"example": {"en": "He describes himself as a libertarian.", "ja": "彼は自分を
+自由至上主義者だと言う。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "egalitarianism",
+"meaning": "平等主義",
+"parts": [{"t": "equal", "g": "等しい"}, {"t": "-arian", "g": "〜主義の"}],
+"how": null,
+"example": {"en": "Egalitarianism shaped the new constitution.", "ja": "平等主義が新憲法を
+形作った。"},
+"note": "接尾辞が -arianism で抽象的"
+},
+{
+"word": "itarian",
+"meaning": "分からない",
+"parts": [{"t": "分からない", "g": "分からない"}],
+"how": null,
+"example": {"en": "N/A", "ja": "該当なし"},
+"note": "単独語ではないため除外対象相当"
+},
+{
+"word": "totalitarian",
+"meaning": "全体主義の",
+
+"parts": [{"t": "total", "g": "全体の"}, {"t": "-arian", "g": "〜主義の"}],
+"how": "全体支配を重んじる → 全体主義の",
+"example": {"en": "They lived under a totalitarian regime.", "ja": "彼らは全体主義体制の下で
+暮らしていた。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "sanitarian",
+"meaning": "公衆衛生専門家",
+"parts": [{"t": "sanitary", "g": "衛生的な"}, {"t": "-arian", "g": "〜に関わる人"}],
+"how": "衛生に関わる人 → 公衆衛生専門家",
+"example": {"en": "A sanitarian inspected the kitchen.", "ja": "衛生専門家が厨房を
+検査した。"},
+"note": "やや専門的で絵にしにくい"
+},
+{
+"word": "agrarian",
+"meaning": "農業の、農地の",
+"parts": [{"t": "ager/agr-", "g": "畑・土地"}, {"t": "-arian", "g": "〜に関わる"}],
+"how": "農地に関わる → 農業の",
+"example": {"en": "The valley has an agrarian economy.", "ja": "その谷は農業経済だ。"},
+"note": ""
+},
+{
+"word": "valetudinarian",
+"meaning": "病身の人、健康に過敏な人",
+"parts": [{"t": "valetude", "g": "健康"}, {"t": "-arian", "g": "〜の人"}],
+"how": null,
+"example": {"en": "He acted like a lifelong valetudinarian.", "ja": "彼は生涯健康に過敏な
+人のように振る舞った。"},
+"note": "まれな語で絵にしにくい"
+},
+{
+"word": "unitarian",
+"meaning": "単一神論者",
+"parts": [{"t": "unit", "g": "単一"}, {"t": "-arian", "g": "〜主義の人"}],
+"how": "単一性を重んじる人 → 単一神論者",
+"parts": [{"t": "total", "g": "全体の"}, {"t": "-arian", "g": "〜主義の"}],
+"how": "全体支配を重んじる → 全体主義の",
+"example": {"en": "They lived under a totalitarian regime.", "ja": "彼らは全体主義体制の下で
+暮らしていた。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "sanitarian",
+"meaning": "公衆衛生専門家",
+"parts": [{"t": "sanitary", "g": "衛生的な"}, {"t": "-arian", "g": "〜に関わる人"}],
+"how": "衛生に関わる人 → 公衆衛生専門家",
+"example": {"en": "A sanitarian inspected the kitchen.", "ja": "衛生専門家が厨房を
+検査した。"},
+"note": "やや専門的で絵にしにくい"
+},
+{
+"word": "agrarian",
+"meaning": "農業の、農地の",
+"parts": [{"t": "ager/agr-", "g": "畑・土地"}, {"t": "-arian", "g": "〜に関わる"}],
+"how": "農地に関わる → 農業の",
+"example": {"en": "The valley has an agrarian economy.", "ja": "その谷は農業経済だ。"},
+"note": ""
+},
+{
+"word": "valetudinarian",
+"meaning": "病身の人、健康に過敏な人",
+"parts": [{"t": "valetude", "g": "健康"}, {"t": "-arian", "g": "〜の人"}],
+"how": null,
+"example": {"en": "He acted like a lifelong valetudinarian.", "ja": "彼は生涯健康に過敏な
+人のように振る舞った。"},
+"note": "まれな語で絵にしにくい"
+},
+{
+"word": "unitarian",
+"meaning": "単一神論者",
+"parts": [{"t": "unit", "g": "単一"}, {"t": "-arian", "g": "〜主義の人"}],
+"how": "単一性を重んじる人 → 単一神論者",
+
+"example": {"en": "She attended a Unitarian church.", "ja": "彼女はユニテリアン教会に
+通った。"},
+"note": "宗教・神学寄りで絵にしにくい"
+},
+{
+"word": "latitudinarian",
+"meaning": "寛容主義の",
+"parts": [{"t": "latitude", "g": "幅・自由"}, {"t": "-arian", "g": "〜主義の"}],
+"how": null,
+"example": {"en": "Latitudinarian views grew in the era.", "ja": "その時代には寛容主義的な
+見解が広がった。"},
+"note": "まれな語で抽象的"
+},
+{
+"word": "predestinarian",
+"meaning": "予定説信者",
+"parts": [{"t": "predestine", "g": "あらかじめ定める"}, {"t": "-arian", "g": "〜主義の人"}],
+"how": null,
+"example": {"en": "Predestinarian debates appeared in history.", "ja": "予定説をめぐる議論が
+歴史に登場した。"},
+"note": "専門的で絵にしにくい"
+}
+]
+}
+確認表（今回出力した 2 接尾辞分）
+-age：video 3語（marriage, baggage, orphanage）／added 20語
+video 条件付き：marriage, baggage, orphanage（準2級プラスレベルの
+確認が未了のため）
+絵にしにくい added：voltage, shortage, coverage（抽象度・数値依存）
+分解が不確か：damage, cabbage, sausage, octogenarian 等（-age 単独の
+分解が曖昧な語）
+-arian：video 3語（vegetarian, humanitarian, librarian）／added 20語（※itarian
+は非独立語のため実運用では除外推奨）
+"example": {"en": "She attended a Unitarian church.", "ja": "彼女はユニテリアン教会に
+通った。"},
+"note": "宗教・神学寄りで絵にしにくい"
+},
+{
+"word": "latitudinarian",
+"meaning": "寛容主義の",
+"parts": [{"t": "latitude", "g": "幅・自由"}, {"t": "-arian", "g": "〜主義の"}],
+"how": null,
+"example": {"en": "Latitudinarian views grew in the era.", "ja": "その時代には寛容主義的な
+見解が広がった。"},
+"note": "まれな語で抽象的"
+},
+{
+"word": "predestinarian",
+"meaning": "予定説信者",
+"parts": [{"t": "predestine", "g": "あらかじめ定める"}, {"t": "-arian", "g": "〜主義の人"}],
+"how": null,
+"example": {"en": "Predestinarian debates appeared in history.", "ja": "予定説をめぐる議論が
+歴史に登場した。"},
+"note": "専門的で絵にしにくい"
+}
+]
+}
+確認表（今回出力した 2 接尾辞分）
+-age：video 3語（marriage, baggage, orphanage）／added 20語
+video 条件付き：marriage, baggage, orphanage（準2級プラスレベルの
+確認が未了のため）
+絵にしにくい added：voltage, shortage, coverage（抽象度・数値依存）
+分解が不確か：damage, cabbage, sausage, octogenarian 等（-age 単独の
+分解が曖昧な語）
+-arian：video 3語（vegetarian, humanitarian, librarian）／added 20語（※itarian
+は非独立語のため実運用では除外推奨）
+
+video 条件付き：vegetarian, humanitarian, librarian（準2級プラスレベルの
+Create Pictorary vocabulary lists for -ary and -dom in the
+same plain JSON format.
+{
+"suffix": "ary",
+"video": [
+{
+"word": "library",
+"meaning": "図書館",
+"parts": [{"t": "libr-", "g": "本"}, {"t": "-ary", "g": "〜の場所"}],
+"how": "本のある場所 → 図書館",
+"example": {"en": "I borrowed three novels from the library.", "ja": "私は図書館から小説を
+3冊借りた。"},
+"note": "条件付き"
+},
+{
+"word": "dictionary",
+"meaning": "辞書",
+"parts": [{"t": "diction", "g": "言葉・表現"}, {"t": "-ary", "g": "〜のもの"}],
+"how": "言葉を集めたもの → 辞書",
+"example": {"en": "Look up the spelling in a dictionary.", "ja": "辞書でつづりを
+調べなさい。"},
+"note": "条件付き"
+},
+{
+"word": "diary",
+"meaning": "日記",
+"parts": [{"t": "di-", "g": "日"}, {"t": "-ary", "g": "〜のもの"}],
+"how": "毎日の記録のもの → 日記",
+"example": {"en": "She writes in her diary every night.", "ja": "彼女は毎晩日記を
+video 条件付き：vegetarian, humanitarian, librarian（準2級プラスレベルの
+Create Pictorary vocabulary lists for -ary and -dom in the
+same plain JSON format.
+{
+"suffix": "ary",
+"video": [
+{
+"word": "library",
+"meaning": "図書館",
+"parts": [{"t": "libr-", "g": "本"}, {"t": "-ary", "g": "〜の場所"}],
+"how": "本のある場所 → 図書館",
+"example": {"en": "I borrowed three novels from the library.", "ja": "私は図書館から小説を
+3冊借りた。"},
+"note": "条件付き"
+},
+{
+"word": "dictionary",
+"meaning": "辞書",
+"parts": [{"t": "diction", "g": "言葉・表現"}, {"t": "-ary", "g": "〜のもの"}],
+"how": "言葉を集めたもの → 辞書",
+"example": {"en": "Look up the spelling in a dictionary.", "ja": "辞書でつづりを
+調べなさい。"},
+"note": "条件付き"
+},
+{
+"word": "diary",
+"meaning": "日記",
+"parts": [{"t": "di-", "g": "日"}, {"t": "-ary", "g": "〜のもの"}],
+"how": "毎日の記録のもの → 日記",
+"example": {"en": "She writes in her diary every night.", "ja": "彼女は毎晩日記を
+
+つけている。"},
+"note": "条件付き"
+}
+],
+"added": [
+{
+"word": "salary",
+"meaning": "給料",
+"parts": [{"t": "sal-", "g": "塩"}, {"t": "-ary", "g": "〜のもの"}],
+"how": null,
+"example": {"en": "He earns a monthly salary at the bank.", "ja": "彼は銀行で月給を
+得ている。"},
+"note": "語源的な意味（塩）と現在の意味の橋渡しが直接でない"
+},
+{
+"word": "secretary",
+"meaning": "秘書",
+"parts": [{"t": "secret", "g": "秘密"}, {"t": "-ary", "g": "〜に関わる人"}],
+"how": "秘密を扱う人 → 秘書",
+"example": {"en": "The secretary scheduled the meeting for Friday.", "ja": "秘書は会議を
+金曜日に予定した。"},
+"note": ""
+},
+{
+"word": "boundary",
+"meaning": "境界線",
+"parts": [{"t": "bound", "g": "制限・境"}, {"t": "-ary", "g": "〜のもの"}],
+"how": "境となるもの → 境界線",
+"example": {"en": "The river forms the boundary between the two towns.", "ja": "その川は
+二つの町の境界線になっている。"},
+"note": ""
+},
+{
+"word": "summary",
+"meaning": "要約",
+"parts": [{"t": "sum", "g": "合計・全体"}, {"t": "-ary", "g": "〜のもの"}],
+"how": "全体をまとめたもの → 要約",
+つけている。"},
+"note": "条件付き"
+}
+],
+"added": [
+{
+"word": "salary",
+"meaning": "給料",
+"parts": [{"t": "sal-", "g": "塩"}, {"t": "-ary", "g": "〜のもの"}],
+"how": null,
+"example": {"en": "He earns a monthly salary at the bank.", "ja": "彼は銀行で月給を
+得ている。"},
+"note": "語源的な意味（塩）と現在の意味の橋渡しが直接でない"
+},
+{
+"word": "secretary",
+"meaning": "秘書",
+"parts": [{"t": "secret", "g": "秘密"}, {"t": "-ary", "g": "〜に関わる人"}],
+"how": "秘密を扱う人 → 秘書",
+"example": {"en": "The secretary scheduled the meeting for Friday.", "ja": "秘書は会議を
+金曜日に予定した。"},
+"note": ""
+},
+{
+"word": "boundary",
+"meaning": "境界線",
+"parts": [{"t": "bound", "g": "制限・境"}, {"t": "-ary", "g": "〜のもの"}],
+"how": "境となるもの → 境界線",
+"example": {"en": "The river forms the boundary between the two towns.", "ja": "その川は
+二つの町の境界線になっている。"},
+"note": ""
+},
+{
+"word": "summary",
+"meaning": "要約",
+"parts": [{"t": "sum", "g": "合計・全体"}, {"t": "-ary", "g": "〜のもの"}],
+"how": "全体をまとめたもの → 要約",
+
+"example": {"en": "Write a brief summary of the article.", "ja": "その記事の簡潔な要約を
+書きなさい。"},
+"note": "やや抽象的で、短い文章アイコン等に頼りやすい"
+},
+{
+"word": "anniversary",
+"meaning": "記念日",
+"parts": [{"t": "ann-", "g": "年"}, {"t": "vers-", "g": "回る"}, {"t": "-ary", "g": "〜のもの"}],
+"how": "年が回ってくる日 → 記念日",
+"example": {"en": "They celebrated their tenth wedding anniversary.", "ja": "彼らは結婚
+10周年を祝った。"},
+"note": ""
+},
+{
+"word": "sanctuary",
+"meaning": "聖域、保護区",
+"parts": [{"t": "sanct-", "g": "神聖な"}, {"t": "-ary", "g": "〜の場所"}],
+"how": "神聖な場所 → 聖域・保護区",
+"example": {"en": "The island is a bird sanctuary.", "ja": "その島は野鳥の保護区だ。"},
+"note": ""
+},
+{
+"word": "aviary",
+"meaning": "大型の鳥小屋",
+"parts": [{"t": "avi-", "g": "鳥"}, {"t": "-ary", "g": "〜の場所"}],
+"how": "鳥の場所 → 鳥小屋",
+"example": {"en": "The zoo opened a walk-through aviary.", "ja": "動物園は中を歩ける
+大型鳥小屋を開設した。"},
+"note": ""
+},
+{
+"word": "estuary",
+"meaning": "河口",
+"parts": [{"t": "estu-", "g": "潮・うねり"}, {"t": "-ary", "g": "〜の場所"}],
+"how": "潮の出入りする場所 → 河口",
+"example": {"en": "Many fish breed in the estuary.", "ja": "多くの魚が河口で繁殖する。"},
+"note": "分解がやや不確か"
+"example": {"en": "Write a brief summary of the article.", "ja": "その記事の簡潔な要約を
+書きなさい。"},
+"note": "やや抽象的で、短い文章アイコン等に頼りやすい"
+},
+{
+"word": "anniversary",
+"meaning": "記念日",
+"parts": [{"t": "ann-", "g": "年"}, {"t": "vers-", "g": "回る"}, {"t": "-ary", "g": "〜のもの"}],
+"how": "年が回ってくる日 → 記念日",
+"example": {"en": "They celebrated their tenth wedding anniversary.", "ja": "彼らは結婚
+10周年を祝った。"},
+"note": ""
+},
+{
+"word": "sanctuary",
+"meaning": "聖域、保護区",
+"parts": [{"t": "sanct-", "g": "神聖な"}, {"t": "-ary", "g": "〜の場所"}],
+"how": "神聖な場所 → 聖域・保護区",
+"example": {"en": "The island is a bird sanctuary.", "ja": "その島は野鳥の保護区だ。"},
+"note": ""
+},
+{
+"word": "aviary",
+"meaning": "大型の鳥小屋",
+"parts": [{"t": "avi-", "g": "鳥"}, {"t": "-ary", "g": "〜の場所"}],
+"how": "鳥の場所 → 鳥小屋",
+"example": {"en": "The zoo opened a walk-through aviary.", "ja": "動物園は中を歩ける
+大型鳥小屋を開設した。"},
+"note": ""
+},
+{
+"word": "estuary",
+"meaning": "河口",
+"parts": [{"t": "estu-", "g": "潮・うねり"}, {"t": "-ary", "g": "〜の場所"}],
+"how": "潮の出入りする場所 → 河口",
+"example": {"en": "Many fish breed in the estuary.", "ja": "多くの魚が河口で繁殖する。"},
+"note": "分解がやや不確か"
+
+},
+{
+"word": "granary",
+"meaning": "穀物倉",
+"parts": [{"t": "grain/gran-", "g": "穀物"}, {"t": "-ary", "g": "〜の場所"}],
+"how": "穀物を蓄える場所 → 穀物倉",
+"example": {"en": "Farmers stored wheat in the stone granary.", "ja": "農家たちは石造りの
+穀物倉に小麦を保管した。"},
+"note": ""
+},
+{
+"word": "glossary",
+"meaning": "用語集",
+"parts": [{"t": "gloss", "g": "語釈・注釈"}, {"t": "-ary", "g": "〜のもの"}],
+"how": "注釈を集めたもの → 用語集",
+"example": {"en": "Check the glossary at the back of the book.", "ja": "巻末の用語集を
+確認してください。"},
+"note": ""
+},
+{
+"word": "vocabulary",
+"meaning": "語彙",
+"parts": [{"t": "vocabul-", "g": "語・名前"}, {"t": "-ary", "g": "〜の集合"}],
+"how": "語の集合 → 語彙",
+"example": {"en": "Reading widely expands your vocabulary.", "ja": "幅広く読むと語彙が
+広がる。"},
+"note": "やや抽象的で単語カードアイコン等に頼りやすい"
+},
+{
+"word": "ordinary",
+"meaning": "普通の、日常の",
+"parts": [{"t": "order/ordin-", "g": "順序・秩序"}, {"t": "-ary", "g": "〜に関する"}],
+"how": "秩序に沿った → 普通の",
+"example": {"en": "It was just an ordinary Tuesday morning.", "ja": "それはただの普通の
+火曜日の朝だった。"},
+"note": "抽象的で絵にしにくい"
+},
+},
+{
+"word": "granary",
+"meaning": "穀物倉",
+"parts": [{"t": "grain/gran-", "g": "穀物"}, {"t": "-ary", "g": "〜の場所"}],
+"how": "穀物を蓄える場所 → 穀物倉",
+"example": {"en": "Farmers stored wheat in the stone granary.", "ja": "農家たちは石造りの
+穀物倉に小麦を保管した。"},
+"note": ""
+},
+{
+"word": "glossary",
+"meaning": "用語集",
+"parts": [{"t": "gloss", "g": "語釈・注釈"}, {"t": "-ary", "g": "〜のもの"}],
+"how": "注釈を集めたもの → 用語集",
+"example": {"en": "Check the glossary at the back of the book.", "ja": "巻末の用語集を
+確認してください。"},
+"note": ""
+},
+{
+"word": "vocabulary",
+"meaning": "語彙",
+"parts": [{"t": "vocabul-", "g": "語・名前"}, {"t": "-ary", "g": "〜の集合"}],
+"how": "語の集合 → 語彙",
+"example": {"en": "Reading widely expands your vocabulary.", "ja": "幅広く読むと語彙が
+広がる。"},
+"note": "やや抽象的で単語カードアイコン等に頼りやすい"
+},
+{
+"word": "ordinary",
+"meaning": "普通の、日常の",
+"parts": [{"t": "order/ordin-", "g": "順序・秩序"}, {"t": "-ary", "g": "〜に関する"}],
+"how": "秩序に沿った → 普通の",
+"example": {"en": "It was just an ordinary Tuesday morning.", "ja": "それはただの普通の
+火曜日の朝だった。"},
+"note": "抽象的で絵にしにくい"
+},
+
+{
+"word": "primary",
+"meaning": "主な、初等の",
+"parts": [{"t": "prim-", "g": "最初の"}, {"t": "-ary", "g": "〜に関する"}],
+"how": "最初の → 主な・初等の",
+"example": {"en": "Safety is our primary concern.", "ja": "安全が私たちの最大の関心事だ。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "secondary",
+"meaning": "二番目の、中等の",
+"parts": [{"t": "second", "g": "二番目の"}, {"t": "-ary", "g": "〜に関する"}],
+"how": "二番目に関する → 二次的な",
+"example": {"en": "Cost was a secondary factor in the decision.", "ja": "費用はその決定に
+おいて二次的な要因だった。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "temporary",
+"meaning": "一時的な",
+"parts": [{"t": "tempor-", "g": "時"}, {"t": "-ary", "g": "〜に関する"}],
+"how": "限られた時に関する → 一時的な",
+"example": {"en": "She found a temporary job for the summer.", "ja": "彼女は夏の間だけ
+一時的な仕事を見つけた。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "voluntary",
+"meaning": "自発的な、任意の",
+"parts": [{"t": "volunt-", "g": "意志"}, {"t": "-ary", "g": "〜に関する"}],
+"how": "意志に基づく → 自発的な",
+"example": {"en": "Participation in the survey is voluntary.", "ja": "その調査への参加は
+任意だ。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "military",
+{
+"word": "primary",
+"meaning": "主な、初等の",
+"parts": [{"t": "prim-", "g": "最初の"}, {"t": "-ary", "g": "〜に関する"}],
+"how": "最初の → 主な・初等の",
+"example": {"en": "Safety is our primary concern.", "ja": "安全が私たちの最大の関心事だ。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "secondary",
+"meaning": "二番目の、中等の",
+"parts": [{"t": "second", "g": "二番目の"}, {"t": "-ary", "g": "〜に関する"}],
+"how": "二番目に関する → 二次的な",
+"example": {"en": "Cost was a secondary factor in the decision.", "ja": "費用はその決定に
+おいて二次的な要因だった。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "temporary",
+"meaning": "一時的な",
+"parts": [{"t": "tempor-", "g": "時"}, {"t": "-ary", "g": "〜に関する"}],
+"how": "限られた時に関する → 一時的な",
+"example": {"en": "She found a temporary job for the summer.", "ja": "彼女は夏の間だけ
+一時的な仕事を見つけた。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "voluntary",
+"meaning": "自発的な、任意の",
+"parts": [{"t": "volunt-", "g": "意志"}, {"t": "-ary", "g": "〜に関する"}],
+"how": "意志に基づく → 自発的な",
+"example": {"en": "Participation in the survey is voluntary.", "ja": "その調査への参加は
+任意だ。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "military",
+
+"meaning": "軍の、軍事の",
+"parts": [{"t": "milit-", "g": "兵士"}, {"t": "-ary", "g": "〜に関する"}],
+"how": "兵士に関する → 軍の",
+"example": {"en": "He served in the military for four years.", "ja": "彼は4年間軍に務めた。"},
+"note": ""
+},
+{
+"word": "solitary",
+"meaning": "孤独な、単独の",
+"parts": [{"t": "sol-", "g": "ひとりの"}, {"t": "-ary", "g": "〜に関する"}],
+"how": "ひとりの → 孤独な",
+"example": {"en": "A solitary tree stood in the field.", "ja": "一本の木が野原にぽつんと
+立っていた。"},
+"note": ""
+},
+{
+"word": "stationary",
+"meaning": "静止した、動かない",
+"parts": [{"t": "station", "g": "立っている状態"}, {"t": "-ary", "g": "〜に関する"}],
+"how": "立って動かない → 静止した",
+"example": {"en": "The train remained stationary for ten minutes.", "ja": "電車は
+10分間止まったままだった。"},
+"note": ""
+},
+{
+"word": "culinary",
+"meaning": "料理の、台所の",
+"parts": [{"t": "culin-", "g": "台所"}, {"t": "-ary", "g": "〜に関する"}],
+"how": "台所に関する → 料理の",
+"example": {"en": "He studied culinary arts in Paris.", "ja": "彼はパリで調理技術を学んだ。"},
+"note": ""
+}
+]
+}
+{
+"suffix": "dom",
+"video": [
+"meaning": "軍の、軍事の",
+"parts": [{"t": "milit-", "g": "兵士"}, {"t": "-ary", "g": "〜に関する"}],
+"how": "兵士に関する → 軍の",
+"example": {"en": "He served in the military for four years.", "ja": "彼は4年間軍に務めた。"},
+"note": ""
+},
+{
+"word": "solitary",
+"meaning": "孤独な、単独の",
+"parts": [{"t": "sol-", "g": "ひとりの"}, {"t": "-ary", "g": "〜に関する"}],
+"how": "ひとりの → 孤独な",
+"example": {"en": "A solitary tree stood in the field.", "ja": "一本の木が野原にぽつんと
+立っていた。"},
+"note": ""
+},
+{
+"word": "stationary",
+"meaning": "静止した、動かない",
+"parts": [{"t": "station", "g": "立っている状態"}, {"t": "-ary", "g": "〜に関する"}],
+"how": "立って動かない → 静止した",
+"example": {"en": "The train remained stationary for ten minutes.", "ja": "電車は
+10分間止まったままだった。"},
+"note": ""
+},
+{
+"word": "culinary",
+"meaning": "料理の、台所の",
+"parts": [{"t": "culin-", "g": "台所"}, {"t": "-ary", "g": "〜に関する"}],
+"how": "台所に関する → 料理の",
+"example": {"en": "He studied culinary arts in Paris.", "ja": "彼はパリで調理技術を学んだ。"},
+"note": ""
+}
+]
+}
+{
+"suffix": "dom",
+"video": [
+
+{
+"word": "kingdom",
+"meaning": "王国",
+"parts": [{"t": "king", "g": "王"}, {"t": "-dom", "g": "〜の領域"}],
+"how": "王の領域 → 王国",
+"example": {"en": "The castle stood at the center of the kingdom.", "ja": "その城は王国の
+中心に立っていた。"},
+"note": "条件付き"
+},
+{
+"word": "freedom",
+"meaning": "自由",
+"parts": [{"t": "free", "g": "自由な"}, {"t": "-dom", "g": "〜の状態"}],
+"how": "自由な状態 → 自由",
+"example": {"en": "Everyone values freedom of speech.", "ja": "誰もが言論の自由を大切に
+している。"},
+"note": "条件付き"
+},
+{
+"word": "wisdom",
+"meaning": "知恵",
+"parts": [{"t": "wise", "g": "賢い"}, {"t": "-dom", "g": "〜の状態"}],
+"how": "賢い状態 → 知恵",
+"example": {"en": "Her grandmother was known for her wisdom.", "ja": "彼女の祖母は知恵の
+あることで知られていた。"},
+"note": "条件付き"
+}
+],
+"added": [
+{
+"word": "boredom",
+"meaning": "退屈",
+"parts": [{"t": "bore", "g": "退屈させる"}, {"t": "-dom", "g": "〜の状態"}],
+"how": "退屈な状態 → 退屈",
+"example": {"en": "He yawned out of boredom during the lecture.", "ja": "彼は講義中に
+退屈であくびをした。"},
+"note": ""
+{
+"word": "kingdom",
+"meaning": "王国",
+"parts": [{"t": "king", "g": "王"}, {"t": "-dom", "g": "〜の領域"}],
+"how": "王の領域 → 王国",
+"example": {"en": "The castle stood at the center of the kingdom.", "ja": "その城は王国の
+中心に立っていた。"},
+"note": "条件付き"
+},
+{
+"word": "freedom",
+"meaning": "自由",
+"parts": [{"t": "free", "g": "自由な"}, {"t": "-dom", "g": "〜の状態"}],
+"how": "自由な状態 → 自由",
+"example": {"en": "Everyone values freedom of speech.", "ja": "誰もが言論の自由を大切に
+している。"},
+"note": "条件付き"
+},
+{
+"word": "wisdom",
+"meaning": "知恵",
+"parts": [{"t": "wise", "g": "賢い"}, {"t": "-dom", "g": "〜の状態"}],
+"how": "賢い状態 → 知恵",
+"example": {"en": "Her grandmother was known for her wisdom.", "ja": "彼女の祖母は知恵の
+あることで知られていた。"},
+"note": "条件付き"
+}
+],
+"added": [
+{
+"word": "boredom",
+"meaning": "退屈",
+"parts": [{"t": "bore", "g": "退屈させる"}, {"t": "-dom", "g": "〜の状態"}],
+"how": "退屈な状態 → 退屈",
+"example": {"en": "He yawned out of boredom during the lecture.", "ja": "彼は講義中に
+退屈であくびをした。"},
+"note": ""
+
+},
+{
+"word": "stardom",
+"meaning": "スターの地位",
+"parts": [{"t": "star", "g": "スター"}, {"t": "-dom", "g": "〜の状態・地位"}],
+"how": "スターである地位 → スターダム",
+"example": {"en": "The young singer rose quickly to stardom.", "ja": "その若い歌手は急速に
+スターダムにのし上がった。"},
+"note": ""
+},
+{
+"word": "fandom",
+"meaning": "ファン層、ファン界",
+"parts": [{"t": "fan", "g": "ファン"}, {"t": "-dom", "g": "〜の領域・集団"}],
+"how": "ファンたちの領域 → ファン層",
+"example": {"en": "The series has a large online fandom.", "ja": "そのシリーズには大きな
+オンラインのファン層がある。"},
+"note": ""
+},
+{
+"word": "dukedom",
+"meaning": "公爵領、公爵位",
+"parts": [{"t": "duke", "g": "公爵"}, {"t": "-dom", "g": "〜の領域・身分"}],
+"how": "公爵の領域 → 公爵領",
+"example": {"en": "He inherited the dukedom from his father.", "ja": "彼は父から公爵位を
+継いだ。"},
+"note": "やや歴史的で絵にしにくい"
+},
+{
+"word": "earldom",
+"meaning": "伯爵領、伯爵位",
+"parts": [{"t": "earl", "g": "伯爵"}, {"t": "-dom", "g": "〜の領域・身分"}],
+"how": "伯爵の領域 → 伯爵領",
+"example": {"en": "The earldom covered vast farmland.", "ja": "その伯爵領は広大な農地を
+含んでいた。"},
+"note": "やや歴史的で絵にしにくい"
+},
+},
+{
+"word": "stardom",
+"meaning": "スターの地位",
+"parts": [{"t": "star", "g": "スター"}, {"t": "-dom", "g": "〜の状態・地位"}],
+"how": "スターである地位 → スターダム",
+"example": {"en": "The young singer rose quickly to stardom.", "ja": "その若い歌手は急速に
+スターダムにのし上がった。"},
+"note": ""
+},
+{
+"word": "fandom",
+"meaning": "ファン層、ファン界",
+"parts": [{"t": "fan", "g": "ファン"}, {"t": "-dom", "g": "〜の領域・集団"}],
+"how": "ファンたちの領域 → ファン層",
+"example": {"en": "The series has a large online fandom.", "ja": "そのシリーズには大きな
+オンラインのファン層がある。"},
+"note": ""
+},
+{
+"word": "dukedom",
+"meaning": "公爵領、公爵位",
+"parts": [{"t": "duke", "g": "公爵"}, {"t": "-dom", "g": "〜の領域・身分"}],
+"how": "公爵の領域 → 公爵領",
+"example": {"en": "He inherited the dukedom from his father.", "ja": "彼は父から公爵位を
+継いだ。"},
+"note": "やや歴史的で絵にしにくい"
+},
+{
+"word": "earldom",
+"meaning": "伯爵領、伯爵位",
+"parts": [{"t": "earl", "g": "伯爵"}, {"t": "-dom", "g": "〜の領域・身分"}],
+"how": "伯爵の領域 → 伯爵領",
+"example": {"en": "The earldom covered vast farmland.", "ja": "その伯爵領は広大な農地を
+含んでいた。"},
+"note": "やや歴史的で絵にしにくい"
+},
+
+{
+"word": "chiefdom",
+"meaning": "首長国、首長制社会",
+"parts": [{"t": "chief", "g": "首長"}, {"t": "-dom", "g": "〜の領域"}],
+"how": "首長の領域 → 首長国",
+"example": {"en": "The ancient region was ruled by a chiefdom.", "ja": "その古代の地域は
+首長制によって治められていた。"},
+"note": "やや専門的"
+},
+{
+"word": "fiefdom",
+"meaning": "領地、縄張り",
+"parts": [{"t": "fief", "g": "封土・領地"}, {"t": "-dom", "g": "〜の領域"}],
+"how": "封土の領域 → 領地",
+"example": {"en": "The department became his private fiefdom.", "ja": "その部署は彼の
+私的な縄張りとなった。"},
+"note": "やや抽象的・歴史的"
+},
+{
+"word": "officialdom",
+"meaning": "官僚層、お役所仕事",
+"parts": [{"t": "official", "g": "役人"}, {"t": "-dom", "g": "〜の領域・全体"}],
+"how": "役人たちの領域 → 官僚層",
+"example": {"en": "The project was delayed by officialdom.", "ja": "その計画はお役所仕事に
+よって遅れた。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "martyrdom",
+"meaning": "殉教",
+"parts": [{"t": "martyr", "g": "殉教者"}, {"t": "-dom", "g": "〜の状態"}],
+"how": "殉教者の状態 → 殉教",
+"example": {"en": "The historical text describes his martyrdom.", "ja": "その歴史書は彼の
+殉教を記している。"},
+"note": "抽象的・宗教的で絵にしにくい"
+},
+{
+{
+"word": "chiefdom",
+"meaning": "首長国、首長制社会",
+"parts": [{"t": "chief", "g": "首長"}, {"t": "-dom", "g": "〜の領域"}],
+"how": "首長の領域 → 首長国",
+"example": {"en": "The ancient region was ruled by a chiefdom.", "ja": "その古代の地域は
+首長制によって治められていた。"},
+"note": "やや専門的"
+},
+{
+"word": "fiefdom",
+"meaning": "領地、縄張り",
+"parts": [{"t": "fief", "g": "封土・領地"}, {"t": "-dom", "g": "〜の領域"}],
+"how": "封土の領域 → 領地",
+"example": {"en": "The department became his private fiefdom.", "ja": "その部署は彼の
+私的な縄張りとなった。"},
+"note": "やや抽象的・歴史的"
+},
+{
+"word": "officialdom",
+"meaning": "官僚層、お役所仕事",
+"parts": [{"t": "official", "g": "役人"}, {"t": "-dom", "g": "〜の領域・全体"}],
+"how": "役人たちの領域 → 官僚層",
+"example": {"en": "The project was delayed by officialdom.", "ja": "その計画はお役所仕事に
+よって遅れた。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "martyrdom",
+"meaning": "殉教",
+"parts": [{"t": "martyr", "g": "殉教者"}, {"t": "-dom", "g": "〜の状態"}],
+"how": "殉教者の状態 → 殉教",
+"example": {"en": "The historical text describes his martyrdom.", "ja": "その歴史書は彼の
+殉教を記している。"},
+"note": "抽象的・宗教的で絵にしにくい"
+},
+{
+
+"word": "serfdom",
+"meaning": "農奴制、農奴の身分",
+"parts": [{"t": "serf", "g": "農奴"}, {"t": "-dom", "g": "〜の身分・状態"}],
+"how": "農奴の身分 → 農奴制",
+"example": {"en": "Serfdom was abolished in the nineteenth century.", "ja": "農奴制は
+19世紀に廃止された。"},
+"note": "歴史的で抽象的"
+},
+{
+"word": "thralldom",
+"meaning": "束縛、奴隷状態",
+"parts": [{"t": "thrall", "g": "奴隷・虜"}, {"t": "-dom", "g": "〜の状態"}],
+"how": "虜の状態 → 束縛",
+"example": {"en": "They fought to escape thralldom.", "ja": "彼らは束縛から逃れるために
+戦った。"},
+"note": "まれな語で抽象的"
+},
+{
+"word": "christendom",
+"meaning": "キリスト教世界",
+"parts": [{"t": "Christen/Christian", "g": "キリスト教徒"}, {"t": "-dom", "g": "〜の領域"}],
+"how": "キリスト教徒の領域 → キリスト教世界",
+"example": {"en": "Pilgrims traveled across Christendom.", "ja": "巡礼者たちは
+キリスト教世界を旅した。"},
+"note": "歴史的・抽象的"
+},
+{
+"word": "heathendom",
+"meaning": "異教世界",
+"parts": [{"t": "heathen", "g": "異教徒"}, {"t": "-dom", "g": "〜の領域"}],
+"how": "異教徒の領域 → 異教世界",
+"example": {"en": "Old legends spoke of distant heathendom.", "ja": "古い伝説は遠い
+異教世界について語った。"},
+"note": "まれな語で絵にしにくい"
+},
+{
+"word": "popedom",
+"word": "serfdom",
+"meaning": "農奴制、農奴の身分",
+"parts": [{"t": "serf", "g": "農奴"}, {"t": "-dom", "g": "〜の身分・状態"}],
+"how": "農奴の身分 → 農奴制",
+"example": {"en": "Serfdom was abolished in the nineteenth century.", "ja": "農奴制は
+19世紀に廃止された。"},
+"note": "歴史的で抽象的"
+},
+{
+"word": "thralldom",
+"meaning": "束縛、奴隷状態",
+"parts": [{"t": "thrall", "g": "奴隷・虜"}, {"t": "-dom", "g": "〜の状態"}],
+"how": "虜の状態 → 束縛",
+"example": {"en": "They fought to escape thralldom.", "ja": "彼らは束縛から逃れるために
+戦った。"},
+"note": "まれな語で抽象的"
+},
+{
+"word": "christendom",
+"meaning": "キリスト教世界",
+"parts": [{"t": "Christen/Christian", "g": "キリスト教徒"}, {"t": "-dom", "g": "〜の領域"}],
+"how": "キリスト教徒の領域 → キリスト教世界",
+"example": {"en": "Pilgrims traveled across Christendom.", "ja": "巡礼者たちは
+キリスト教世界を旅した。"},
+"note": "歴史的・抽象的"
+},
+{
+"word": "heathendom",
+"meaning": "異教世界",
+"parts": [{"t": "heathen", "g": "異教徒"}, {"t": "-dom", "g": "〜の領域"}],
+"how": "異教徒の領域 → 異教世界",
+"example": {"en": "Old legends spoke of distant heathendom.", "ja": "古い伝説は遠い
+異教世界について語った。"},
+"note": "まれな語で絵にしにくい"
+},
+{
+"word": "popedom",
+
+"meaning": "教皇領、教皇職",
+"parts": [{"t": "pope", "g": "ローマ教皇"}, {"t": "-dom", "g": "〜の身分・領域"}],
+"how": "教皇の身分 → 教皇職",
+"example": {"en": "The history book discusses the medieval popedom.", "ja": "その歴史書は
+中世の教皇職について論じている。"},
+"note": "まれな語でやや専門的"
+},
+{
+"word": "bumbledom",
+"meaning": "お役所仕事、役人の横暴",
+"parts": [{"t": "bumble", "g": "へまをする・もたつく"}, {"t": "-dom", "g": "〜の状態"}],
+"how": null,
+"example": {"en": "He complained about local bumbledom.", "ja": "彼は地元のお役所仕事に
+不満を述べた。"},
+"note": "まれな語・分解が不確か"
+},
+{
+"word": "rebeldom",
+"meaning": "反乱状態、反乱軍",
+"parts": [{"t": "rebel", "g": "反逆者"}, {"t": "-dom", "g": "〜の状態・領域"}],
+"how": "反逆者の状態 → 反乱状態",
+"example": {"en": "The province briefly fell into rebeldom.", "ja": "その州は一時的に
+反乱状態に陥った。"},
+"note": "まれな語で抽象的"
+},
+{
+"word": "random",
+"meaning": "無作為の",
+"parts": [{"t": "rand-", "g": "分からない"}, {"t": "-om", "g": "分からない"}],
+"how": null,
+"example": {"en": "The winner was chosen at random.", "ja": "勝者は無作為に選ばれた。"},
+"note": "接尾辞 -dom ではなく語源が異なる（除外推奨）"
+},
+{
+"word": "seldom",
+"meaning": "めったに〜ない",
+"parts": [{"t": "sel-", "g": "分からない"}, {"t": "-dom", "g": "分からない"}],
+"meaning": "教皇領、教皇職",
+"parts": [{"t": "pope", "g": "ローマ教皇"}, {"t": "-dom", "g": "〜の身分・領域"}],
+"how": "教皇の身分 → 教皇職",
+"example": {"en": "The history book discusses the medieval popedom.", "ja": "その歴史書は
+中世の教皇職について論じている。"},
+"note": "まれな語でやや専門的"
+},
+{
+"word": "bumbledom",
+"meaning": "お役所仕事、役人の横暴",
+"parts": [{"t": "bumble", "g": "へまをする・もたつく"}, {"t": "-dom", "g": "〜の状態"}],
+"how": null,
+"example": {"en": "He complained about local bumbledom.", "ja": "彼は地元のお役所仕事に
+不満を述べた。"},
+"note": "まれな語・分解が不確か"
+},
+{
+"word": "rebeldom",
+"meaning": "反乱状態、反乱軍",
+"parts": [{"t": "rebel", "g": "反逆者"}, {"t": "-dom", "g": "〜の状態・領域"}],
+"how": "反逆者の状態 → 反乱状態",
+"example": {"en": "The province briefly fell into rebeldom.", "ja": "その州は一時的に
+反乱状態に陥った。"},
+"note": "まれな語で抽象的"
+},
+{
+"word": "random",
+"meaning": "無作為の",
+"parts": [{"t": "rand-", "g": "分からない"}, {"t": "-om", "g": "分からない"}],
+"how": null,
+"example": {"en": "The winner was chosen at random.", "ja": "勝者は無作為に選ばれた。"},
+"note": "接尾辞 -dom ではなく語源が異なる（除外推奨）"
+},
+{
+"word": "seldom",
+"meaning": "めったに〜ない",
+"parts": [{"t": "sel-", "g": "分からない"}, {"t": "-dom", "g": "分からない"}],
+
+"how": null,
+"example": {"en": "He seldom misses a morning jog.", "ja": "彼は朝のジョギングをめったに
+欠かさない。"},
+"note": "副詞で接尾辞 -dom とは別系統（除外推奨）"
+},
+{
+"word": "condom",
+"meaning": "コンドーム",
+"parts": [{"t": "分からない", "g": "分からない"}],
+"how": null,
+"example": {"en": "N/A", "ja": "該当なし"},
+"note": "接尾辞 -dom ではないため実運用では除外推奨"
+},
+{
+"word": "princedom",
+"meaning": "公国、王子の身分",
+"parts": [{"t": "prince", "g": "王子・公"}, {"t": "-dom", "g": "〜の領域・身分"}],
+"how": "王子の領域 → 公国",
+"example": {"en": "The small princedom lay between two empires.", "ja": "その小さな公国は
+二つの帝国の間にあった。"},
+"note": ""
+}
+]
+}
+確認表（今回出力した 2 接尾辞分）
+-ary：video 3語（library, dictionary, diary）／added 20語
+video 条件付き：library, dictionary, diary（準2級プラスレベルの確認が
+未了のため）
+絵にしにくい added：summary, vocabulary, ordinary, primary, secondary,
+temporary, voluntary（抽象度が高い）
+分解が不確か・橋渡しが直接でない：salary, estuary
+-dom：video 3語（kingdom, freedom, wisdom）／added 20語（※random,
+seldom, condom は接尾辞 -dom ではないため除外推奨）
+"how": null,
+"example": {"en": "He seldom misses a morning jog.", "ja": "彼は朝のジョギングをめったに
+欠かさない。"},
+"note": "副詞で接尾辞 -dom とは別系統（除外推奨）"
+},
+{
+"word": "condom",
+"meaning": "コンドーム",
+"parts": [{"t": "分からない", "g": "分からない"}],
+"how": null,
+"example": {"en": "N/A", "ja": "該当なし"},
+"note": "接尾辞 -dom ではないため実運用では除外推奨"
+},
+{
+"word": "princedom",
+"meaning": "公国、王子の身分",
+"parts": [{"t": "prince", "g": "王子・公"}, {"t": "-dom", "g": "〜の領域・身分"}],
+"how": "王子の領域 → 公国",
+"example": {"en": "The small princedom lay between two empires.", "ja": "その小さな公国は
+二つの帝国の間にあった。"},
+"note": ""
+}
+]
+}
+確認表（今回出力した 2 接尾辞分）
+-ary：video 3語（library, dictionary, diary）／added 20語
+video 条件付き：library, dictionary, diary（準2級プラスレベルの確認が
+未了のため）
+絵にしにくい added：summary, vocabulary, ordinary, primary, secondary,
+temporary, voluntary（抽象度が高い）
+分解が不確か・橋渡しが直接でない：salary, estuary
+-dom：video 3語（kingdom, freedom, wisdom）／added 20語（※random,
+seldom, condom は接尾辞 -dom ではないため除外推奨）
+
+Create Pictorary vocabulary lists for -ee and -eer in the same
+plain JSON format.
+{
+"suffix": "ee",
+"video": [
+{
+"word": "employee",
+"meaning": "従業員",
+"parts": [{"t": "employ", "g": "雇う"}, {"t": "-ee", "g": "〜される人"}],
+"how": "雇われる人 → 従業員",
+"example": {"en": "Each employee receives a badge.", "ja": "各従業員は身分証を
+受け取る。"},
+"note": "条件付き"
+},
+{
+"word": "interviewee",
+"meaning": "面接を受ける人",
+"parts": [{"t": "interview", "g": "面接する"}, {"t": "-ee", "g": "〜される人"}],
+"how": "面接される人 → 面接を受ける人",
+"example": {"en": "The interviewee answered every question clearly.", "ja": "面接を受ける
+人はすべての質問に明確に答えた。"},
+"note": "条件付き"
+},
+{
+"word": "refugee",
+"meaning": "難民",
+"parts": [{"t": "refuge", "g": "避難所・保護"}, {"t": "-ee", "g": "〜される人"}],
+"how": "保護を求める人 → 難民",
+"example": {"en": "The camp shelters refugees from the conflict.", "ja": "そのキャンプは
+紛争からの難民を保護している。"},
+"note": "条件付き"
+}
+],
+"added": [
+Create Pictorary vocabulary lists for -ee and -eer in the same
+plain JSON format.
+{
+"suffix": "ee",
+"video": [
+{
+"word": "employee",
+"meaning": "従業員",
+"parts": [{"t": "employ", "g": "雇う"}, {"t": "-ee", "g": "〜される人"}],
+"how": "雇われる人 → 従業員",
+"example": {"en": "Each employee receives a badge.", "ja": "各従業員は身分証を
+受け取る。"},
+"note": "条件付き"
+},
+{
+"word": "interviewee",
+"meaning": "面接を受ける人",
+"parts": [{"t": "interview", "g": "面接する"}, {"t": "-ee", "g": "〜される人"}],
+"how": "面接される人 → 面接を受ける人",
+"example": {"en": "The interviewee answered every question clearly.", "ja": "面接を受ける
+人はすべての質問に明確に答えた。"},
+"note": "条件付き"
+},
+{
+"word": "refugee",
+"meaning": "難民",
+"parts": [{"t": "refuge", "g": "避難所・保護"}, {"t": "-ee", "g": "〜される人"}],
+"how": "保護を求める人 → 難民",
+"example": {"en": "The camp shelters refugees from the conflict.", "ja": "そのキャンプは
+紛争からの難民を保護している。"},
+"note": "条件付き"
+}
+],
+"added": [
+
+{
+"word": "trainee",
+"meaning": "研修生",
+"parts": [{"t": "train", "g": "訓練する"}, {"t": "-ee", "g": "〜される人"}],
+"how": "訓練される人 → 研修生",
+"example": {"en": "She started as a trainee at the hospital.", "ja": "彼女は病院で研修生として
+スタートした。"},
+"note": ""
+},
+{
+"word": "nominee",
+"meaning": "候補者、被指名者",
+"parts": [{"t": "nominate", "g": "指名する"}, {"t": "-ee", "g": "〜される人"}],
+"how": "指名される人 → 候補者",
+"example": {"en": "He is a nominee for the best actor award.", "ja": "彼は最優秀男優賞の
+候補者だ。"},
+"note": ""
+},
+{
+"word": "attendee",
+"meaning": "出席者",
+"parts": [{"t": "attend", "g": "出席する"}, {"t": "-ee", "g": "〜する人"}],
+"how": "出席する人 → 出席者",
+"example": {"en": "Every attendee received a handout.", "ja": "すべての出席者に配布資料が
+配られた。"},
+"note": ""
+},
+{
+"word": "examinee",
+"meaning": "受験者",
+"parts": [{"t": "examine", "g": "試験する"}, {"t": "-ee", "g": "〜される人"}],
+"how": "試験される人 → 受験者",
+"example": {"en": "Each examinee must bring a pencil.", "ja": "各受験者は鉛筆を
+持参しなければならない。"},
+"note": ""
+},
+{
+{
+"word": "trainee",
+"meaning": "研修生",
+"parts": [{"t": "train", "g": "訓練する"}, {"t": "-ee", "g": "〜される人"}],
+"how": "訓練される人 → 研修生",
+"example": {"en": "She started as a trainee at the hospital.", "ja": "彼女は病院で研修生として
+スタートした。"},
+"note": ""
+},
+{
+"word": "nominee",
+"meaning": "候補者、被指名者",
+"parts": [{"t": "nominate", "g": "指名する"}, {"t": "-ee", "g": "〜される人"}],
+"how": "指名される人 → 候補者",
+"example": {"en": "He is a nominee for the best actor award.", "ja": "彼は最優秀男優賞の
+候補者だ。"},
+"note": ""
+},
+{
+"word": "attendee",
+"meaning": "出席者",
+"parts": [{"t": "attend", "g": "出席する"}, {"t": "-ee", "g": "〜する人"}],
+"how": "出席する人 → 出席者",
+"example": {"en": "Every attendee received a handout.", "ja": "すべての出席者に配布資料が
+配られた。"},
+"note": ""
+},
+{
+"word": "examinee",
+"meaning": "受験者",
+"parts": [{"t": "examine", "g": "試験する"}, {"t": "-ee", "g": "〜される人"}],
+"how": "試験される人 → 受験者",
+"example": {"en": "Each examinee must bring a pencil.", "ja": "各受験者は鉛筆を
+持参しなければならない。"},
+"note": ""
+},
+{
+
+"word": "absentee",
+"meaning": "欠席者",
+"parts": [{"t": "absent", "g": "欠席の"}, {"t": "-ee", "g": "〜の人"}],
+"how": "欠席している人 → 欠席者",
+"example": {"en": "The teacher noted three absentees.", "ja": "先生は3人の欠席者を
+記録した。"},
+"note": ""
+},
+{
+"word": "addressee",
+"meaning": "受取人、宛先人",
+"parts": [{"t": "address", "g": "宛てて送る"}, {"t": "-ee", "g": "〜される人"}],
+"how": "宛てて送られる人 → 受取人",
+"example": {"en": "Return the letter if the addressee has moved.", "ja": "受取人が
+引っ越していたら手紙を返送してください。"},
+"note": ""
+},
+{
+"word": "payee",
+"meaning": "受取人（金銭の）",
+"parts": [{"t": "pay", "g": "支払う"}, {"t": "-ee", "g": "〜される人"}],
+"how": "支払われる人 → 受取人",
+"example": {"en": "Write the payee's name on the check.", "ja": "小切手に受取人の名前を
+書いてください。"},
+"note": ""
+},
+{
+"word": "trustee",
+"meaning": "評議員、受託者",
+"parts": [{"t": "trust", "g": "信頼・信託"}, {"t": "-ee", "g": "〜される人"}],
+"how": "信託される人 → 受託者",
+"example": {"en": "She serves as a trustee of the museum.", "ja": "彼女は美術館の評議員を
+務めている。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "detainee",
+"word": "absentee",
+"meaning": "欠席者",
+"parts": [{"t": "absent", "g": "欠席の"}, {"t": "-ee", "g": "〜の人"}],
+"how": "欠席している人 → 欠席者",
+"example": {"en": "The teacher noted three absentees.", "ja": "先生は3人の欠席者を
+記録した。"},
+"note": ""
+},
+{
+"word": "addressee",
+"meaning": "受取人、宛先人",
+"parts": [{"t": "address", "g": "宛てて送る"}, {"t": "-ee", "g": "〜される人"}],
+"how": "宛てて送られる人 → 受取人",
+"example": {"en": "Return the letter if the addressee has moved.", "ja": "受取人が
+引っ越していたら手紙を返送してください。"},
+"note": ""
+},
+{
+"word": "payee",
+"meaning": "受取人（金銭の）",
+"parts": [{"t": "pay", "g": "支払う"}, {"t": "-ee", "g": "〜される人"}],
+"how": "支払われる人 → 受取人",
+"example": {"en": "Write the payee's name on the check.", "ja": "小切手に受取人の名前を
+書いてください。"},
+"note": ""
+},
+{
+"word": "trustee",
+"meaning": "評議員、受託者",
+"parts": [{"t": "trust", "g": "信頼・信託"}, {"t": "-ee", "g": "〜される人"}],
+"how": "信託される人 → 受託者",
+"example": {"en": "She serves as a trustee of the museum.", "ja": "彼女は美術館の評議員を
+務めている。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "detainee",
+
+"meaning": "拘留者",
+"parts": [{"t": "detain", "g": "拘留する"}, {"t": "-ee", "g": "〜される人"}],
+"how": "拘留される人 → 拘留者",
+"example": {"en": "The detainee requested a lawyer.", "ja": "その拘留者は弁護士を
+求めた。"},
+"note": ""
+},
+{
+"word": "evacuee",
+"meaning": "避難者",
+"parts": [{"t": "evacuate", "g": "避難させる"}, {"t": "-ee", "g": "〜される人"}],
+"how": "避難させられる人 → 避難者",
+"example": {"en": "Evacuees gathered at the school gym.", "ja": "避難者たちは学校の
+体育館に集まった。"},
+"note": ""
+},
+{
+"word": "retiree",
+"meaning": "退職者",
+"parts": [{"t": "retire", "g": "退職する"}, {"t": "-ee", "g": "〜した人"}],
+"how": "退職した人 → 退職者",
+"example": {"en": "Many retirees live in this coastal town.", "ja": "多くの退職者がこの海辺の
+町に住んでいる。"},
+"note": ""
+},
+{
+"word": "appointee",
+"meaning": "被任命者",
+"parts": [{"t": "appoint", "g": "任命する"}, {"t": "-ee", "g": "〜される人"}],
+"how": "任命される人 → 被任命者",
+"example": {"en": "The new appointee joined the committee.", "ja": "新しく任命された人が
+委員会に加わった。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "awardee",
+"meaning": "受賞者",
+"meaning": "拘留者",
+"parts": [{"t": "detain", "g": "拘留する"}, {"t": "-ee", "g": "〜される人"}],
+"how": "拘留される人 → 拘留者",
+"example": {"en": "The detainee requested a lawyer.", "ja": "その拘留者は弁護士を
+求めた。"},
+"note": ""
+},
+{
+"word": "evacuee",
+"meaning": "避難者",
+"parts": [{"t": "evacuate", "g": "避難させる"}, {"t": "-ee", "g": "〜される人"}],
+"how": "避難させられる人 → 避難者",
+"example": {"en": "Evacuees gathered at the school gym.", "ja": "避難者たちは学校の
+体育館に集まった。"},
+"note": ""
+},
+{
+"word": "retiree",
+"meaning": "退職者",
+"parts": [{"t": "retire", "g": "退職する"}, {"t": "-ee", "g": "〜した人"}],
+"how": "退職した人 → 退職者",
+"example": {"en": "Many retirees live in this coastal town.", "ja": "多くの退職者がこの海辺の
+町に住んでいる。"},
+"note": ""
+},
+{
+"word": "appointee",
+"meaning": "被任命者",
+"parts": [{"t": "appoint", "g": "任命する"}, {"t": "-ee", "g": "〜される人"}],
+"how": "任命される人 → 被任命者",
+"example": {"en": "The new appointee joined the committee.", "ja": "新しく任命された人が
+委員会に加わった。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "awardee",
+"meaning": "受賞者",
+
+"parts": [{"t": "award", "g": "賞を与える"}, {"t": "-ee", "g": "〜される人"}],
+"how": "賞を与えられる人 → 受賞者",
+"example": {"en": "The awardee thanked her family on stage.", "ja": "受賞者はステージ上で
+家族に感謝した。"},
+"note": ""
+},
+{
+"word": "devotee",
+"meaning": "熱烈な愛好家、信奉者",
+"parts": [{"t": "devote", "g": "捧げる"}, {"t": "-ee", "g": "〜される人・する人"}],
+"how": "心を捧げる人 → 愛好家",
+"example": {"en": "He is a lifelong devotee of jazz music.", "ja": "彼は生涯の
+ジャズ愛好家だ。"},
+"note": "やや抽象的"
+},
+{
+"word": "divorcee",
+"meaning": "離婚した人",
+"parts": [{"t": "divorce", "g": "離婚する"}, {"t": "-ee", "g": "〜した人"}],
+"how": "離婚した人 → 離婚した人",
+"example": {"en": "The group supports recent divorcees.", "ja": "そのグループは最近
+離婚した人たちを支援している。"},
+"note": ""
+},
+{
+"word": "escapee",
+"meaning": "脱走者",
+"parts": [{"t": "escape", "g": "逃げる"}, {"t": "-ee", "g": "〜した人"}],
+"how": "逃げた人 → 脱走者",
+"example": {"en": "Police searched the woods for the escapee.", "ja": "警察は森の中で
+脱走者を捜索した。"},
+"note": ""
+},
+{
+"word": "honoree",
+"meaning": "表彰される人",
+"parts": [{"t": "honor", "g": "敬意を表する・表彰する"}, {"t": "-ee", "g": "〜される人"}],
+"parts": [{"t": "award", "g": "賞を与える"}, {"t": "-ee", "g": "〜される人"}],
+"how": "賞を与えられる人 → 受賞者",
+"example": {"en": "The awardee thanked her family on stage.", "ja": "受賞者はステージ上で
+家族に感謝した。"},
+"note": ""
+},
+{
+"word": "devotee",
+"meaning": "熱烈な愛好家、信奉者",
+"parts": [{"t": "devote", "g": "捧げる"}, {"t": "-ee", "g": "〜される人・する人"}],
+"how": "心を捧げる人 → 愛好家",
+"example": {"en": "He is a lifelong devotee of jazz music.", "ja": "彼は生涯の
+ジャズ愛好家だ。"},
+"note": "やや抽象的"
+},
+{
+"word": "divorcee",
+"meaning": "離婚した人",
+"parts": [{"t": "divorce", "g": "離婚する"}, {"t": "-ee", "g": "〜した人"}],
+"how": "離婚した人 → 離婚した人",
+"example": {"en": "The group supports recent divorcees.", "ja": "そのグループは最近
+離婚した人たちを支援している。"},
+"note": ""
+},
+{
+"word": "escapee",
+"meaning": "脱走者",
+"parts": [{"t": "escape", "g": "逃げる"}, {"t": "-ee", "g": "〜した人"}],
+"how": "逃げた人 → 脱走者",
+"example": {"en": "Police searched the woods for the escapee.", "ja": "警察は森の中で
+脱走者を捜索した。"},
+"note": ""
+},
+{
+"word": "honoree",
+"meaning": "表彰される人",
+"parts": [{"t": "honor", "g": "敬意を表する・表彰する"}, {"t": "-ee", "g": "〜される人"}],
+
+"how": "表彰される人 → 表彰対象者",
+"example": {"en": "The honoree received a gold medal.", "ja": "表彰された人は金メダルを
+受け取った。"},
+"note": ""
+},
+{
+"word": "inductee",
+"meaning": "新会員、新入者",
+"parts": [{"t": "induct", "g": "迎え入れる・就任させる"}, {"t": "-ee", "g": "〜される人"}],
+"how": "迎え入れられる人 → 新会員・殿堂入り者",
+"example": {"en": "The hall welcomed five new inductees.", "ja": "殿堂は5人の新しい
+殿堂入り者を迎えた。"},
+"note": "やや抽象的"
+},
+{
+"word": "licensee",
+"meaning": "免許保有者、許可取得者",
+"parts": [{"t": "license", "g": "免許を与える"}, {"t": "-ee", "g": "〜される人"}],
+"how": "免許を与えられる人 → 免許保有者",
+"example": {"en": "Only a licensee may sell that product.", "ja": "免許保有者だけがその
+商品を販売できる。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "mentee",
+"meaning": "指導を受ける人",
+"parts": [{"t": "mentor", "g": "助言者・指導する"}, {"t": "-ee", "g": "〜される人"}],
+"how": "指導を受ける人 → メンティー",
+"example": {"en": "She meets her mentee every Thursday.", "ja": "彼女は毎週木曜日に
+指導対象者と会う。"},
+"note": ""
+}
+]
+}
+{
+"suffix": "eer",
+"video": [
+"how": "表彰される人 → 表彰対象者",
+"example": {"en": "The honoree received a gold medal.", "ja": "表彰された人は金メダルを
+受け取った。"},
+"note": ""
+},
+{
+"word": "inductee",
+"meaning": "新会員、新入者",
+"parts": [{"t": "induct", "g": "迎え入れる・就任させる"}, {"t": "-ee", "g": "〜される人"}],
+"how": "迎え入れられる人 → 新会員・殿堂入り者",
+"example": {"en": "The hall welcomed five new inductees.", "ja": "殿堂は5人の新しい
+殿堂入り者を迎えた。"},
+"note": "やや抽象的"
+},
+{
+"word": "licensee",
+"meaning": "免許保有者、許可取得者",
+"parts": [{"t": "license", "g": "免許を与える"}, {"t": "-ee", "g": "〜される人"}],
+"how": "免許を与えられる人 → 免許保有者",
+"example": {"en": "Only a licensee may sell that product.", "ja": "免許保有者だけがその
+商品を販売できる。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "mentee",
+"meaning": "指導を受ける人",
+"parts": [{"t": "mentor", "g": "助言者・指導する"}, {"t": "-ee", "g": "〜される人"}],
+"how": "指導を受ける人 → メンティー",
+"example": {"en": "She meets her mentee every Thursday.", "ja": "彼女は毎週木曜日に
+指導対象者と会う。"},
+"note": ""
+}
+]
+}
+{
+"suffix": "eer",
+"video": [
+
+{
+"word": "volunteer",
+"meaning": "ボランティア",
+"parts": [{"t": "volunt-", "g": "意志"}, {"t": "-eer", "g": "〜する人"}],
+"how": "自らの意志で活動する人 → ボランティア",
+"example": {"en": "A volunteer helped clean the beach.", "ja": "ボランティアが浜辺の清掃を
+手伝った。"},
+"note": "条件付き"
+},
+{
+"word": "engineer",
+"meaning": "技術者、エンジニア",
+"parts": [{"t": "engine", "g": "エンジン・機械"}, {"t": "-eer", "g": "〜に関わる人"}],
+"how": "機械に関わる人 → 技術者",
+"example": {"en": "My uncle is a civil engineer.", "ja": "私のおじは土木技術者だ。"},
+"note": "条件付き"
+},
+{
+"word": "pioneer",
+"meaning": "開拓者、先駆者",
+"parts": [{"t": "pion-", "g": "歩兵・先駆け"}, {"t": "-eer", "g": "〜する人"}],
+"how": "先駆けとなる人 → 開拓者",
+"example": {"en": "She was a pioneer in space medicine.", "ja": "彼女は宇宙医学の
+先駆者だった。"},
+"note": "条件付き"
+}
+],
+"added": [
+{
+"word": "mountaineer",
+"meaning": "登山家",
+"parts": [{"t": "mountain", "g": "山"}, {"t": "-eer", "g": "〜に関わる人"}],
+"how": "山に関わる人 → 登山家",
+"example": {"en": "The mountaineer reached the summit at dawn.", "ja": "その登山家は
+夜明けに山頂に到達した。"},
+"note": ""
+},
+{
+"word": "volunteer",
+"meaning": "ボランティア",
+"parts": [{"t": "volunt-", "g": "意志"}, {"t": "-eer", "g": "〜する人"}],
+"how": "自らの意志で活動する人 → ボランティア",
+"example": {"en": "A volunteer helped clean the beach.", "ja": "ボランティアが浜辺の清掃を
+手伝った。"},
+"note": "条件付き"
+},
+{
+"word": "engineer",
+"meaning": "技術者、エンジニア",
+"parts": [{"t": "engine", "g": "エンジン・機械"}, {"t": "-eer", "g": "〜に関わる人"}],
+"how": "機械に関わる人 → 技術者",
+"example": {"en": "My uncle is a civil engineer.", "ja": "私のおじは土木技術者だ。"},
+"note": "条件付き"
+},
+{
+"word": "pioneer",
+"meaning": "開拓者、先駆者",
+"parts": [{"t": "pion-", "g": "歩兵・先駆け"}, {"t": "-eer", "g": "〜する人"}],
+"how": "先駆けとなる人 → 開拓者",
+"example": {"en": "She was a pioneer in space medicine.", "ja": "彼女は宇宙医学の
+先駆者だった。"},
+"note": "条件付き"
+}
+],
+"added": [
+{
+"word": "mountaineer",
+"meaning": "登山家",
+"parts": [{"t": "mountain", "g": "山"}, {"t": "-eer", "g": "〜に関わる人"}],
+"how": "山に関わる人 → 登山家",
+"example": {"en": "The mountaineer reached the summit at dawn.", "ja": "その登山家は
+夜明けに山頂に到達した。"},
+"note": ""
+},
+
+{
+"word": "auctioneer",
+"meaning": "競売人",
+"parts": [{"t": "auction", "g": "競売"}, {"t": "-eer", "g": "〜する人"}],
+"how": "競売を進める人 → 競売人",
+"example": {"en": "The auctioneer raised the wooden hammer.", "ja": "競売人が木槌を
+振り上げた。"},
+"note": ""
+},
+{
+"word": "musketeer",
+"meaning": "マスケット銃兵",
+"parts": [{"t": "musket", "g": "マスケット銃"}, {"t": "-eer", "g": "〜を使う人"}],
+"how": "マスケット銃を使う人 → 銃士",
+"example": {"en": "The novel tells the story of three musketeers.", "ja": "その小説は三銃士の
+物語を語る。"},
+"note": ""
+},
+{
+"word": "charioteer",
+"meaning": "戦車の御者",
+"parts": [{"t": "chariot", "g": "戦車・二輪馬車"}, {"t": "-eer", "g": "〜を操る人"}],
+"how": "戦車を操る人 → 戦車の御者",
+"example": {"en": "A bronze statue depicts a Greek charioteer.", "ja": "青銅像がギリシャの
+戦車の御者を描いている。"},
+"note": ""
+},
+{
+"word": "buccaneer",
+"meaning": "海賊",
+"parts": [{"t": "buccan", "g": "燻製棚"}, {"t": "-eer", "g": "〜に関わる人"}],
+"how": null,
+"example": {"en": "Tales of buccaneers fascinated young readers.", "ja": "海賊たちの物語は
+若い読者を魅了した。"},
+"note": "分解が不確か"
+},
+{
+{
+"word": "auctioneer",
+"meaning": "競売人",
+"parts": [{"t": "auction", "g": "競売"}, {"t": "-eer", "g": "〜する人"}],
+"how": "競売を進める人 → 競売人",
+"example": {"en": "The auctioneer raised the wooden hammer.", "ja": "競売人が木槌を
+振り上げた。"},
+"note": ""
+},
+{
+"word": "musketeer",
+"meaning": "マスケット銃兵",
+"parts": [{"t": "musket", "g": "マスケット銃"}, {"t": "-eer", "g": "〜を使う人"}],
+"how": "マスケット銃を使う人 → 銃士",
+"example": {"en": "The novel tells the story of three musketeers.", "ja": "その小説は三銃士の
+物語を語る。"},
+"note": ""
+},
+{
+"word": "charioteer",
+"meaning": "戦車の御者",
+"parts": [{"t": "chariot", "g": "戦車・二輪馬車"}, {"t": "-eer", "g": "〜を操る人"}],
+"how": "戦車を操る人 → 戦車の御者",
+"example": {"en": "A bronze statue depicts a Greek charioteer.", "ja": "青銅像がギリシャの
+戦車の御者を描いている。"},
+"note": ""
+},
+{
+"word": "buccaneer",
+"meaning": "海賊",
+"parts": [{"t": "buccan", "g": "燻製棚"}, {"t": "-eer", "g": "〜に関わる人"}],
+"how": null,
+"example": {"en": "Tales of buccaneers fascinated young readers.", "ja": "海賊たちの物語は
+若い読者を魅了した。"},
+"note": "分解が不確か"
+},
+{
+
+"word": "puppeteer",
+"meaning": "人形遣い",
+"parts": [{"t": "puppet", "g": "操り人形"}, {"t": "-eer", "g": "〜を操る人"}],
+"how": "人形を操る人 → 人形遣い",
+"example": {"en": "The puppeteer moved the strings smoothly.", "ja": "人形遣いは糸を
+滑らかに動かした。"},
+"note": ""
+},
+{
+"word": "racketeer",
+"meaning": "ゆすり屋、恐喝者",
+"parts": [{"t": "racket", "g": "不正事業・ゆすり"}, {"t": "-eer", "g": "〜する人"}],
+"how": "不正事業に関わる人 → ゆすり屋",
+"example": {"en": "Detectives arrested the racketeer.", "ja": "刑事たちはその恐喝者を
+逮捕した。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "profiteer",
+"meaning": "暴利をむさぼる人",
+"parts": [{"t": "profit", "g": "利益"}, {"t": "-eer", "g": "〜する人"}],
+"how": "過度な利益を得る人 → 暴利屋",
+"example": {"en": "Officials warned against war profiteers.", "ja": "当局は戦争で暴利を
+むさぼる者に警告した。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "mutineer",
+"meaning": "反乱者、暴動参加者",
+"parts": [{"t": "mutiny", "g": "反乱"}, {"t": "-eer", "g": "〜する人"}],
+"how": "反乱を起こす人 → 反乱者",
+"example": {"en": "The captain punished the mutineers.", "ja": "船長は反乱者たちを
+罰した。"},
+"note": "やや抽象的"
+},
+{
+"word": "gazetteer",
+"word": "puppeteer",
+"meaning": "人形遣い",
+"parts": [{"t": "puppet", "g": "操り人形"}, {"t": "-eer", "g": "〜を操る人"}],
+"how": "人形を操る人 → 人形遣い",
+"example": {"en": "The puppeteer moved the strings smoothly.", "ja": "人形遣いは糸を
+滑らかに動かした。"},
+"note": ""
+},
+{
+"word": "racketeer",
+"meaning": "ゆすり屋、恐喝者",
+"parts": [{"t": "racket", "g": "不正事業・ゆすり"}, {"t": "-eer", "g": "〜する人"}],
+"how": "不正事業に関わる人 → ゆすり屋",
+"example": {"en": "Detectives arrested the racketeer.", "ja": "刑事たちはその恐喝者を
+逮捕した。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "profiteer",
+"meaning": "暴利をむさぼる人",
+"parts": [{"t": "profit", "g": "利益"}, {"t": "-eer", "g": "〜する人"}],
+"how": "過度な利益を得る人 → 暴利屋",
+"example": {"en": "Officials warned against war profiteers.", "ja": "当局は戦争で暴利を
+むさぼる者に警告した。"},
+"note": "抽象的で絵にしにくい"
+},
+{
+"word": "mutineer",
+"meaning": "反乱者、暴動参加者",
+"parts": [{"t": "mutiny", "g": "反乱"}, {"t": "-eer", "g": "〜する人"}],
+"how": "反乱を起こす人 → 反乱者",
+"example": {"en": "The captain punished the mutineers.", "ja": "船長は反乱者たちを
+罰した。"},
+"note": "やや抽象的"
+},
+{
+"word": "gazetteer",
+
+"meaning": "地名辞典",
+"parts": [{"t": "gazette", "g": "官報・新聞"}, {"t": "-eer", "g": "〜のもの"}],
+"how": null,
+"example": {"en": "I found the village in an old gazetteer.", "ja": "古い地名辞典でその村を
+見つけた。"},
+"note": "人ではなく書物。分解と意味の橋渡しが直接でない"
+},
+{
+"word": "sonneteer",
+"meaning": "ソネット詩人",
+"parts": [{"t": "sonnet", "g": "ソネット（14行詩）"}, {"t": "-eer", "g": "〜を作る人"}],
+"how": "ソネットを作る人 → ソネット詩人",
+"example": {"en": "Shakespeare was a famous sonneteer.", "ja": "シェイクスピアは有名な
+ソネット詩人だった。"},
+"note": "やや専門的"
+},
+{
+"word": "pamphleteer",
+"meaning": "パンフレット作家",
+"parts": [{"t": "pamphlet", "g": "パンフレット"}, {"t": "-eer", "g": "〜を書く人"}],
+"how": "パンフレットを書く人 → パンフレット作家",
+"example": {"en": "He worked as a political pamphleteer.", "ja": "彼は政治パンフレットの
+作家として働いた。"},
+"note": ""
+},
+{
+"word": "privateer",
+"meaning": "私掠船（しりゃくせん）の船長・船",
+"parts": [{"t": "private", "g": "私的な"}, {"t": "-eer", "g": "〜に関わる人"}],
+"how": null,
+"example": {"en": "The privateer sailed under a royal license.", "ja": "その私掠船は王室の
+許可の下で航海した。"},
+"note": "歴史的・専門的"
+},
+{
+"word": "balladeer",
+"meaning": "バラード歌手",
+"meaning": "地名辞典",
+"parts": [{"t": "gazette", "g": "官報・新聞"}, {"t": "-eer", "g": "〜のもの"}],
+"how": null,
+"example": {"en": "I found the village in an old gazetteer.", "ja": "古い地名辞典でその村を
+見つけた。"},
+"note": "人ではなく書物。分解と意味の橋渡しが直接でない"
+},
+{
+"word": "sonneteer",
+"meaning": "ソネット詩人",
+"parts": [{"t": "sonnet", "g": "ソネット（14行詩）"}, {"t": "-eer", "g": "〜を作る人"}],
+"how": "ソネットを作る人 → ソネット詩人",
+"example": {"en": "Shakespeare was a famous sonneteer.", "ja": "シェイクスピアは有名な
+ソネット詩人だった。"},
+"note": "やや専門的"
+},
+{
+"word": "pamphleteer",
+"meaning": "パンフレット作家",
+"parts": [{"t": "pamphlet", "g": "パンフレット"}, {"t": "-eer", "g": "〜を書く人"}],
+"how": "パンフレットを書く人 → パンフレット作家",
+"example": {"en": "He worked as a political pamphleteer.", "ja": "彼は政治パンフレットの
+作家として働いた。"},
+"note": ""
+},
+{
+"word": "privateer",
+"meaning": "私掠船（しりゃくせん）の船長・船",
+"parts": [{"t": "private", "g": "私的な"}, {"t": "-eer", "g": "〜に関わる人"}],
+"how": null,
+"example": {"en": "The privateer sailed under a royal license.", "ja": "その私掠船は王室の
+許可の下で航海した。"},
+"note": "歴史的・専門的"
+},
+{
+"word": "balladeer",
+"meaning": "バラード歌手",
+
+"parts": [{"t": "ballad", "g": "バラード"}, {"t": "-eer", "g": "〜を歌う人"}],
+"how": "バラードを歌う人 → バラード歌手",
+"example": {"en": "The folk balladeer played an acoustic guitar.", "ja": "その
+フォークバラード歌手はアコースティックギターを弾いた。"},
+"note": ""
+},
+{
+"word": "rocketeer",
+"meaning": "ロケット技術者",
+"parts": [{"t": "rocket", "g": "ロケット"}, {"t": "-eer", "g": "〜に関わる人"}],
+"how": "ロケットに関わる人 → ロケット技術者",
+"example": {"en": "Young rocketeers launched a model rocket.", "ja": "若い
+ロケット愛好家たちがモデルロケットを打ち上げた。"},
+"note": ""
+},
+{
+"word": "marketeer",
+"meaning": "市場販売者、マーケター",
+"parts": [{"t": "market", "g": "市場"}, {"t": "-eer", "g": "〜に関わる人"}],
+"how": "市場に関わる人 → 市場販売者",
+"example": {"en": "Local marketeers sold fresh herbs.", "ja": "地元の販売者たちが新鮮な
+ハーブを売った。"},
+"note": ""
+},
+{
+"word": "gadgeteer",
+"meaning": "道具好き、ガジェット愛好家",
+"parts": [{"t": "gadget", "g": "小道具・機器"}, {"t": "-eer", "g": "〜を好む人"}],
+"how": "ガジェットを好む人 → ガジェット愛好家",
+"example": {"en": "He is a true gadgeteer who buys every new device.", "ja": "彼は新しい
+機器をすべて買う生粋のガジェット好きだ。"},
+"note": ""
+},
+{
+"word": "sloganeer",
+"meaning": "スローガンを作る人",
+"parts": [{"t": "slogan", "g": "スローガン"}, {"t": "-eer", "g": "〜を作る人"}],
+"parts": [{"t": "ballad", "g": "バラード"}, {"t": "-eer", "g": "〜を歌う人"}],
+"how": "バラードを歌う人 → バラード歌手",
+"example": {"en": "The folk balladeer played an acoustic guitar.", "ja": "その
+フォークバラード歌手はアコースティックギターを弾いた。"},
+"note": ""
+},
+{
+"word": "rocketeer",
+"meaning": "ロケット技術者",
+"parts": [{"t": "rocket", "g": "ロケット"}, {"t": "-eer", "g": "〜に関わる人"}],
+"how": "ロケットに関わる人 → ロケット技術者",
+"example": {"en": "Young rocketeers launched a model rocket.", "ja": "若い
+ロケット愛好家たちがモデルロケットを打ち上げた。"},
+"note": ""
+},
+{
+"word": "marketeer",
+"meaning": "市場販売者、マーケター",
+"parts": [{"t": "market", "g": "市場"}, {"t": "-eer", "g": "〜に関わる人"}],
+"how": "市場に関わる人 → 市場販売者",
+"example": {"en": "Local marketeers sold fresh herbs.", "ja": "地元の販売者たちが新鮮な
+ハーブを売った。"},
+"note": ""
+},
+{
+"word": "gadgeteer",
+"meaning": "道具好き、ガジェット愛好家",
+"parts": [{"t": "gadget", "g": "小道具・機器"}, {"t": "-eer", "g": "〜を好む人"}],
+"how": "ガジェットを好む人 → ガジェット愛好家",
+"example": {"en": "He is a true gadgeteer who buys every new device.", "ja": "彼は新しい
+機器をすべて買う生粋のガジェット好きだ。"},
+"note": ""
+},
+{
+"word": "sloganeer",
+"meaning": "スローガンを作る人",
+"parts": [{"t": "slogan", "g": "スローガン"}, {"t": "-eer", "g": "〜を作る人"}],
+
+"how": "スローガンを作る人 → スローガン制作者",
+"example": {"en": "The campaign hired a clever sloganeer.", "ja": "その陣営は気の利いた
+スローガン制作者を雇った。"},
+"note": "やや抽象的"
+},
+{
+"word": "career",
+"meaning": "職業、経歴",
+"parts": [{"t": "car-", "g": "車・道"}, {"t": "-eer", "g": "名詞化"}],
+"how": null,
+"example": {"en": "She built a successful career in design.", "ja": "彼女はデザイン分野で
+成功した経歴を築いた。"},
+"note": "「〜する人」ではなく、接尾辞 -eer とは語源が異なる（除外推奨）"
+},
+{
+"word": "deer",
+"meaning": "シカ",
+"parts": [{"t": "deer", "g": "シカ"}],
+"how": null,
+"example": {"en": "A deer crossed the quiet forest road.", "ja": "1頭のシカが静かな森の道を
+横切った。"},
+"note": "接尾辞 -eer を含まない単一語（除外推奨）"
+}
+]
+}
+確認表（今回出力した 2 接尾辞分）
+-ee：video 3語（employee, interviewee, refugee）／added 20語
+video 条件付き：employee, interviewee, refugee（準2級プラスレベルの
+確認が未了のため）
+絵にしにくい added：trustee, appointee, devotee, inductee, licensee
+（抽象度が高い）
+分解が不確か：なし（すべて -ee が基部に接続）
+id
+3語（
+l
+i
+i
+）／dd d 20語（※
+d
+は
+"how": "スローガンを作る人 → スローガン制作者",
+"example": {"en": "The campaign hired a clever sloganeer.", "ja": "その陣営は気の利いた
+スローガン制作者を雇った。"},
+"note": "やや抽象的"
+},
+{
+"word": "career",
+"meaning": "職業、経歴",
+"parts": [{"t": "car-", "g": "車・道"}, {"t": "-eer", "g": "名詞化"}],
+"how": null,
+"example": {"en": "She built a successful career in design.", "ja": "彼女はデザイン分野で
+成功した経歴を築いた。"},
+"note": "「〜する人」ではなく、接尾辞 -eer とは語源が異なる（除外推奨）"
+},
+{
+"word": "deer",
+"meaning": "シカ",
+"parts": [{"t": "deer", "g": "シカ"}],
+"how": null,
+"example": {"en": "A deer crossed the quiet forest road.", "ja": "1頭のシカが静かな森の道を
+横切った。"},
+"note": "接尾辞 -eer を含まない単一語（除外推奨）"
+}
+]
+}
+確認表（今回出力した 2 接尾辞分）
+-ee：video 3語（employee, interviewee, refugee）／added 20語
+video 条件付き：employee, interviewee, refugee（準2級プラスレベルの
+確認が未了のため）
+絵にしにくい added：trustee, appointee, devotee, inductee, licensee
+（抽象度が高い）
+分解が不確か：なし（すべて -ee が基部に接続）
+id
+3語（
+l
+i
+i
+）／dd d 20語（※
+d
+は
+
+Compile one consolidated verification table covering -age, -
+arian, -ary, -dom, -ee, and -eer.
+統合確認表（全6接尾辞：-age, -arian, -ary, -dom, -ee, -eer）
+接尾
+辞
+video（3語）
+added
+数
+video の「条件
+付き」語と理
+由
+絵にしにくい
+added 語と理由
+分解が不確か・例
+外の語と理由
+-age
+marriage,
+baggage,
+orphanage
+20
+marriage,
+baggage,
+orphanage：準
+2級プラスレベ
+ルであること
+が辞書で確認
+できていない
+ため
+voltage, shortage,
+coverage：抽象度
+が高い、またはメ
+ーター・数値依存
+のため
+damage,
+cabbage,
+sausage：語源・
+形態素分解が曖昧
+（-age 単独の接
+尾辞分解が不確
+か）
+-
+arian
+vegetarian,
+humanitarian,
+librarian
+20
+vegetarian,
+humanitarian,
+librarian：準2
+級プラスレベ
+ルであること
+が辞書で確認
+できていない
+ため
+authoritarian,
+egalitarian,
+utilitarian,
+parliamentarian,
+sectarian,
+libertarian,
+sanitarian,
+valetudinarian,
+unitarian,
+latitudinarian,
+predestinarian：
+思想・制度・神学
+など抽象的／専門
+的でピクトグラム
+化しにくいため
+vegan（-an 由
+来）、
+octogenarian,
+nonagenarian,
+centenarian（
+-genarian /
+-enarian 等が
+複合）、
+valetudinarian、
+itarian（非独立語
+のため除外推奨）
+Compile one consolidated verification table covering -age, -
+arian, -ary, -dom, -ee, and -eer.
+統合確認表（全6接尾辞：-age, -arian, -ary, -dom, -ee, -eer）
+接尾
+辞
+video（3語）
+added
+数
+video の「条件
+付き」語と理
+由
+絵にしにくい
+added 語と理由
+分解が不確か・例
+外の語と理由
+-age
+marriage,
+baggage,
+orphanage
+20
+marriage,
+baggage,
+orphanage：準
+2級プラスレベ
+ルであること
+が辞書で確認
+できていない
+ため
+voltage, shortage,
+coverage：抽象度
+が高い、またはメ
+ーター・数値依存
+のため
+damage,
+cabbage,
+sausage：語源・
+形態素分解が曖昧
+（-age 単独の接
+尾辞分解が不確
+か）
+-
+arian
+vegetarian,
+humanitarian,
+librarian
+20
+vegetarian,
+humanitarian,
+librarian：準2
+級プラスレベ
+ルであること
+が辞書で確認
+できていない
+ため
+authoritarian,
+egalitarian,
+utilitarian,
+parliamentarian,
+sectarian,
+libertarian,
+sanitarian,
+valetudinarian,
+unitarian,
+latitudinarian,
+predestinarian：
+思想・制度・神学
+など抽象的／専門
+的でピクトグラム
+化しにくいため
+vegan（-an 由
+来）、
+octogenarian,
+nonagenarian,
+centenarian（
+-genarian /
+-enarian 等が
+複合）、
+valetudinarian、
+itarian（非独立語
+のため除外推奨）
+
+接尾
+辞
+video（3語）
+added
+数
+video の「条件
+付き」語と理
+由
+絵にしにくい
+added 語と理由
+分解が不確か・例
+外の語と理由
+-ary
+library,
+dictionary,
+diary
+20
+library,
+dictionary,
+diary：準2級プ
+ラスレベルで
+あることが辞
+書で確認でき
+ていないため
+summary,
+vocabulary,
+ordinary, primary,
+secondary,
+temporary,
+voluntary：抽象
+度が高く、文字・
+UIアイコン等に頼
+りやすいため
+salary（語源
+「塩」と現代義の
+橋渡しが直接でな
+い）、estuary：形
+態素分解や意味の
+つながりがやや不
+確か
+-
+dom
+kingdom,
+freedom,
+wisdom
+20
+kingdom,
+freedom,
+wisdom：準2
+級プラスレベ
+ルであること
+が辞書で確認
+できていない
+ため
+dukedom,
+earldom,
+chiefdom,
+fiefdom,
+officialdom,
+martyrdom,
+serfdom,
+thralldom,
+christendom,
+heathendom,
+popedom,
+bumbledom,
+rebeldom：歴史
+的・制度的・抽象
+的で絵にしにくい
+ため
+bumbledom、
+random, seldom,
+condom：接尾辞
+-dom ではない／
+別語源のため除外
+推奨
+-ee
+employee,
+interviewee,
+refugee
+20
+employee,
+interviewee,
+refugee：準2
+級プラスレベ
+ルであること
+trustee,
+appointee,
+devotee,
+inductee,
+licensee：法務・
+なし（提示した
+added 20語はす
+べて基部＋-ee
+の枠組みで整理済
+み）
+接尾
+辞
+video（3語）
+added
+数
+video の「条件
+付き」語と理
+由
+絵にしにくい
+added 語と理由
+分解が不確か・例
+外の語と理由
+-ary
+library,
+dictionary,
+diary
+20
+library,
+dictionary,
+diary：準2級プ
+ラスレベルで
+あることが辞
+書で確認でき
+ていないため
+summary,
+vocabulary,
+ordinary, primary,
+secondary,
+temporary,
+voluntary：抽象
+度が高く、文字・
+UIアイコン等に頼
+りやすいため
+salary（語源
+「塩」と現代義の
+橋渡しが直接でな
+い）、estuary：形
+態素分解や意味の
+つながりがやや不
+確か
+-
+dom
+kingdom,
+freedom,
+wisdom
+20
+kingdom,
+freedom,
+wisdom：準2
+級プラスレベ
+ルであること
+が辞書で確認
+できていない
+ため
+dukedom,
+earldom,
+chiefdom,
+fiefdom,
+officialdom,
+martyrdom,
+serfdom,
+thralldom,
+christendom,
+heathendom,
+popedom,
+bumbledom,
+rebeldom：歴史
+的・制度的・抽象
+的で絵にしにくい
+ため
+bumbledom、
+random, seldom,
+condom：接尾辞
+-dom ではない／
+別語源のため除外
+推奨
+-ee
+employee,
+interviewee,
+refugee
+20
+employee,
+interviewee,
+refugee：準2
+級プラスレベ
+ルであること
+trustee,
+appointee,
+devotee,
+inductee,
+licensee：法務・
+なし（提示した
+added 20語はす
+べて基部＋-ee
+の枠組みで整理済
+み）
+
+運用上のメモ（重複・クレンジング）
+確認表をもとに、次のブラッシュアップを進められます：
+接尾
+辞
+video（3語）
+added
+数
+video の「条件
+付き」語と理
+由
+絵にしにくい
+added 語と理由
+分解が不確か・例
+外の語と理由
+が辞書で確認
+できていない
+ため
+役職・内面態度な
+ど抽象度が高いた
+め
+-eer
+volunteer,
+engineer,
+pioneer
+20
+volunteer,
+engineer,
+pioneer：準2
+級プラスレベ
+ルであること
+が辞書で確認
+できていない
+ため
+racketeer,
+profiteer,
+mutineer,
+privateer,
+sloganeer：行為
+の抽象度や歴史
+的・専門的ニュア
+ンスが強いため
+buccaneer,
+gazetteer（分
+解・意味橋渡しが
+不確か／人以
+外）、career,
+deer：接尾辞
+-eer ではないた
+め除外推奨
+非接尾辞・除外推奨の混入：-arian の itarian 、-dom の random / 
+seldom / condom 、-eer の career / deer は、クイズや接尾辞学習の
+ノイズになるため実データ投入前の除外を推奨します。
+準2級プラス確認：全18語の video 候補は現時点で「条件付き」扱いのため、
+辞書・単語帳データで準2級プラス収録を確定させてから本採用してください。
+Clean -dom and -eer lists to remove exceptions
+prompt_suggestion
+Replace abstract added words with pictogram-friendly ones
+prompt_suggestion
+Check video words for meaning overlap and quiz suitability
+prompt_suggestion
+運用上のメモ（重複・クレンジング）
+確認表をもとに、次のブラッシュアップを進められます：
+接尾
+辞
+video（3語）
+added
+数
+video の「条件
+付き」語と理
+由
+絵にしにくい
+added 語と理由
+分解が不確か・例
+外の語と理由
+が辞書で確認
+できていない
+ため
+役職・内面態度な
+ど抽象度が高いた
+め
+-eer
+volunteer,
+engineer,
+pioneer
+20
+volunteer,
+engineer,
+pioneer：準2
+級プラスレベ
+ルであること
+が辞書で確認
+できていない
+ため
+racketeer,
+profiteer,
+mutineer,
+privateer,
+sloganeer：行為
+の抽象度や歴史
+的・専門的ニュア
+ンスが強いため
+buccaneer,
+gazetteer（分
+解・意味橋渡しが
+不確か／人以
+外）、career,
+deer：接尾辞
+-eer ではないた
+め除外推奨
+非接尾辞・除外推奨の混入：-arian の itarian 、-dom の random / 
+seldom / condom 、-eer の career / deer は、クイズや接尾辞学習の
+ノイズになるため実データ投入前の除外を推奨します。
+準2級プラス確認：全18語の video 候補は現時点で「条件付き」扱いのため、
+辞書・単語帳データで準2級プラス収録を確定させてから本採用してください。
+Clean -dom and -eer lists to remove exceptions
+prompt_suggestion
+Replace abstract added words with pictogram-friendly ones
+prompt_suggestion
+Check video words for meaning overlap and quiz suitability
+prompt_suggestion
+

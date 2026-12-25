@@ -12,6 +12,11 @@
  * 3セクション（語根は上位12語根のカード＋一覧への入口）。語根の専用ページ
  * （route `root`）を新設し、語根タグ・語根一覧のタップはそのページへ。
  * 順番は単語の並び（接頭辞＋語根＋接尾辞）と同じ（ユーザー指示 2026-12-25）。
+ * v1.16.0: 学年別パックを総合パックに統合（inter/pro/cent の3件）。
+ * 各単語に学年タグ `grades`（g3/pre2/pre2plus/g2/pre1/g1）を付け、
+ * 英検タブの絞り込みをパック単位から単語レベルのタグに変えた。
+ * 動画語には `videoGrades`（その学年の動画で紹介した級）も付く。
+ * 旧パックID（pre2-inter/pre2-pro/grade2-cent）は新IDへ読み替える。
  */
 
 const DATA_URL = 'data.json';
@@ -49,9 +54,18 @@ function shuffle(arr) {
   }
   return a;
 }
+/* 旧パックID → 新パックID（v1.16.0 の総合パック化で統合された3件）。
+ * 旧IDで開かれた画面・リンク・保存済み履歴は、新IDのパックへ読み替える。
+ * URL 構造は変わらない（パックページは ID で開く形のまま）。 */
+const LEGACY_PACK_IDS = {
+  'pre2-inter': 'inter',
+  'pre2-pro': 'pro',
+  'grade2-cent': 'cent',
+};
 function packById(id) {
-  return DATA.prefixes.find(p => p.id === id)
-    || (DATA.suffixes || []).find(p => p.id === id);
+  const resolved = LEGACY_PACK_IDS[id] || id;
+  return DATA.prefixes.find(p => p.id === resolved)
+    || (DATA.suffixes || []).find(p => p.id === resolved);
 }
 function prefixById(id) { return packById(id); }
 /* ---------- 分解パーツのタグ化（v1.11.0） ----------
@@ -59,8 +73,10 @@ function prefixById(id) { return packById(id); }
  * そのパックへのタグ（ボタン）にする。タップでそのパックの単語一覧へ。
  * 照合は正規化して行う：前後の "-" を除去し、pack.id / pack.label
  * （"/"・"／" 区切りの各部分も）と比較する。
- * 同じ名前のパックが複数ある場合（inter / pro / cent / en）は、
+ * 同じ名前のパックが複数ある場合（v1.16.0 以前は inter / pro / cent / en）、
  * いま見ている単語のパックを優先し、なければデータ順で先のものを選ぶ。
+ * v1.16.0 の総合パック化で inter / pro / cent は1パックになったため、
+ * この曖昧さは解消された（en は pre2-en の1パックのみ）。
  * 一致しないパーツ（語根など）は plain text のまま。
  * data.json は変えない。表示層だけの変更。 */
 function normAffix(s) {
@@ -109,36 +125,33 @@ function totalLearned() {
   return allPacks().reduce((n, p) => n + learnedCount(p), 0);
 }
 
-/* ---------- 英検の級判定（v1.12.0） ----------
- * 推測で割り振らない。根拠は次の通り。
- * 接頭辞パック：id の prefix で決まる。prefix なし（inter, down, a,
- * under, pro, cent, up）→ 3級。pre2- → 準2級。pre2plus- → 準2級プラス。
- * grade2- → 2級。pre1- → 準1級。grade1- → 1級（Batch 7 で追加予定）。
- * 接尾辞パック：id はすべて suf- で始まるため、下の明示テーブルで判定。
- * どれにも当てはまらないパック → 'unknown'（級未確認）。 */
-const GRADE3_PREFIX_IDS = new Set(['inter', 'down', 'a', 'under', 'pro', 'cent', 'up']);
-const GRADE3_SUFFIX_IDS = new Set([
-  'suf-ful', 'suf-less', 'suf-er-or', 'suf-ly', 'suf-y',
-  'suf-ish', 'suf-en', 'suf-ness', 'suf-ment', 'suf-ous',
-]);
-const PRE2_SUFFIX_IDS = new Set([
-  'suf-ive', 'suf-ity', 'suf-al', 'suf-ic', 'suf-ate', 'suf-ify',
-  'suf-ize', 'suf-ance', 'suf-ant', 'suf-ery', 'suf-hood', 'suf-ship',
-]);
-function packGrade(p) {
-  const id = p.id;
-  if (id.startsWith('suf-')) {
-    if (GRADE3_SUFFIX_IDS.has(id)) return 'g3';
-    if (PRE2_SUFFIX_IDS.has(id)) return 'pre2';
-    return 'unknown';
+/* ---------- 英検の級タグ（v1.16.0） ----------
+ * 学年は単語レベルのタグ `word.grades` で持つ（g3 / pre2 / pre2plus /
+ * g2 / pre1 / g1）。1つの単語が複数の学年に属する場合はタグをすべて持つ
+ * （例：interact は ['g3', 'pre2']）。動画語はさらに `videoGrades`
+ *（その学年の動画で紹介した級）を持つ。
+ * パック単位の級判定は v1.16.0 で廃止した（総合パックは複数学年にまたがる
+ * ため、パックに1つの級は割り振れない）。旧 data.json（v1.12.0 以前）の
+ * ように grades を持たない単語は 'unknown'（級未確認）として扱い、
+ * 「すべて」タブと「級未確認」タブで表示する（表示から漏らさない）。
+ * packGrade() は旧呼び出しとの互換のためだけに残す：パックの単語が持つ
+ * タグのうち最も易しい級を返す（単語がなければ 'unknown'）。 */
+const GRADE_ORDER = ['g3', 'pre2', 'pre2plus', 'g2', 'pre1', 'g1'];
+function wordGrades(w) {
+  const g = w.grades;
+  if (Array.isArray(g) && g.length > 0) return g.filter(x => GRADE_ORDER.includes(x));
+  return ['unknown'];
+}
+function packGrades(p) {
+  const out = [];
+  for (const w of p.words) {
+    for (const g of wordGrades(w)) if (!out.includes(g)) out.push(g);
   }
-  if (id.startsWith('pre2plus-')) return 'pre2plus';
-  if (id.startsWith('pre2-')) return 'pre2';
-  if (id.startsWith('grade2-')) return 'g2';
-  if (id.startsWith('pre1-')) return 'pre1';
-  if (id.startsWith('grade1-')) return 'g1';
-  if (GRADE3_PREFIX_IDS.has(id)) return 'g3';
-  return 'unknown';
+  return out.sort((a, b) => GRADE_ORDER.index(a) - GRADE_ORDER.index(b));
+}
+function packGrade(p) {
+  const gs = packGrades(p);
+  return gs.length > 0 ? gs[0] : 'unknown';
 }
 const GRADE_LABELS = {
   g3: '3級', pre2: '準2級', pre2plus: '準2級プラス', g2: '2級',
@@ -191,8 +204,12 @@ function filteredWords() {
   const q = homeFilter.q.trim();
   const out = [];
   for (const p of allPacks()) {
-    if (homeFilter.eiken !== 'all' && packGrade(p) !== homeFilter.eiken) continue;
     for (const w of p.words) {
+      // 英検タブは単語レベルのタグで絞り込む（v1.16.0）。
+      // パック単位では絞らない：総合パックは複数学年にまたがるため。
+      // タグを持たない単語は 'unknown'（級未確認）として扱い、
+      // 「すべて」と「級未確認」のタブで表示する。
+      if (homeFilter.eiken !== 'all' && !wordGrades(w).includes(homeFilter.eiken)) continue;
       if (homeFilter.cefr !== 'all') {
         if (homeFilter.cefr === 'none' ? w.level != null : w.level !== homeFilter.cefr) continue;
       }
@@ -507,7 +524,7 @@ function renderRoot() {
  * 3級の7接頭辞＋10接尾辞。3級は完成済みで増えない。 */
 const GRADE3_COMPILATION = new Set([
   'inter', 'down', 'a', 'under', 'pro', 'cent', 'up',
-  'suf-ful', 'suf-less', 'suf-eror', 'suf-ly', 'suf-y',
+  'suf-ful', 'suf-less', 'suf-er-or', 'suf-ly', 'suf-y',
   'suf-ish', 'suf-en', 'suf-ness', 'suf-ment', 'suf-ous',
 ]);
 function renderPrefix() {
@@ -702,7 +719,7 @@ function renderSettings() {
     </div>
     <div class="card">
       <h3>このアプリについて</h3>
-      <p>Pictorary — ピクトグラムで覚える単語帳。接頭辞${DATA.prefixes.length}つ・語根${buildRootIndex().length}つ・接尾辞${(DATA.suffixes || []).length}つ／${totalWords()}語。バージョン v1.15.0。</p>
+      <p>Pictorary — ピクトグラムで覚える単語帳。接頭辞${DATA.prefixes.length}つ・語根${buildRootIndex().length}つ・接尾辞${(DATA.suffixes || []).length}つ／${totalWords()}語。バージョン v1.16.0。</p>
       <p class="muted">出典：公開ソースで検証済み。新しい単語・意味は作っていません。</p>
       <p class="muted">頻度・レベル：${esc(DATA.meta.corpusNote)}</p>
       <button type="button" class="btn btn-secondary" data-act="reset-progress">進捗をすべて消す</button>

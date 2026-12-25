@@ -1,3 +1,4 @@
 __pycache__/
 tools/contact-sheet-v11/
 .DS_Store
+*.bak
