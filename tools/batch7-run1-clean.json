@@ -1,0 +1,2530 @@
+[
+ {
+  "prefix": "astro",
+  "video": [
+   {
+    "word": "astrophysics",
+    "meaning": "天体物理学",
+    "parts": [
+     {
+      "t": "astro-",
+      "g": "星"
+     },
+     {
+      "t": "physics",
+      "g": "物理学"
+     }
+    ],
+    "how": "「星の物理学」→「天体物理学」",
+    "example": {
+     "en": "She studies astrophysics at university.",
+     "ja": "彼女は大学で天体物理学を学んでいる。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ],
+    "videoGrades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "astrobiology",
+    "meaning": "宇宙生物学",
+    "parts": [
+     {
+      "t": "astro-",
+      "g": "星・宇宙"
+     },
+     {
+      "t": "biology",
+      "g": "生物学"
+     }
+    ],
+    "how": "「宇宙の生物学」→「宇宙生物学」",
+    "example": {
+     "en": "Astrobiology explores whether life exists beyond Earth.",
+     "ja": "宇宙生物学は地球外に生命が存在するかを研究する。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ],
+    "videoGrades": [
+     "g1"
+    ]
+   }
+  ],
+  "added": [
+   {
+    "word": "astronomy",
+    "meaning": "天文学",
+    "parts": [
+     {
+      "t": "astro-",
+      "g": "星"
+     },
+     {
+      "t": "-nomy",
+      "g": "法則・学"
+     }
+    ],
+    "how": "「星の法則の学」→「天文学」",
+    "example": {
+     "en": "Ancient sailors navigated by astronomy.",
+     "ja": "古代の船乗りは天文学を頼りに航行した。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "astronaut",
+    "meaning": "宇宙飛行士",
+    "parts": [
+     {
+      "t": "astro-",
+      "g": "星・宇宙"
+     },
+     {
+      "t": "-naut",
+      "g": "航行者"
+     }
+    ],
+    "how": "「宇宙を航行する人」→「宇宙飛行士」",
+    "example": {
+     "en": "The astronaut floated inside the station.",
+     "ja": "宇宙飛行士はステーション内で浮かんだ。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "astrologer",
+    "meaning": "占星術師",
+    "parts": [
+     {
+      "t": "astro-",
+      "g": "星"
+     },
+     {
+      "t": "-loger",
+      "g": "〜学者・占う人"
+     }
+    ],
+    "how": "「星を読む人」→「占星術師」",
+    "example": {
+     "en": "The astrologer drew a birth chart.",
+     "ja": "占星術師は出生図を作成した。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "astrology",
+    "meaning": "占星術",
+    "parts": [
+     {
+      "t": "astro-",
+      "g": "星"
+     },
+     {
+      "t": "-logy",
+      "g": "学"
+     }
+    ],
+    "how": "「星の学」→「占星術」",
+    "example": {
+     "en": "Newspaper columns often feature astrology.",
+     "ja": "新聞のコラムには占星術がよく載る。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "astrometry",
+    "meaning": "位置天文学",
+    "parts": [
+     {
+      "t": "astro-",
+      "g": "星"
+     },
+     {
+      "t": "-metry",
+      "g": "測定"
+     }
+    ],
+    "how": "「星の位置測定」→「位置天文学」",
+    "example": {
+     "en": "Astrometry tracks star positions precisely.",
+     "ja": "位置天文学は星の位置を精密に追跡する。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "astrophotography",
+    "meaning": "天体写真術",
+    "parts": [
+     {
+      "t": "astro-",
+      "g": "星"
+     },
+     {
+      "t": "photography",
+      "g": "写真術"
+     }
+    ],
+    "how": "「星の撮影」→「天体写真術」",
+    "example": {
+     "en": "He took up astrophotography last winter.",
+     "ja": "彼は昨冬に天体写真術を始めた。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "astrodynamics",
+    "meaning": "宇宙力学",
+    "parts": [
+     {
+      "t": "astro-",
+      "g": "宇宙"
+     },
+     {
+      "t": "dynamics",
+      "g": "力学"
+     }
+    ],
+    "how": "「宇宙の力学」→「宇宙力学」",
+    "example": {
+     "en": "Astrodynamics calculates orbital transfers.",
+     "ja": "宇宙力学は軌道遷移を計算する。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "astrochemistry",
+    "meaning": "宇宙化学",
+    "parts": [
+     {
+      "t": "astro-",
+      "g": "宇宙"
+     },
+     {
+      "t": "chemistry",
+      "g": "化学"
+     }
+    ],
+    "how": "「宇宙の化学」→「宇宙化学」",
+    "example": {
+     "en": "Astrochemistry studies molecules in space.",
+     "ja": "宇宙化学は宇宙空間の分子を調べる。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "astrogeology",
+    "meaning": "惑星地質学",
+    "parts": [
+     {
+      "t": "astro-",
+      "g": "天体"
+     },
+     {
+      "t": "geology",
+      "g": "地質学"
+     }
+    ],
+    "how": "「天体の地質学」→「惑星地質学」",
+    "example": {
+     "en": "Astrogeology compares craters across moons.",
+     "ja": "惑星地質学は衛星のクレーターを比較する。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "astrolabe",
+    "meaning": "アストロラーベ（天体観測儀）",
+    "parts": [
+     {
+      "t": "astro-",
+      "g": "星"
+     },
+     {
+      "t": "-labe",
+      "g": "取る・測る"
+     }
+    ],
+    "how": "「星を測る器具」→「アストロラーベ」",
+    "example": {
+     "en": "A brass astrolabe sat in the museum.",
+     "ja": "真鍮製のアストロラーベが博物館にあった。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "astrobleme",
+    "meaning": "隕石孔の痕跡",
+    "parts": [
+     {
+      "t": "astro-",
+      "g": "星・天体"
+     },
+     {
+      "t": "-bleme",
+      "g": "傷跡"
+     }
+    ],
+    "how": "「天体衝突の傷跡」→「隕石孔の痕跡」",
+    "example": {
+     "en": "Geologists mapped the ancient astrobleme.",
+     "ja": "地質学者は古代の隕石孔の痕跡を図化した。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "astrocompass",
+    "meaning": "天体コンパス",
+    "parts": [
+     {
+      "t": "astro-",
+      "g": "星"
+     },
+     {
+      "t": "compass",
+      "g": "羅針盤"
+     }
+    ],
+    "how": "「星を使う羅針盤」→「天体コンパス」",
+    "example": {
+     "en": "Polar flights once used an astrocompass.",
+     "ja": "極地飛行ではかつて天体コンパスが使われた。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "astrosphere",
+    "meaning": "恒星風圏",
+    "parts": [
+     {
+      "t": "astro-",
+      "g": "恒星"
+     },
+     {
+      "t": "sphere",
+      "g": "球・圏"
+     }
+    ],
+    "how": "「恒星の圏域」→「恒星風圏」",
+    "example": {
+     "en": "The heliosphere is our Sun's astrosphere.",
+     "ja": "太陽圏は太陽の恒星風圏である。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "astrograph",
+    "meaning": "天体写真儀",
+    "parts": [
+     {
+      "t": "astro-",
+      "g": "星"
+     },
+     {
+      "t": "-graph",
+      "g": "記録装置"
+     }
+    ],
+    "how": "「星を記録する装置」→「天体写真儀」",
+    "example": {
+     "en": "The observatory mounted a wide astrograph.",
+     "ja": "天文台は広視野の天体写真儀を設置した。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "astromancy",
+    "meaning": "星占い",
+    "parts": [
+     {
+      "t": "astro-",
+      "g": "星"
+     },
+     {
+      "t": "-mancy",
+      "g": "占い"
+     }
+    ],
+    "how": "「星による占い」→「星占い」",
+    "example": {
+     "en": "Astromancy was practiced in antiquity.",
+     "ja": "星占いは古代に行われていた。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "astroparticle",
+    "meaning": "宇宙素粒子",
+    "parts": [
+     {
+      "t": "astro-",
+      "g": "宇宙"
+     },
+     {
+      "t": "particle",
+      "g": "粒子"
+     }
+    ],
+    "how": "「宇宙の粒子」→「宇宙素粒子」",
+    "example": {
+     "en": "Detectors record high-energy astroparticles.",
+     "ja": "検出器は高エネルギーの宇宙素粒子を記録する。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "astrobotany",
+    "meaning": "宇宙植物学",
+    "parts": [
+     {
+      "t": "astro-",
+      "g": "宇宙"
+     },
+     {
+      "t": "botany",
+      "g": "植物学"
+     }
+    ],
+    "how": "「宇宙の植物学」→「宇宙植物学」",
+    "example": {
+     "en": "Astrobotany tests crop growth in orbit.",
+     "ja": "宇宙植物学は軌道上での作物生育を検証する。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "astrometeorology",
+    "meaning": "天体気象学",
+    "parts": [
+     {
+      "t": "astro-",
+      "g": "星・天体"
+     },
+     {
+      "t": "meteorology",
+      "g": "気象学"
+     }
+    ],
+    "how": "「天体と気象の学」→「天体気象学」",
+    "example": {
+     "en": "Early almanacs mixed astrometeorology with lore.",
+     "ja": "初期の暦は天体気象学と伝承を混ぜていた。"
+    },
+    "note": "占星術的な天気予報の古い学問（現代の気象学ではない）。抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "astroid",
+    "meaning": "星芒形（アステロイド）",
+    "parts": [
+     {
+      "t": "astr-",
+      "g": "星"
+     },
+     {
+      "t": "-oid",
+      "g": "〜に似たもの・形"
+     }
+    ],
+    "how": "「星形の曲線」→「星芒形」",
+    "example": {
+     "en": "An astroid has four cusps.",
+     "ja": "アステロイドは4つの尖点を持つ。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "astrodome",
+    "meaning": "アストロドーム（天測ドーム）",
+    "parts": [
+     {
+      "t": "astro-",
+      "g": "星"
+     },
+     {
+      "t": "dome",
+      "g": "ドーム"
+     }
+    ],
+    "how": "「天測用のドーム」→「アストロドーム」",
+    "example": {
+     "en": "The navigator looked through the astrodome.",
+     "ja": "航法士はアストロドーム越しに観測した。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   }
+  ]
+ },
+ {
+  "prefix": "back",
+  "video": [
+   {
+    "word": "backlash",
+    "meaning": "強い反発",
+    "parts": [
+     {
+      "t": "back-",
+      "g": "後ろへ・逆に"
+     },
+     {
+      "t": "lash",
+      "g": "むち打つこと"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "The price hike triggered a public backlash.",
+     "ja": "値上げは世論の強い反発を招いた。"
+    },
+    "note": "土着の接頭辞のため部品の和ではない意味を持つ（howはnull）",
+    "grades": [
+     "g1"
+    ],
+    "videoGrades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "backfire",
+    "meaning": "裏目に出る",
+    "parts": [
+     {
+      "t": "back-",
+      "g": "後ろへ・逆に"
+     },
+     {
+      "t": "fire",
+      "g": "発火・射撃"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "The bluff backfired during negotiations.",
+     "ja": "交渉中にそのハッタリは裏目に出た。"
+    },
+    "note": "土着の接頭辞のため部品の和ではない意味を持つ（howはnull）",
+    "grades": [
+     "g1"
+    ],
+    "videoGrades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "backtrack",
+    "meaning": "方針を撤回する",
+    "parts": [
+     {
+      "t": "back-",
+      "g": "後ろへ・逆に"
+     },
+     {
+      "t": "track",
+      "g": "足跡・進路"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "Officials had to backtrack on the new rule.",
+     "ja": "当局は新ルールについて方針を撤回せざるを得なかった。"
+    },
+    "note": "土着の接頭辞のため部品の和ではない意味を持つ（howはnull）",
+    "grades": [
+     "g1"
+    ],
+    "videoGrades": [
+     "g1"
+    ]
+   }
+  ],
+  "added": [
+   {
+    "word": "background",
+    "meaning": "背景",
+    "parts": [
+     {
+      "t": "back-",
+      "g": "後ろへ"
+     },
+     {
+      "t": "ground",
+      "g": "地面"
+     }
+    ],
+    "how": "「後ろの地面」→「背景」",
+    "example": {
+     "en": "Mountains rose in the background.",
+     "ja": "背景に山々がそびえていた。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "backdrop",
+    "meaning": "背景幕",
+    "parts": [
+     {
+      "t": "back-",
+      "g": "後ろへ"
+     },
+     {
+      "t": "drop",
+      "g": "垂れ幕"
+     }
+    ],
+    "how": "「後ろに垂らす幕」→「背景幕」",
+    "example": {
+     "en": "A painted backdrop framed the stage.",
+     "ja": "描かれた背景幕が舞台を縁取った。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "backdoor",
+    "meaning": "裏口",
+    "parts": [
+     {
+      "t": "back-",
+      "g": "後ろへ"
+     },
+     {
+      "t": "door",
+      "g": "扉"
+     }
+    ],
+    "how": "「後ろの扉」→「裏口」",
+    "example": {
+     "en": "Deliveries arrive through the backdoor.",
+     "ja": "搬入は裏口から行われる。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "backend",
+    "meaning": "バックエンド（裏方処理）",
+    "parts": [
+     {
+      "t": "back-",
+      "g": "後ろへ"
+     },
+     {
+      "t": "end",
+      "g": "末端"
+     }
+    ],
+    "how": "「後ろ側の工程」→「バックエンド」",
+    "example": {
+     "en": "Engineers upgraded the backend database.",
+     "ja": "技術者たちはバックエンドのDBを更新した。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "backlog",
+    "meaning": "未処理の滞留",
+    "parts": [
+     {
+      "t": "back-",
+      "g": "後ろへ"
+     },
+     {
+      "t": "log",
+      "g": "丸太"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "Support cleared the ticket backlog.",
+     "ja": "サポートチームは問い合わせの滞留を解消した。"
+    },
+    "note": "分解の橋渡しが不確か",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "backup",
+    "meaning": "予備・控え",
+    "parts": [
+     {
+      "t": "back-",
+      "g": "後ろへ"
+     },
+     {
+      "t": "up",
+      "g": "上へ"
+     }
+    ],
+    "how": "「後ろに控える支え」→「予備」",
+    "example": {
+     "en": "Save a backup copy in the cloud.",
+     "ja": "クラウドにバックアップを保存しよう。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "backwash",
+    "meaning": "逆流・引き波",
+    "parts": [
+     {
+      "t": "back-",
+      "g": "逆に"
+     },
+     {
+      "t": "wash",
+      "g": "洗う・波"
+     }
+    ],
+    "how": "「逆に押し寄せる波」→「引き波」",
+    "example": {
+     "en": "The ferry's backwash rocked the dock.",
+     "ja": "フェリーの引き波が桟橋を揺らした。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "backwater",
+    "meaning": "よどみ・取り残された地域",
+    "parts": [
+     {
+      "t": "back-",
+      "g": "後ろへ"
+     },
+     {
+      "t": "water",
+      "g": "水"
+     }
+    ],
+    "how": "「流れから外れた水」→「よどみ」",
+    "example": {
+     "en": "Boats moored in the quiet backwater.",
+     "ja": "ボートは静かなよどみに係留された。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "backwoods",
+    "meaning": "奥地・辺鄙な森林",
+    "parts": [
+     {
+      "t": "back-",
+      "g": "後ろへ"
+     },
+     {
+      "t": "woods",
+      "g": "森"
+     }
+    ],
+    "how": "「奥まった森」→「奥地」",
+    "example": {
+     "en": "The cabin sat deep in the backwoods.",
+     "ja": "山小屋は奥地の深い森にあった。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "backbite",
+    "meaning": "陰口を言う",
+    "parts": [
+     {
+      "t": "back-",
+      "g": "逆に"
+     },
+     {
+      "t": "bite",
+      "g": "かむ"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "Avoid colleagues who backbite.",
+     "ja": "陰口を言う同僚とは距離を置こう。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "backbench",
+    "meaning": "後列議席（平議員）",
+    "parts": [
+     {
+      "t": "back-",
+      "g": "後ろへ"
+     },
+     {
+      "t": "bench",
+      "g": "議席"
+     }
+    ],
+    "how": "「後ろの議席」→「後列議席」",
+    "example": {
+     "en": "Backbench lawmakers debated the bill.",
+     "ja": "平議員たちが法案を議論した。"
+    },
+    "note": "形容詞的に「平議員の」の意味でも用いる（Backbench lawmakers＝平議員たち）",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "backbreaker",
+    "meaning": "重労働",
+    "parts": [
+     {
+      "t": "back-",
+      "g": "背中"
+     },
+     {
+      "t": "breaker",
+      "g": "壊すもの"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "Harvesting by hand is backbreaker work.",
+     "ja": "手作業での収穫は腰を痛める重労働だ。"
+    },
+    "note": "back は「背中」の意味で、back-「後ろへ」とは別の語義",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "backdate",
+    "meaning": "日付をさかのぼらせる",
+    "parts": [
+     {
+      "t": "back-",
+      "g": "逆に"
+     },
+     {
+      "t": "date",
+      "g": "日付"
+     }
+    ],
+    "how": "「日付を後ろへずらす」→「さかのぼらせる」",
+    "example": {
+     "en": "Never backdate an official invoice.",
+     "ja": "公式の請求書の日付をさかのぼらせてはいけない。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "backflip",
+    "meaning": "後方宙返り",
+    "parts": [
+     {
+      "t": "back-",
+      "g": "後ろへ"
+     },
+     {
+      "t": "flip",
+      "g": "宙返り"
+     }
+    ],
+    "how": "「後ろへの宙返り」→「後方宙返り」",
+    "example": {
+     "en": "The gymnast nailed a backflip.",
+     "ja": "体操選手は後方宙返りを決めた。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "backhand",
+    "meaning": "バックハンド",
+    "parts": [
+     {
+      "t": "back-",
+      "g": "逆に"
+     },
+     {
+      "t": "hand",
+      "g": "手"
+     }
+    ],
+    "how": "「手の甲側を前にした打ち方」→「バックハンド」",
+    "example": {
+     "en": "She returned the ball with a backhand.",
+     "ja": "彼女はバックハンドで球を返した。"
+    },
+    "note": "back は「手の甲（手の裏側）」の意味で、back-「後ろへ」とは別の語義",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "backlist",
+    "meaning": "既刊目録",
+    "parts": [
+     {
+      "t": "back-",
+      "g": "後ろへ"
+     },
+     {
+      "t": "list",
+      "g": "一覧"
+     }
+    ],
+    "how": "「過去の一覧」→「既刊目録」",
+    "example": {
+     "en": "The publisher digitized its backlist.",
+     "ja": "出版社は既刊目録を電子化した。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "backpedal",
+    "meaning": "前言を撤回する",
+    "parts": [
+     {
+      "t": "back-",
+      "g": "逆に"
+     },
+     {
+      "t": "pedal",
+      "g": "ペダル"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "He backpedaled after the interview.",
+     "ja": "インタビュー後、彼は前言を撤回した。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "backroom",
+    "meaning": "密室の・舞台裏の",
+    "parts": [
+     {
+      "t": "back-",
+      "g": "後ろへ"
+     },
+     {
+      "t": "room",
+      "g": "部屋"
+     }
+    ],
+    "how": "「奥の部屋」→「密室・舞台裏」",
+    "example": {
+     "en": "Backroom deals rarely last.",
+     "ja": "密室での取引は長続きしにくい。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "backseat",
+    "meaning": "後部座席",
+    "parts": [
+     {
+      "t": "back-",
+      "g": "後ろへ"
+     },
+     {
+      "t": "seat",
+      "g": "座席"
+     }
+    ],
+    "how": "「後ろの座席」→「後部座席」",
+    "example": {
+     "en": "The kids buckled up in the backseat.",
+     "ja": "子どもたちは後部座席でシートベルトを締めた。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   }
+  ]
+ },
+ {
+  "prefix": "belli",
+  "video": [
+   {
+    "word": "belligerent",
+    "meaning": "好戦的な",
+    "parts": [
+     {
+      "t": "belli-",
+      "g": "戦争"
+     },
+     {
+      "t": "-gerent",
+      "g": "運ぶ・遂行する"
+     }
+    ],
+    "how": "「戦争を仕掛ける」→「好戦的な」",
+    "example": {
+     "en": "The belligerent tone escalated the debate.",
+     "ja": "その好戦的な口調が議論をエスカレートさせた。"
+    },
+    "note": "英検1級の過去問頻出語",
+    "grades": [
+     "g1"
+    ],
+    "videoGrades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "bellicose",
+    "meaning": "好戦的な・けんか腰の",
+    "parts": [
+     {
+      "t": "belli-",
+      "g": "戦争"
+     },
+     {
+      "t": "-cose",
+      "g": "〜に満ちた"
+     }
+    ],
+    "how": "「戦争に満ちた」→「けんか腰の」",
+    "example": {
+     "en": "His bellicose speech alarmed neighboring states.",
+     "ja": "彼のけんか腰の演説は近隣諸国を警戒させた。"
+    },
+    "note": "belligerent と意味が近いが、こちらは「態度・発言がけんか腰である」ニュアンスで用いる",
+    "grades": [
+     "g1"
+    ],
+    "videoGrades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "belligerence",
+    "meaning": "好戦性",
+    "parts": [
+     {
+      "t": "belli-",
+      "g": "戦争"
+     },
+     {
+      "t": "-gerence",
+      "g": "遂行すること"
+     }
+    ],
+    "how": "「戦争を仕掛ける性質」→「好戦性」",
+    "example": {
+     "en": "The mediator criticized their open belligerence.",
+     "ja": "仲介者は彼らの露骨な好戦性を批判した。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ],
+    "videoGrades": [
+     "g1"
+    ]
+   }
+  ],
+  "added": [
+   {
+    "word": "rebel",
+    "meaning": "反逆者・反乱を起こす",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "再び・逆らって"
+     },
+     {
+      "t": "bel-",
+      "g": "戦争"
+     }
+    ],
+    "how": "「再び戦う」→「反乱を起こす」",
+    "example": {
+     "en": "The rebel forces surrounded the capital.",
+     "ja": "反乱軍が首都を包囲した。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "rebellion",
+    "meaning": "反乱",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "逆らって"
+     },
+     {
+      "t": "bell-",
+      "g": "戦争"
+     },
+     {
+      "t": "-ion",
+      "g": "こと"
+     }
+    ],
+    "how": "「逆らって戦うこと」→「反乱」",
+    "example": {
+     "en": "The army crushed the rebellion swiftly.",
+     "ja": "軍はその反乱を迅速に鎮圧した。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "rebellious",
+    "meaning": "反抗的な",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "逆らって"
+     },
+     {
+      "t": "bell-",
+      "g": "戦争"
+     },
+     {
+      "t": "-ious",
+      "g": "〜の性質の"
+     }
+    ],
+    "how": "「逆らって戦う性質の」→「反抗的な」",
+    "example": {
+     "en": "He went through a rebellious phase in high school.",
+     "ja": "彼は高校時代に反抗期を経験した。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "antebellum",
+    "meaning": "戦前の",
+    "parts": [
+     {
+      "t": "ante-",
+      "g": "前の"
+     },
+     {
+      "t": "bellum",
+      "g": "戦争"
+     }
+    ],
+    "how": "「戦争の前の」→「戦前の」",
+    "example": {
+     "en": "The town preserved its antebellum mansions.",
+     "ja": "その町は戦前の邸宅を保存していた。"
+    },
+    "note": "主に南北戦争前の米国史で用いられる",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "postbellum",
+    "meaning": "戦後の",
+    "parts": [
+     {
+      "t": "post-",
+      "g": "後の"
+     },
+     {
+      "t": "bellum",
+      "g": "戦争"
+     }
+    ],
+    "how": "「戦争の後の」→「戦後の」",
+    "example": {
+     "en": "Postbellum reforms reshaped the region.",
+     "ja": "戦後の改革がその地域を作り変えた。"
+    },
+    "note": "主に南北戦争後の米国史で用いられる。抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "bellicosity",
+    "meaning": "好戦的な態度",
+    "parts": [
+     {
+      "t": "belli-",
+      "g": "戦争"
+     },
+     {
+      "t": "-cosity",
+      "g": "〜であること"
+     }
+    ],
+    "how": "「戦争に満ちた性質」→「好戦的な態度」",
+    "example": {
+     "en": "His bellicosity ended the peace talks.",
+     "ja": "彼の好戦的な態度が和平交渉を終わらせた。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "belligerently",
+    "meaning": "好戦的に",
+    "parts": [
+     {
+      "t": "belli-",
+      "g": "戦争"
+     },
+     {
+      "t": "-gerently",
+      "g": "遂行するように"
+     }
+    ],
+    "how": "「戦争を仕掛けるように」→「好戦的に」",
+    "example": {
+     "en": "He answered the question belligerently.",
+     "ja": "彼はその質問に好戦的に答えた。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "bellicosely",
+    "meaning": "けんか腰に",
+    "parts": [
+     {
+      "t": "belli-",
+      "g": "戦争"
+     },
+     {
+      "t": "-cosely",
+      "g": "〜のように"
+     }
+    ],
+    "how": "「戦争に満ちた様子で」→「けんか腰に」",
+    "example": {
+     "en": "The crowd shouted bellicosely at the gates.",
+     "ja": "群衆は門に向かってけんか腰に叫んだ。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "bellipotent",
+    "meaning": "戦争に強い・武力のある",
+    "parts": [
+     {
+      "t": "belli-",
+      "g": "戦争"
+     },
+     {
+      "t": "-potent",
+      "g": "力のある"
+     }
+    ],
+    "how": "「戦争で力のある」→「武力のある」",
+    "example": {
+     "en": "The empire was once a bellipotent state.",
+     "ja": "その帝国はかつて強力な武力国家だった。"
+    },
+    "note": "まれな語",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "debellate",
+    "meaning": "征服する・鎮圧する",
+    "parts": [
+     {
+      "t": "de-",
+      "g": "完全に"
+     },
+     {
+      "t": "bell-",
+      "g": "戦争"
+     },
+     {
+      "t": "-ate",
+      "g": "〜にする"
+     }
+    ],
+    "how": "「戦い抜いて終わらせる」→「征服する」",
+    "example": {
+     "en": "The legion sought to debellate the frontier.",
+     "ja": "軍団は辺境を鎮圧しようとした。"
+    },
+    "note": "文語・古語寄り",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "imbellic",
+    "meaning": "好戦的でない・平和的な",
+    "parts": [
+     {
+      "t": "im-",
+      "g": "否定"
+     },
+     {
+      "t": "bell-",
+      "g": "戦争"
+     },
+     {
+      "t": "-ic",
+      "g": "〜の"
+     }
+    ],
+    "how": "「戦わない性質の」→「平和的な」",
+    "example": {
+     "en": "The treaty fostered an imbellic mood.",
+     "ja": "その条約は平和的な空気を育んだ。"
+    },
+    "note": "古語・まれな語",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "unrebellious",
+    "meaning": "反抗しない・従順な",
+    "parts": [
+     {
+      "t": "un-",
+      "g": "否定"
+     },
+     {
+      "t": "rebellious",
+      "g": "反抗的な"
+     }
+    ],
+    "how": "「反抗しない」→「従順な」",
+    "example": {
+     "en": "The unrebellious town accepted the decree.",
+     "ja": "従順な町はその布告を受け入れた。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "subrebellion",
+    "meaning": "小規模な反乱",
+    "parts": [
+     {
+      "t": "sub-",
+      "g": "下位の"
+     },
+     {
+      "t": "rebellion",
+      "g": "反乱"
+     }
+    ],
+    "how": "「下位の反乱」→「小規模な反乱」",
+    "example": {
+     "en": "The governor noted a brief subrebellion.",
+     "ja": "総督は小規模な反乱を報告した。"
+    },
+    "note": "まれな語",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "nonbelligerent",
+    "meaning": "非交戦国の・非好戦的な",
+    "parts": [
+     {
+      "t": "non-",
+      "g": "非"
+     },
+     {
+      "t": "belli-",
+      "g": "戦争"
+     },
+     {
+      "t": "-gerent",
+      "g": "遂行する"
+     }
+    ],
+    "how": "「戦争をしない」→「非交戦の」",
+    "example": {
+     "en": "Nonbelligerent nations offered mediation.",
+     "ja": "非交戦国が仲介を申し出た。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "cobelligerent",
+    "meaning": "共同交戦国",
+    "parts": [
+     {
+      "t": "co-",
+      "g": "共に"
+     },
+     {
+      "t": "belli-",
+      "g": "戦争"
+     },
+     {
+      "t": "-gerent",
+      "g": "遂行する"
+     }
+    ],
+    "how": "「共に戦争する」→「共同交戦国」",
+    "example": {
+     "en": "The two fleets operated as cobelligerents.",
+     "ja": "二つの艦隊は共同交戦国として行動した。"
+    },
+    "note": "形容詞としても用いる。抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "belligerency",
+    "meaning": "交戦状態",
+    "parts": [
+     {
+      "t": "belli-",
+      "g": "戦争"
+     },
+     {
+      "t": "-gerency",
+      "g": "状態"
+     }
+    ],
+    "how": "「戦争を遂行する状態」→「交戦状態」",
+    "example": {
+     "en": "International law defines formal belligerency.",
+     "ja": "国際法は正式な交戦状態を定義する。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "bellicist",
+    "meaning": "主戦論者",
+    "parts": [
+     {
+      "t": "bell-",
+      "g": "戦争"
+     },
+     {
+      "t": "-icist",
+      "g": "主義者"
+     }
+    ],
+    "how": "「戦争を主張する人」→「主戦論者」",
+    "example": {
+     "en": "A bellicist faction pushed for intervention.",
+     "ja": "主戦論者の一派が介入を主張した。"
+    },
+    "note": "まれな語。抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ]
+   }
+  ]
+ },
+ {
+  "prefix": "crypto",
+  "video": [
+   {
+    "word": "cryptography",
+    "meaning": "暗号学",
+    "parts": [
+     {
+      "t": "crypto-",
+      "g": "隠れた・秘密の"
+     },
+     {
+      "t": "-graphy",
+      "g": "書くこと・学"
+     }
+    ],
+    "how": "「秘密に書く技術」→「暗号学」",
+    "example": {
+     "en": "Modern banking relies heavily on cryptography.",
+     "ja": "現代の銀行業務は暗号学に大きく依存している。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ],
+    "videoGrades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "cryptic",
+    "meaning": "謎めいた",
+    "parts": [
+     {
+      "t": "crypt-",
+      "g": "隠れた"
+     },
+     {
+      "t": "-ic",
+      "g": "〜の"
+     }
+    ],
+    "how": "「隠された性質の」→「謎めいた」",
+    "example": {
+     "en": "She left a cryptic note on the desk.",
+     "ja": "彼女は机の上に謎めいたメモを残した。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ],
+    "videoGrades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "cryptocurrency",
+    "meaning": "暗号通貨",
+    "parts": [
+     {
+      "t": "crypto-",
+      "g": "暗号の・秘密の"
+     },
+     {
+      "t": "currency",
+      "g": "通貨"
+     }
+    ],
+    "how": "「暗号技術による通貨」→「暗号通貨」",
+    "example": {
+     "en": "Regulators drafted new rules for cryptocurrency.",
+     "ja": "規制当局は暗号通貨の新ルールを起草した。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ],
+    "videoGrades": [
+     "g1"
+    ]
+   }
+  ],
+  "added": [
+   {
+    "word": "crypt",
+    "meaning": "地下納骨堂",
+    "parts": [
+     {
+      "t": "crypt",
+      "g": "隠された場所"
+     }
+    ],
+    "how": "「隠された場所」→「地下納骨堂」",
+    "example": {
+     "en": "Visitors descended into the stone crypt.",
+     "ja": "訪問者は石造りの地下納骨堂へ降りた。"
+    },
+    "note": "crypt- 語根そのものの単語",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "cryptogram",
+    "meaning": "暗号文",
+    "parts": [
+     {
+      "t": "crypto-",
+      "g": "秘密の"
+     },
+     {
+      "t": "-gram",
+      "g": "文字・記録"
+     }
+    ],
+    "how": "「秘密の文字」→「暗号文」",
+    "example": {
+     "en": "The detective solved the short cryptogram.",
+     "ja": "探偵はその短い暗号文を解読した。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "cryptographer",
+    "meaning": "暗号学者",
+    "parts": [
+     {
+      "t": "crypto-",
+      "g": "秘密の"
+     },
+     {
+      "t": "-grapher",
+      "g": "書く人・学者"
+     }
+    ],
+    "how": "「暗号を扱う人」→「暗号学者」",
+    "example": {
+     "en": "A cryptographer reviewed the cipher.",
+     "ja": "暗号学者がその暗号方式を検証した。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "cryptanalysis",
+    "meaning": "暗号解読",
+    "parts": [
+     {
+      "t": "crypt-",
+      "g": "秘密の"
+     },
+     {
+      "t": "analysis",
+      "g": "分析"
+     }
+    ],
+    "how": "「暗号の分析」→「暗号解読」",
+    "example": {
+     "en": "Cryptanalysis revealed the hidden message.",
+     "ja": "暗号解読によって隠されたメッセージが判明した。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "cryptozoology",
+    "meaning": "未確認動物学",
+    "parts": [
+     {
+      "t": "crypto-",
+      "g": "隠れた"
+     },
+     {
+      "t": "zoology",
+      "g": "動物学"
+     }
+    ],
+    "how": "「隠れた動物の学」→「未確認動物学」",
+    "example": {
+     "en": "Cryptozoology examines legends like Bigfoot.",
+     "ja": "未確認動物学はビッグフットのような伝承を調べる。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "cryptid",
+    "meaning": "未確認生物",
+    "parts": [
+     {
+      "t": "crypt-",
+      "g": "隠れた"
+     },
+     {
+      "t": "-id",
+      "g": "もの"
+     }
+    ],
+    "how": "「隠れた生物」→「未確認生物」",
+    "example": {
+     "en": "Tourists searched the lake for the cryptid.",
+     "ja": "観光客はその未確認生物を湖で探した。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "crypticness",
+    "meaning": "難解さ・謎めいていること",
+    "parts": [
+     {
+      "t": "crypt-",
+      "g": "隠れた"
+     },
+     {
+      "t": "-icness",
+      "g": "性質"
+     }
+    ],
+    "how": "「隠れている性質」→「謎めいていること」",
+    "example": {
+     "en": "The poem's crypticness puzzled readers.",
+     "ja": "その詩の難解さは読者を戸惑わせた。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "cryptically",
+    "meaning": "謎めいて・意味ありげに",
+    "parts": [
+     {
+      "t": "crypt-",
+      "g": "隠れた"
+     },
+     {
+      "t": "-ically",
+      "g": "〜のように"
+     }
+    ],
+    "how": "「隠すように」→「意味ありげに」",
+    "example": {
+     "en": "He smiled cryptically and left.",
+     "ja": "彼は意味ありげに微笑んで立ち去った。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "cryptograph",
+    "meaning": "暗号機",
+    "parts": [
+     {
+      "t": "crypto-",
+      "g": "秘密の"
+     },
+     {
+      "t": "-graph",
+      "g": "記録装置"
+     }
+    ],
+    "how": "「秘密を書く装置」→「暗号機」",
+    "example": {
+     "en": "The museum displayed a vintage cryptograph.",
+     "ja": "博物館は古い暗号機を展示していた。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "cryptographic",
+    "meaning": "暗号学的な",
+    "parts": [
+     {
+      "t": "crypto-",
+      "g": "秘密の"
+     },
+     {
+      "t": "-graphic",
+      "g": "記録の"
+     }
+    ],
+    "how": "「暗号の」→「暗号学的な」",
+    "example": {
+     "en": "The app uses cryptographic keys.",
+     "ja": "そのアプリは暗号鍵を使用している。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "cryptomnesia",
+    "meaning": "潜在記憶の再出現",
+    "parts": [
+     {
+      "t": "crypto-",
+      "g": "隠れた"
+     },
+     {
+      "t": "-mnesia",
+      "g": "記憶"
+     }
+    ],
+    "how": "「隠れた記憶」→「潜在記憶の再出現」",
+    "example": {
+     "en": "Cryptomnesia can mimic original inspiration.",
+     "ja": "潜在記憶は独創的な着想のように感じられることがある。"
+    },
+    "note": "忘れていた記憶が自分の独創として再出現すること（無意識の剽窃）。抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "cryptogenic",
+    "meaning": "原因不明の",
+    "parts": [
+     {
+      "t": "crypto-",
+      "g": "隠れた"
+     },
+     {
+      "t": "-genic",
+      "g": "生じる"
+     }
+    ],
+    "how": "「発生源が隠れた」→「原因不明の」",
+    "example": {
+     "en": "Doctors investigated the cryptogenic fever.",
+     "ja": "医師たちは原因不明の発熱を調べた。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "cryptonym",
+    "meaning": "暗号名・コードネーム",
+    "parts": [
+     {
+      "t": "crypt-",
+      "g": "秘密の"
+     },
+     {
+      "t": "-onym",
+      "g": "名前"
+     }
+    ],
+    "how": "「秘密の名前」→「コードネーム」",
+    "example": {
+     "en": "Agents communicated using cryptonyms.",
+     "ja": "工作員たちはコードネームで連絡し合った。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "cryptoporticus",
+    "meaning": "半地下回廊",
+    "parts": [
+     {
+      "t": "crypto-",
+      "g": "隠れた"
+     },
+     {
+      "t": "porticus",
+      "g": "柱廊"
+     }
+    ],
+    "how": "「隠れた柱廊」→「半地下回廊」",
+    "example": {
+     "en": "Roman villas often included a cryptoporticus.",
+     "ja": "ローマの別荘には半地下回廊がよく備わっていた。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "cryptophyte",
+    "meaning": "隠芽植物",
+    "parts": [
+     {
+      "t": "crypto-",
+      "g": "隠れた"
+     },
+     {
+      "t": "-phyte",
+      "g": "植物"
+     }
+    ],
+    "how": "「芽を隠す植物」→「隠芽植物」",
+    "example": {
+     "en": "A cryptophyte survives winter underground.",
+     "ja": "隠芽植物は地中で冬を越す。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "cryptobiosis",
+    "meaning": "クリプトビオシス（休眠状態）",
+    "parts": [
+     {
+      "t": "crypto-",
+      "g": "隠れた"
+     },
+     {
+      "t": "biosis",
+      "g": "生命活動"
+     }
+    ],
+    "how": "「生命活動が隠れた状態」→「休眠状態」",
+    "example": {
+     "en": "Tardigrades endure drought through cryptobiosis.",
+     "ja": "クマムシはクリプトビオシスで乾燥に耐える。"
+    },
+    "note": "専門用語寄り",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "cryptochannel",
+    "meaning": "暗号通信システム",
+    "parts": [
+     {
+      "t": "crypto-",
+      "g": "暗号の"
+     },
+     {
+      "t": "channel",
+      "g": "通信路"
+     }
+    ],
+    "how": "「暗号化された通信システム」→「暗号通信システム」",
+    "example": {
+     "en": "Data traveled over a secure cryptochannel.",
+     "ja": "データは安全な暗号通信システムを通って送られた。"
+    },
+    "note": "通信用語集の意味では、単なる通信路ではなく暗号通信のシステム全体を指す",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "cryptosystem",
+    "meaning": "暗号方式・暗号系",
+    "parts": [
+     {
+      "t": "crypto-",
+      "g": "暗号の"
+     },
+     {
+      "t": "system",
+      "g": "体系"
+     }
+    ],
+    "how": "「暗号の体系」→「暗号方式」",
+    "example": {
+     "en": "Engineers audited the public-key cryptosystem.",
+     "ja": "技術者たちは公開鍵暗号方式を監査した。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "cryptoviral",
+    "meaning": "暗号ウイルス性の",
+    "parts": [
+     {
+      "t": "crypto-",
+      "g": "暗号の"
+     },
+     {
+      "t": "viral",
+      "g": "ウイルスの"
+     }
+    ],
+    "how": "「暗号を使うウイルスの」→「暗号ウイルス性の」",
+    "example": {
+     "en": "The lab studied a cryptoviral threat.",
+     "ja": "研究室は暗号ウイルス性の脅威を調査した。"
+    },
+    "note": "技術用語・まれな語（cryptoviral extortion の文脈）。抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "encrypt",
+    "meaning": "暗号化する",
+    "parts": [
+     {
+      "t": "en-",
+      "g": "〜にする"
+     },
+     {
+      "t": "crypt",
+      "g": "隠す・暗号"
+     }
+    ],
+    "how": "「隠れた形にする」→「暗号化する」",
+    "example": {
+     "en": "Always encrypt sensitive email attachments.",
+     "ja": "機密のメール添付ファイルは必ず暗号化しよう。"
+    },
+    "note": "形成する接頭辞は en- で、crypt- は「隠す」の語根（crypto- 族として収録）",
+    "grades": [
+     "g1"
+    ]
+   }
+  ]
+ },
+ {
+  "prefix": "demo",
+  "video": [
+   {
+    "word": "demography",
+    "meaning": "人口統計学",
+    "parts": [
+     {
+      "t": "demo-",
+      "g": "民衆・人口"
+     },
+     {
+      "t": "-graphy",
+      "g": "記述・学"
+     }
+    ],
+    "how": "「民衆（人口）を記述する学問」→「人口統計学」",
+    "example": {
+     "en": "Demography helps governments plan future housing needs.",
+     "ja": "人口統計学は政府が将来の住宅需要を計画するのに役立つ。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ],
+    "videoGrades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "demagogue",
+    "meaning": "扇動政治家",
+    "parts": [
+     {
+      "t": "dem-",
+      "g": "民衆"
+     },
+     {
+      "t": "-agogue",
+      "g": "導く人"
+     }
+    ],
+    "how": "「民衆を（感情的に）導く人」→「扇動政治家」",
+    "example": {
+     "en": "The demagogue appealed to voters' fears rather than facts.",
+     "ja": "その扇動政治家は事実よりも有権者の恐怖に訴えた。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ],
+    "videoGrades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "democratization",
+    "meaning": "民主化",
+    "parts": [
+     {
+      "t": "demo-",
+      "g": "民衆"
+     },
+     {
+      "t": "-crat",
+      "g": "支配・権力"
+     },
+     {
+      "t": "-ization",
+      "g": "〜化"
+     }
+    ],
+    "how": "「民衆が権力を持つ状態にすること」→「民主化」",
+    "example": {
+     "en": "The internet accelerated the democratization of information.",
+     "ja": "インターネットは情報の民主化を加速させた。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ],
+    "videoGrades": [
+     "g1"
+    ]
+   }
+  ],
+  "added": [
+   {
+    "word": "democrat",
+    "meaning": "民主主義者",
+    "parts": [
+     {
+      "t": "demo-",
+      "g": "民衆"
+     },
+     {
+      "t": "-crat",
+      "g": "支配する人"
+     }
+    ],
+    "how": "「民衆の支配を支持する人」→「民主主義者」",
+    "example": {
+     "en": "He remained a staunch democrat throughout his career.",
+     "ja": "彼は生涯を通じて揺るぎない民主主義者であり続けた。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "democratic",
+    "meaning": "民主的な",
+    "parts": [
+     {
+      "t": "demo-",
+      "g": "民衆"
+     },
+     {
+      "t": "-cratic",
+      "g": "支配の"
+     }
+    ],
+    "how": "「民衆の支配に基づく」→「民主的な」",
+    "example": {
+     "en": "The team made the decision through a democratic vote.",
+     "ja": "チームは民主的な投票によって決定を下した。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "democratize",
+    "meaning": "民主化する",
+    "parts": [
+     {
+      "t": "demo-",
+      "g": "民衆"
+     },
+     {
+      "t": "-crat",
+      "g": "支配"
+     },
+     {
+      "t": "-ize",
+      "g": "〜にする"
+     }
+    ],
+    "how": "「民衆に開かれたものにする」→「民主化する」",
+    "example": {
+     "en": "Low-cost tools helped democratize video editing.",
+     "ja": "低価格なツールが動画編集の民主化を後押しした。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "demographic",
+    "meaning": "人口統計学上の",
+    "parts": [
+     {
+      "t": "demo-",
+      "g": "民衆・人口"
+     },
+     {
+      "t": "-graphic",
+      "g": "記述の"
+     }
+    ],
+    "how": "「人口を記述した」→「人口統計学上の」",
+    "example": {
+     "en": "The company targeted a younger demographic.",
+     "ja": "その企業はより若い年齢層を標的にした。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "demographer",
+    "meaning": "人口統計学者",
+    "parts": [
+     {
+      "t": "demo-",
+      "g": "民衆・人口"
+     },
+     {
+      "t": "-grapher",
+      "g": "記述する人"
+     }
+    ],
+    "how": "「人口を記述・研究する人」→「人口統計学者」",
+    "example": {
+     "en": "The demographer predicted a sharp drop in birthrates.",
+     "ja": "その人口統計学者は出生率の急激な低下を予測した。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "demagoguery",
+    "meaning": "扇動政治",
+    "parts": [
+     {
+      "t": "dem-",
+      "g": "民衆"
+     },
+     {
+      "t": "-agoguery",
+      "g": "扇動すること"
+     }
+    ],
+    "how": "「民衆を扇動すること」→「扇動政治」",
+    "example": {
+     "en": "Critics accused the speaker of cheap demagoguery.",
+     "ja": "批評家たちはその弁士を安っぽい扇動政治だと非難した。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "demagogic",
+    "meaning": "扇動的な",
+    "parts": [
+     {
+      "t": "dem-",
+      "g": "民衆"
+     },
+     {
+      "t": "-agogic",
+      "g": "導く・扇動する"
+     }
+    ],
+    "how": "「民衆を扇動する性質の」→「扇動的な」",
+    "example": {
+     "en": "The pamphlet relied on demagogic slogans.",
+     "ja": "そのパンフレットは扇動的なスローガンに頼っていた。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "endemic",
+    "meaning": "風土病の・その土地特有の",
+    "parts": [
+     {
+      "t": "en-",
+      "g": "〜の中に"
+     },
+     {
+      "t": "dem-",
+      "g": "民衆"
+     },
+     {
+      "t": "-ic",
+      "g": "〜の"
+     }
+    ],
+    "how": "「ある民衆の中に常にある」→「その土地特有の」",
+    "example": {
+     "en": "This species of frog is endemic to the island.",
+     "ja": "この種のカエルはその島の固有種である。"
+    },
+    "note": "dem- は語中の語根で、接頭辞 demo- ではない",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "syndemic",
+    "meaning": "シンデミック（複数の病の相乗流行）",
+    "parts": [
+     {
+      "t": "syn-",
+      "g": "共に"
+     },
+     {
+      "t": "dem-",
+      "g": "民衆"
+     },
+     {
+      "t": "-ic",
+      "g": "〜の"
+     }
+    ],
+    "how": "「民衆の間で共に広がる流行」→「相乗流行」",
+    "example": {
+     "en": "Researchers described the crisis as a syndemic.",
+     "ja": "研究者たちはその危機をシンデミックと呼んだ。"
+    },
+    "note": "dem- は語中の語根（syn-＋dem-＋-ic）。synergy＋epidemic の造語。抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "demotic",
+    "meaning": "庶民の・民衆語の",
+    "parts": [
+     {
+      "t": "demo-",
+      "g": "民衆"
+     },
+     {
+      "t": "-tic",
+      "g": "〜の"
+     }
+    ],
+    "how": "「民衆に関する」→「庶民の」",
+    "example": {
+     "en": "The novel captures the rhythm of demotic speech.",
+     "ja": "その小説は庶民の話し言葉のリズムを捉えている。"
+    },
+    "note": "o 脱落形（demo-＋-tic）。抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "demophile",
+    "meaning": "民衆愛好者・庶民びいきの人",
+    "parts": [
+     {
+      "t": "demo-",
+      "g": "民衆"
+     },
+     {
+      "t": "-phile",
+      "g": "愛する人"
+     }
+    ],
+    "how": "「民衆を愛する人」→「民衆愛好者」",
+    "example": {
+     "en": "He portrayed himself as a lifelong demophile.",
+     "ja": "彼は自らを生粋の庶民派として描いた。"
+    },
+    "note": "まれな語",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "demophobia",
+    "meaning": "群衆恐怖症",
+    "parts": [
+     {
+      "t": "demo-",
+      "g": "民衆・群衆"
+     },
+     {
+      "t": "-phobia",
+      "g": "恐怖症"
+     }
+    ],
+    "how": "「群衆に対する恐怖」→「群衆恐怖症」",
+    "example": {
+     "en": "Severe demophobia made crowded trains unbearable.",
+     "ja": "重度の群衆恐怖症のため、満員電車に耐えられなかった。"
+    },
+    "note": "",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "demometry",
+    "meaning": "人口測定・人口統計解析",
+    "parts": [
+     {
+      "t": "demo-",
+      "g": "人口"
+     },
+     {
+      "t": "-metry",
+      "g": "測定"
+     }
+    ],
+    "how": "「人口を測定すること」→「人口測定」",
+    "example": {
+     "en": "The institute specializes in historical demometry.",
+     "ja": "その研究所は歴史的人口測定を専門としている。"
+    },
+    "note": "専門用語寄り。抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "democratically",
+    "meaning": "民主的に",
+    "parts": [
+     {
+      "t": "demo-",
+      "g": "民衆"
+     },
+     {
+      "t": "-cratically",
+      "g": "支配のように"
+     }
+    ],
+    "how": "「民主主義のやり方で」→「民主的に」",
+    "example": {
+     "en": "The committee elects its chair democratically.",
+     "ja": "委員会は議長を民主的に選出する。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ]
+   },
+   {
+    "word": "demagogism",
+    "meaning": "扇動主義",
+    "parts": [
+     {
+      "t": "dem-",
+      "g": "民衆"
+     },
+     {
+      "t": "-agogism",
+      "g": "扇動の主義"
+     }
+    ],
+    "how": "「民衆を扇動するやり方」→「扇動主義」",
+    "example": {
+     "en": "Historians warned against the rise of demagogism.",
+     "ja": "歴史家たちは扇動主義の台頭に警鐘を鳴らした。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "g1"
+    ]
+   }
+  ]
+ }
+]

@@ -1,6 +1,26 @@
 #!/usr/bin/env python3
 """Verify pictogram-vocab-app data.json.
 
+v1.17.0 (2026-12-26): 15 new 1級 prefix packs (Batch 7:
+astro/back/belli/crypto/demo/eco/electro/geo/hydro/ideo/ortho/paleo/
+patho/pyro/socio; 309 words: 45 video + 264 added).
+Total 152 packs (100 prefixes + 52 suffixes), 2925 words: 448 video +
+2477 added. gradeLabel now '英検3級・準2級・準2級プラス・2級・準1級・
+1級'. The 137 pre-existing packs are byte-identical to
+tools/data-v1.16.0.json. New in v1.17.0: the 15 g1 prefix packs
+appended to the prefixes array as their own chain (pre1-bio.next stays
+null); per-word corpus fields on the new words (same CEFR-J + NGSL
+join as v1.3.0); all video words are Gemini-selected and
+dictionary-verified only (grade re-check owed at video production).
+Six video words were dropped as data.json duplicates (asteroid /
+ecology / hydrology / idealism / pathology / sociology) and replaced
+by promotions from added (astronomy / eco-friendly / hydrogen / ideal /
+pathologist / sociologist — Batch 6 historian/geology precedent).
+paleontology / paleontologist / paleoceanography carry parts pale- +
+onto- / oceanography (paleo- would not assemble). Corpus coverage
+recomputed: CEFR 851 / NGSL 440 / both 414 / neither 2048
+(video 236 / 144 / 134 / 202).
+
 v1.16.0 (2026-12-25): comprehensive packs + per-word grade tags.
 Same-affix grade packs merged into ONE pack per affix:
   inter (g3, 23) + pre2-inter (pre2, 22) -> inter (33 words, 6 video)
@@ -391,6 +411,34 @@ RUN_PRE1_VIDEO = {
     'pre1-fore': ['foresee', 'foreshadow', 'forecast'],
     'pre1-bio': ['biodiversity', 'biodegradable', 'biomimicry'],
 }
+# --- v1.17.0: 1級 prefixes ---
+EXPECTED_COUNTS_G1 = {
+    'astro': 22, 'back': 22, 'belli': 20, 'crypto': 23, 'demo': 18,
+    'eco': 21, 'electro': 22, 'geo': 21, 'hydro': 20, 'ideo': 16,
+    'ortho': 22, 'paleo': 21, 'patho': 18, 'pyro': 21, 'socio': 22,
+}
+VIDEO_COUNTS_G1 = {k: 3 for k in EXPECTED_COUNTS_G1}
+G1_CHAIN = ['astro', 'back', 'belli', 'crypto', 'demo',
+            'eco', 'electro', 'geo', 'hydro', 'ideo',
+            'ortho', 'paleo', 'patho', 'pyro', 'socio']
+# --- v1.17.0: 1級 prefix video words (per tools/batch7-decisions.md) ---
+RUN_G1_VIDEO = {
+    'astro': ['astrophysics', 'astrobiology', 'astronomy'],
+    'back': ['backlash', 'backfire', 'backtrack'],
+    'belli': ['belligerent', 'bellicose', 'belligerence'],
+    'crypto': ['cryptography', 'cryptic', 'cryptocurrency'],
+    'demo': ['demography', 'demagogue', 'democratization'],
+    'eco': ['ecosystem', 'ecotourism', 'eco-friendly'],
+    'electro': ['electromagnetic', 'electrocute', 'electrolysis'],
+    'geo': ['geopolitics', 'geothermal', 'geocentric'],
+    'hydro': ['hydroelectric', 'hydraulic', 'hydrogen'],
+    'ideo': ['ideology', 'ideologue', 'ideal'],
+    'ortho': ['orthodox', 'orthography', 'orthodontics'],
+    'paleo': ['paleontology', 'paleolithic', 'paleozoic'],
+    'patho': ['pathogen', 'pathological', 'pathologist'],
+    'pyro': ['pyrotechnic', 'pyromaniac', 'pyrolysis'],
+    'socio': ['sociopath', 'socioeconomic', 'sociologist'],
+}
 # --- v1.12.0: Batch 6 suffix video words (per tools/batch6-decisions.md) ---
 RUN_B6_SUF_VIDEO = {
     'pre2plus-age': ['marriage', 'baggage', 'orphanage'],
@@ -732,16 +780,16 @@ def main():
     suffixes = DATA.get('suffixes', [])
     by_id = {p['id']: p for p in prefixes}
     by_id.update({p['id']: p for p in suffixes})
-    check(len(prefixes) == 85, f'prefix count == 85 (got {len(prefixes)})')
+    check(len(prefixes) == 100, f'prefix count == 100 (got {len(prefixes)})')
     check(len(suffixes) == 52, f'suffix count == 52 (got {len(suffixes)})')
     check(len(set(by_id)) == len(prefixes) + len(suffixes),
           'pack ids unique across prefixes + suffixes')
-    check(DATA.get('meta', {}).get('version') == '1.16.0',
-          f"meta.version == 1.16.0 (got {DATA.get('meta', {}).get('version')!r})")
+    check(DATA.get('meta', {}).get('version') == '1.17.0',
+          f"meta.version == 1.17.0 (got {DATA.get('meta', {}).get('version')!r})")
     check(not any('stars' in p for p in prefixes + suffixes),
           'no pack carries a stars field (v1.6.0 star removal)')
-    check(DATA.get('meta', {}).get('gradeLabel') == '英検3級・準2級・準2級プラス・2級・準1級',
-          f"meta.gradeLabel == 英検3級・準2級・準2級プラス・2級・準1級 (got {DATA.get('meta', {}).get('gradeLabel')!r})")
+    check(DATA.get('meta', {}).get('gradeLabel') == '英検3級・準2級・準2級プラス・2級・準1級・1級',
+          f"meta.gradeLabel == 英検3級・準2級・準2級プラス・2級・準1級・1級 (got {DATA.get('meta', {}).get('gradeLabel')!r})")
 
     # --- next chains ---
     def walk(start):
@@ -760,6 +808,7 @@ def main():
     check(walk('pre2plus-ab') == PRE2PLUS_CHAIN, 'pre2plus next chain == ab→…→photo')
     check(walk('grade2-in') == GRADE2_CHAIN, 'grade2 next chain == in→…→quadri')
     check(walk('pre1-ambi') == PRE1_CHAIN, 'pre1 next chain == ambi→…→bio')
+    check(walk('astro') == G1_CHAIN, 'g1 next chain == astro→…→socio')
     check(walk('suf-ful') == SUF_CHAIN,
           'suffix next chain == ful→less→er-or→ly→y→ish→en→ness→ment→ous→ive→ity→al→ic→ate→ify→ize→ance→ant→ery→hood→ship→age→arian→ary→dom→ee→eer→ian→ure→acy→ancy→esque→ism→ist→ology→ess→th→ile→some→ory→ese→ward→tion→able→ette→ics→let→like→ling→oid→wise')
     check(by_id['up']['next'] is None, '3級 chain end: up.next is null')
@@ -767,6 +816,7 @@ def main():
     check(by_id['pre2plus-photo']['next'] is None, 'pre2plus chain end: photo.next is null')
     check(by_id['grade2-quadri']['next'] is None, 'grade2 chain end: quadri.next is null')
     check(by_id['pre1-bio']['next'] is None, 'pre1 chain end: bio.next is null')
+    check(by_id['socio']['next'] is None, 'g1 chain end: socio.next is null')
     check(by_id['suf-ous']['next'] == 'suf-ive', 'suffix chain continues: ous.next == suf-ive')
     check(by_id['suf-ship']['next'] == 'pre2plus-age', 'suffix chain continues: ship.next == pre2plus-age')
     check(by_id['pre1-wise']['next'] is None, 'suffix chain end: wise.next is null')
@@ -991,6 +1041,30 @@ def main():
     check(total_pre1_video == 69,
           f'pre1 total video words == 69 (got {total_pre1_video})')
 
+    # --- 1級 structure (new in v1.17.0) ---
+    print('== 1級 structure ==')
+    total_g1 = 0
+    total_g1_video = 0
+    for pid in G1_CHAIN:
+        p = by_id[pid]
+        check(p.get('kind') == 'prefix',
+              f'{pid}: kind == prefix (got {p.get("kind")!r})')
+        check('stars' not in p,
+              f'{pid}: no stars field (v1.6.0 star removal)')
+        check(p.get('picto') == f'prefix-{pid}',
+              f'{pid}: picto == prefix-{pid} (got {p.get("picto")!r})')
+        check(picto_ok(p.get('picto', '')),
+              f'{pid}: prefix thumbnail prefix-{pid}.png exists')
+        check('examples' not in p, f'{pid}: prefix.examples removed')
+        n, v = structural_checks(p, EXPECTED_COUNTS_G1[pid],
+                                 VIDEO_COUNTS_G1[pid], 'g1',
+                                 expected_grade='g1')
+        total_g1 += n
+        total_g1_video += v
+    check(total_g1 == 309, f'g1 total words == 309 (got {total_g1})')
+    check(total_g1_video == 45,
+          f'g1 total video words == 45 (got {total_g1_video})')
+
     # --- 3級 suffix structure (new in v1.4.0) + 準2級 suffixes (v1.5.0) ---
     print('== suffix structure ==')
     total_suf = 0
@@ -1024,11 +1098,11 @@ def main():
     check(total_suf == 1108, f'suffix total words == 1108 (got {total_suf})')
     check(total_suf_video == 153,
           f'suffix total video words == 153 (got {total_suf_video})')
-    check(total_words + total_pre2 + total_pre2plus + total_grade2 + total_pre1 + total_suf == 2616,
-          f'grand total words == 2616 (got {total_words + total_pre2 + total_pre2plus + total_grade2 + total_pre1 + total_suf})')
-    check(total_video + total_pre2_video + total_pre2plus_video + total_grade2_video + total_pre1_video + total_suf_video == 403,
-          f'grand total video words == 403 '
-          f'(got {total_video + total_pre2_video + total_pre2plus_video + total_grade2_video + total_pre1_video + total_suf_video})')
+    check(total_words + total_pre2 + total_pre2plus + total_grade2 + total_pre1 + total_g1 + total_suf == 2925,
+          f'grand total words == 2925 (got {total_words + total_pre2 + total_pre2plus + total_grade2 + total_pre1 + total_g1 + total_suf})')
+    check(total_video + total_pre2_video + total_pre2plus_video + total_grade2_video + total_pre1_video + total_g1_video + total_suf_video == 448,
+          f'grand total video words == 448 '
+          f'(got {total_video + total_pre2_video + total_pre2plus_video + total_grade2_video + total_pre1_video + total_g1_video + total_suf_video})')
 
     # --- v1.3.0 corpus fields: types, CSV join, coverage, byte-identity ---
     print('== v1.3.0 corpus (CEFR-J + NGSL) ==')
@@ -1072,11 +1146,11 @@ def main():
         if w.get('video'):
             n_v_cefr += has_c; n_v_ngsl += has_n
             n_v_both += has_c and has_n; n_v_neither += not has_c and not has_n
-    check((n_cefr, n_ngsl, n_both, n_neither) == (840, 437, 411, 1750),
-          f'coverage all == CEFR 840 / NGSL 437 / both 411 / neither 1750 '
+    check((n_cefr, n_ngsl, n_both, n_neither) == (851, 440, 414, 2048),
+          f'coverage all == CEFR 851 / NGSL 440 / both 414 / neither 2048 '
           f'(got {n_cefr} / {n_ngsl} / {n_both} / {n_neither})')
-    check((n_v_cefr, n_v_ngsl, n_v_both, n_v_neither) == (232, 143, 133, 161),
-          f'coverage video == CEFR 232 / NGSL 143 / both 133 / neither 161 '
+    check((n_v_cefr, n_v_ngsl, n_v_both, n_v_neither) == (236, 144, 134, 202),
+          f'coverage video == CEFR 236 / NGSL 144 / both 134 / neither 202 '
           f'(got {n_v_cefr} / {n_v_ngsl} / {n_v_both} / {n_v_neither})')
     check(f'CEFR {n_cefr}語' in note and f'NGSL {n_ngsl}語' in note
           and f'両方 {n_both}語' in note and f'どちらもなし {n_neither}語' in note,
@@ -1182,10 +1256,29 @@ def main():
                 check(w.get('video') is True
                       if any(o.get('video') for o in olds) else 'video' not in w,
                       f'{merged_id}/{w["word"]}: video is the OR of the old entries')
-    # meta: version 1.16.0; source/verifyNote/corpusNote are the new
-    # v1.16.0 texts (corpusNote coverage numbers checked above).
-    check(DATA.get('meta', {}).get('version') == '1.16.0',
-          'meta.version == 1.16.0')
+    # v1.17.0: every v1.16.0 pack is byte-identical in the current
+    # data.json (the Batch 7 build touched only the 15 new packs +
+    # meta). Proves the 137 pre-existing packs were not modified.
+    ref116 = APP / 'tools' / 'data-v1.16.0.json'
+    if not ref116.exists():
+        check(False, 'v1.16.0 reference tools/data-v1.16.0.json missing')
+    else:
+        old116 = json.loads(ref116.read_text(encoding='utf-8'))
+        check(old116.get('meta', {}).get('version') == '1.16.0',
+              'reference data.json is v1.16.0')
+        old116_by_id = {p['id']: p for p in
+                        old116['prefixes'] + old116['suffixes']}
+        for pid, op in old116_by_id.items():
+            check(by_id.get(pid) == op,
+                  f'{pid}: byte-identical to v1.16.0')
+    # meta: version 1.17.0; source/verifyNote/corpusNote are the new
+    # v1.17.0 texts (corpusNote coverage numbers checked above).
+    check(DATA.get('meta', {}).get('version') == '1.17.0',
+          'meta.version == 1.17.0')
+    check('1級接頭辞拡張' in DATA.get('meta', {}).get('source', ''),
+          'meta.source mentions the 1級 prefix expansion')
+    check('1級接頭辞' in DATA.get('meta', {}).get('verifyNote', ''),
+          'meta.verifyNote mentions the 1級 prefix decisions')
     check('総合パック化' in DATA.get('meta', {}).get('source', ''),
           'meta.source mentions the v1.16.0 comprehensive-pack merge')
     check('総合パック化' in DATA.get('meta', {}).get('verifyNote', ''),
@@ -1501,6 +1594,48 @@ def main():
           'grade2-able video == comfortable/acceptable/valuable (fixed by '
           'the Batch 1 script)')
     for pid, words in RUN_B6_SUF_VIDEO.items():
+        p = by_id[pid]
+        video = [w for w in p['words'] if w.get('video') is True]
+        check([w['word'] for w in video] == words,
+              f'{pid}: video words == {words}')
+        check(len(video) == len(words), f'{pid}: {len(words)} video words flagged')
+        check(all(w.get('picto') and picto_ok(w['picto']) for w in video),
+              f'{pid}: video pictograms exist')
+
+    # --- v1.17.0 1級 prefix video words: dictionary-only ---
+    print('== 1級 prefix video words (dictionary-only) ==')
+    notes.append('1級 prefix video words verified against dictionaries '
+                 'only (no scripts/ASR exist yet for the Gemini-selected ones); '
+                 'Eiken-grade re-check is owed at future video production.')
+    check([w['word'] for w in by_id['astro']['words'][:3]]
+          == ['astrophysics', 'astrobiology', 'astronomy'],
+          'astro video == astrophysics/astrobiology/astronomy (asteroid '
+          'dropped: it duplicates pre1-oid; astronomy promoted from added)')
+    check([w['word'] for w in by_id['eco']['words'][:3]]
+          == ['ecosystem', 'ecotourism', 'eco-friendly'],
+          'eco video == ecosystem/ecotourism/eco-friendly (ecology '
+          'dropped: it duplicates grade2-ology; eco-friendly promoted '
+          'from added)')
+    check([w['word'] for w in by_id['hydro']['words'][:3]]
+          == ['hydroelectric', 'hydraulic', 'hydrogen'],
+          'hydro video == hydroelectric/hydraulic/hydrogen (hydrology '
+          'dropped: it duplicates grade2-ology; hydrogen promoted from '
+          'added)')
+    check([w['word'] for w in by_id['ideo']['words'][:3]]
+          == ['ideology', 'ideologue', 'ideal'],
+          'ideo video == ideology/ideologue/ideal (idealism dropped: it '
+          'duplicates grade2-ism; ideal promoted from added)')
+    check([w['word'] for w in by_id['patho']['words'][:3]]
+          == ['pathogen', 'pathological', 'pathologist'],
+          'patho video == pathogen/pathological/pathologist (pathology '
+          'dropped: it duplicates grade2-ology; pathologist promoted '
+          'from added)')
+    check([w['word'] for w in by_id['socio']['words'][:3]]
+          == ['sociopath', 'socioeconomic', 'sociologist'],
+          'socio video == sociopath/socioeconomic/sociologist (sociology '
+          'dropped: it duplicates grade2-ology; sociologist promoted '
+          'from added)')
+    for pid, words in RUN_G1_VIDEO.items():
         p = by_id[pid]
         video = [w for w in p['words'] if w.get('video') is True]
         check([w['word'] for w in video] == words,

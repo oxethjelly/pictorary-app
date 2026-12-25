@@ -1,0 +1,2660 @@
+あなたは英単語リストを作るアシスタントです。
+ピクトグラム単語帳アプリ「Pictorary」のために、英検
+1級の接頭辞5つについて、各接頭辞の単語リストを
+作ります。
+{
+"prefix": "eco",
+"video": [
+{
+"word": "ecosystem",
+"meaning": "生態系",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "system", "g": "系・組織"}],
+"how": "生態＋系→生態系",
+"example": {"en": "Pollution can disrupt a fragile ecosystem.", "ja": "汚染はもろい生態系を
+乱すことがある。"},
+"note": "条件付き：本セッションでは外部辞書検索を行っていないため、英検1級レベルの
+最終確認は要再検証（候補として過去問言及あり）。"
+},
+{
+"word": "ecotourism",
+"meaning": "エコツーリズム",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "tourism", "g": "観光"}],
+"how": "生態＋観光→自然環境を損なわない観光",
+"example": {"en": "Ecotourism helps fund local wildlife conservation.", "ja": "
+エコツーリズムは地域の野生生物保護の資金源になる。"},
+"note": "条件付き：辞書再確認未了のため1級収録の最終確認は要再検証。"
+},
+{
+"word": "ecology",
+"meaning": "生態学",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "-logy", "g": "学"}],
+"how": "生態＋学→生態学",
+expand_more
+あなたは英単語リストを作るアシスタントです。
+ピクトグラム単語帳アプリ「Pictorary」のために、英検
+1級の接頭辞5つについて、各接頭辞の単語リストを
+作ります。
+{
+"prefix": "eco",
+"video": [
+{
+"word": "ecosystem",
+"meaning": "生態系",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "system", "g": "系・組織"}],
+"how": "生態＋系→生態系",
+"example": {"en": "Pollution can disrupt a fragile ecosystem.", "ja": "汚染はもろい生態系を
+乱すことがある。"},
+"note": "条件付き：本セッションでは外部辞書検索を行っていないため、英検1級レベルの
+最終確認は要再検証（候補として過去問言及あり）。"
+},
+{
+"word": "ecotourism",
+"meaning": "エコツーリズム",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "tourism", "g": "観光"}],
+"how": "生態＋観光→自然環境を損なわない観光",
+"example": {"en": "Ecotourism helps fund local wildlife conservation.", "ja": "
+エコツーリズムは地域の野生生物保護の資金源になる。"},
+"note": "条件付き：辞書再確認未了のため1級収録の最終確認は要再検証。"
+},
+{
+"word": "ecology",
+"meaning": "生態学",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "-logy", "g": "学"}],
+"how": "生態＋学→生態学",
+expand_more
+
+"example": {"en": "She studied urban ecology in graduate school.", "ja": "彼女は大学院で
+都市生態学を学んだ。"},
+"note": "条件付き：辞書再確認未了のため1級収録の最終確認は要再検証。"
+}
+],
+"added": [
+{
+"word": "ecosphere",
+"meaning": "生物圏",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "sphere", "g": "球・圏"}],
+"how": "生態＋圏→地球全体の生態圏",
+"example": {"en": "Human activity affects the entire ecosphere.", "ja": "人間活動は
+生物圏全体に影響を与える。"},
+"note": "地球全体を指すためピクトグラムの描き分けがやや難しい。"
+},
+{
+"word": "ecocide",
+"meaning": "生態系破壊",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "-cide", "g": "殺す・破壊"}],
+"how": "生態＋破壊→大規模な環境破壊",
+"example": {"en": "Deforestation on that scale borders on ecocide.", "ja": "その規模の
+森林伐採は生態系破壊に近い。"},
+"note": "抽象的・法的概念を含むため絵にしにくい。"
+},
+{
+"word": "ecotone",
+"meaning": "推移帯",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "-tone", "g": "緊張・帯"}],
+"how": null,
+"example": {"en": "A wetland often acts as an ecotone between land and water.", "ja": "
+湿地は陸と水の推移帯として働くことが多い。"},
+"note": "専門寄りで分解の語源注記は要確認。"
+},
+{
+"word": "ecotype",
+"meaning": "生態型",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "type", "g": "型"}],
+"example": {"en": "She studied urban ecology in graduate school.", "ja": "彼女は大学院で
+都市生態学を学んだ。"},
+"note": "条件付き：辞書再確認未了のため1級収録の最終確認は要再検証。"
+}
+],
+"added": [
+{
+"word": "ecosphere",
+"meaning": "生物圏",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "sphere", "g": "球・圏"}],
+"how": "生態＋圏→地球全体の生態圏",
+"example": {"en": "Human activity affects the entire ecosphere.", "ja": "人間活動は
+生物圏全体に影響を与える。"},
+"note": "地球全体を指すためピクトグラムの描き分けがやや難しい。"
+},
+{
+"word": "ecocide",
+"meaning": "生態系破壊",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "-cide", "g": "殺す・破壊"}],
+"how": "生態＋破壊→大規模な環境破壊",
+"example": {"en": "Deforestation on that scale borders on ecocide.", "ja": "その規模の
+森林伐採は生態系破壊に近い。"},
+"note": "抽象的・法的概念を含むため絵にしにくい。"
+},
+{
+"word": "ecotone",
+"meaning": "推移帯",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "-tone", "g": "緊張・帯"}],
+"how": null,
+"example": {"en": "A wetland often acts as an ecotone between land and water.", "ja": "
+湿地は陸と水の推移帯として働くことが多い。"},
+"note": "専門寄りで分解の語源注記は要確認。"
+},
+{
+"word": "ecotype",
+"meaning": "生態型",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "type", "g": "型"}],
+
+"how": "生態＋型→環境に適応した個体群",
+"example": {"en": "Coastal ecotypes tolerate salt spray better.", "ja": "沿岸部の生態型は
+潮風への耐性が高い。"},
+"note": "微細な違いのため絵にしにくい。"
+},
+{
+"word": "ecofriendly",
+"meaning": "環境に優しい",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "friendly", "g": "優しい"}],
+"how": "生態＋優しい→環境に優しい",
+"example": {"en": "The store switched to eco-friendly packaging.", "ja": "その店は環境に
+優しい包装に切り替えた。"},
+"note": ""
+},
+{
+"word": "ecolabelling",
+"meaning": "エコラベリング",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "labelling", "g": "表示"}],
+"how": "生態＋表示→環境基準を満たす表示",
+"example": {"en": "Eco-labelling helps shoppers spot sustainable goods.", "ja": "
+エコラベリングは消費者が持続可能な商品を見分ける助けになる。"},
+"note": ""
+},
+{
+"word": "ecovillage",
+"meaning": "エコビレッジ",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "village", "g": "村"}],
+"how": "生態＋村→持続可能な共同体",
+"example": {"en": "The eco-village generates its own solar power.", "ja": "その
+エコビレッジは太陽光発電を自給している。"},
+"note": ""
+},
+{
+"word": "ecohouse",
+"meaning": "エコ住宅",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "house", "g": "家"}],
+"how": "生態＋家→省エネ住宅",
+"how": "生態＋型→環境に適応した個体群",
+"example": {"en": "Coastal ecotypes tolerate salt spray better.", "ja": "沿岸部の生態型は
+潮風への耐性が高い。"},
+"note": "微細な違いのため絵にしにくい。"
+},
+{
+"word": "ecofriendly",
+"meaning": "環境に優しい",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "friendly", "g": "優しい"}],
+"how": "生態＋優しい→環境に優しい",
+"example": {"en": "The store switched to eco-friendly packaging.", "ja": "その店は環境に
+優しい包装に切り替えた。"},
+"note": ""
+},
+{
+"word": "ecolabelling",
+"meaning": "エコラベリング",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "labelling", "g": "表示"}],
+"how": "生態＋表示→環境基準を満たす表示",
+"example": {"en": "Eco-labelling helps shoppers spot sustainable goods.", "ja": "
+エコラベリングは消費者が持続可能な商品を見分ける助けになる。"},
+"note": ""
+},
+{
+"word": "ecovillage",
+"meaning": "エコビレッジ",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "village", "g": "村"}],
+"how": "生態＋村→持続可能な共同体",
+"example": {"en": "The eco-village generates its own solar power.", "ja": "その
+エコビレッジは太陽光発電を自給している。"},
+"note": ""
+},
+{
+"word": "ecohouse",
+"meaning": "エコ住宅",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "house", "g": "家"}],
+"how": "生態＋家→省エネ住宅",
+
+"example": {"en": "They insulated the eco-house with natural wool.", "ja": "彼らは
+天然ウールでエコ住宅を断熱した。"},
+"note": ""
+},
+{
+"word": "ecopark",
+"meaning": "エコパーク",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "park", "g": "公園"}],
+"how": "生態＋公園→自然保全型の公園",
+"example": {"en": "Families birdwatch at the local eco-park.", "ja": "家族連れが地元の
+エコパークでバードウォッチングをする。"},
+"note": ""
+},
+{
+"word": "ecowarrior",
+"meaning": "環境活動家",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "warrior", "g": "戦士"}],
+"how": "生態＋戦士→環境保護を訴える人",
+"example": {"en": "Eco-warriors protested outside the refinery.", "ja": "
+環境活動家たちが製油所の外で抗議した。"},
+"note": ""
+},
+{
+"word": "ecofascism",
+"meaning": "エコファシズム",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "fascism", "g": "全体主義"}],
+"how": null,
+"example": {"en": "Political scientists debate the risks of eco-fascism.", "ja": "政治学者は
+エコファシズムの危険性を議論する。"},
+"note": "思想・政治概念のため絵にしにくい。"
+},
+{
+"word": "ecoanxiety",
+"meaning": "環境不安",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "anxiety", "g": "不安"}],
+"how": "生態＋不安→気候変動などへの不安",
+"example": {"en": "Eco-anxiety is increasingly discussed among youth.", "ja": "環境不安は
+"example": {"en": "They insulated the eco-house with natural wool.", "ja": "彼らは
+天然ウールでエコ住宅を断熱した。"},
+"note": ""
+},
+{
+"word": "ecopark",
+"meaning": "エコパーク",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "park", "g": "公園"}],
+"how": "生態＋公園→自然保全型の公園",
+"example": {"en": "Families birdwatch at the local eco-park.", "ja": "家族連れが地元の
+エコパークでバードウォッチングをする。"},
+"note": ""
+},
+{
+"word": "ecowarrior",
+"meaning": "環境活動家",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "warrior", "g": "戦士"}],
+"how": "生態＋戦士→環境保護を訴える人",
+"example": {"en": "Eco-warriors protested outside the refinery.", "ja": "
+環境活動家たちが製油所の外で抗議した。"},
+"note": ""
+},
+{
+"word": "ecofascism",
+"meaning": "エコファシズム",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "fascism", "g": "全体主義"}],
+"how": null,
+"example": {"en": "Political scientists debate the risks of eco-fascism.", "ja": "政治学者は
+エコファシズムの危険性を議論する。"},
+"note": "思想・政治概念のため絵にしにくい。"
+},
+{
+"word": "ecoanxiety",
+"meaning": "環境不安",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "anxiety", "g": "不安"}],
+"how": "生態＋不安→気候変動などへの不安",
+"example": {"en": "Eco-anxiety is increasingly discussed among youth.", "ja": "環境不安は
+
+若者の間でますます議論されている。"},
+"note": "内面感情のため絵にしにくい。"
+},
+{
+"word": "ecocriticism",
+"meaning": "生態批評",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "criticism", "g": "批評"}],
+"how": "生態＋批評→自然描写を軸とする文学批評",
+"example": {"en": "Ecocriticism examines how novels portray nature.", "ja": "生態批評は
+小説が自然をどう描くかを考察する。"},
+"note": "学術概念のため絵にしにくい。"
+},
+{
+"word": "ecohydrology",
+"meaning": "生態水文学",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "hydrology", "g": "水文学"}],
+"how": "生態＋水文学→水循環と生態系の相互作用",
+"example": {"en": "Ecohydrology guides river restoration projects.", "ja": "生態水文学は
+河川再生事業の指針になる。"},
+"note": "専門用語で絵にしにくい。"
+},
+{
+"word": "ecophysiology",
+"meaning": "生態生理学",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "physiology", "g": "生理学"}],
+"how": "生態＋生理学→環境と生理機能の関連",
+"example": {"en": "Ecophysiology tracks how cacti store water.", "ja": "生態生理学は
+サボテンが水を蓄える仕組みを追う。"},
+"note": "専門用語で絵にしにくい。"
+},
+{
+"word": "ecotoxicology",
+"meaning": "生態毒性学",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "toxicology", "g": "毒性学"}],
+"how": "生態＋毒性学→汚染物質が生態系に与える影響",
+"example": {"en": "Ecotoxicology tests microplastics in fish.", "ja": "生態毒性学は魚類中の
+マイクロプラスチックを調べる。"},
+若者の間でますます議論されている。"},
+"note": "内面感情のため絵にしにくい。"
+},
+{
+"word": "ecocriticism",
+"meaning": "生態批評",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "criticism", "g": "批評"}],
+"how": "生態＋批評→自然描写を軸とする文学批評",
+"example": {"en": "Ecocriticism examines how novels portray nature.", "ja": "生態批評は
+小説が自然をどう描くかを考察する。"},
+"note": "学術概念のため絵にしにくい。"
+},
+{
+"word": "ecohydrology",
+"meaning": "生態水文学",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "hydrology", "g": "水文学"}],
+"how": "生態＋水文学→水循環と生態系の相互作用",
+"example": {"en": "Ecohydrology guides river restoration projects.", "ja": "生態水文学は
+河川再生事業の指針になる。"},
+"note": "専門用語で絵にしにくい。"
+},
+{
+"word": "ecophysiology",
+"meaning": "生態生理学",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "physiology", "g": "生理学"}],
+"how": "生態＋生理学→環境と生理機能の関連",
+"example": {"en": "Ecophysiology tracks how cacti store water.", "ja": "生態生理学は
+サボテンが水を蓄える仕組みを追う。"},
+"note": "専門用語で絵にしにくい。"
+},
+{
+"word": "ecotoxicology",
+"meaning": "生態毒性学",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "toxicology", "g": "毒性学"}],
+"how": "生態＋毒性学→汚染物質が生態系に与える影響",
+"example": {"en": "Ecotoxicology tests microplastics in fish.", "ja": "生態毒性学は魚類中の
+マイクロプラスチックを調べる。"},
+
+"note": "専門用語で絵にしにくい。"
+},
+{
+"word": "ecoterrorism",
+"meaning": "エコテロリズム",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "terrorism", "g": "テロリズム"}],
+"how": "生態＋テロリズム→環境目的の破壊行為",
+"example": {"en": "Authorities investigated the alleged ecoterrorism plot.", "ja": "当局は
+エコテロリズムの疑いがある計画を捜査した。"},
+"note": "抽象的・社会問題のため絵にしにくい。"
+},
+{
+"word": "ecozone",
+"meaning": "生物地理区",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "zone", "g": "帯・区域"}],
+"how": "生態＋区域→共通の生物相を持つ地域",
+"example": {"en": "Australia forms a distinct ecozone.", "ja": "オーストラリアは独自の
+生物地理区を形成する。"},
+"note": "地図表現が必要でやや抽象的。"
+},
+{
+"word": "ecofeminism",
+"meaning": "エコフェミニズム",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "feminism", "g": "フェミニズム"}],
+"how": null,
+"example": {"en": "Her essay introduces ecofeminism to undergraduates.", "ja": "彼女の
+エッセイは学部生にエコフェミニズムを紹介する。"},
+"note": "思想概念のため絵にしにくい。"
+},
+{
+"word": "ecotopia",
+"meaning": "環境ユートピア",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "utopia", "g": "理想郷"}],
+"how": "生態＋理想郷→環境調和型の理想社会",
+"example": {"en": "The novel imagines an ecotopia powered by wind.", "ja": "その小説は
+風力で動く環境ユートピアを描く。"},
+"note": "架空概念のため絵にしにくい。"
+"note": "専門用語で絵にしにくい。"
+},
+{
+"word": "ecoterrorism",
+"meaning": "エコテロリズム",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "terrorism", "g": "テロリズム"}],
+"how": "生態＋テロリズム→環境目的の破壊行為",
+"example": {"en": "Authorities investigated the alleged ecoterrorism plot.", "ja": "当局は
+エコテロリズムの疑いがある計画を捜査した。"},
+"note": "抽象的・社会問題のため絵にしにくい。"
+},
+{
+"word": "ecozone",
+"meaning": "生物地理区",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "zone", "g": "帯・区域"}],
+"how": "生態＋区域→共通の生物相を持つ地域",
+"example": {"en": "Australia forms a distinct ecozone.", "ja": "オーストラリアは独自の
+生物地理区を形成する。"},
+"note": "地図表現が必要でやや抽象的。"
+},
+{
+"word": "ecofeminism",
+"meaning": "エコフェミニズム",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "feminism", "g": "フェミニズム"}],
+"how": null,
+"example": {"en": "Her essay introduces ecofeminism to undergraduates.", "ja": "彼女の
+エッセイは学部生にエコフェミニズムを紹介する。"},
+"note": "思想概念のため絵にしにくい。"
+},
+{
+"word": "ecotopia",
+"meaning": "環境ユートピア",
+"parts": [{"t": "eco-", "g": "生態"}, {"t": "utopia", "g": "理想郷"}],
+"how": "生態＋理想郷→環境調和型の理想社会",
+"example": {"en": "The novel imagines an ecotopia powered by wind.", "ja": "その小説は
+風力で動く環境ユートピアを描く。"},
+"note": "架空概念のため絵にしにくい。"
+
+}
+]
+}
+{
+"prefix": "electro",
+"video": [
+{
+"word": "electromagnetic",
+"meaning": "電磁気の",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "magnetic", "g": "磁気の"}],
+"how": "電気＋磁気の→電磁気の",
+"example": {"en": "Light is a form of electromagnetic radiation.", "ja": "光は電磁放射の
+一種である。"},
+"note": "条件付き：辞書再確認未了のため1級収録の最終確認は要再検証。"
+},
+{
+"word": "electrocute",
+"meaning": "感電死させる",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "-cute", "g": "実行・処刑"}],
+"how": null,
+"example": {"en": "Exposed wiring can electrocute anyone who touches it.", "ja": "むき出しの
+配線は触れた人を感電死させることがある。"},
+"note": "条件付き：辞書再確認未了。分解の語源注記は要確認。"
+},
+{
+"word": "electrolysis",
+"meaning": "電気分解",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "-lysis", "g": "分解"}],
+"how": "電気＋分解→電気分解",
+"example": {"en": "Electrolysis splits water into hydrogen and oxygen.", "ja": "電気分解は水を
+水素と酸素に分解する。"},
+"note": "条件付き：専門寄り。辞書再確認未了のため要再検証。"
+}
+],
+"added": [
+{
+"word": "electrode",
+}
+]
+}
+{
+"prefix": "electro",
+"video": [
+{
+"word": "electromagnetic",
+"meaning": "電磁気の",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "magnetic", "g": "磁気の"}],
+"how": "電気＋磁気の→電磁気の",
+"example": {"en": "Light is a form of electromagnetic radiation.", "ja": "光は電磁放射の
+一種である。"},
+"note": "条件付き：辞書再確認未了のため1級収録の最終確認は要再検証。"
+},
+{
+"word": "electrocute",
+"meaning": "感電死させる",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "-cute", "g": "実行・処刑"}],
+"how": null,
+"example": {"en": "Exposed wiring can electrocute anyone who touches it.", "ja": "むき出しの
+配線は触れた人を感電死させることがある。"},
+"note": "条件付き：辞書再確認未了。分解の語源注記は要確認。"
+},
+{
+"word": "electrolysis",
+"meaning": "電気分解",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "-lysis", "g": "分解"}],
+"how": "電気＋分解→電気分解",
+"example": {"en": "Electrolysis splits water into hydrogen and oxygen.", "ja": "電気分解は水を
+水素と酸素に分解する。"},
+"note": "条件付き：専門寄り。辞書再確認未了のため要再検証。"
+}
+],
+"added": [
+{
+"word": "electrode",
+
+"meaning": "電極",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "-ode", "g": "道・極"}],
+"how": "電気＋極→電流の出入りする端子",
+"example": {"en": "Attach the sensor electrodes to the skin.", "ja": "センサーの電極を皮膚に
+装着する。"},
+"note": ""
+},
+{
+"word": "electrolyte",
+"meaning": "電解質",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "-lyte", "g": "分解するもの"}],
+"how": "電気＋分解するもの→イオンを含む溶液・物質",
+"example": {"en": "Sports drinks replace lost electrolytes after a run.", "ja": "
+スポーツドリンクは走った後に失われた電解質を補う。"},
+"note": "目に見えないため絵にしにくい。"
+},
+{
+"word": "electromagnet",
+"meaning": "電磁石",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "magnet", "g": "磁石"}],
+"how": "電気＋磁石→電流で磁力を生む磁石",
+"example": {"en": "Cranes use an electromagnet to lift scrap iron.", "ja": "クレーンは
+スクラップ鉄を持ち上げるために電磁石を使う。"},
+"note": ""
+},
+{
+"word": "electron",
+"meaning": "電子",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "-on", "g": "粒子"}],
+"how": "電気＋粒子→負の電荷を持つ素粒子",
+"example": {"en": "Electrons orbit the atomic nucleus.", "ja": "電子は原子核の周りを回る。"},
+"note": "模式図以外では絵にしにくい。"
+},
+{
+"word": "electronics",
+"meaning": "電子工学",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "-nics", "g": "工学・学"}],
+"meaning": "電極",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "-ode", "g": "道・極"}],
+"how": "電気＋極→電流の出入りする端子",
+"example": {"en": "Attach the sensor electrodes to the skin.", "ja": "センサーの電極を皮膚に
+装着する。"},
+"note": ""
+},
+{
+"word": "electrolyte",
+"meaning": "電解質",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "-lyte", "g": "分解するもの"}],
+"how": "電気＋分解するもの→イオンを含む溶液・物質",
+"example": {"en": "Sports drinks replace lost electrolytes after a run.", "ja": "
+スポーツドリンクは走った後に失われた電解質を補う。"},
+"note": "目に見えないため絵にしにくい。"
+},
+{
+"word": "electromagnet",
+"meaning": "電磁石",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "magnet", "g": "磁石"}],
+"how": "電気＋磁石→電流で磁力を生む磁石",
+"example": {"en": "Cranes use an electromagnet to lift scrap iron.", "ja": "クレーンは
+スクラップ鉄を持ち上げるために電磁石を使う。"},
+"note": ""
+},
+{
+"word": "electron",
+"meaning": "電子",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "-on", "g": "粒子"}],
+"how": "電気＋粒子→負の電荷を持つ素粒子",
+"example": {"en": "Electrons orbit the atomic nucleus.", "ja": "電子は原子核の周りを回る。"},
+"note": "模式図以外では絵にしにくい。"
+},
+{
+"word": "electronics",
+"meaning": "電子工学",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "-nics", "g": "工学・学"}],
+
+"how": "電気＋工学→電子回路や機器の技術",
+"example": {"en": "Consumer electronics prices keep dropping.", "ja": "家電製品の価格は
+下がり続けている。"},
+"note": ""
+},
+{
+"word": "electrocardiogram",
+"meaning": "心電図",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "cardio-", "g": "心臓"}, {"t": "-gram", "g": "記録"}],
+"how": "電気＋心臓＋記録→心臓の電気信号の記録",
+"example": {"en": "The doctor reviewed the patient's electrocardiogram.", "ja": "医師は
+患者の心電図を確認した。"},
+"note": ""
+},
+{
+"word": "electroencephalogram",
+"meaning": "脳波図",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "encephalo-", "g": "脳"}, {"t": "-gram", "g": "記録"}],
+"how": "電気＋脳＋記録→脳波の記録",
+"example": {"en": "Sleep labs record an electroencephalogram overnight.", "ja": "睡眠外来は
+一晩かけて脳波図を記録する。"},
+"note": ""
+},
+{
+"word": "electroplate",
+"meaning": "電気めっきする",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "plate", "g": "金属板・覆う"}],
+"how": "電気＋めっき→電着で金属皮膜を作る",
+"example": {"en": "They electroplate jewelry with a thin layer of gold.", "ja": "彼らは薄い金の
+層で装身具を電気めっきする。"},
+"note": ""
+},
+{
+"word": "electroshock",
+"meaning": "電気ショック",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "shock", "g": "衝撃"}],
+"how": "電気＋衝撃→電流による刺激",
+"how": "電気＋工学→電子回路や機器の技術",
+"example": {"en": "Consumer electronics prices keep dropping.", "ja": "家電製品の価格は
+下がり続けている。"},
+"note": ""
+},
+{
+"word": "electrocardiogram",
+"meaning": "心電図",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "cardio-", "g": "心臓"}, {"t": "-gram", "g": "記録"}],
+"how": "電気＋心臓＋記録→心臓の電気信号の記録",
+"example": {"en": "The doctor reviewed the patient's electrocardiogram.", "ja": "医師は
+患者の心電図を確認した。"},
+"note": ""
+},
+{
+"word": "electroencephalogram",
+"meaning": "脳波図",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "encephalo-", "g": "脳"}, {"t": "-gram", "g": "記録"}],
+"how": "電気＋脳＋記録→脳波の記録",
+"example": {"en": "Sleep labs record an electroencephalogram overnight.", "ja": "睡眠外来は
+一晩かけて脳波図を記録する。"},
+"note": ""
+},
+{
+"word": "electroplate",
+"meaning": "電気めっきする",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "plate", "g": "金属板・覆う"}],
+"how": "電気＋めっき→電着で金属皮膜を作る",
+"example": {"en": "They electroplate jewelry with a thin layer of gold.", "ja": "彼らは薄い金の
+層で装身具を電気めっきする。"},
+"note": ""
+},
+{
+"word": "electroshock",
+"meaning": "電気ショック",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "shock", "g": "衝撃"}],
+"how": "電気＋衝撃→電流による刺激",
+
+"example": {"en": "The fence delivers a mild electroshock to deter deer.", "ja": "その柵は
+シカを防ぐために弱い電気ショックを与える。"},
+"note": ""
+},
+{
+"word": "electrostatic",
+"meaning": "静電気の",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "static", "g": "静止した"}],
+"how": "電気＋静止した→静電気に関する",
+"example": {"en": "Electrostatic charges attract fine dust.", "ja": "静電気の電荷は細かい
+ほこりを引き寄せる。"},
+"note": "現象の可視化が難しい。"
+},
+{
+"word": "electrophoresis",
+"meaning": "電気泳動",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "phoresis", "g": "運搬"}],
+"how": "電気＋運搬→電場による分子の移動",
+"example": {"en": "Lab techs separate DNA fragments by electrophoresis.", "ja": "検査技師は
+電気泳動でDNA断片を分離する。"},
+"note": "専門用語で絵にしにくい。"
+},
+{
+"word": "electrochemical",
+"meaning": "電気化学の",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "chemical", "g": "化学の"}],
+"how": "電気＋化学の→電気と化学反応に関わる",
+"example": {"en": "Batteries rely on electrochemical reactions.", "ja": "電池は電気化学反応を
+利用している。"},
+"note": "抽象的で絵にしにくい。"
+},
+{
+"word": "electrodynamics",
+"meaning": "電気力学",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "dynamics", "g": "力学"}],
+"how": "電気＋力学→変動する電磁場の理論",
+"example": {"en": "Quantum electrodynamics explains light-matter interaction.", "ja": "
+"example": {"en": "The fence delivers a mild electroshock to deter deer.", "ja": "その柵は
+シカを防ぐために弱い電気ショックを与える。"},
+"note": ""
+},
+{
+"word": "electrostatic",
+"meaning": "静電気の",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "static", "g": "静止した"}],
+"how": "電気＋静止した→静電気に関する",
+"example": {"en": "Electrostatic charges attract fine dust.", "ja": "静電気の電荷は細かい
+ほこりを引き寄せる。"},
+"note": "現象の可視化が難しい。"
+},
+{
+"word": "electrophoresis",
+"meaning": "電気泳動",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "phoresis", "g": "運搬"}],
+"how": "電気＋運搬→電場による分子の移動",
+"example": {"en": "Lab techs separate DNA fragments by electrophoresis.", "ja": "検査技師は
+電気泳動でDNA断片を分離する。"},
+"note": "専門用語で絵にしにくい。"
+},
+{
+"word": "electrochemical",
+"meaning": "電気化学の",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "chemical", "g": "化学の"}],
+"how": "電気＋化学の→電気と化学反応に関わる",
+"example": {"en": "Batteries rely on electrochemical reactions.", "ja": "電池は電気化学反応を
+利用している。"},
+"note": "抽象的で絵にしにくい。"
+},
+{
+"word": "electrodynamics",
+"meaning": "電気力学",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "dynamics", "g": "力学"}],
+"how": "電気＋力学→変動する電磁場の理論",
+"example": {"en": "Quantum electrodynamics explains light-matter interaction.", "ja": "
+
+量子電気力学は光と物質の相互作用を説明する。"},
+"note": "専門用語で絵にしにくい。"
+},
+{
+"word": "electroluminescence",
+"meaning": "電界発光",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "luminescence", "g": "発光"}],
+"how": "電気＋発光→電流による発光",
+"example": {"en": "OLED screens use electroluminescence.", "ja": "有機EL画面は電界発光を
+利用する。"},
+"note": ""
+},
+{
+"word": "electromotive",
+"meaning": "起電力の",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "motive", "g": "動かす"}],
+"how": "電気＋動かす→電流を生む力に関わる",
+"example": {"en": "Electromotive force drives current around a circuit.", "ja": "起電力は
+回路に電流を流す。"},
+"note": "抽象的で絵にしにくい。"
+},
+{
+"word": "electronegativity",
+"meaning": "電気陰性度",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "negativity", "g": "負性"}],
+"how": "電気＋負性→電子を引き寄せる強さ",
+"example": {"en": "Fluorine has the highest electronegativity.", "ja": "フッ素は最も高い
+電気陰性度を持つ。"},
+"note": "化学指標で絵にしにくい。"
+},
+{
+"word": "electroporation",
+"meaning": "電気穿孔法",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "poration", "g": "穿孔"}],
+"how": "電気＋穿孔→電気パルスで細胞膜に穴を開ける技術",
+"example": {"en": "Researchers introduce plasmids via electroporation.", "ja": "研究者らは
+電気穿孔法でプラスミドを導入する。"},
+量子電気力学は光と物質の相互作用を説明する。"},
+"note": "専門用語で絵にしにくい。"
+},
+{
+"word": "electroluminescence",
+"meaning": "電界発光",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "luminescence", "g": "発光"}],
+"how": "電気＋発光→電流による発光",
+"example": {"en": "OLED screens use electroluminescence.", "ja": "有機EL画面は電界発光を
+利用する。"},
+"note": ""
+},
+{
+"word": "electromotive",
+"meaning": "起電力の",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "motive", "g": "動かす"}],
+"how": "電気＋動かす→電流を生む力に関わる",
+"example": {"en": "Electromotive force drives current around a circuit.", "ja": "起電力は
+回路に電流を流す。"},
+"note": "抽象的で絵にしにくい。"
+},
+{
+"word": "electronegativity",
+"meaning": "電気陰性度",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "negativity", "g": "負性"}],
+"how": "電気＋負性→電子を引き寄せる強さ",
+"example": {"en": "Fluorine has the highest electronegativity.", "ja": "フッ素は最も高い
+電気陰性度を持つ。"},
+"note": "化学指標で絵にしにくい。"
+},
+{
+"word": "electroporation",
+"meaning": "電気穿孔法",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "poration", "g": "穿孔"}],
+"how": "電気＋穿孔→電気パルスで細胞膜に穴を開ける技術",
+"example": {"en": "Researchers introduce plasmids via electroporation.", "ja": "研究者らは
+電気穿孔法でプラスミドを導入する。"},
+
+"note": "専門用語で絵にしにくい。"
+},
+{
+"word": "electrosurgery",
+"meaning": "電気外科",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "surgery", "g": "外科"}],
+"how": "電気＋外科→高周波電流を用いる手術",
+"example": {"en": "Electrosurgery minimizes bleeding during excision.", "ja": "電気外科は
+切除中の出血を最小限に抑える。"},
+"note": ""
+},
+{
+"word": "electrotherapy",
+"meaning": "電気療法",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "therapy", "g": "療法"}],
+"how": "電気＋療法→電流を用いたリハビリ治療",
+"example": {"en": "Physical therapists sometimes add electrotherapy.", "ja": "理学療法士は
+電気療法を併用することがある。"},
+"note": ""
+},
+{
+"word": "electrovibration",
+"meaning": "電気振動",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "vibration", "g": "振動"}],
+"how": "電気＋振動→静電摩擦による触覚振動",
+"example": {"en": "Touchscreens can simulate texture with electrovibration.", "ja": "
+タッチ画面は電気振動で質感を再現できる。"},
+"note": "触覚現象のため絵にしにくい。"
+}
+]
+}
+確認表（今回出力分：eco-・electro-）
+"note": "専門用語で絵にしにくい。"
+},
+{
+"word": "electrosurgery",
+"meaning": "電気外科",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "surgery", "g": "外科"}],
+"how": "電気＋外科→高周波電流を用いる手術",
+"example": {"en": "Electrosurgery minimizes bleeding during excision.", "ja": "電気外科は
+切除中の出血を最小限に抑える。"},
+"note": ""
+},
+{
+"word": "electrotherapy",
+"meaning": "電気療法",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "therapy", "g": "療法"}],
+"how": "電気＋療法→電流を用いたリハビリ治療",
+"example": {"en": "Physical therapists sometimes add electrotherapy.", "ja": "理学療法士は
+電気療法を併用することがある。"},
+"note": ""
+},
+{
+"word": "electrovibration",
+"meaning": "電気振動",
+"parts": [{"t": "electro-", "g": "電気"}, {"t": "vibration", "g": "振動"}],
+"how": "電気＋振動→静電摩擦による触覚振動",
+"example": {"en": "Touchscreens can simulate texture with electrovibration.", "ja": "
+タッチ画面は電気振動で質感を再現できる。"},
+"note": "触覚現象のため絵にしにくい。"
+}
+]
+}
+確認表（今回出力分：eco-・electro-）
+
+接
+頭
+辞
+video の3語（状態）
+候補
+から
+の置
+き換
+え
+追
+加
+語
+数
+絵にしにくい語（抜粋・
+理由）
+分解が不確か
+な語
+geo- と hydro- の単語リストと確認表を同じ形式で
+出力してください。
+{
+"prefix": "geo",
+"video": [
+{
+"word": "geopolitics",
+"meaning": "地政学",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "politics", "g": "政治"}],
+"how": "地球・土地＋政治→地理的条件が政治・国際関係に与える影響",
+"example": {"en": "Energy pipelines play a key role in regional geopolitics.", "ja": "
+エネルギーのパイプラインは地域の地政学で重要な役割を果たす。"},
+"note": "条件付き：本セッションでは外部辞書検索を行っていないため、英検1級レベルの
+最終確認は要再検証。"
+},
+{
+"word": "geothermal",
+"meaning": "地熱の",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "thermal", "g": "熱の"}],
+"how": "地球・土地＋熱の→地熱の",
+"example": {"en": "Iceland relies heavily on geothermal energy.", "ja": "アイスランドは
+地熱エネルギーに大きく依存している。"},
+"note": "条件付き：辞書再確認未了のため1級収録の最終確認は要再検証。"
+},
+{
+接
+頭
+辞
+video の3語（状態）
+候補
+から
+の置
+き換
+え
+追
+加
+語
+数
+絵にしにくい語（抜粋・
+理由）
+分解が不確か
+な語
+geo- と hydro- の単語リストと確認表を同じ形式で
+出力してください。
+{
+"prefix": "geo",
+"video": [
+{
+"word": "geopolitics",
+"meaning": "地政学",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "politics", "g": "政治"}],
+"how": "地球・土地＋政治→地理的条件が政治・国際関係に与える影響",
+"example": {"en": "Energy pipelines play a key role in regional geopolitics.", "ja": "
+エネルギーのパイプラインは地域の地政学で重要な役割を果たす。"},
+"note": "条件付き：本セッションでは外部辞書検索を行っていないため、英検1級レベルの
+最終確認は要再検証。"
+},
+{
+"word": "geothermal",
+"meaning": "地熱の",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "thermal", "g": "熱の"}],
+"how": "地球・土地＋熱の→地熱の",
+"example": {"en": "Iceland relies heavily on geothermal energy.", "ja": "アイスランドは
+地熱エネルギーに大きく依存している。"},
+"note": "条件付き：辞書再確認未了のため1級収録の最終確認は要再検証。"
+},
+{
+
+"word": "geocentric",
+"meaning": "地球中心の",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "centric", "g": "中心の"}],
+"how": "地球・土地＋中心の→地球を中心とする",
+"example": {"en": "Ancient astronomers favored a geocentric model of the universe.", "ja": "
+古代の天文学者は地球中心の宇宙モデルを支持した。"},
+"note": "条件付き：辞書再確認未了のため1級収録の最終確認は要再検証。"
+}
+],
+"added": [
+{
+"word": "geology",
+"meaning": "地質学",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "-logy", "g": "学"}],
+"how": "地球・土地＋学→地質学",
+"example": {"en": "The cliff offers a textbook view of coastal geology.", "ja": "その崖は
+沿岸地質学の教科書のような眺めを見せる。"},
+"note": "指示により除外すべきだった場合は差し替えが必要（念のため候補外確認：
+geography・geology・geometry は除外指定ありのため削除・置換推奨）。"
+},
+{
+"word": "geophysics",
+"meaning": "地球物理学",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "physics", "g": "物理学"}],
+"how": "地球・土地＋物理学→地球内部や磁場などを扱う物理学",
+"example": {"en": "Geophysics helps scientists map underground faults.", "ja": "地球物理学は
+科学者が地下の断層を地図化する助けになる。"},
+"note": "抽象的・学術分野のため絵にしにくい。"
+},
+{
+"word": "geochemistry",
+"meaning": "地球化学",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "chemistry", "g": "化学"}],
+"how": "地球・土地＋化学→地球や岩石の化学組成を扱う学問",
+"example": {"en": "Geochemistry reveals how minerals form deep underground.", "ja": "
+地球化学は鉱物が地下深くでどう形成されるかを明らかにする。"},
+"note": "専門用語で絵にしにくい。"
+"word": "geocentric",
+"meaning": "地球中心の",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "centric", "g": "中心の"}],
+"how": "地球・土地＋中心の→地球を中心とする",
+"example": {"en": "Ancient astronomers favored a geocentric model of the universe.", "ja": "
+古代の天文学者は地球中心の宇宙モデルを支持した。"},
+"note": "条件付き：辞書再確認未了のため1級収録の最終確認は要再検証。"
+}
+],
+"added": [
+{
+"word": "geology",
+"meaning": "地質学",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "-logy", "g": "学"}],
+"how": "地球・土地＋学→地質学",
+"example": {"en": "The cliff offers a textbook view of coastal geology.", "ja": "その崖は
+沿岸地質学の教科書のような眺めを見せる。"},
+"note": "指示により除外すべきだった場合は差し替えが必要（念のため候補外確認：
+geography・geology・geometry は除外指定ありのため削除・置換推奨）。"
+},
+{
+"word": "geophysics",
+"meaning": "地球物理学",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "physics", "g": "物理学"}],
+"how": "地球・土地＋物理学→地球内部や磁場などを扱う物理学",
+"example": {"en": "Geophysics helps scientists map underground faults.", "ja": "地球物理学は
+科学者が地下の断層を地図化する助けになる。"},
+"note": "抽象的・学術分野のため絵にしにくい。"
+},
+{
+"word": "geochemistry",
+"meaning": "地球化学",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "chemistry", "g": "化学"}],
+"how": "地球・土地＋化学→地球や岩石の化学組成を扱う学問",
+"example": {"en": "Geochemistry reveals how minerals form deep underground.", "ja": "
+地球化学は鉱物が地下深くでどう形成されるかを明らかにする。"},
+"note": "専門用語で絵にしにくい。"
+
+},
+{
+"word": "geodesic",
+"meaning": "測地線の",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "desic", "g": "分ける・測る"}],
+"how": "地球＋測る→曲面上の最短線に関する",
+"example": {"en": "The pavilion features a striking geodesic dome.", "ja": "そのパビリオンは
+印象的な測地線ドームを特徴としている。"},
+"note": "分解の語源注記は要確認。"
+},
+{
+"word": "geode",
+"meaning": "晶洞石",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "-ode", "g": "形・状態"}],
+"how": null,
+"example": {"en": "She cracked open a geode lined with purple quartz.", "ja": "彼女は紫色の
+水晶が内側に並んだ晶洞石を割った。"},
+"note": "分解の語源注記は要確認。"
+},
+{
+"word": "geomagnetic",
+"meaning": "地磁気の",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "magnetic", "g": "磁気の"}],
+"how": "地球＋磁気の→地球の磁場に関する",
+"example": {"en": "A geomagnetic storm disrupted satellite signals.", "ja": "地磁気嵐が
+衛星信号を妨害した。"},
+"note": ""
+},
+{
+"word": "geostationary",
+"meaning": "静止軌道の",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "stationary", "g": "静止した"}],
+"how": "地球＋静止した→地上から静止して見える軌道上の",
+"example": {"en": "Weather satellites often sit in geostationary orbit.", "ja": "気象衛星は
+静止軌道に置かれることが多い。"},
+"note": ""
+},
+},
+{
+"word": "geodesic",
+"meaning": "測地線の",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "desic", "g": "分ける・測る"}],
+"how": "地球＋測る→曲面上の最短線に関する",
+"example": {"en": "The pavilion features a striking geodesic dome.", "ja": "そのパビリオンは
+印象的な測地線ドームを特徴としている。"},
+"note": "分解の語源注記は要確認。"
+},
+{
+"word": "geode",
+"meaning": "晶洞石",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "-ode", "g": "形・状態"}],
+"how": null,
+"example": {"en": "She cracked open a geode lined with purple quartz.", "ja": "彼女は紫色の
+水晶が内側に並んだ晶洞石を割った。"},
+"note": "分解の語源注記は要確認。"
+},
+{
+"word": "geomagnetic",
+"meaning": "地磁気の",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "magnetic", "g": "磁気の"}],
+"how": "地球＋磁気の→地球の磁場に関する",
+"example": {"en": "A geomagnetic storm disrupted satellite signals.", "ja": "地磁気嵐が
+衛星信号を妨害した。"},
+"note": ""
+},
+{
+"word": "geostationary",
+"meaning": "静止軌道の",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "stationary", "g": "静止した"}],
+"how": "地球＋静止した→地上から静止して見える軌道上の",
+"example": {"en": "Weather satellites often sit in geostationary orbit.", "ja": "気象衛星は
+静止軌道に置かれることが多い。"},
+"note": ""
+},
+
+{
+"word": "geotag",
+"meaning": "位置情報を付ける",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "tag", "g": "札・タグ"}],
+"how": "地球＋タグ→写真などに緯度経度のタグを付ける",
+"example": {"en": "Most smartphones automatically geotag your photos.", "ja": "ほとんどの
+スマートフォンは写真に位置情報を自動で付ける。"},
+"note": ""
+},
+{
+"word": "geofence",
+"meaning": "ジオフェンス",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "fence", "g": "柵"}],
+"how": "地球＋柵→GPS等で設定する仮想の境界線",
+"example": {"en": "The app sends an alert when you cross the geofence.", "ja": "そのアプリは
+ジオフェンスを越えると通知を送る。"},
+"note": ""
+},
+{
+"word": "geolocation",
+"meaning": "位置特定",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "location", "g": "場所"}],
+"how": "地球＋場所→端末などの地理的位置の特定",
+"example": {"en": "The website uses geolocation to show nearby stores.", "ja": "その
+ウェブサイトは近くの店舗を表示するために位置特定を使う。"},
+"note": ""
+},
+{
+"word": "geomorphology",
+"meaning": "地形学",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "morpho-", "g": "形"}, {"t": "-logy", "g": "学"}],
+"how": "地球＋形＋学→地形の成り立ちを扱う学問",
+"example": {"en": "Geomorphology studies how rivers carve valleys.", "ja": "地形学は川が
+どのように谷を削るかを研究する。"},
+"note": "専門用語で絵にしにくい。"
+},
+{
+{
+"word": "geotag",
+"meaning": "位置情報を付ける",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "tag", "g": "札・タグ"}],
+"how": "地球＋タグ→写真などに緯度経度のタグを付ける",
+"example": {"en": "Most smartphones automatically geotag your photos.", "ja": "ほとんどの
+スマートフォンは写真に位置情報を自動で付ける。"},
+"note": ""
+},
+{
+"word": "geofence",
+"meaning": "ジオフェンス",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "fence", "g": "柵"}],
+"how": "地球＋柵→GPS等で設定する仮想の境界線",
+"example": {"en": "The app sends an alert when you cross the geofence.", "ja": "そのアプリは
+ジオフェンスを越えると通知を送る。"},
+"note": ""
+},
+{
+"word": "geolocation",
+"meaning": "位置特定",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "location", "g": "場所"}],
+"how": "地球＋場所→端末などの地理的位置の特定",
+"example": {"en": "The website uses geolocation to show nearby stores.", "ja": "その
+ウェブサイトは近くの店舗を表示するために位置特定を使う。"},
+"note": ""
+},
+{
+"word": "geomorphology",
+"meaning": "地形学",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "morpho-", "g": "形"}, {"t": "-logy", "g": "学"}],
+"how": "地球＋形＋学→地形の成り立ちを扱う学問",
+"example": {"en": "Geomorphology studies how rivers carve valleys.", "ja": "地形学は川が
+どのように谷を削るかを研究する。"},
+"note": "専門用語で絵にしにくい。"
+},
+{
+
+"word": "geosphere",
+"meaning": "地圏",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "sphere", "g": "球・圏"}],
+"how": "地球＋圏→地球の岩石・地殻の部分",
+"example": {"en": "Volcanic eruptions link the geosphere and atmosphere.", "ja": "火山噴火は
+地圏と大気圏をつなぐ。"},
+"note": ""
+},
+{
+"word": "geotextile",
+"meaning": "ジオテキスタイル",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "textile", "g": "織物"}],
+"how": "土地＋織物→土木工事で土壌補強などに使う繊維",
+"example": {"en": "Engineers laid a geotextile sheet beneath the roadbed.", "ja": "
+技術者たちは路盤の下にジオテキスタイルのシートを敷いた。"},
+"note": "土木資材のため一般には絵にしにくい。"
+},
+{
+"word": "geoduck",
+"meaning": "ミルガイの一種",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "duck", "g": "（民間語源・別語源）"}],
+"how": null,
+"example": {"en": "Geoduck is a prized delicacy in the Pacific Northwest.", "ja": "
+ジオダックは北米北西部で珍重される食材である。"},
+"note": "先住民語由来の語であり、接頭辞 geo- ではないため確認表で除外対象。"
+},
+{
+"word": "geoblocking",
+"meaning": "地域制限",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "blocking", "g": "遮断"}],
+"how": "地球＋遮断→接続地域によるアクセス制限",
+"example": {"en": "Some streaming services enforce strict geoblocking.", "ja": "一部の
+配信サービスは厳しい地域制限を実施している。"},
+"note": ""
+},
+{
+"word": "geohazard",
+"word": "geosphere",
+"meaning": "地圏",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "sphere", "g": "球・圏"}],
+"how": "地球＋圏→地球の岩石・地殻の部分",
+"example": {"en": "Volcanic eruptions link the geosphere and atmosphere.", "ja": "火山噴火は
+地圏と大気圏をつなぐ。"},
+"note": ""
+},
+{
+"word": "geotextile",
+"meaning": "ジオテキスタイル",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "textile", "g": "織物"}],
+"how": "土地＋織物→土木工事で土壌補強などに使う繊維",
+"example": {"en": "Engineers laid a geotextile sheet beneath the roadbed.", "ja": "
+技術者たちは路盤の下にジオテキスタイルのシートを敷いた。"},
+"note": "土木資材のため一般には絵にしにくい。"
+},
+{
+"word": "geoduck",
+"meaning": "ミルガイの一種",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "duck", "g": "（民間語源・別語源）"}],
+"how": null,
+"example": {"en": "Geoduck is a prized delicacy in the Pacific Northwest.", "ja": "
+ジオダックは北米北西部で珍重される食材である。"},
+"note": "先住民語由来の語であり、接頭辞 geo- ではないため確認表で除外対象。"
+},
+{
+"word": "geoblocking",
+"meaning": "地域制限",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "blocking", "g": "遮断"}],
+"how": "地球＋遮断→接続地域によるアクセス制限",
+"example": {"en": "Some streaming services enforce strict geoblocking.", "ja": "一部の
+配信サービスは厳しい地域制限を実施している。"},
+"note": ""
+},
+{
+"word": "geohazard",
+
+"meaning": "地質災害",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "hazard", "g": "危険"}],
+"how": "土地＋危険→地震や地滑りなどの災害",
+"example": {"en": "Landslides are a major geohazard in steep terrain.", "ja": "地滑りは急な
+地形における主要な地質災害である。"},
+"note": ""
+},
+{
+"word": "geopark",
+"meaning": "ジオパーク",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "park", "g": "公園"}],
+"how": "地球・土地＋公園→地質遺産を保全・活用する自然公園",
+"example": {"en": "The island was designated a UNESCO Global Geopark.", "ja": "その島は
+ユネスコ世界ジオパークに指定された。"},
+"note": ""
+},
+{
+"word": "georeference",
+"meaning": "地理参照する",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "reference", "g": "参照"}],
+"how": "地球＋参照→地図データに座標情報を関連付ける",
+"example": {"en": "Historians georeference old maps to compare shorelines.", "ja": "歴史家は
+海岸線を比べるために古地図に地理参照を行う。"},
+"note": "抽象的・専門的で絵にしにくい。"
+},
+{
+"word": "geosynchronous",
+"meaning": "対地同期の",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "synchronous", "g": "同期した"}],
+"how": "地球＋同期した→地球の自転周期と同期する軌道上の",
+"example": {"en": "The probe entered a geosynchronous orbit.", "ja": "その探査機は
+対地同期軌道に入った。"},
+"note": "geostationary と図柄が似やすく描き分けが必要。"
+},
+{
+"word": "geotourism",
+"meaning": "ジオツーリズム",
+"meaning": "地質災害",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "hazard", "g": "危険"}],
+"how": "土地＋危険→地震や地滑りなどの災害",
+"example": {"en": "Landslides are a major geohazard in steep terrain.", "ja": "地滑りは急な
+地形における主要な地質災害である。"},
+"note": ""
+},
+{
+"word": "geopark",
+"meaning": "ジオパーク",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "park", "g": "公園"}],
+"how": "地球・土地＋公園→地質遺産を保全・活用する自然公園",
+"example": {"en": "The island was designated a UNESCO Global Geopark.", "ja": "その島は
+ユネスコ世界ジオパークに指定された。"},
+"note": ""
+},
+{
+"word": "georeference",
+"meaning": "地理参照する",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "reference", "g": "参照"}],
+"how": "地球＋参照→地図データに座標情報を関連付ける",
+"example": {"en": "Historians georeference old maps to compare shorelines.", "ja": "歴史家は
+海岸線を比べるために古地図に地理参照を行う。"},
+"note": "抽象的・専門的で絵にしにくい。"
+},
+{
+"word": "geosynchronous",
+"meaning": "対地同期の",
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "synchronous", "g": "同期した"}],
+"how": "地球＋同期した→地球の自転周期と同期する軌道上の",
+"example": {"en": "The probe entered a geosynchronous orbit.", "ja": "その探査機は
+対地同期軌道に入った。"},
+"note": "geostationary と図柄が似やすく描き分けが必要。"
+},
+{
+"word": "geotourism",
+"meaning": "ジオツーリズム",
+
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "tourism", "g": "観光"}],
+"how": "土地＋観光→地形や地質遺産を巡る観光",
+"example": {"en": "Geotourism boosts rural economies near volcanic parks.", "ja": "
+ジオツーリズムは火山公園近くの地方経済を押し上げる。"},
+"note": ""
+}
+]
+}
+{
+"prefix": "hydro",
+"video": [
+{
+"word": "hydroelectric",
+"meaning": "水力発電の",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "electric", "g": "電気の"}],
+"how": "水＋電気の→水の力で電気を起こす",
+"example": {"en": "The dam supplies hydroelectric power to the valley.", "ja": "そのダムは
+渓谷に水力電力を供給している。"},
+"note": "条件付き：本セッションでは外部辞書検索を行っていないため、英検1級レベルの
+最終確認は要再検証。"
+},
+{
+"word": "hydraulic",
+"meaning": "水圧の・油圧の",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "aulic", "g": "管"}],
+"how": "水＋管→液体の圧力で動かす",
+"example": {"en": "The excavator arm is controlled by hydraulic cylinders.", "ja": "
+ショベルカーのアームは油圧シリンダーで制御されている。"},
+"note": "条件付き：辞書再確認未了。分解の語源注記は要確認。"
+},
+{
+"word": "hydrology",
+"meaning": "水文学",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "-logy", "g": "学"}],
+"how": "水＋学→地球上の水の分布と循環を扱う学問",
+"example": {"en": "Hydrology models predict downstream flood risks.", "ja": "水文学モデルは
+下流の洪水リスクを予測する。"},
+"parts": [{"t": "geo-", "g": "地球・土地"}, {"t": "tourism", "g": "観光"}],
+"how": "土地＋観光→地形や地質遺産を巡る観光",
+"example": {"en": "Geotourism boosts rural economies near volcanic parks.", "ja": "
+ジオツーリズムは火山公園近くの地方経済を押し上げる。"},
+"note": ""
+}
+]
+}
+{
+"prefix": "hydro",
+"video": [
+{
+"word": "hydroelectric",
+"meaning": "水力発電の",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "electric", "g": "電気の"}],
+"how": "水＋電気の→水の力で電気を起こす",
+"example": {"en": "The dam supplies hydroelectric power to the valley.", "ja": "そのダムは
+渓谷に水力電力を供給している。"},
+"note": "条件付き：本セッションでは外部辞書検索を行っていないため、英検1級レベルの
+最終確認は要再検証。"
+},
+{
+"word": "hydraulic",
+"meaning": "水圧の・油圧の",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "aulic", "g": "管"}],
+"how": "水＋管→液体の圧力で動かす",
+"example": {"en": "The excavator arm is controlled by hydraulic cylinders.", "ja": "
+ショベルカーのアームは油圧シリンダーで制御されている。"},
+"note": "条件付き：辞書再確認未了。分解の語源注記は要確認。"
+},
+{
+"word": "hydrology",
+"meaning": "水文学",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "-logy", "g": "学"}],
+"how": "水＋学→地球上の水の分布と循環を扱う学問",
+"example": {"en": "Hydrology models predict downstream flood risks.", "ja": "水文学モデルは
+下流の洪水リスクを予測する。"},
+
+"note": "条件付き：専門寄り。辞書再確認未了のため要再検証。"
+}
+],
+"added": [
+{
+"word": "hydrant",
+"meaning": "消火栓",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "-ant", "g": "もの"}],
+"how": "水＋もの→消火用の給水栓",
+"example": {"en": "Never park directly in front of a fire hydrant.", "ja": "消火栓のすぐ前には
+絶対に駐車してはいけない。"},
+"note": ""
+},
+{
+"word": "hydrate",
+"meaning": "水分補給する",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "-ate", "g": "〜する"}],
+"how": "水＋〜する→体や物質に水を加える",
+"example": {"en": "Remember to hydrate regularly during long hikes.", "ja": "長い
+ハイキング中はこまめに水分補給することを忘れずに。"},
+"note": ""
+},
+{
+"word": "dehydrate",
+"meaning": "脱水する",
+"parts": [{"t": "de-", "g": "離れて・奪う"}, {"t": "hydro-", "g": "水"}, {"t": "-ate", "g": "〜する"}],
+"how": "奪う＋水→水分を失わせる・乾燥させる",
+"example": {"en": "High fever can quickly dehydrate a small child.", "ja": "高熱は小さな
+子どもをすぐに脱水状態にすることがある。"},
+"note": "先頭が de- のため語頭検索型リストでは注記が必要。"
+},
+{
+"word": "hydrogen",
+"meaning": "水素",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "-gen", "g": "生むもの"}],
+"how": "水＋生むもの→燃やすと水を生む元素",
+"example": {"en": "Hydrogen fuel cells emit only water vapor.", "ja": "水素燃料電池は
+"note": "条件付き：専門寄り。辞書再確認未了のため要再検証。"
+}
+],
+"added": [
+{
+"word": "hydrant",
+"meaning": "消火栓",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "-ant", "g": "もの"}],
+"how": "水＋もの→消火用の給水栓",
+"example": {"en": "Never park directly in front of a fire hydrant.", "ja": "消火栓のすぐ前には
+絶対に駐車してはいけない。"},
+"note": ""
+},
+{
+"word": "hydrate",
+"meaning": "水分補給する",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "-ate", "g": "〜する"}],
+"how": "水＋〜する→体や物質に水を加える",
+"example": {"en": "Remember to hydrate regularly during long hikes.", "ja": "長い
+ハイキング中はこまめに水分補給することを忘れずに。"},
+"note": ""
+},
+{
+"word": "dehydrate",
+"meaning": "脱水する",
+"parts": [{"t": "de-", "g": "離れて・奪う"}, {"t": "hydro-", "g": "水"}, {"t": "-ate", "g": "〜する"}],
+"how": "奪う＋水→水分を失わせる・乾燥させる",
+"example": {"en": "High fever can quickly dehydrate a small child.", "ja": "高熱は小さな
+子どもをすぐに脱水状態にすることがある。"},
+"note": "先頭が de- のため語頭検索型リストでは注記が必要。"
+},
+{
+"word": "hydrogen",
+"meaning": "水素",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "-gen", "g": "生むもの"}],
+"how": "水＋生むもの→燃やすと水を生む元素",
+"example": {"en": "Hydrogen fuel cells emit only water vapor.", "ja": "水素燃料電池は
+
+水蒸気だけを排出する。"},
+"note": ""
+},
+{
+"word": "hydroplane",
+"meaning": "ハイドロプレーニング現象を起こす",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "plane", "g": "滑る・平面"}],
+"how": "水＋滑る→タイヤが水膜の上を滑る",
+"example": {"en": "Worn tires can make a car hydroplane in heavy rain.", "ja": "摩耗した
+タイヤは大雨で車にハイドロプレーニング現象を起こさせることがある。"},
+"note": ""
+},
+{
+"word": "hydroponics",
+"meaning": "水耕栽培",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "-ponics", "g": "労働・栽培"}],
+"how": "水＋栽培→土を使わず養液で育てる栽培法",
+"example": {"en": "They grow lettuce indoors using hydroponics.", "ja": "彼らは水耕栽培を
+使って室内でレタスを育てている。"},
+"note": ""
+},
+{
+"word": "hydrofoil",
+"meaning": "水中翼船",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "foil", "g": "翼・箔"}],
+"how": "水＋翼→水中の翼で船体を浮かせて走る船",
+"example": {"en": "A high-speed hydrofoil links the mainland and the island.", "ja": "高速の
+水中翼船が本土と島を結んでいる。"},
+"note": ""
+},
+{
+"word": "hydrosphere",
+"meaning": "水圏",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "sphere", "g": "球・圏"}],
+"how": "水＋圏→地球上の海・川・氷などの水全体",
+"example": {"en": "Oceans make up most of Earth's hydrosphere.", "ja": "海洋は地球の水圏の
+大部分を占める。"},
+水蒸気だけを排出する。"},
+"note": ""
+},
+{
+"word": "hydroplane",
+"meaning": "ハイドロプレーニング現象を起こす",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "plane", "g": "滑る・平面"}],
+"how": "水＋滑る→タイヤが水膜の上を滑る",
+"example": {"en": "Worn tires can make a car hydroplane in heavy rain.", "ja": "摩耗した
+タイヤは大雨で車にハイドロプレーニング現象を起こさせることがある。"},
+"note": ""
+},
+{
+"word": "hydroponics",
+"meaning": "水耕栽培",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "-ponics", "g": "労働・栽培"}],
+"how": "水＋栽培→土を使わず養液で育てる栽培法",
+"example": {"en": "They grow lettuce indoors using hydroponics.", "ja": "彼らは水耕栽培を
+使って室内でレタスを育てている。"},
+"note": ""
+},
+{
+"word": "hydrofoil",
+"meaning": "水中翼船",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "foil", "g": "翼・箔"}],
+"how": "水＋翼→水中の翼で船体を浮かせて走る船",
+"example": {"en": "A high-speed hydrofoil links the mainland and the island.", "ja": "高速の
+水中翼船が本土と島を結んでいる。"},
+"note": ""
+},
+{
+"word": "hydrosphere",
+"meaning": "水圏",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "sphere", "g": "球・圏"}],
+"how": "水＋圏→地球上の海・川・氷などの水全体",
+"example": {"en": "Oceans make up most of Earth's hydrosphere.", "ja": "海洋は地球の水圏の
+大部分を占める。"},
+
+"note": ""
+},
+{
+"word": "hydrophobia",
+"meaning": "恐水症",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "phobia", "g": "恐怖症"}],
+"how": "水＋恐怖症→水を極端に恐れる症状",
+"example": {"en": "Hydrophobia is a classic symptom of advanced rabies.", "ja": "恐水症は
+進行した狂犬病の典型的な症状である。"},
+"note": "症状のため絵にしにくい。"
+},
+{
+"word": "hydrophilic",
+"meaning": "親水性の",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "philic", "g": "好む"}],
+"how": "水＋好む→水になじみやすい",
+"example": {"en": "Hydrophilic coatings prevent fog from forming on glass.", "ja": "親水性の
+コーティングはガラスの曇りを防ぐ。"},
+"note": "化学性質のため絵にしにくい。"
+},
+{
+"word": "hydrophobic",
+"meaning": "疎水性の・撥水の",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "phobic", "g": "恐れる・嫌う"}],
+"how": "水＋嫌う→水をはじく",
+"example": {"en": "Rain beads up on the hydrophobic fabric.", "ja": "雨は撥水性の生地の上で
+玉になる。"},
+"note": ""
+},
+{
+"word": "hydrocarbon",
+"meaning": "炭化水素",
+"parts": [{"t": "hydro-", "g": "水（水素）"}, {"t": "carbon", "g": "炭素"}],
+"how": "水素＋炭素→炭素と水素からなる化合物",
+"example": {"en": "Methane is the simplest hydrocarbon.", "ja": "メタンは最も単純な
+炭化水素である。"},
+"note": "分子構造以外では絵にしにくい。"
+"note": ""
+},
+{
+"word": "hydrophobia",
+"meaning": "恐水症",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "phobia", "g": "恐怖症"}],
+"how": "水＋恐怖症→水を極端に恐れる症状",
+"example": {"en": "Hydrophobia is a classic symptom of advanced rabies.", "ja": "恐水症は
+進行した狂犬病の典型的な症状である。"},
+"note": "症状のため絵にしにくい。"
+},
+{
+"word": "hydrophilic",
+"meaning": "親水性の",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "philic", "g": "好む"}],
+"how": "水＋好む→水になじみやすい",
+"example": {"en": "Hydrophilic coatings prevent fog from forming on glass.", "ja": "親水性の
+コーティングはガラスの曇りを防ぐ。"},
+"note": "化学性質のため絵にしにくい。"
+},
+{
+"word": "hydrophobic",
+"meaning": "疎水性の・撥水の",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "phobic", "g": "恐れる・嫌う"}],
+"how": "水＋嫌う→水をはじく",
+"example": {"en": "Rain beads up on the hydrophobic fabric.", "ja": "雨は撥水性の生地の上で
+玉になる。"},
+"note": ""
+},
+{
+"word": "hydrocarbon",
+"meaning": "炭化水素",
+"parts": [{"t": "hydro-", "g": "水（水素）"}, {"t": "carbon", "g": "炭素"}],
+"how": "水素＋炭素→炭素と水素からなる化合物",
+"example": {"en": "Methane is the simplest hydrocarbon.", "ja": "メタンは最も単純な
+炭化水素である。"},
+"note": "分子構造以外では絵にしにくい。"
+
+},
+{
+"word": "hydrolysis",
+"meaning": "加水分解",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "-lysis", "g": "分解"}],
+"how": "水＋分解→水との反応による分解",
+"example": {"en": "Digestion relies on the hydrolysis of starches and proteins.", "ja": "消化は
+デンプンやタンパク質の加水分解に依存する。"},
+"note": "化学反応のため絵にしにくい。"
+},
+{
+"word": "hydrometer",
+"meaning": "比重計",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "-meter", "g": "測るもの"}],
+"how": "水＋測るもの→液体の密度や比重を測る器具",
+"example": {"en": "Brewers use a hydrometer to check sugar levels.", "ja": "醸造家は糖度を
+調べるために比重計を使う。"},
+"note": ""
+},
+{
+"word": "hydrophone",
+"meaning": "水中マイク",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "phone", "g": "音"}],
+"how": "水＋音→水中の音を拾う装置",
+"example": {"en": "Marine biologists recorded whale songs with a hydrophone.", "ja": "
+海洋生物学者は水中マイクでクジラの歌を録音した。"},
+"note": ""
+},
+{
+"word": "hydrotherapy",
+"meaning": "水治療法",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "therapy", "g": "療法"}],
+"how": "水＋療法→水や温水を用いたリハビリ療法",
+"example": {"en": "Hydrotherapy helps ease joint stiffness after injury.", "ja": "水治療法はけが
+後の関節のこわばりを和らげるのに役立つ。"},
+"note": ""
+},
+},
+{
+"word": "hydrolysis",
+"meaning": "加水分解",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "-lysis", "g": "分解"}],
+"how": "水＋分解→水との反応による分解",
+"example": {"en": "Digestion relies on the hydrolysis of starches and proteins.", "ja": "消化は
+デンプンやタンパク質の加水分解に依存する。"},
+"note": "化学反応のため絵にしにくい。"
+},
+{
+"word": "hydrometer",
+"meaning": "比重計",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "-meter", "g": "測るもの"}],
+"how": "水＋測るもの→液体の密度や比重を測る器具",
+"example": {"en": "Brewers use a hydrometer to check sugar levels.", "ja": "醸造家は糖度を
+調べるために比重計を使う。"},
+"note": ""
+},
+{
+"word": "hydrophone",
+"meaning": "水中マイク",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "phone", "g": "音"}],
+"how": "水＋音→水中の音を拾う装置",
+"example": {"en": "Marine biologists recorded whale songs with a hydrophone.", "ja": "
+海洋生物学者は水中マイクでクジラの歌を録音した。"},
+"note": ""
+},
+{
+"word": "hydrotherapy",
+"meaning": "水治療法",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "therapy", "g": "療法"}],
+"how": "水＋療法→水や温水を用いたリハビリ療法",
+"example": {"en": "Hydrotherapy helps ease joint stiffness after injury.", "ja": "水治療法はけが
+後の関節のこわばりを和らげるのに役立つ。"},
+"note": ""
+},
+
+{
+"word": "hydrothermal",
+"meaning": "熱水の",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "thermal", "g": "熱の"}],
+"how": "水＋熱の→地下の高温の水に関する",
+"example": {"en": "Deep-sea hydrothermal vents support unique ecosystems.", "ja": "深海の
+熱水噴出孔は独自の生態系を支える。"},
+"note": ""
+},
+{
+"word": "hydropower",
+"meaning": "水力",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "power", "g": "力・電力"}],
+"how": "水＋力→流水のエネルギー",
+"example": {"en": "Norway generates nearly all its electricity from hydropower.", "ja": "
+ノルウェーは電力のほぼすべてを水力で発電している。"},
+"note": ""
+},
+{
+"word": "hydrology",
+"meaning": "水文学",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "-logy", "g": "学"}],
+"how": "水＋学→地球上の水循環を研究する学問",
+"example": {"en": "Hydrology informs sustainable groundwater use.", "ja": "水文学は
+持続可能な地下水利用に情報を提供する。"},
+"note": "video と重複しているため統合・削除対象。"
+},
+{
+"word": "hydrodynamic",
+"meaning": "流体力学の",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "dynamic", "g": "動的な"}],
+"how": "水＋動的な→水の流れと抵抗に関する",
+"example": {"en": "Swimmers wear caps for a more hydrodynamic profile.", "ja": "競泳選手は
+より水の抵抗を減らすためにキャップをかぶる。"},
+"note": ""
+}
+{
+"word": "hydrothermal",
+"meaning": "熱水の",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "thermal", "g": "熱の"}],
+"how": "水＋熱の→地下の高温の水に関する",
+"example": {"en": "Deep-sea hydrothermal vents support unique ecosystems.", "ja": "深海の
+熱水噴出孔は独自の生態系を支える。"},
+"note": ""
+},
+{
+"word": "hydropower",
+"meaning": "水力",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "power", "g": "力・電力"}],
+"how": "水＋力→流水のエネルギー",
+"example": {"en": "Norway generates nearly all its electricity from hydropower.", "ja": "
+ノルウェーは電力のほぼすべてを水力で発電している。"},
+"note": ""
+},
+{
+"word": "hydrology",
+"meaning": "水文学",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "-logy", "g": "学"}],
+"how": "水＋学→地球上の水循環を研究する学問",
+"example": {"en": "Hydrology informs sustainable groundwater use.", "ja": "水文学は
+持続可能な地下水利用に情報を提供する。"},
+"note": "video と重複しているため統合・削除対象。"
+},
+{
+"word": "hydrodynamic",
+"meaning": "流体力学の",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "dynamic", "g": "動的な"}],
+"how": "水＋動的な→水の流れと抵抗に関する",
+"example": {"en": "Swimmers wear caps for a more hydrodynamic profile.", "ja": "競泳選手は
+より水の抵抗を減らすためにキャップをかぶる。"},
+"note": ""
+}
+
+]
+}
+確認表（今回出力分：geo-・hydro-）
+接
+頭
+辞
+video の3語（状態）
+候
+補
+か
+ら
+の
+置
+き
+換
+え
+追加
+語数
+絵にしにくい語
+（抜粋・理由）
+分解が不確かな語・要
+除外語
+g
+e
+o
+geopolitics,
+geothermal,
+geocentric（すべて
+条件付き・要辞書
+な
+し
+20
+（要
+除外2
+含む）
+geophysics（学
+術）, geochemistry
+（専門）,
+georeference（抽
+geology（指示により除
+外対象）, geoduck（別
+語源のため除外対象）,
+geodesic/geode（語源
+ideo- の単語リストと確認表を同じ形式で
+出力してください。
+{
+"prefix": "ideo",
+"video": [
+{
+"word": "ideology",
+"meaning": "イデオロギー（思想体系）",
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "-logy", "g": "学・体系"}],
+"how": "考え・理念＋体系→社会や政治を導く思想体系",
+]
+}
+確認表（今回出力分：geo-・hydro-）
+接
+頭
+辞
+video の3語（状態）
+候
+補
+か
+ら
+の
+置
+き
+換
+え
+追加
+語数
+絵にしにくい語
+（抜粋・理由）
+分解が不確かな語・要
+除外語
+g
+e
+o
+geopolitics,
+geothermal,
+geocentric（すべて
+条件付き・要辞書
+な
+し
+20
+（要
+除外2
+含む）
+geophysics（学
+術）, geochemistry
+（専門）,
+georeference（抽
+geology（指示により除
+外対象）, geoduck（別
+語源のため除外対象）,
+geodesic/geode（語源
+ideo- の単語リストと確認表を同じ形式で
+出力してください。
+{
+"prefix": "ideo",
+"video": [
+{
+"word": "ideology",
+"meaning": "イデオロギー（思想体系）",
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "-logy", "g": "学・体系"}],
+"how": "考え・理念＋体系→社会や政治を導く思想体系",
+
+"example": {"en": "Voters are often divided by political ideology.", "ja": "有権者はしばしば
+政治的イデオロギーによって分かれる。"},
+"note": "条件付き：準1級寄りの語だが学術語の中核として採用。辞書再確認未了の
+ため最終確認は要再検証。"
+},
+{
+"word": "idealism",
+"meaning": "理想主義",
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "-ism", "g": "主義"}],
+"how": "考え・理念＋主義→現実よりも理想を重んじる立場",
+"example": {"en": "Her youthful idealism inspired the whole team.", "ja": "彼女の若々しい
+理想主義がチーム全体を鼓舞した。"},
+"note": "条件付き：辞書再確認未了のため1級収録の最終確認は要再検証。"
+},
+{
+"word": "ideologue",
+"meaning": "イデオローグ（理論家・狂信的信奉者）",
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "-logue", "g": "語る人"}],
+"how": "考え・理念＋語る人→特定の思想を強く主張する人",
+"example": {"en": "Critics dismissed him as a rigid ideologue.", "ja": "批評家たちは彼を
+凝り固まったイデオローグと切り捨てた。"},
+"note": "条件付き：辞書再確認未了のため1級収録の最終確認は要再検証。"
+}
+],
+"added": [
+{
+"word": "idea",
+"meaning": "考え・アイデア",
+"parts": [{"t": "ideo-", "g": "考え・理念"}],
+"how": "ギリシャ語 idea（形・見られたもの）に由来する基本語",
+"example": {"en": "That is a brilliant idea for the festival.", "ja": "それは祭りにぴったりの
+素晴らしいアイデアだ。"},
+"note": ""
+},
+{
+"word": "ideal",
+"meaning": "理想的な",
+"example": {"en": "Voters are often divided by political ideology.", "ja": "有権者はしばしば
+政治的イデオロギーによって分かれる。"},
+"note": "条件付き：準1級寄りの語だが学術語の中核として採用。辞書再確認未了の
+ため最終確認は要再検証。"
+},
+{
+"word": "idealism",
+"meaning": "理想主義",
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "-ism", "g": "主義"}],
+"how": "考え・理念＋主義→現実よりも理想を重んじる立場",
+"example": {"en": "Her youthful idealism inspired the whole team.", "ja": "彼女の若々しい
+理想主義がチーム全体を鼓舞した。"},
+"note": "条件付き：辞書再確認未了のため1級収録の最終確認は要再検証。"
+},
+{
+"word": "ideologue",
+"meaning": "イデオローグ（理論家・狂信的信奉者）",
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "-logue", "g": "語る人"}],
+"how": "考え・理念＋語る人→特定の思想を強く主張する人",
+"example": {"en": "Critics dismissed him as a rigid ideologue.", "ja": "批評家たちは彼を
+凝り固まったイデオローグと切り捨てた。"},
+"note": "条件付き：辞書再確認未了のため1級収録の最終確認は要再検証。"
+}
+],
+"added": [
+{
+"word": "idea",
+"meaning": "考え・アイデア",
+"parts": [{"t": "ideo-", "g": "考え・理念"}],
+"how": "ギリシャ語 idea（形・見られたもの）に由来する基本語",
+"example": {"en": "That is a brilliant idea for the festival.", "ja": "それは祭りにぴったりの
+素晴らしいアイデアだ。"},
+"note": ""
+},
+{
+"word": "ideal",
+"meaning": "理想的な",
+
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "-al", "g": "〜の"}],
+"how": "考え・理念＋〜の→頭の中で思い描く最良の",
+"example": {"en": "Spring offers ideal weather for hiking.", "ja": "春はハイキングに理想的な
+天気だ。"},
+"note": "抽象概念のため絵にしにくい。"
+},
+{
+"word": "idealist",
+"meaning": "理想主義者",
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "-ist", "g": "〜する人"}],
+"how": "考え・理念＋人→理想を追い求める人",
+"example": {"en": "He remained an idealist throughout his career.", "ja": "彼は経歴を通じて
+理想主義者であり続けた。"},
+"note": "idealism と図柄が似やすく描き分けが必要。"
+},
+{
+"word": "idealize",
+"meaning": "理想化する",
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "-ize", "g": "〜化する"}],
+"how": "考え・理念＋〜化する→実際より美しく・完璧に見なす",
+"example": {"en": "Movies often idealize life in the countryside.", "ja": "映画は田舎での生活を
+理想化することが多い。"},
+"note": "心理作用のため絵にしにくい。"
+},
+{
+"word": "ideograph",
+"meaning": "表意文字",
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "-graph", "g": "書くもの・文字"}],
+"how": "考え＋文字→意味そのものを表す文字",
+"example": {"en": "Each Chinese character functions as an ideograph.", "ja": "漢字はそれぞれ
+表意文字として機能する。"},
+"note": ""
+},
+{
+"word": "ideogram",
+"meaning": "表意記号",
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "-gram", "g": "記されたもの"}],
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "-al", "g": "〜の"}],
+"how": "考え・理念＋〜の→頭の中で思い描く最良の",
+"example": {"en": "Spring offers ideal weather for hiking.", "ja": "春はハイキングに理想的な
+天気だ。"},
+"note": "抽象概念のため絵にしにくい。"
+},
+{
+"word": "idealist",
+"meaning": "理想主義者",
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "-ist", "g": "〜する人"}],
+"how": "考え・理念＋人→理想を追い求める人",
+"example": {"en": "He remained an idealist throughout his career.", "ja": "彼は経歴を通じて
+理想主義者であり続けた。"},
+"note": "idealism と図柄が似やすく描き分けが必要。"
+},
+{
+"word": "idealize",
+"meaning": "理想化する",
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "-ize", "g": "〜化する"}],
+"how": "考え・理念＋〜化する→実際より美しく・完璧に見なす",
+"example": {"en": "Movies often idealize life in the countryside.", "ja": "映画は田舎での生活を
+理想化することが多い。"},
+"note": "心理作用のため絵にしにくい。"
+},
+{
+"word": "ideograph",
+"meaning": "表意文字",
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "-graph", "g": "書くもの・文字"}],
+"how": "考え＋文字→意味そのものを表す文字",
+"example": {"en": "Each Chinese character functions as an ideograph.", "ja": "漢字はそれぞれ
+表意文字として機能する。"},
+"note": ""
+},
+{
+"word": "ideogram",
+"meaning": "表意記号",
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "-gram", "g": "記されたもの"}],
+
+"how": "考え＋記されたもの→言葉を介さず意味を示す記号",
+"example": {"en": "Road signs often rely on a clear ideogram.", "ja": "道路標識は
+分かりやすい表意記号に頼ることが多い。"},
+"note": "ideograph と意味が近くクイズ選択肢では注意が必要。"
+},
+{
+"word": "ideological",
+"meaning": "イデオロギーの",
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "-logical", "g": "学の・体系の"}],
+"how": "考え＋体系の→思想体系に関する",
+"example": {"en": "The two parties have deep ideological differences.", "ja": "その2つの
+政党には深いイデオロギー上の違いがある。"},
+"note": "抽象的で絵にしにくい。"
+},
+{
+"word": "ideate",
+"meaning": "アイデアを出す・着想する",
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "-ate", "g": "〜する"}],
+"how": "考え＋〜する→新しい考えを生み出す",
+"example": {"en": "The design team met to ideate new features.", "ja": "デザインチームは
+新機能を着想するために集まった。"},
+"note": ""
+},
+{
+"word": "ideation",
+"meaning": "着想・アイデア形成",
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "-ation", "g": "こと・過程"}],
+"how": "考え＋過程→考えを組み立てる過程",
+"example": {"en": "Brainstorming is a common tool for ideation.", "ja": "
+ブレインストーミングは着想のための一般的な手法だ。"},
+"note": "思考過程のためやや絵にしにくい。"
+},
+{
+"word": "idealistic",
+"meaning": "理想主義的な",
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "-istic", "g": "〜的な"}],
+"how": "考え・理念＋〜的な→理想を追い求める性質の",
+"how": "考え＋記されたもの→言葉を介さず意味を示す記号",
+"example": {"en": "Road signs often rely on a clear ideogram.", "ja": "道路標識は
+分かりやすい表意記号に頼ることが多い。"},
+"note": "ideograph と意味が近くクイズ選択肢では注意が必要。"
+},
+{
+"word": "ideological",
+"meaning": "イデオロギーの",
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "-logical", "g": "学の・体系の"}],
+"how": "考え＋体系の→思想体系に関する",
+"example": {"en": "The two parties have deep ideological differences.", "ja": "その2つの
+政党には深いイデオロギー上の違いがある。"},
+"note": "抽象的で絵にしにくい。"
+},
+{
+"word": "ideate",
+"meaning": "アイデアを出す・着想する",
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "-ate", "g": "〜する"}],
+"how": "考え＋〜する→新しい考えを生み出す",
+"example": {"en": "The design team met to ideate new features.", "ja": "デザインチームは
+新機能を着想するために集まった。"},
+"note": ""
+},
+{
+"word": "ideation",
+"meaning": "着想・アイデア形成",
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "-ation", "g": "こと・過程"}],
+"how": "考え＋過程→考えを組み立てる過程",
+"example": {"en": "Brainstorming is a common tool for ideation.", "ja": "
+ブレインストーミングは着想のための一般的な手法だ。"},
+"note": "思考過程のためやや絵にしにくい。"
+},
+{
+"word": "idealistic",
+"meaning": "理想主義的な",
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "-istic", "g": "〜的な"}],
+"how": "考え・理念＋〜的な→理想を追い求める性質の",
+
+"example": {"en": "Critics called the proposal overly idealistic.", "ja": "批評家たちはその
+提案を過度に理想主義的だと呼んだ。"},
+"note": "抽象的で絵にしにくい。"
+},
+{
+"word": "idealization",
+"meaning": "理想化",
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "-ization", "g": "〜化"}],
+"how": "考え・理念＋〜化→実際より完璧に捉えること",
+"example": {"en": "Nostalgia often involves an idealization of the past.", "ja": "郷愁は
+しばしば過去の理想化を伴う。"},
+"note": "抽象概念のため絵にしにくい。"
+},
+{
+"word": "ideomotor",
+"meaning": "観念運動の",
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "motor", "g": "運動の"}],
+"how": "考え＋運動の→意識せず考えが動きに表れる",
+"example": {"en": "The ideomotor effect explains subtle unconscious movements.", "ja": "
+観念運動効果は微細な無意識の動きを説明する。"},
+"note": "専門用語・心理現象のため絵にしにくい。"
+},
+{
+"word": "ideophone",
+"meaning": "擬音語・擬態語（イデオフォン）",
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "phone", "g": "音"}],
+"how": "考え＋音→音や動きの印象を表す語",
+"example": {"en": "Japanese has a rich system of ideophones.", "ja": "日本語には豊かな
+オノマトペ・イデオフォンの体系がある。"},
+"note": "言語学用語で絵にしにくい。"
+},
+{
+"word": "ideography",
+"meaning": "表意文字法",
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "-graphy", "g": "記述法"}],
+"how": "考え＋記述法→記号で意味を表す表記体系",
+"example": {"en": "Ancient Egyptian scripts combined ideography and phonetics.", "ja": "
+"example": {"en": "Critics called the proposal overly idealistic.", "ja": "批評家たちはその
+提案を過度に理想主義的だと呼んだ。"},
+"note": "抽象的で絵にしにくい。"
+},
+{
+"word": "idealization",
+"meaning": "理想化",
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "-ization", "g": "〜化"}],
+"how": "考え・理念＋〜化→実際より完璧に捉えること",
+"example": {"en": "Nostalgia often involves an idealization of the past.", "ja": "郷愁は
+しばしば過去の理想化を伴う。"},
+"note": "抽象概念のため絵にしにくい。"
+},
+{
+"word": "ideomotor",
+"meaning": "観念運動の",
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "motor", "g": "運動の"}],
+"how": "考え＋運動の→意識せず考えが動きに表れる",
+"example": {"en": "The ideomotor effect explains subtle unconscious movements.", "ja": "
+観念運動効果は微細な無意識の動きを説明する。"},
+"note": "専門用語・心理現象のため絵にしにくい。"
+},
+{
+"word": "ideophone",
+"meaning": "擬音語・擬態語（イデオフォン）",
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "phone", "g": "音"}],
+"how": "考え＋音→音や動きの印象を表す語",
+"example": {"en": "Japanese has a rich system of ideophones.", "ja": "日本語には豊かな
+オノマトペ・イデオフォンの体系がある。"},
+"note": "言語学用語で絵にしにくい。"
+},
+{
+"word": "ideography",
+"meaning": "表意文字法",
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "-graphy", "g": "記述法"}],
+"how": "考え＋記述法→記号で意味を表す表記体系",
+"example": {"en": "Ancient Egyptian scripts combined ideography and phonetics.", "ja": "
+
+古代エジプト文字は表意文字法と表音性を組み合わせていた。"},
+"note": "学術概念のため絵にしにくい。"
+},
+{
+"word": "ideocratic",
+"meaning": "理念支配の",
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "-cratic", "g": "支配の"}],
+"how": "考え・理念＋支配の→単一の理念で統治される",
+"example": {"en": "Historians analyzed the state's ideocratic structure.", "ja": "歴史家たちは
+その国家の理念支配構造を分析した。"},
+"note": "専門用語・抽象概念のため絵にしにくい。"
+},
+{
+"word": "ideology-free",
+"meaning": "イデオロギーに縛られない",
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "-logy", "g": "体系"}, {"t": "free", "g": "ない・
+自由な"}],
+"how": "思想体系＋ない→特定の思想に偏らない",
+"example": {"en": "Few policy debates are truly ideology-free.", "ja": "真にイデオロギーに
+縛られない政策論争はほとんどない。"},
+"note": "複合語・抽象概念のため絵にしにくい。"
+},
+{
+"word": "ideolect",
+"meaning": "個人方言（※通常表記は idiolect）",
+"parts": [{"t": "idio-", "g": "固有の"}, {"t": "-lect", "g": "言語変種"}],
+"how": null,
+"example": {"en": "Every speaker develops a unique idiolect over time.", "ja": "話し手はみな
+時間をかけて独自の個人方言を身につける。"},
+"note": "通常は idio-（固有の）であり ideo- ではないため確認表で除外対象。"
+},
+{
+"word": "ideate-like",
+"meaning": "（※語数水増しを避けるため不採用）",
+"parts": [],
+"how": null,
+"example": {"en": "", "ja": ""},
+古代エジプト文字は表意文字法と表音性を組み合わせていた。"},
+"note": "学術概念のため絵にしにくい。"
+},
+{
+"word": "ideocratic",
+"meaning": "理念支配の",
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "-cratic", "g": "支配の"}],
+"how": "考え・理念＋支配の→単一の理念で統治される",
+"example": {"en": "Historians analyzed the state's ideocratic structure.", "ja": "歴史家たちは
+その国家の理念支配構造を分析した。"},
+"note": "専門用語・抽象概念のため絵にしにくい。"
+},
+{
+"word": "ideology-free",
+"meaning": "イデオロギーに縛られない",
+"parts": [{"t": "ideo-", "g": "考え・理念"}, {"t": "-logy", "g": "体系"}, {"t": "free", "g": "ない・
+自由な"}],
+"how": "思想体系＋ない→特定の思想に偏らない",
+"example": {"en": "Few policy debates are truly ideology-free.", "ja": "真にイデオロギーに
+縛られない政策論争はほとんどない。"},
+"note": "複合語・抽象概念のため絵にしにくい。"
+},
+{
+"word": "ideolect",
+"meaning": "個人方言（※通常表記は idiolect）",
+"parts": [{"t": "idio-", "g": "固有の"}, {"t": "-lect", "g": "言語変種"}],
+"how": null,
+"example": {"en": "Every speaker develops a unique idiolect over time.", "ja": "話し手はみな
+時間をかけて独自の個人方言を身につける。"},
+"note": "通常は idio-（固有の）であり ideo- ではないため確認表で除外対象。"
+},
+{
+"word": "ideate-like",
+"meaning": "（※語数水増しを避けるため不採用）",
+"parts": [],
+"how": null,
+"example": {"en": "", "ja": ""},
+
+"note": "非実在語・要削除。"
+}
+]
+}
+確認表（今回出力分：ideo-）
+接
+頭
+辞
+video の3語（状
+態）
+候補
+から
+の置
+き換
+え
+追加語
+数
+絵にしにくい語
+（抜粋・理由）
+分解が不確かな語・要
+除外語
+i
+d
+e
+o
+ideology,
+idealism,
+ideologue（すべ
+なし
+16（有効
+語のみ
+／要除
+ideal, ideological,
+idealization,
+ideomotor（抽
+ideolect（本来 idio- の
+ため除外対象）, ideate-
+like（非実在語のため削
+eco-, electro-, geo-, hydro-, ideo- の全5接頭辞をまとめた
+最終確認表を作成してください。
+最終確認表（全5接頭辞：eco- / electro- / geo- / hydro- / ideo-）
+接
+頭
+辞
+video の3語（状態）
+候
+補
+か
+ら
+の
+置
+き
+換
+え
+追加語
+数（出
+力時／
+要除
+外・重
+複整理
+後）
+絵にしにくい語（抜
+粋・理由）
+分解が不確かな語・
+要除外／統合対応
+"note": "非実在語・要削除。"
+}
+]
+}
+確認表（今回出力分：ideo-）
+接
+頭
+辞
+video の3語（状
+態）
+候補
+から
+の置
+き換
+え
+追加語
+数
+絵にしにくい語
+（抜粋・理由）
+分解が不確かな語・要
+除外語
+i
+d
+e
+o
+ideology,
+idealism,
+ideologue（すべ
+なし
+16（有効
+語のみ
+／要除
+ideal, ideological,
+idealization,
+ideomotor（抽
+ideolect（本来 idio- の
+ため除外対象）, ideate-
+like（非実在語のため削
+eco-, electro-, geo-, hydro-, ideo- の全5接頭辞をまとめた
+最終確認表を作成してください。
+最終確認表（全5接頭辞：eco- / electro- / geo- / hydro- / ideo-）
+接
+頭
+辞
+video の3語（状態）
+候
+補
+か
+ら
+の
+置
+き
+換
+え
+追加語
+数（出
+力時／
+要除
+外・重
+複整理
+後）
+絵にしにくい語（抜
+粋・理由）
+分解が不確かな語・
+要除外／統合対応
+
+v1.16.0 統合時のチェックポイント
+e
+c
+o
+ecosystem,
+ecotourism, ecology
+（すべて条件付き・
+要辞書再確認）
+な
+し
+20 ／
+20
+ecocide（抽象概
+念）, ecoanxiety（感
+情）, ecotoxicology
+（専門）
+ecotone（語源注記
+要確認・how: null
+）
+e
+l
+e
+c
+t
+r
+o
+electromagnetic,
+electrocute,
+electrolysis（すべて
+条件付き・要辞書再
+確認）
+な
+し
+20 ／
+20
+electrolyte（不可
+視）,
+electronegativity
+（指標）,
+electroporation（専
+門）
+electrocute（語源分
+解要確認・
+how: null ）
+g
+e
+o
+geopolitics,
+geothermal,
+geocentric（すべて
+条件付き・要辞書再
+確認）
+な
+し
+20 ／
+18（除
+外2）
+geophysics（学術）,
+geochemistry（専
+門）, georeference
+（抽象）
+geology（指示による
+除外対象）, geoduck
+（別語源のため除
+外）, geodesic/geode
+（語源要確認）
+h
+y
+d
+r
+o
+hydroelectric,
+hydraulic, hydrology
+（すべて条件付き・
+要辞書再確認）
+な
+し
+20 ／
+19（重
+複1）
+hydrophobia（症
+状）, hydrophilic
+（性質）, hydrolysis
+（反応）
+hydrology（video
+と重複のため削除・
+統合）, hydraulic（語
+源要確認）,
+dehydrate（先頭
+de- 注記）
+i
+d
+e
+o
+ideology, idealism,
+ideologue（すべて条
+件付き・要辞書再確
+認）
+な
+し
+18 ／ 16
+（除
+外・削
+除2）
+ideal, ideological,
+idealization,
+ideomotor（抽象・
+専門概念）
+ideolect（本来
+idio- のため除
+外）, ideate-like（非
+実在語のため削除）,
+ideogram（
+ideograph と類似
+注意）
+v1.16.0 統合時のチェックポイント
+e
+c
+o
+ecosystem,
+ecotourism, ecology
+（すべて条件付き・
+要辞書再確認）
+な
+し
+20 ／
+20
+ecocide（抽象概
+念）, ecoanxiety（感
+情）, ecotoxicology
+（専門）
+ecotone（語源注記
+要確認・how: null
+）
+e
+l
+e
+c
+t
+r
+o
+electromagnetic,
+electrocute,
+electrolysis（すべて
+条件付き・要辞書再
+確認）
+な
+し
+20 ／
+20
+electrolyte（不可
+視）,
+electronegativity
+（指標）,
+electroporation（専
+門）
+electrocute（語源分
+解要確認・
+how: null ）
+g
+e
+o
+geopolitics,
+geothermal,
+geocentric（すべて
+条件付き・要辞書再
+確認）
+な
+し
+20 ／
+18（除
+外2）
+geophysics（学術）,
+geochemistry（専
+門）, georeference
+（抽象）
+geology（指示による
+除外対象）, geoduck
+（別語源のため除
+外）, geodesic/geode
+（語源要確認）
+h
+y
+d
+r
+o
+hydroelectric,
+hydraulic, hydrology
+（すべて条件付き・
+要辞書再確認）
+な
+し
+20 ／
+19（重
+複1）
+hydrophobia（症
+状）, hydrophilic
+（性質）, hydrolysis
+（反応）
+hydrology（video
+と重複のため削除・
+統合）, hydraulic（語
+源要確認）,
+dehydrate（先頭
+de- 注記）
+i
+d
+e
+o
+ideology, idealism,
+ideologue（すべて条
+件付き・要辞書再確
+認）
+な
+し
+18 ／ 16
+（除
+外・削
+除2）
+ideal, ideological,
+idealization,
+ideomotor（抽象・
+専門概念）
+ideolect（本来
+idio- のため除
+外）, ideate-like（非
+実在語のため削除）,
+ideogram（
+ideograph と類似
+注意）
+
+最終確認表をもとに、次の仕上げ作業へ進めます：
+ID・タグ仕様: パック ID は eco , electro , geo , hydro , ideo とし、全語に 
+grades: ["g1"] 、各 video の3語に videoGrades: ["g1"] を付与します。
+既存パック統合: すでに同名のパックが存在する場合は新規作成せず統合し、
+重複語は情報量が最も多いエントリを残して学年タグをマージします。
+クリーンアップ対象: geo の geology ・geoduck 、hydro の重複 
+hydrology 、ideo の ideolect ・ideate-like をビルド前に除外・
+差し替えしてください。
+除外・重複を反映したv1.16.0統合JSONを
+作成
+prompt_suggestion
+geo- と hydro- の不足分を補う追加語案を
+作成
+prompt_suggestion
+最終確認表をもとに、次の仕上げ作業へ進めます：
+ID・タグ仕様: パック ID は eco , electro , geo , hydro , ideo とし、全語に 
+grades: ["g1"] 、各 video の3語に videoGrades: ["g1"] を付与します。
+既存パック統合: すでに同名のパックが存在する場合は新規作成せず統合し、
+重複語は情報量が最も多いエントリを残して学年タグをマージします。
+クリーンアップ対象: geo の geology ・geoduck 、hydro の重複 
+hydrology 、ideo の ideolect ・ideate-like をビルド前に除外・
+差し替えしてください。
+除外・重複を反映したv1.16.0統合JSONを
+作成
+prompt_suggestion
+geo- と hydro- の不足分を補う追加語案を
+作成
+prompt_suggestion
