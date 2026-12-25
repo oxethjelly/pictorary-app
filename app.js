@@ -160,11 +160,14 @@ function wordMatchesQuery(w, q) {
   const ql = q.toLowerCase().replace(/^-+|-+$/g, '');
   if (!ql) return true;
   if (w.word.toLowerCase().includes(ql) || String(w.meaning).includes(q)) return true;
-  // パーツのテキストにも一致させる（語根タグからの検索用）。
-  // 例：in-（"in"）→ impossible（im- の異形）も拾う。
+  // パーツのテキストは完全一致で探す（タグ検索）。
+  // 従来は部分一致（t.includes(ql) || ql.includes(t)）だったが、
+  // 「net」で「unit」（パーツ "t"）や「neon」（パーツ "ne-"）まで
+  // 拾ってしまい、uni- パックのタグが出てしまった（2026-12-25 ユーザー報告）。
+  // タグは完全一致にする（ユーザー指示 2026-12-25）。
   return (w.parts || []).some(pt => {
     const t = String(pt.t || '').toLowerCase().replace(/^-+|-+$/g, '');
-    return t !== '' && (t.includes(ql) || ql.includes(t));
+    return t !== '' && t === ql;
   });
 }
 /* パーツのテキストを含む単語を全パックから探す（語根タグの表示判定用）。
