@@ -417,7 +417,10 @@ function applyRootsFilter() {
   const q = rootsFilter.q.trim().toLowerCase();
   const roots = buildRootIndex().filter(r => {
     if (!q) return true;
-    return r.key.includes(q) || String(r.gloss).includes(rootsFilter.q.trim());
+    // 語根キーは前方一致で探す（タグ検索）。部分一致だと「loud」で
+    // 「cloud」まで拾ってしまうため（2026-12-25 ユーザー報告）。
+    // 意味（gloss）は日本語なので部分一致のまま。
+    return r.key.startsWith(q) || String(r.gloss).includes(rootsFilter.q.trim());
   });
   el.innerHTML = `<p class="progress-line">${roots.length}の語根</p>` + roots.map(r => `
     <button type="button" class="prefix-card" data-act="root" data-arg="${esc(r.key)}">
