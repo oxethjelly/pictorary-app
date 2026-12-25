@@ -8,6 +8,10 @@
  * 検索結果の各単語に接頭辞タグを表示。単語画面では語根のパーツも検索タグにする。
  * v1.14.0: 「語根」一覧（2語以上の語根、単語数の多い順）。語根をタップすると
  * その語根を含む単語の一覧（パーツ完全一致）が出る。
+ * v1.15.0: 語根を接頭辞・接尾辞と同格に。ホームは接頭辞→語根→接尾辞の
+ * 3セクション（語根は上位12語根のカード＋一覧への入口）。語根の専用ページ
+ * （route `root`）を新設し、語根タグ・語根一覧のタップはそのページへ。
+ * 順番は単語の並び（接頭辞＋語根＋接尾辞）と同じ（ユーザー指示 2026-12-25）。
  */
 
 const DATA_URL = 'data.json';
@@ -238,6 +242,8 @@ function buildRootIndex() {
       gloss: top(e.glosses),
       count: e.words.length,
       picto: e.words[0].picto,
+      // 語根の専用ページ（v1.15.0）で単語一覧を出すために単語も持つ。
+      words: e.words,
     }))
     .sort((a, b) => b.count - a.count || (a.key < b.key ? -1 : a.key > b.key ? 1 : 0));
   rootIndexCache = list;
@@ -312,6 +318,7 @@ const scrollMemory = {};
 function routeKey(r) {
   if (r.name === 'prefix') return 'prefix:' + r.prefixId;
   if (r.name === 'word') return 'word:' + r.prefixId + ':' + r.word;
+  if (r.name === 'root') return 'root:' + r.rootKey;
   return r.name;
 }
 function go(next, opts) {
@@ -332,6 +339,19 @@ function backBtn(label, act, arg) {
 }
 
 /* ---------- home ---------- */
+/* 語根カード（v1.15.0）：接頭辞・接尾辞のパックカードと同じ形。
+ * ホームの語根セクションと語根一覧で共用する。 */
+const HOME_ROOT_CARDS = 12; // ホームに並べる語根の数（上位12語根）
+function rootCard(r) {
+  return `<button type="button" class="prefix-card" data-act="root" data-arg="${esc(r.key)}">
+      <img class="p-thumb" src="assets/pictos/${esc(r.picto)}.png" alt="">
+      <span class="p-text">
+        <span class="p-label" lang="en">${esc(r.text)}</span>
+        <span class="p-meaning">${esc(r.gloss)}</span>
+        <span class="p-progress">${r.count}語</span>
+      </span>
+    </button>`;
+}
 function renderHome() {
   const total = totalLearned();
   // 今日の3分：覚えた数が一番少ないパック（同数ならチェーン順で先）。
@@ -367,13 +387,20 @@ function renderHome() {
     ? `<h2>接頭辞</h2>${DATA.prefixes.map(cardFor).join('')}` : '';
   const suffixSection = (DATA.suffixes || []).length > 0
     ? `<h2>接尾辞</h2>${DATA.suffixes.map(cardFor).join('')}` : '';
+  // 語根セクション（v1.15.0）：接頭辞・接尾辞と同格の並び。
+  // 順番は単語の並びと同じく接頭辞→語根→接尾辞。
+  // 396語根すべてを並べると長すぎるため、ホームには上位12語根のカードを
+  // 並べ、残りは一覧への入口ボタンから見る形にする。
+  const roots = buildRootIndex();
+  const rootSection = roots.length > 0
+    ? `<h2>語根</h2>${roots.slice(0, HOME_ROOT_CARDS).map(rootCard).join('')}
+      <button type="button" class="link-btn" data-act="roots">語根一覧を見る（${roots.length}の語根）</button>` : '';
   const tabRow = (group, tabs, labels, current) => tabs.map(v =>
     `<button type="button" class="tab${v === current ? ' active' : ''}" data-act="filter-${group}" data-arg="${v}">${esc(labels[v])}</button>`).join('');
-  const rootCount = buildRootIndex().length;
   screen.innerHTML = `
     <div class="card">
       <p class="progress-line">覚えた単語 ${total}/${totalWords()}</p>
-      <p>絵を見れば意味が分かり、接頭辞・接尾辞の意味が分かればまとめて覚えられます。</p>
+      <p>絵を見れば意味が分かり、接頭辞・語根・接尾辞の意味が分かればまとめて覚えられます。</p>
       <button type="button" class="btn btn-blue" data-act="quiz" data-arg="${rec.id}">今日の3分をはじめる：${esc(rec.label)}</button>
     </div>
     <div class="card search-card">
@@ -383,12 +410,12 @@ function renderHome() {
       <div class="tab-row" role="group" aria-label="CEFRレベルで絞り込む">${tabRow('cefr', CEFR_TABS, CEFR_TAB_LABELS, homeFilter.cefr)}</div>
       <p class="filter-label">英検の級</p>
       <div class="tab-row" role="group" aria-label="英検の級で絞り込む">${tabRow('eiken', EIKEN_TABS, EIKEN_TAB_LABELS, homeFilter.eiken)}</div>
-      <button type="button" class="link-btn" data-act="roots">語根一覧を見る（${rootCount}の語根）</button>
       ${homeFilterActive() ? '<button type="button" class="link-btn" data-act="filter-reset">絞り込みをリセットしてパック一覧に戻る</button>' : ''}
     </div>
     <div id="home-results"></div>
     <div id="pack-list">
       ${prefixSection}
+      ${rootSection}
       ${suffixSection}
     </div>
     <p class="muted">出典：公開ソースで検証済み。新しい単語・意味は作っていません。</p>`;
@@ -426,15 +453,53 @@ function applyRootsFilter() {
     // 意味（gloss）は日本語なので部分一致のまま。
     return r.key === q || String(r.gloss).includes(rootsFilter.q.trim());
   });
-  el.innerHTML = `<p class="progress-line">${roots.length}の語根</p>` + roots.map(r => `
-    <button type="button" class="prefix-card" data-act="root" data-arg="${esc(r.key)}">
-      <img class="p-thumb" src="assets/pictos/${esc(r.picto)}.png" alt="">
-      <span class="p-text">
-        <span class="p-label" lang="en">${esc(r.text)}</span>
-        <span class="p-meaning">${esc(r.gloss)}</span>
-        <span class="p-progress">${r.count}語</span>
-      </span>
+  el.innerHTML = `<p class="progress-line">${roots.length}の語根</p>` + roots.map(rootCard).join('');
+}
+
+/* ---------- root page（語根の専用ページ、v1.15.0） ---------- */
+/* 接頭辞パックのページと同じ形：語根の見出し、意味、単語一覧とピクトグラム。
+ * 語根一覧・ホームの語根カード・単語ページの語根タグのタップはすべて
+ * このページへ。戻るボタンは履歴を1つ戻る（どこから来ても正しく戻れる）。
+ * 語根一覧には載らない1語だけの語根でも開ける（その場で単語を集める）。 */
+function renderRoot() {
+  const key = route.rootKey;
+  let r = buildRootIndex().find(x => x.key === key);
+  let words;
+  if (r) {
+    words = r.words;
+  } else {
+    // 1語だけの語根：語根一覧にはないが、単語ページのタグからは飛べる。
+    words = [];
+    for (const p of allPacks()) {
+      for (const w of p.words) {
+        if (wordHasRoot(w, key) && !words.includes(w)) words.push(w);
+      }
+    }
+    if (words.length === 0) { go({ name: 'home' }); return; }
+    const pt = (words[0].parts || []).find(x => normAffix(x.t) === key);
+    r = { key, text: pt ? pt.t : key, gloss: pt ? pt.g : '', count: words.length, picto: words[0].picto };
+  }
+  // 単語ごとの所属パック（単語ページへのリンク用）。同一単語が複数パックに
+  // ある場合はデータ順で先のパックを使う。
+  const packOf = (w) => {
+    const p = allPacks().find(x => x.words.includes(w));
+    return p ? p.id : '';
+  };
+  const rows = words.map(w => `
+    <button type="button" class="word-row" data-act="word" data-arg="${packOf(w)}:${w.word}">
+      ${pictoImg(w)}
+      <span><span class="w-en" lang="en">${esc(w.word)}</span><br><span class="w-ja">${esc(w.meaning)}</span></span>
+      ${learned[w.word] ? '<span class="w-learned">覚えた ✓</span>' : ''}
     </button>`).join('');
+  screen.innerHTML = `
+    ${backBtn('戻る', 'back')}
+    <div class="card">
+      <span class="tree-chip" lang="en">${esc(r.text)}</span> <span style="font-size:20px;font-weight:700">＝ ${esc(r.gloss)}</span>
+      <p>この語根を含む単語です。タップすると、その単語のページへ行きます。</p>
+      ${rows}
+      <p>1つの語根で、${r.count}つの単語が覚えられます。</p>
+    </div>
+    <p class="muted">語根は、単語の分解パーツのうち接頭辞・接尾辞のパックに当てはまらないものです。</p>`;
 }
 
 /* ---------- prefix page (tree card; NO prefix picto card) ---------- */
@@ -637,7 +702,7 @@ function renderSettings() {
     </div>
     <div class="card">
       <h3>このアプリについて</h3>
-      <p>Pictorary — ピクトグラムで覚える単語帳。接頭辞${DATA.prefixes.length}つ・接尾辞${(DATA.suffixes || []).length}つ／${totalWords()}語。バージョン v1.14.0。</p>
+      <p>Pictorary — ピクトグラムで覚える単語帳。接頭辞${DATA.prefixes.length}つ・語根${buildRootIndex().length}つ・接尾辞${(DATA.suffixes || []).length}つ／${totalWords()}語。バージョン v1.15.0。</p>
       <p class="muted">出典：公開ソースで検証済み。新しい単語・意味は作っていません。</p>
       <p class="muted">頻度・レベル：${esc(DATA.meta.corpusNote)}</p>
       <button type="button" class="btn btn-secondary" data-act="reset-progress">進捗をすべて消す</button>
@@ -688,6 +753,7 @@ function render() {
   if (!DATA) return;
   if (route.name === 'home') renderHome();
   else if (route.name === 'roots') renderRoots();
+  else if (route.name === 'root') renderRoot();
   else if (route.name === 'prefix') renderPrefix();
   else if (route.name === 'word') renderWord();
   else if (route.name === 'quiz') renderQuiz();
@@ -702,30 +768,20 @@ document.addEventListener('click', (ev) => {
   const act = el.dataset.act;
   const arg = el.dataset.arg || '';
   if (act === 'home') { homeRootFilter = null; go({ name: 'home' }); }
+  else if (act === 'back') { history.back(); }
   else if (act === 'settings') go({ name: 'settings' });
   else if (act === 'roots') { homeRootFilter = null; go({ name: 'roots' }); }
   else if (act === 'root') {
-    // 語根一覧のタップ：その語根を含む単語の一覧をホームで表示する。
-    // パーツの完全一致で絞り込む（検索語の部分一致ではない）。
-    const r = buildRootIndex().find(x => x.key === arg);
-    homeRootFilter = r ? { key: r.key, text: r.text } : { key: arg, text: arg };
-    homeFilter = { q: '', cefr: 'all', eiken: 'all' };
-    go({ name: 'home' });
+    // 語根のタップ（語根一覧・ホームの語根カード）：語根の専用ページへ（v1.15.0）。
+    go({ name: 'root', rootKey: arg });
   }
   else if (act === 'filter-cefr') { homeFilter.cefr = arg; render(); }
   else if (act === 'filter-eiken') { homeFilter.eiken = arg; render(); }
   else if (act === 'filter-reset') { homeRootFilter = null; homeFilter = { q: '', cefr: 'all', eiken: 'all' }; render(); }
   else if (act === 'search-part') {
-    // 語根タグ：そのパーツを含む単語の一覧をホームで表示する。
+    // 語根タグ：その語根の専用ページへ（v1.15.0）。
     // タグは完全一致で絞り込む（ユーザー指示 2026-12-25）。
-    // 従来は検索ボックスのクエリとしてパーツのテキストを使っていたため、
-    // 「net」のタグで単語名に "net" を含む protoplanet（パーツ planet）まで
-    // 出てしまっていた（2026-12-25 ユーザー報告）。homeRootFilter による
-    // パーツの完全一致（wordHasRoot）に変え、語根一覧のタップと同じ扱いにする。
-    const key = normAffix(arg);
-    homeRootFilter = { key, text: arg };
-    homeFilter = { q: '', cefr: 'all', eiken: 'all' };
-    go({ name: 'home' });
+    go({ name: 'root', rootKey: normAffix(arg) });
   }
   else if (act === 'prefix') go({ name: 'prefix', prefixId: arg });
   else if (act === 'word') {
