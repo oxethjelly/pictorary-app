@@ -6,6 +6,8 @@
  * 音声はブラウザの読み上げ（任意機能）。v1.1 で単語音声クリップに差し替え予定。
  * v1.13.0: ホームに検索＋CEFR／英検タブ。関連語は接頭辞タグのハイパーリンクで見る（類義語なし）。
  * 検索結果の各単語に接頭辞タグを表示。単語画面では語根のパーツも検索タグにする。
+ * v1.14.0: 「語根」一覧（2語以上の語根、単語数の多い順）。語根をタップすると
+ * その語根を含む単語の一覧（パーツ完全一致）が出る。
  */
 
 const DATA_URL = 'data.json';
@@ -151,7 +153,7 @@ const EIKEN_TAB_LABELS = { all: 'すべて', g3: '3級', pre2: '準2級', pre2pl
 const SEARCH_RESULT_LIMIT = 100;
 let homeFilter = { q: '', cefr: 'all', eiken: 'all' };
 function homeFilterActive() {
-  return homeFilter.q.trim() !== '' || homeFilter.cefr !== 'all' || homeFilter.eiken !== 'all';
+  return homeRootFilter !== null || homeFilter.q.trim() !== '' || homeFilter.cefr !== 'all' || homeFilter.eiken !== 'all';
 }
 function wordMatchesQuery(w, q) {
   if (!q) return true;
@@ -187,11 +189,64 @@ function filteredWords() {
       if (homeFilter.cefr !== 'all') {
         if (homeFilter.cefr === 'none' ? w.level != null : w.level !== homeFilter.cefr) continue;
       }
+      if (homeRootFilter && !wordHasRoot(w, homeRootFilter.key)) continue;
       if (!wordMatchesQuery(w, q)) continue;
       out.push({ w, p });
     }
   }
   return out;
+}
+/* ---------- 語根リスト（v1.14.0） ----------
+ * パックに一致しない分解パーツ（＝語根）を集計する。
+ * キーは正規化したパーツ（前後の "-" を除去・小文字化）。
+ * 表示テキストは最も多い元の表記、意味は最も多い gloss、
+ * 単語数はその語根を含む単語の数。代表イラストは最初の単語の picto。
+ * 2語以上の語根だけを一覧に載せる（1語だけの語根は、飛んでも
+ * その1語しか出ないので一覧として意味がない）。
+ * 並び順は単語数の多い順、同じ数ならキーのアルファベット順。 */
+let rootIndexCache = null;
+function buildRootIndex() {
+  if (rootIndexCache) return rootIndexCache;
+  const map = new Map();
+  for (const p of allPacks()) {
+    for (const w of p.words) {
+      const seen = new Set();
+      for (const pt of (w.parts || [])) {
+        if (packForPart(pt.t, p.id)) continue;
+        const key = normAffix(pt.t);
+        if (!key || !/[a-z]/.test(key)) continue;
+        if (seen.has(key)) continue;
+        seen.add(key);
+        if (!map.has(key)) map.set(key, { key, raws: new Map(), glosses: new Map(), words: [] });
+        const e = map.get(key);
+        e.raws.set(pt.t, (e.raws.get(pt.t) || 0) + 1);
+        e.glosses.set(pt.g, (e.glosses.get(pt.g) || 0) + 1);
+        e.words.push(w);
+      }
+    }
+  }
+  // 最も多いもの。同数なら先に現れたもの（データ順）。
+  const top = (m) => [...m.entries()].reduce((a, b) => (b[1] > a[1] ? b : a))[0];
+  const list = [...map.values()]
+    .filter(e => e.words.length >= 2)
+    .map(e => ({
+      key: e.key,
+      text: top(e.raws),
+      gloss: top(e.glosses),
+      count: e.words.length,
+      picto: e.words[0].picto,
+    }))
+    .sort((a, b) => b.count - a.count || (a.key < b.key ? -1 : a.key > b.key ? 1 : 0));
+  rootIndexCache = list;
+  return list;
+}
+/* 語根の絞り込み（v1.14.0）：ホームの検索とは別に、語根（正規化した
+ * パーツ）に完全一致する単語だけを出す。検索語（q）・CEFR・英検とは
+ * AND 条件。検索語の部分一致では「ent」のような短い語根が無関係な
+ * 単語まで拾ってしまうため、語根の絞り込みはパーツの完全一致で行う。 */
+let homeRootFilter = null; // { key, text } or null
+function wordHasRoot(w, key) {
+  return (w.parts || []).some(pt => normAffix(pt.t) === key);
 }
 /* 検索結果・絞り込み結果の表示だけを更新する。
  * 検索ボックスの入力中はここだけ呼ぶ（画面全体を描き直すと
@@ -222,6 +277,8 @@ function applyHomeFilter() {
     head = homeFilter.eiken === 'g1'
       ? '<p>1級のパックはまだありません。</p>'
       : '<p>条件に合う単語が見つかりませんでした。</p>';
+  } else if (homeRootFilter) {
+    head = `<p class="progress-line">語根「${esc(homeRootFilter.text)}」を含む単語 ${matches.length}語${matches.length > SEARCH_RESULT_LIMIT ? `（最初の${SEARCH_RESULT_LIMIT}語まで表示）` : ''}</p>`;
   } else {
     head = `<p class="progress-line">${matches.length}語見つかりました${matches.length > SEARCH_RESULT_LIMIT ? `（最初の${SEARCH_RESULT_LIMIT}語まで表示）` : ''}</p>`;
   }
@@ -309,6 +366,7 @@ function renderHome() {
     ? `<h2>接尾辞</h2>${DATA.suffixes.map(cardFor).join('')}` : '';
   const tabRow = (group, tabs, labels, current) => tabs.map(v =>
     `<button type="button" class="tab${v === current ? ' active' : ''}" data-act="filter-${group}" data-arg="${v}">${esc(labels[v])}</button>`).join('');
+  const rootCount = buildRootIndex().length;
   screen.innerHTML = `
     <div class="card">
       <p class="progress-line">覚えた単語 ${total}/${totalWords()}</p>
@@ -322,6 +380,7 @@ function renderHome() {
       <div class="tab-row" role="group" aria-label="CEFRレベルで絞り込む">${tabRow('cefr', CEFR_TABS, CEFR_TAB_LABELS, homeFilter.cefr)}</div>
       <p class="filter-label">英検の級</p>
       <div class="tab-row" role="group" aria-label="英検の級で絞り込む">${tabRow('eiken', EIKEN_TABS, EIKEN_TAB_LABELS, homeFilter.eiken)}</div>
+      <button type="button" class="link-btn" data-act="roots">語根一覧を見る（${rootCount}の語根）</button>
       ${homeFilterActive() ? '<button type="button" class="link-btn" data-act="filter-reset">絞り込みをリセットしてパック一覧に戻る</button>' : ''}
     </div>
     <div id="home-results"></div>
@@ -331,6 +390,44 @@ function renderHome() {
     </div>
     <p class="muted">出典：公開ソースで検証済み。新しい単語・意味は作っていません。</p>`;
   applyHomeFilter();
+}
+
+/* ---------- roots page（語根一覧、v1.14.0） ---------- */
+/* 語根一覧の検索語。画面を離れて戻っても残る（ホームの絞り込みと同じ流儀）。 */
+let rootsFilter = { q: '' };
+function renderRoots() {
+  screen.innerHTML = `
+    ${backBtn('ホームへ戻る', 'home')}
+    <div class="card search-card">
+      <h2>語根</h2>
+      <p>2語以上の単語に使われている語根です。タップすると、その語根を含む単語の一覧が出ます。</p>
+      <label for="roots-search">語根を調べる</label>
+      <input type="search" id="roots-search" placeholder="語根・意味で検索" value="${esc(rootsFilter.q)}" autocomplete="off">
+    </div>
+    <div id="roots-results"></div>
+    <p class="muted">語根は、単語の分解パーツのうち接頭辞・接尾辞のパックに当てはまらないものです。</p>`;
+  applyRootsFilter();
+}
+/* 語根一覧の表示だけを更新する。検索ボックスの入力中はここだけ呼ぶ
+ * （画面全体を描き直すと入力欄のフォーカスが失われるため）。
+ * ホームの applyHomeFilter() と同じ流儀。 */
+function applyRootsFilter() {
+  const el = document.getElementById('roots-results');
+  if (!el) return;
+  const q = rootsFilter.q.trim().toLowerCase();
+  const roots = buildRootIndex().filter(r => {
+    if (!q) return true;
+    return r.key.includes(q) || String(r.gloss).includes(rootsFilter.q.trim());
+  });
+  el.innerHTML = `<p class="progress-line">${roots.length}の語根</p>` + roots.map(r => `
+    <button type="button" class="prefix-card" data-act="root" data-arg="${esc(r.key)}">
+      <img class="p-thumb" src="assets/pictos/${esc(r.picto)}.png" alt="">
+      <span class="p-text">
+        <span class="p-label" lang="en">${esc(r.text)}</span>
+        <span class="p-meaning">${esc(r.gloss)}</span>
+        <span class="p-progress">${r.count}語</span>
+      </span>
+    </button>`).join('');
 }
 
 /* ---------- prefix page (tree card; NO prefix picto card) ---------- */
@@ -533,7 +630,7 @@ function renderSettings() {
     </div>
     <div class="card">
       <h3>このアプリについて</h3>
-      <p>Pictorary — ピクトグラムで覚える単語帳。接頭辞${DATA.prefixes.length}つ・接尾辞${(DATA.suffixes || []).length}つ／${totalWords()}語。バージョン v1.13.0。</p>
+      <p>Pictorary — ピクトグラムで覚える単語帳。接頭辞${DATA.prefixes.length}つ・接尾辞${(DATA.suffixes || []).length}つ／${totalWords()}語。バージョン v1.14.0。</p>
       <p class="muted">出典：公開ソースで検証済み。新しい単語・意味は作っていません。</p>
       <p class="muted">頻度・レベル：${esc(DATA.meta.corpusNote)}</p>
       <button type="button" class="btn btn-secondary" data-act="reset-progress">進捗をすべて消す</button>
@@ -583,6 +680,7 @@ function importProgress(file) {
 function render() {
   if (!DATA) return;
   if (route.name === 'home') renderHome();
+  else if (route.name === 'roots') renderRoots();
   else if (route.name === 'prefix') renderPrefix();
   else if (route.name === 'word') renderWord();
   else if (route.name === 'quiz') renderQuiz();
@@ -596,15 +694,25 @@ document.addEventListener('click', (ev) => {
   if (!el) return;
   const act = el.dataset.act;
   const arg = el.dataset.arg || '';
-  if (act === 'home') go({ name: 'home' });
+  if (act === 'home') { homeRootFilter = null; go({ name: 'home' }); }
   else if (act === 'settings') go({ name: 'settings' });
+  else if (act === 'roots') { homeRootFilter = null; go({ name: 'roots' }); }
+  else if (act === 'root') {
+    // 語根一覧のタップ：その語根を含む単語の一覧をホームで表示する。
+    // パーツの完全一致で絞り込む（検索語の部分一致ではない）。
+    const r = buildRootIndex().find(x => x.key === arg);
+    homeRootFilter = r ? { key: r.key, text: r.text } : { key: arg, text: arg };
+    homeFilter = { q: '', cefr: 'all', eiken: 'all' };
+    go({ name: 'home' });
+  }
   else if (act === 'filter-cefr') { homeFilter.cefr = arg; render(); }
   else if (act === 'filter-eiken') { homeFilter.eiken = arg; render(); }
-  else if (act === 'filter-reset') { homeFilter = { q: '', cefr: 'all', eiken: 'all' }; render(); }
+  else if (act === 'filter-reset') { homeRootFilter = null; homeFilter = { q: '', cefr: 'all', eiken: 'all' }; render(); }
   else if (act === 'search-part') {
     // 語根タグ：そのパーツを含む単語の一覧をホームの検索で表示する。
     // タブの絞り込みはリセットし、パーツを含む単語をすべて出す。
     // 検索ボックスのクエリとしてパーツのテキストを使う。
+    homeRootFilter = null;
     homeFilter = { q: arg, cefr: 'all', eiken: 'all' };
     go({ name: 'home' });
   }
@@ -656,6 +764,9 @@ screen.addEventListener('input', (ev) => {
   if (ev.target.id === 'home-search') {
     homeFilter.q = ev.target.value;
     applyHomeFilter();
+  } else if (ev.target.id === 'roots-search') {
+    rootsFilter.q = ev.target.value;
+    applyRootsFilter();
   }
 });
 
