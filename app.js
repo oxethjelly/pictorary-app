@@ -716,11 +716,15 @@ document.addEventListener('click', (ev) => {
   else if (act === 'filter-eiken') { homeFilter.eiken = arg; render(); }
   else if (act === 'filter-reset') { homeRootFilter = null; homeFilter = { q: '', cefr: 'all', eiken: 'all' }; render(); }
   else if (act === 'search-part') {
-    // 語根タグ：そのパーツを含む単語の一覧をホームの検索で表示する。
-    // タブの絞り込みはリセットし、パーツを含む単語をすべて出す。
-    // 検索ボックスのクエリとしてパーツのテキストを使う。
-    homeRootFilter = null;
-    homeFilter = { q: arg, cefr: 'all', eiken: 'all' };
+    // 語根タグ：そのパーツを含む単語の一覧をホームで表示する。
+    // タグは完全一致で絞り込む（ユーザー指示 2026-12-25）。
+    // 従来は検索ボックスのクエリとしてパーツのテキストを使っていたため、
+    // 「net」のタグで単語名に "net" を含む protoplanet（パーツ planet）まで
+    // 出てしまっていた（2026-12-25 ユーザー報告）。homeRootFilter による
+    // パーツの完全一致（wordHasRoot）に変え、語根一覧のタップと同じ扱いにする。
+    const key = normAffix(arg);
+    homeRootFilter = { key, text: arg };
+    homeFilter = { q: '', cefr: 'all', eiken: 'all' };
     go({ name: 'home' });
   }
   else if (act === 'prefix') go({ name: 'prefix', prefixId: arg });
@@ -769,6 +773,10 @@ screen.addEventListener('change', (ev) => {
  * applyHomeFilter() だけを呼ぶ。 */
 screen.addEventListener('input', (ev) => {
   if (ev.target.id === 'home-search') {
+    // 自由検索の入力が始まったら語根フィルターを外す。
+    // タグをタップした後に検索ボックスへ入力すると、語根フィルターと
+    // 自由検索の両方が掛かって 0件になりやすいため（2026-12-25）。
+    homeRootFilter = null;
     homeFilter.q = ev.target.value;
     applyHomeFilter();
   } else if (ev.target.id === 'roots-search') {
