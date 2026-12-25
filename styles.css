@@ -163,20 +163,34 @@ button {
 .word-hero .w-en { font-size: 30px; font-weight: 700; margin: 4px 0 0; }
 .word-hero .w-ja { font-size: 20px; color: var(--gold); margin: 2px 0 0; }
 .decomp { font-size: 17px; line-height: 2; }
-.decomp .part { display: inline-block; background: var(--navy-3); border: 1px solid var(--line); border-radius: 8px; padding: 2px 10px; margin: 2px; }
+.decomp .part:not(.part-tag) { display: inline-block; background: var(--navy-3); border: 1px solid var(--line); border-radius: 8px; padding: 2px 10px; margin: 2px; }
 .decomp .part b { color: var(--gold); }
-/* ---- 分解パーツのタグ（v1.11.0）：パックに一致するパーツはタップできるチップ ---- */
-/* 金の枠＋濃い金の背景＋「›」で、タップして別パックへ行けることが分かる。 */
-.decomp button.part-tag {
+/* ---- 接頭辞タグ（v1.11.0〜）：パックに一致する接頭辞はタップできるチップ ---- */
+/* 金の枠＋濃い金の背景＋「›」で、タップして別パックへ行けることが分かる。
+ * v1.13.0 で検索結果にも使うため、.decomp 限定から汎用化した。 */
+button.part-tag {
   min-height: 36px;
   min-width: 0;
+  padding: 2px 10px;
   text-align: left;
-  border-color: var(--gold);
   background: #3A2E00;
+  border: 1px solid var(--gold);
+  border-radius: 8px;
+  color: var(--ink);
+  flex: none;
 }
-.decomp button.part-tag:hover { background: #544300; }
-.decomp button.part-tag:active { background: #6B5500; }
-.decomp button.part-tag::after { content: " ›"; color: var(--gold); font-weight: 700; }
+button.part-tag:hover { background: #544300; }
+button.part-tag:active { background: #6B5500; }
+button.part-tag::after { content: " ›"; color: var(--gold); font-weight: 700; }
+/* ---- 語根タグ（v1.13.0）：パックに一致しないパーツ（語根など）の検索タグ ---- */
+/* パックへのタグ（金）と区別するため青にする。「🔍」で検索へ行くことが分かる。 */
+button.part-tag-root {
+  border-color: var(--blue);
+  background: #0E2A4A;
+}
+button.part-tag-root:hover { background: #16406E; }
+button.part-tag-root:active { background: #1E5288; }
+button.part-tag-root::after { content: " 🔍"; color: var(--blue); }
 .decomp .how { display: block; margin-top: 8px; color: var(--muted); }
 .example { border-top: 1px solid var(--line); padding: 12px 0 4px; }
 .example p { margin: 4px 0; }
@@ -216,33 +230,11 @@ button {
 }
 .tab-row .tab.active { background: var(--gold); border-color: var(--gold); color: #1A1400; font-weight: 700; }
 .search-card .link-btn { margin-top: 14px; }
-.pack-chip {
-  display: inline-block;
-  background: var(--navy-3);
-  border: 1px solid var(--line);
-  color: var(--gold);
-  font-size: 13px;
-  font-weight: 700;
-  border-radius: 999px;
-  padding: 1px 10px;
-  vertical-align: middle;
-}
 
-/* ---- 単語画面：類義語（v1.12.0） ---- */
-.syn-list { list-style: none; margin: 6px 0; padding: 0; }
-.syn-list li { margin: 6px 0; }
-.syn-list .syn-link {
-  display: block;
-  width: 100%;
-  padding: 10px 14px;
-  background: var(--navy-3);
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  color: var(--blue);
-  text-align: left;
-  min-height: 44px;
-}
-.syn-list .syn-link::after { content: " ›"; color: var(--gold); font-weight: 700; }
+/* ---- ホーム：検索結果の行（v1.13.0） ---- */
+/* 単語ボタン＋接頭辞タグを横並びにする。タグはパックへのハイパーリンク。 */
+.search-row { display: flex; align-items: center; gap: 8px; margin: 8px 0; }
+.search-row .search-row-main { flex: 1; min-width: 0; width: auto; margin: 0; }
 
 /* ---- quiz ---- */
 .quiz-q { font-size: 19px; }

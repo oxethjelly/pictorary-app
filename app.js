@@ -4,22 +4,20 @@
  * 学習が第一。ガチャなし。二つ名なし（MVP）。
  * 進捗は localStorage のみ。クイズの正解も「覚えた」に反映する。
  * 音声はブラウザの読み上げ（任意機能）。v1.1 で単語音声クリップに差し替え予定。
- * v1.12.0: ホームに検索＋CEFR／英検タブ、単語画面に類義語セクション。
+ * v1.13.0: ホームに検索＋CEFR／英検タブ。関連語は接頭辞タグのハイパーリンクで見る（類義語なし）。
+ * 検索結果の各単語に接頭辞タグを表示。単語画面では語根のパーツも検索タグにする。
  */
 
 const DATA_URL = 'data.json';
-const SYNONYMS_URL = 'synonyms.json';
 const LS_LEARNED = 'pictorary.learned.v1';
 const LS_QUIZ = 'pictorary.quiz.v1';
 const HAS_SPEECH = 'speechSynthesis' in window;
 
 let DATA = null;
-let SYN = null; // synonyms.json の内容（なければ null。読めなくてもアプリは動く）
 let learned = loadJSON(LS_LEARNED, {});
 let quizBest = loadJSON(LS_QUIZ, {});
 let route = { name: 'home' };
 let quiz = null; // { prefixId, questions, index, score, answered }
-let wordPackMap = null; // 単語 → 最初に見つかったパック id（類義語リンク用）
 
 const screen = document.getElementById('screen');
 
@@ -157,8 +155,28 @@ function homeFilterActive() {
 }
 function wordMatchesQuery(w, q) {
   if (!q) return true;
-  const ql = q.toLowerCase();
-  return w.word.toLowerCase().includes(ql) || String(w.meaning).includes(q);
+  const ql = q.toLowerCase().replace(/^-+|-+$/g, '');
+  if (!ql) return true;
+  if (w.word.toLowerCase().includes(ql) || String(w.meaning).includes(q)) return true;
+  // パーツのテキストにも一致させる（語根タグからの検索用）。
+  // 例：in-（"in"）→ impossible（im- の異形）も拾う。
+  return (w.parts || []).some(pt => {
+    const t = String(pt.t || '').toLowerCase().replace(/^-+|-+$/g, '');
+    return t !== '' && (t.includes(ql) || ql.includes(t));
+  });
+}
+/* パーツのテキストを含む単語を全パックから探す（語根タグの表示判定用）。
+ * パーツが空・記号だけなら [] を返す（リンクにしない）。 */
+function wordsContainingPart(partText) {
+  const q = String(partText || '').toLowerCase().replace(/^-+|-+$/g, '');
+  if (!q || !/[a-z]/.test(q)) return [];
+  const out = [];
+  for (const p of allPacks()) {
+    for (const w of p.words) {
+      if (wordMatchesQuery(w, q)) out.push({ w, p });
+    }
+  }
+  return out;
 }
 function filteredWords() {
   const q = homeFilter.q.trim();
@@ -191,11 +209,14 @@ function applyHomeFilter() {
   const matches = filteredWords();
   const shown = matches.slice(0, SEARCH_RESULT_LIMIT);
   const rows = shown.map(({ w, p }) => `
-    <button type="button" class="word-row" data-act="word" data-arg="${p.id}:${esc(w.word)}">
-      ${pictoImg(w)}
-      <span><span class="w-en" lang="en">${esc(w.word)}</span> <span class="pack-chip">${esc(p.label)}</span><br><span class="w-ja">${esc(w.meaning)}</span></span>
-      ${learned[w.word] ? '<span class="w-learned">覚えた ✓</span>' : ''}
-    </button>`).join('');
+    <div class="search-row">
+      <button type="button" class="word-row search-row-main" data-act="word" data-arg="${p.id}:${esc(w.word)}">
+        ${pictoImg(w)}
+        <span><span class="w-en" lang="en">${esc(w.word)}</span><br><span class="w-ja">${esc(w.meaning)}</span></span>
+        ${learned[w.word] ? '<span class="w-learned">覚えた ✓</span>' : ''}
+      </button>
+      <button type="button" class="part-tag" data-act="prefix" data-arg="${p.id}" title="${esc(p.label)}の単語一覧を見る">${esc(p.label)}</button>
+    </div>`).join('');
   let head;
   if (matches.length === 0) {
     head = homeFilter.eiken === 'g1'
@@ -205,13 +226,6 @@ function applyHomeFilter() {
     head = `<p class="progress-line">${matches.length}語見つかりました${matches.length > SEARCH_RESULT_LIMIT ? `（最初の${SEARCH_RESULT_LIMIT}語まで表示）` : ''}</p>`;
   }
   resultsEl.innerHTML = head + rows;
-}
-function buildWordPackMap() {
-  const m = new Map();
-  for (const p of allPacks()) {
-    for (const w of p.words) if (!m.has(w.word)) m.set(w.word, p.id);
-  }
-  return m;
 }
 function speak(text) {
   if (!HAS_SPEECH) return;
@@ -373,12 +387,17 @@ function renderWord() {
   if (!w) { go({ name: 'home' }); return; }
   // 分解パーツのうち、アプリ内のパックに一致するものはタグ化する。
   // タップでそのパックの単語一覧へ（既存の data-act="prefix" 経由）。
-  // 一致しないパーツ（語根など）は今まで通り plain text。
+  // パックに一致しないパーツ（語根など）も、そのパーツを含む単語があれば
+  // 検索タグにする（タップでそのパーツを含む単語の一覧へ。data-act="search-part"）。
+  // 0件・空・記号だけなら plain text のまま。
   const decompParts = w.parts.map(pt => {
     const target = packForPart(pt.t, p.id);
     const inner = `<b lang="en">${esc(pt.t)}</b> ${esc(pt.g)}`;
     if (target) {
       return `<button type="button" class="part part-tag" data-act="prefix" data-arg="${target.id}" title="${esc(target.label)}の単語一覧を見る">${inner}</button>`;
+    }
+    if (wordsContainingPart(pt.t).length > 0) {
+      return `<button type="button" class="part part-tag part-tag-root" data-act="search-part" data-arg="${esc(pt.t)}" title="「${esc(pt.t)}」を含む単語をさがす">${inner}</button>`;
     }
     return `<span class="part">${inner}</span>`;
   }).join(' ＋ ');
@@ -395,24 +414,6 @@ function renderWord() {
     </div>`).join('');
   const isLearned = !!learned[w.word];
   const mark = corpusMark(w);
-  /* 類義語セクション（v1.12.0）：synonyms.json が読めた場合だけ出す。
-   * 類義語がアプリ内にあればその単語画面へのリンクにし、
-   * なければ意味だけ表示する。類義語がない単語はセクション自体を出さない。 */
-  let synHtml = '';
-  if (SYN && SYN.synonyms) {
-    const list = SYN.synonyms[w.word] || SYN.synonyms[w.word.toLowerCase()];
-    if (list && list.length > 0) {
-      if (!wordPackMap) wordPackMap = buildWordPackMap();
-      const items = list.map(s => {
-        const targetPack = wordPackMap.get(s.word);
-        if (targetPack) {
-          return `<li><button type="button" class="syn-link" data-act="word" data-arg="${targetPack}:${esc(s.word)}"><span lang="en">${esc(s.word)}</span> — ${esc(s.meaning)}</button></li>`;
-        }
-        return `<li><span lang="en">${esc(s.word)}</span> — ${esc(s.meaning)}</li>`;
-      }).join('');
-      synHtml = `<div class="card"><h3>類義語</h3><ul class="syn-list">${items}</ul></div>`;
-    }
-  }
   screen.innerHTML = `
     ${backBtn(`${p.label}へ戻る`, 'prefix', p.id)}
     <div class="card word-hero">
@@ -427,7 +428,6 @@ function renderWord() {
       <h3>分解</h3>
       <p class="decomp">${decomp}</p>
     </div>
-    ${synHtml}
     <div class="card">
       <h3>例文</h3>
       ${exHtml}
@@ -533,7 +533,7 @@ function renderSettings() {
     </div>
     <div class="card">
       <h3>このアプリについて</h3>
-      <p>Pictorary — ピクトグラムで覚える単語帳。接頭辞${DATA.prefixes.length}つ・接尾辞${(DATA.suffixes || []).length}つ／${totalWords()}語。バージョン v1.12.0。</p>
+      <p>Pictorary — ピクトグラムで覚える単語帳。接頭辞${DATA.prefixes.length}つ・接尾辞${(DATA.suffixes || []).length}つ／${totalWords()}語。バージョン v1.13.0。</p>
       <p class="muted">出典：公開ソースで検証済み。新しい単語・意味は作っていません。</p>
       <p class="muted">頻度・レベル：${esc(DATA.meta.corpusNote)}</p>
       <button type="button" class="btn btn-secondary" data-act="reset-progress">進捗をすべて消す</button>
@@ -601,6 +601,13 @@ document.addEventListener('click', (ev) => {
   else if (act === 'filter-cefr') { homeFilter.cefr = arg; render(); }
   else if (act === 'filter-eiken') { homeFilter.eiken = arg; render(); }
   else if (act === 'filter-reset') { homeFilter = { q: '', cefr: 'all', eiken: 'all' }; render(); }
+  else if (act === 'search-part') {
+    // 語根タグ：そのパーツを含む単語の一覧をホームの検索で表示する。
+    // タブの絞り込みはリセットし、パーツを含む単語をすべて出す。
+    // 検索ボックスのクエリとしてパーツのテキストを使う。
+    homeFilter = { q: arg, cefr: 'all', eiken: 'all' };
+    go({ name: 'home' });
+  }
   else if (act === 'prefix') go({ name: 'prefix', prefixId: arg });
   else if (act === 'word') {
     const [pid, word] = arg.split(':');
@@ -653,17 +660,6 @@ screen.addEventListener('input', (ev) => {
 });
 
 /* ---------- boot ---------- */
-/* 類義語は別ファイル。404・読み込み失敗でもアプリは壊れない
- *（SYN が null のまま＝単語画面に類義語セクションを出さない）。 */
-fetch(SYNONYMS_URL)
-  .then(r => { if (!r.ok) throw new Error('no synonyms'); return r.json(); })
-  .then(json => {
-    if (json && typeof json.synonyms === 'object') {
-      SYN = json;
-      if (route.name === 'word') render();
-    }
-  })
-  .catch(() => { /* 類義語なしで続ける */ });
 fetch(DATA_URL)
   .then(r => { if (!r.ok) throw new Error('data.json を読めませんでした'); return r.json(); })
   .then(json => {
