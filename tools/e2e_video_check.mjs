@@ -100,9 +100,16 @@ async function main() {
     await send('Network.setCacheDisabled', { cacheDisabled: true });
     await send('Emulation.setDeviceMetricsOverride', { width: 390, height: 844, deviceScaleFactor: 2, mobile: true });
     await send('Page.navigate', { url: BASE });
-    await sleep(2000);
-
-    check(await evalJs(`document.querySelectorAll('.prefix-card').length > 100`), 'home renders (100+ pack cards)');
+    // Wait for the app to boot (data.json ~3MB can take a few seconds on
+    // production) instead of a fixed sleep: poll until pack cards appear.
+    let booted = false;
+    for (let i = 0; i < 30; i++) {
+      await sleep(500);
+      try {
+        if (await evalJs(`document.querySelectorAll('.prefix-card').length > 100`)) { booted = true; break; }
+      } catch { /* app.js not executed yet */ }
+    }
+    check(booted, 'home renders (100+ pack cards)');
 
     // 1 short
     await goWord(shortOnly[0]);
