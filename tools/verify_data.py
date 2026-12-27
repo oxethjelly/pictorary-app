@@ -1,6 +1,28 @@
 #!/usr/bin/env python3
 """Verify pictogram-vocab-app data.json.
 
+v1.20.0 (2026-12-27): P2 vocabulary audit — 521 video words audited
+(Gemini, oxethjelly Plus, parent-verified against data.json). 20 words
+corrected (see audit-20261227-p2/fixes-p2.json): the mismatched-quote
+defect in 12 how fields (opening 「 vs closing half-width ":
+predict/dictate/dictionary/inspect/expect/respect/project/reject/
+inject/transport/import/export), how == the literal string "null"
+→ JSON null in 4 words (interpret/generous/curious/jealous — the
+string rendered as "null" on the word page), episode parts → []
+(the note says the decomposition is null, and app.js does w.parts.map
+with no null guard), overcome parts → over- + come (over- and ofer-
+double-counted the same OE element), homonym note "同音異字語" →
+"同音異義語／同綴異義語", hydrogen hydro- gloss "水（水素）" → "水".
+The 5 packs holding those words (inter, grade2-epi, pre1-homo, hydro,
+suf-ous) are exempt from the v1.12.0 / v1.17.0-p1 byte-identity checks
+exactly on the corrected fields (P2_AUDIT_20261227 + p2_adjusted, the
+same pattern as the 2026-12-27 multi-origin audit's
+AUDIT_20261227_STATEMENT); the corrected values themselves are
+asserted in main(). The other 5 affected packs (spect/dict/ject/port/
+over, all Batch 8) have no byte-identity check covering them, so they
+need no exemption. meta.version is now 1.20.0; a tools/data-v1.20.0.json
+snapshot is kept for future verifiers.
+
 v1.18.0 (2026-12-27): 39 new Batch 8 packs (roots series + Batch 1
 prefixes + root Shorts: vis/phon/aqua/audi/sci/techn/chron/psych/mort/
 cred/spir/tract/viv/scrib/duc/mit/flu/gen/manu/struct/rupt/sens/nov/
@@ -689,6 +711,47 @@ def audit_adjusted(cur, op):
     cur['statement'] = op['statement']
     return cur
 
+
+# 2026-12-27 P2 audit (audit-20261227-p2/fixes-p2.json,
+# parent-verified): 20 words corrected in data.json. Value is the
+# CORRECTED fields of the word entry; p2_adjusted restores exactly
+# those fields to the reference snapshot's values for byte-identity
+# comparison, and main() asserts the corrected values below. Only the
+# 5 packs covered by a byte-identity check are listed here (inter,
+# grade2-epi, pre1-homo, hydro, suf-ous); the Batch 8 packs
+# (spect/dict/ject/port/over) have no such check.
+P2_AUDIT_20261227 = {
+    ('inter', 'interpret'): {'how': None},
+    ('grade2-epi', 'episode'): {'parts': []},
+    ('pre1-homo', 'homonym'): {
+        'note': '条件付き。homophone（同音異義語）や homograph（同綴異義語）と区別。'},
+    ('hydro', 'hydrogen'): {'parts': [{'t': 'hydro-', 'g': '水'},
+                                      {'t': '-gen', 'g': '生むもの'}]},
+    ('suf-ous', 'generous'): {'how': None},
+    ('suf-ous', 'curious'): {'how': None},
+    ('suf-ous', 'jealous'): {'how': None},
+}
+
+
+def p2_adjusted(cur, op):
+    """Snapshot comparison helper: for a 2026-12-27 P2 audit word,
+    restore exactly the corrected fields to the reference snapshot's
+    values so the byte-identity check compares everything else. The
+    corrected values themselves are asserted in main() (see
+    P2_AUDIT_20261227). Deep-copies: call sites may pass the live
+    DATA pack (the v1.17.0-p1 check does no stripping)."""
+    if cur is None:
+        return cur
+    import copy
+    cur = copy.deepcopy(cur)
+    old_by_word = {w['word']: w for w in op.get('words', [])}
+    for w in cur.get('words', []):
+        key = (cur.get('id'), w['word'])
+        if key in P2_AUDIT_20261227 and w['word'] in old_by_word:
+            for field in P2_AUDIT_20261227[key]:
+                w[field] = copy.deepcopy(old_by_word[w['word']][field])
+    return cur
+
 failures = []
 notes = []
 
@@ -926,8 +989,8 @@ def main():
     check(len(suffixes) == 52, f'suffix count == 52 (got {len(suffixes)})')
     check(len(set(by_id)) == len(prefixes) + len(suffixes),
           'pack ids unique across prefixes + suffixes')
-    check(DATA.get('meta', {}).get('version') == '1.18.0',
-          f"meta.version == 1.18.0 (got {DATA.get('meta', {}).get('version')!r})")
+    check(DATA.get('meta', {}).get('version') == '1.20.0',
+          f"meta.version == 1.20.0 (got {DATA.get('meta', {}).get('version')!r})")
     check(not any('stars' in p for p in prefixes + suffixes),
           'no pack carries a stars field (v1.6.0 star removal)')
     check(DATA.get('meta', {}).get('gradeLabel') == '英検3級・準2級・準2級プラス・2級・準1級・1級',
@@ -941,6 +1004,15 @@ def main():
                   f'{pid}: meaning == audited 2026-12-27 text {aud_meaning!r} (got {p.get("meaning")!r})')
         check(p.get('statement') == aud_statement,
               f'{pid}: statement == audited 2026-12-27 text (got {p.get("statement")!r})')
+
+    # --- 2026-12-27 P2 audit values (parent-verified) ---
+    for (pid, word), fields in P2_AUDIT_20261227.items():
+        w = next((x for x in by_id[pid]['words'] if x['word'] == word), None)
+        check(w is not None, f'{pid}/{word}: P2-audited word present')
+        if w is not None:
+            for field, expected in fields.items():
+                check(w.get(field) == expected,
+                      f'{pid}/{word}: {field} == audited 2026-12-27 P2 value {expected!r} (got {w.get(field)!r})')
 
     # --- next chains ---
     def walk(start):
@@ -1429,6 +1501,7 @@ def main():
                 continue  # checked via the merged pack below
             cur = strip_tags(by_id.get(pid))
             cur = audit_adjusted(cur, op)
+            cur = p2_adjusted(cur, op)
             if pid in relinked_next:
                 check({k: v for k, v in cur.items() if k != 'next'} ==
                       {k: v for k, v in op.items() if k != 'next'},
@@ -1464,6 +1537,9 @@ def main():
     # data.json (the Batch 8 build touched only the 39 new packs +
     # meta). Proves the 152 pre-existing packs were not modified.
     # (v1.17.0-p1 = v1.17.0 + the P1 audit's 13-word fix.)
+    # v1.20.0: the 5 packs holding P2-audit corrections are exempt
+    # exactly on the corrected fields (p2_adjusted); the corrected
+    # values are asserted at the top of main().
     ref117 = APP / 'tools' / 'data-v1.17.0-p1.json'
     if not ref117.exists():
         check(False, 'v1.17.0-p1 reference tools/data-v1.17.0-p1.json missing')
@@ -1474,12 +1550,16 @@ def main():
         old117_by_id = {p['id']: p for p in
                         old117['prefixes'] + old117['suffixes']}
         for pid, op in old117_by_id.items():
-            check(by_id.get(pid) == op,
+            check(p2_adjusted(by_id.get(pid), op) == op,
                   f'{pid}: byte-identical to v1.17.0-p1')
-    # meta: version 1.18.0; source/verifyNote/corpusNote are the new
-    # v1.18.0 texts (corpusNote coverage numbers checked above).
-    check(DATA.get('meta', {}).get('version') == '1.18.0',
-          'meta.version == 1.18.0')
+    # meta: version 1.20.0; source/verifyNote/corpusNote are the new
+    # v1.20.0 texts (corpusNote coverage numbers checked above).
+    check(DATA.get('meta', {}).get('version') == '1.20.0',
+          'meta.version == 1.20.0')
+    check('P2語彙監査' in DATA.get('meta', {}).get('source', ''),
+          'meta.source mentions the P2 vocabulary audit')
+    check('P2語彙監査' in DATA.get('meta', {}).get('verifyNote', ''),
+          'meta.verifyNote mentions the P2 vocabulary audit')
     check('語根シリーズ' in DATA.get('meta', {}).get('source', ''),
           'meta.source mentions the Batch 8 root/prefix expansion')
     check('語根シリーズ' in DATA.get('meta', {}).get('verifyNote', ''),

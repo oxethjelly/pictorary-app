@@ -21,6 +21,9 @@
  * 単語→公開済み動画の対応表。data.json は触らない。動画がない単語は
  * 何も表示しない。Shorts と縦長編（まとめ長編 4本は 1080×1920）は
  * 9:16、横長の prefix 長編は 16:9 の枠で埋め込む）。
+ * v1.20.0: P2語彙監査の修正20語を反映（data.json のみ。引用符の不整合
+ * 12語、how の文字列 "null"→null 4語、episode の parts→[]、
+ * overcome・homonym・hydrogen の修正）。word-videos.json は変更なし。
  */
 
 const DATA_URL = 'data.json';

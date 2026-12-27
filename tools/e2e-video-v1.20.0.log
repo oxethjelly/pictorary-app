@@ -1,0 +1,18 @@
+test words: short=beautiful mixed=abnormal long=aspect unmappedVideo=interact
+  OK   home renders (100+ pack cards)
+  OK   beautiful: 動画で見る card present
+  OK   beautiful: exactly 1 embed iframe
+  OK   beautiful: iframe src is the short embed URL
+  OK   beautiful: short iframe is ~9:16
+  OK   beautiful: YouTubeで開く link present
+  OK   abnormal: 2 embed iframes
+  OK   abnormal: both frames are 9:16 (short + vertical long)
+  OK   abnormal: iframe srcs are the two mapped videos
+  OK   aspect: exactly 1 embed iframe
+  OK   aspect: long iframe is ~16:9
+  OK   interact (unmapped video word): no 動画で見る card
+  OK   interact: no iframe at all
+  OK   interact: examples still render (no regression)
+  OK   interact: video badge still present
+  OK   no JS exceptions / console errors
+ALL VIDEO CHECKS PASSED
