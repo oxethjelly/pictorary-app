@@ -1,6 +1,34 @@
 #!/usr/bin/env python3
 """Verify pictogram-vocab-app data.json.
 
+v1.18.0 (2026-12-27): 39 new Batch 8 packs (roots series + Batch 1
+prefixes + root Shorts: vis/phon/aqua/audi/sci/techn/chron/psych/mort/
+cred/spir/tract/viv/scrib/duc/mit/flu/gen/manu/struct/rupt/sens/nov/
+vol/liber/migr/equi/lev/vor/luc/pre/un/re/dis/over/spect/dict/ject/
+port; 719 words: 117 video + 602 added). Total 191 packs
+(139 prefixes + 52 suffixes), 3644 words: 565 video + 3079 added.
+The 152 pre-existing packs are byte-identical to
+tools/data-v1.17.0-p1.json (v1.17.0 + the P1 audit's 13-word fix).
+The 2026-12-27 multi-origin audit (parent-verified, see
+audit-20261227-multi-origin/audit-summary-20261227.md) also corrected
+the meaning/statement of 6 pre-existing packs (a, pro, cent, pre2-en,
+grade2-in, grade2-para); those two fields are exempt from the
+v1.1.0 / v1.2.0 / v1.12.0 byte-identity checks and are asserted
+against the audited texts instead (AUDIT_20261227_STATEMENT).
+New in v1.18.0: the 39 Batch 8 packs appended to the prefixes array
+as their own chain (socio.next stays null); per-word corpus fields on
+the new words (same CEFR-J + NGSL join as v1.3.0); all video words
+are Gemini-selected / script-fixed and dictionary-verified only
+(grade re-check owed at video production). 18 video slots were filled
+by promotions from added (Batch 6/7 precedent). Five video words
+duplicate existing packs by brief instruction and are kept:
+transport (pre2-trans), export (pre2-ex), project (pro),
+dictionary (pre2plus-ary video), benevolence (pre2plus-bene added).
+scrib- video follows the extraction JSON (inscription /
+prescription / transcript); the state file's describe / script /
+inscription is wrong. Corpus coverage recomputed: CEFR 1104 /
+NGSL 547 / both 519 / neither 2512 (video 321 / 188 / 177 / 233).
+
 v1.17.0 (2026-12-26): 15 new 1級 prefix packs (Batch 7:
 astro/back/belli/crypto/demo/eco/electro/geo/hydro/ideo/ortho/paleo/
 patho/pyro/socio; 309 words: 45 video + 264 added).
@@ -421,6 +449,82 @@ VIDEO_COUNTS_G1 = {k: 3 for k in EXPECTED_COUNTS_G1}
 G1_CHAIN = ['astro', 'back', 'belli', 'crypto', 'demo',
             'eco', 'electro', 'geo', 'hydro', 'ideo',
             'ortho', 'paleo', 'patho', 'pyro', 'socio']
+# --- v1.18.0: Batch 8 packs (roots + Batch 1 prefixes + root Shorts) ---
+EXPECTED_COUNTS_B8 = {
+    'vis': 14, 'phon': 16, 'aqua': 17, 'audi': 17, 'sci': 16,
+    'techn': 17, 'chron': 17, 'psych': 20, 'mort': 19, 'cred': 21,
+    'spir': 21, 'tract': 20, 'viv': 20, 'scrib': 18, 'duc': 14,
+    'mit': 14, 'flu': 21, 'gen': 20, 'manu': 19, 'struct': 19,
+    'rupt': 20, 'sens': 18, 'nov': 20, 'vol': 13, 'liber': 16,
+    'migr': 20, 'equi': 17, 'lev': 22, 'vor': 18, 'luc': 23,
+    'pre': 21, 'un': 23, 're': 22, 'dis': 23, 'over': 23,
+    'spect': 17, 'dict': 11, 'ject': 13, 'port': 19,
+}
+VIDEO_COUNTS_B8 = {k: 3 for k in EXPECTED_COUNTS_B8}
+B8_CHAIN = ['vis', 'phon', 'aqua', 'audi', 'sci', 'techn',
+            'chron', 'psych', 'mort', 'cred', 'spir', 'tract',
+            'viv', 'scrib', 'duc', 'mit', 'flu', 'gen',
+            'manu', 'struct', 'rupt', 'sens', 'nov', 'vol',
+            'liber', 'migr', 'equi', 'lev', 'vor', 'luc',
+            'pre', 'un', 're', 'dis', 'over',
+            'spect', 'dict', 'ject', 'port']
+# Single grade per pack, except the 8F packs (3級・準2級: ['g3','pre2']).
+B8_GRADES = {
+    'vis': 'pre2', 'phon': 'pre2', 'aqua': 'pre2', 'audi': 'pre2',
+    'sci': 'pre2', 'techn': 'pre2',
+    'chron': 'pre1', 'psych': 'pre1', 'mort': 'pre1', 'cred': 'pre1',
+    'spir': 'pre1', 'tract': 'pre1',
+    'viv': 'g2', 'scrib': 'g2', 'duc': 'g2', 'mit': 'g2',
+    'flu': 'g2', 'gen': 'g2',
+    'manu': 'pre1', 'struct': 'pre1', 'rupt': 'pre1', 'sens': 'pre1',
+    'nov': 'pre1', 'vol': 'pre1',
+    'liber': 'pre1', 'migr': 'pre1', 'equi': 'pre1', 'lev': 'pre1',
+    'vor': 'pre1', 'luc': 'pre1',
+    'pre': None, 'un': None, 're': None, 'dis': None, 'over': None,
+    'spect': 'pre2', 'dict': 'pre2', 'ject': 'pre2', 'port': 'pre2',
+}
+# --- v1.18.0: Batch 8 video words (per tools/batch8-decisions.md) ---
+RUN_B8_VIDEO = {
+    'vis': ['visit', 'view', 'vision'],
+    'phon': ['headphones', 'telephone', 'earphone'],
+    'aqua': ['aquarium', 'aquatic', 'aqueduct'],
+    'audi': ['audio', 'audit', 'audition'],
+    'sci': ['conscience', 'conscious', 'consciousness'],
+    'techn': ['technological', 'technically', 'technique'],
+    'chron': ['chronic', 'chronology', 'synchronous'],
+    'psych': ['psychic', 'psychiatrist', 'psychiatry'],
+    'mort': ['mortal', 'mortgage', 'immortality'],
+    'cred': ['credible', 'credulous', 'credential'],
+    'spir': ['respiratory', 'conspire', 'perspire'],
+    'tract': ['tractor', 'contract', 'distract'],
+    'viv': ['vivid', 'vital', 'revive'],
+    'scrib': ['inscription', 'prescription', 'transcript'],
+    'duc': ['conduct', 'reduce', 'reduction'],
+    'mit': ['mission', 'admission', 'permission'],
+    'flu': ['fluent', 'influence', 'fluid'],
+    'gen': ['generate', 'gene', 'generation'],
+    'manu': ['manipulate', 'manufacture', 'manuscript'],
+    'struct': ['destruction', 'instruct', 'structure'],
+    'rupt': ['corrupt', 'disrupt', 'erupt'],
+    'sens': ['consensus', 'sense', 'sensible'],
+    'nov': ['innovation', 'novel', 'renovate'],
+    'vol': ['benevolence', 'volition', 'involuntary'],
+    'liber': ['liberal', 'liberation', 'liberate'],
+    'migr': ['migrate', 'migration', 'emigrate'],
+    'equi': ['equal', 'equivalent', 'equation'],
+    'lev': ['elevate', 'elevator', 'relevant'],
+    'vor': ['carnivore', 'herbivore', 'devour'],
+    'luc': ['lucid', 'illuminate', 'luminous'],
+    'pre': ['preview', 'prepare', 'previous'],
+    'un': ['unhappy', 'unlucky', 'uncommon'],
+    're': ['return', 'repeat', 'review'],
+    'dis': ['disagree', 'disappear', 'dishonest'],
+    'over': ['overcome', 'overlook', 'overnight'],
+    'spect': ['inspect', 'expect', 'respect'],
+    'dict': ['predict', 'dictionary', 'dictate'],
+    'ject': ['project', 'reject', 'inject'],
+    'port': ['transport', 'import', 'export'],
+}
 # --- v1.17.0: 1級 prefix video words (per tools/batch7-decisions.md) ---
 RUN_G1_VIDEO = {
     'astro': ['astrophysics', 'astrobiology', 'astronomy'],
@@ -546,6 +650,44 @@ KNOWN_HOW_DIVERGENCES = {'depart': '離れて出発する',
 KNOWN_STALE_NEXT = {'pre2-extra': '未定',
                     'pre2-mis': 'co-/con-',
                     'pre2-with': 'mis-'}
+# 2026-12-27 multi-origin audit (audit-20261227-multi-origin/
+# audit-summary-20261227.md, parent-verified): 6 packs' meaning /
+# statement were corrected in the working data.json. The frozen v3
+# scripts and ASR display texts still carry the old wording, and the
+# v1.1.0 / v1.2.0 / v1.12.0 snapshots predate the audit. Value is
+# (meaning, statement); meaning None means the audit left it unchanged.
+# The snapshot checks below exempt exactly these two fields for these
+# packs; the statement checks assert the audited text instead of the
+# script/ASR wording.
+AUDIT_20261227_STATEMENT = {
+    'a': ('〜の状態で／〜へ・上に',
+          'a- は「〜の状態で／〜へ・上に」という意味です。afraid と alone は厳密にはこの a- ではありません（例外として覚えます）。'),
+    'pro': (None,
+            'pro- は「前に」という意味です。pro- には「賛成・支持」「代理」など別の用法もありますが、このパックは「前に」だけを扱います。'),
+    'cent': ('100（＋100分の1）',
+             'cent- は「100」という意味です。単位の centi- は「100分の1」です（centimeter など）。'),
+    'pre2-en': ('中に／〜にする',
+                'en-、em- は「中に」と「〜にする」の両方の働きがあります。'),
+    'grade2-in': (None,
+                  'in- は「〜でない」という意味です。このパックは否定の in- だけを扱います。場所・方向の in-（〜の中へ）とは別系統です。'),
+    'grade2-para': ('そばに／並んで（＋防ぐ）',
+                    'para- は主に「そばに／並んで」ですが、parachute・parapet・parasol の3語は「防ぐ」由来の別の para- です。'),
+}
+
+
+def audit_adjusted(cur, op):
+    """Snapshot comparison helper: for a 2026-12-27 multi-origin audit
+    pack, restore meaning/statement to the reference snapshot's values
+    so the byte-identity check compares everything else. The audited
+    values themselves are asserted in main() (see AUDIT_20261227_STATEMENT)."""
+    if cur is None or cur.get('id') not in AUDIT_20261227_STATEMENT:
+        return cur
+    cur = dict(cur)
+    audited_meaning, _ = AUDIT_20261227_STATEMENT[cur['id']]
+    if audited_meaning is not None:
+        cur['meaning'] = op['meaning']
+    cur['statement'] = op['statement']
+    return cur
 
 failures = []
 notes = []
@@ -780,16 +922,25 @@ def main():
     suffixes = DATA.get('suffixes', [])
     by_id = {p['id']: p for p in prefixes}
     by_id.update({p['id']: p for p in suffixes})
-    check(len(prefixes) == 100, f'prefix count == 100 (got {len(prefixes)})')
+    check(len(prefixes) == 139, f'prefix count == 139 (got {len(prefixes)})')
     check(len(suffixes) == 52, f'suffix count == 52 (got {len(suffixes)})')
     check(len(set(by_id)) == len(prefixes) + len(suffixes),
           'pack ids unique across prefixes + suffixes')
-    check(DATA.get('meta', {}).get('version') == '1.17.0',
-          f"meta.version == 1.17.0 (got {DATA.get('meta', {}).get('version')!r})")
+    check(DATA.get('meta', {}).get('version') == '1.18.0',
+          f"meta.version == 1.18.0 (got {DATA.get('meta', {}).get('version')!r})")
     check(not any('stars' in p for p in prefixes + suffixes),
           'no pack carries a stars field (v1.6.0 star removal)')
     check(DATA.get('meta', {}).get('gradeLabel') == '英検3級・準2級・準2級プラス・2級・準1級・1級',
           f"meta.gradeLabel == 英検3級・準2級・準2級プラス・2級・準1級・1級 (got {DATA.get('meta', {}).get('gradeLabel')!r})")
+
+    # --- 2026-12-27 multi-origin audit values (parent-verified) ---
+    for pid, (aud_meaning, aud_statement) in AUDIT_20261227_STATEMENT.items():
+        p = by_id[pid]
+        if aud_meaning is not None:
+            check(p.get('meaning') == aud_meaning,
+                  f'{pid}: meaning == audited 2026-12-27 text {aud_meaning!r} (got {p.get("meaning")!r})')
+        check(p.get('statement') == aud_statement,
+              f'{pid}: statement == audited 2026-12-27 text (got {p.get("statement")!r})')
 
     # --- next chains ---
     def walk(start):
@@ -809,6 +960,7 @@ def main():
     check(walk('grade2-in') == GRADE2_CHAIN, 'grade2 next chain == in→…→quadri')
     check(walk('pre1-ambi') == PRE1_CHAIN, 'pre1 next chain == ambi→…→bio')
     check(walk('astro') == G1_CHAIN, 'g1 next chain == astro→…→socio')
+    check(walk('vis') == B8_CHAIN, 'Batch 8 next chain == vis→…→port')
     check(walk('suf-ful') == SUF_CHAIN,
           'suffix next chain == ful→less→er-or→ly→y→ish→en→ness→ment→ous→ive→ity→al→ic→ate→ify→ize→ance→ant→ery→hood→ship→age→arian→ary→dom→ee→eer→ian→ure→acy→ancy→esque→ism→ist→ology→ess→th→ile→some→ory→ese→ward→tion→able→ette→ics→let→like→ling→oid→wise')
     check(by_id['up']['next'] is None, '3級 chain end: up.next is null')
@@ -817,6 +969,7 @@ def main():
     check(by_id['grade2-quadri']['next'] is None, 'grade2 chain end: quadri.next is null')
     check(by_id['pre1-bio']['next'] is None, 'pre1 chain end: bio.next is null')
     check(by_id['socio']['next'] is None, 'g1 chain end: socio.next is null')
+    check(by_id['port']['next'] is None, 'Batch 8 chain end: port.next is null')
     check(by_id['suf-ous']['next'] == 'suf-ive', 'suffix chain continues: ous.next == suf-ive')
     check(by_id['suf-ship']['next'] == 'pre2plus-age', 'suffix chain continues: ship.next == pre2plus-age')
     check(by_id['pre1-wise']['next'] is None, 'suffix chain end: wise.next is null')
@@ -839,6 +992,7 @@ def main():
                 # carry the other pack's fields — checked in the
                 # merge-equivalence section below).
                 cur = strip_corpus(by_id.get(pid))
+                cur = audit_adjusted(cur, op)
                 dups = MERGED_DUPS[pid]
                 check({k: v for k, v in cur.items() if k not in ('words', 'kind')}
                       == {k: v for k, v in op.items() if k != 'words'},
@@ -849,7 +1003,7 @@ def main():
                           if w['word'].lower() not in dups],
                       f'{pid}: non-duplicate g3 words byte-identical to v1.1.0 (ignoring v1.3.0 corpus fields)')
                 continue
-            check(strip_corpus(by_id.get(pid)) == op,
+            check(audit_adjusted(strip_corpus(by_id.get(pid)), op) == op,
                   f'{pid}: prefix byte-identical to v1.1.0 (ignoring v1.3.0 corpus fields)')
     total_words = 0
     total_video = 0
@@ -882,8 +1036,17 @@ def main():
         video_examples = [(w, e) for w in video for e in w['examples']]
 
         m = re.search(r'\| S1 \| ([^|]+) \|', script)
-        check(m is not None and m.group(1).strip() == p['statement'],
-              f'statement verbatim: {p["statement"]!r}')
+        if pid in AUDIT_20261227_STATEMENT:
+            # 2026-12-27 multi-origin audit corrected the app statement
+            # after the video script was frozen; assert the audited text
+            # instead of the script's S1 line.
+            check(p['statement'] == AUDIT_20261227_STATEMENT[pid][1],
+                  f'statement == audited 2026-12-27 text: {p["statement"]!r}')
+            notes.append(f'{pid}: statement is the audited 2026-12-27 text; '
+                         'v3 script S1 still has the old wording')
+        else:
+            check(m is not None and m.group(1).strip() == p['statement'],
+                  f'statement verbatim: {p["statement"]!r}')
 
         decomp_lines = [ln for ln in script.splitlines() if '分解図' in ln and '「' in ln]
         check(len(decomp_lines) == 3, f'3 decomposition lines (got {len(decomp_lines)})')
@@ -932,7 +1095,12 @@ def main():
         asr = json.loads(asr_path.read_text(encoding='utf-8'))
         display = ' '.join(item.get('display', '') for item in asr)
         display_n = display.replace(' / ', ' ')
-        check(p['statement'] in display, f'[ASR] statement in display text')
+        if pid in AUDIT_20261227_STATEMENT:
+            check(p['statement'] == AUDIT_20261227_STATEMENT[pid][1],
+                  f'[ASR] statement == audited 2026-12-27 text: {p["statement"]!r}')
+            notes.append(f'{pid}: ASR display still has the pre-audit statement wording')
+        else:
+            check(p['statement'] in display, f'[ASR] statement in display text')
         for w in video:
             check(w['word'] in display, f'[ASR] word {w["word"]} in display text')
             how_core = None
@@ -1065,6 +1233,40 @@ def main():
     check(total_g1_video == 45,
           f'g1 total video words == 45 (got {total_g1_video})')
 
+    # --- Batch 8 structure (new in v1.18.0) ---
+    print('== Batch 8 structure ==')
+    total_b8 = 0
+    total_b8_video = 0
+    for pid in B8_CHAIN:
+        p = by_id[pid]
+        check(p.get('kind') == 'prefix',
+              f'{pid}: kind == prefix (got {p.get("kind")!r})')
+        check('stars' not in p,
+              f'{pid}: no stars field (v1.6.0 star removal)')
+        check(p.get('picto') == f'prefix-{pid}',
+              f'{pid}: picto == prefix-{pid} (got {p.get("picto")!r})')
+        check(picto_ok(p.get('picto', '')),
+              f'{pid}: prefix thumbnail prefix-{pid}.png exists')
+        check('examples' not in p, f'{pid}: prefix.examples removed')
+        n, v = structural_checks(p, EXPECTED_COUNTS_B8[pid],
+                                 VIDEO_COUNTS_B8[pid], 'b8',
+                                 expected_grade=B8_GRADES[pid])
+        if B8_GRADES[pid] is None:
+            # 8F packs (3級・準2級): every word carries both grades.
+            for w in p['words']:
+                check(w.get('grades') == ['g3', 'pre2'],
+                      f'b8 {pid}/{w["word"]}: grades == [g3, pre2] '
+                      f'(got {w.get("grades")!r})')
+                if w.get('video'):
+                    check(w.get('videoGrades') == ['g3', 'pre2'],
+                          f'b8 {pid}/{w["word"]}: videoGrades == [g3, pre2] '
+                          f'(got {w.get("videoGrades")!r})')
+        total_b8 += n
+        total_b8_video += v
+    check(total_b8 == 719, f'b8 total words == 719 (got {total_b8})')
+    check(total_b8_video == 117,
+          f'b8 total video words == 117 (got {total_b8_video})')
+
     # --- 3級 suffix structure (new in v1.4.0) + 準2級 suffixes (v1.5.0) ---
     print('== suffix structure ==')
     total_suf = 0
@@ -1146,11 +1348,11 @@ def main():
         if w.get('video'):
             n_v_cefr += has_c; n_v_ngsl += has_n
             n_v_both += has_c and has_n; n_v_neither += not has_c and not has_n
-    check((n_cefr, n_ngsl, n_both, n_neither) == (851, 440, 414, 2048),
-          f'coverage all == CEFR 851 / NGSL 440 / both 414 / neither 2048 '
+    check((n_cefr, n_ngsl, n_both, n_neither) == (1104, 547, 519, 2512),
+          f'coverage all == CEFR 1104 / NGSL 547 / both 519 / neither 2512 '
           f'(got {n_cefr} / {n_ngsl} / {n_both} / {n_neither})')
-    check((n_v_cefr, n_v_ngsl, n_v_both, n_v_neither) == (236, 144, 134, 202),
-          f'coverage video == CEFR 236 / NGSL 144 / both 134 / neither 202 '
+    check((n_v_cefr, n_v_ngsl, n_v_both, n_v_neither) == (321, 188, 177, 233),
+          f'coverage video == CEFR 321 / NGSL 188 / both 177 / neither 233 '
           f'(got {n_v_cefr} / {n_v_ngsl} / {n_v_both} / {n_v_neither})')
     check(f'CEFR {n_cefr}語' in note and f'NGSL {n_ngsl}語' in note
           and f'両方 {n_both}語' in note and f'どちらもなし {n_neither}語' in note,
@@ -1174,6 +1376,7 @@ def main():
                 # except the duplicate words (checked in the
                 # merge-equivalence section below).
                 dups = MERGED_DUPS[pid]
+                cur = audit_adjusted(cur, op)
                 check({k: v for k, v in cur.items() if k not in ('words', 'kind')}
                       == {k: v for k, v in op.items() if k != 'words'},
                       f'{pid}: pack fields identical to v1.2.0 (ignoring corpus fields + kind)')
@@ -1192,7 +1395,7 @@ def main():
                 check(cur.get('next') == 'pre2-semi',
                       f'{pid}: next == pre2-semi')
                 continue
-            check(strip_corpus(by_id.get(pid)) == op,
+            check(audit_adjusted(strip_corpus(by_id.get(pid)), op) == op,
                   f'{pid}: byte-identical to v1.2.0 (ignoring corpus fields)')
     # v1.16.0: every pack except the 3 merged packs (inter/pro/cent)
     # is the v1.12.0 pack with only `grades` (+ `videoGrades` on video
@@ -1225,6 +1428,7 @@ def main():
             if pid in merged_old_ids:
                 continue  # checked via the merged pack below
             cur = strip_tags(by_id.get(pid))
+            cur = audit_adjusted(cur, op)
             if pid in relinked_next:
                 check({k: v for k, v in cur.items() if k != 'next'} ==
                       {k: v for k, v in op.items() if k != 'next'},
@@ -1256,29 +1460,30 @@ def main():
                 check(w.get('video') is True
                       if any(o.get('video') for o in olds) else 'video' not in w,
                       f'{merged_id}/{w["word"]}: video is the OR of the old entries')
-    # v1.17.0: every v1.16.0 pack is byte-identical in the current
-    # data.json (the Batch 7 build touched only the 15 new packs +
-    # meta). Proves the 137 pre-existing packs were not modified.
-    ref116 = APP / 'tools' / 'data-v1.16.0.json'
-    if not ref116.exists():
-        check(False, 'v1.16.0 reference tools/data-v1.16.0.json missing')
+    # v1.18.0: every v1.17.0-p1 pack is byte-identical in the current
+    # data.json (the Batch 8 build touched only the 39 new packs +
+    # meta). Proves the 152 pre-existing packs were not modified.
+    # (v1.17.0-p1 = v1.17.0 + the P1 audit's 13-word fix.)
+    ref117 = APP / 'tools' / 'data-v1.17.0-p1.json'
+    if not ref117.exists():
+        check(False, 'v1.17.0-p1 reference tools/data-v1.17.0-p1.json missing')
     else:
-        old116 = json.loads(ref116.read_text(encoding='utf-8'))
-        check(old116.get('meta', {}).get('version') == '1.16.0',
-              'reference data.json is v1.16.0')
-        old116_by_id = {p['id']: p for p in
-                        old116['prefixes'] + old116['suffixes']}
-        for pid, op in old116_by_id.items():
+        old117 = json.loads(ref117.read_text(encoding='utf-8'))
+        check(old117.get('meta', {}).get('version') == '1.17.0',
+              'reference data.json is v1.17.0')
+        old117_by_id = {p['id']: p for p in
+                        old117['prefixes'] + old117['suffixes']}
+        for pid, op in old117_by_id.items():
             check(by_id.get(pid) == op,
-                  f'{pid}: byte-identical to v1.16.0')
-    # meta: version 1.17.0; source/verifyNote/corpusNote are the new
-    # v1.17.0 texts (corpusNote coverage numbers checked above).
-    check(DATA.get('meta', {}).get('version') == '1.17.0',
-          'meta.version == 1.17.0')
-    check('1級接頭辞拡張' in DATA.get('meta', {}).get('source', ''),
-          'meta.source mentions the 1級 prefix expansion')
-    check('1級接頭辞' in DATA.get('meta', {}).get('verifyNote', ''),
-          'meta.verifyNote mentions the 1級 prefix decisions')
+                  f'{pid}: byte-identical to v1.17.0-p1')
+    # meta: version 1.18.0; source/verifyNote/corpusNote are the new
+    # v1.18.0 texts (corpusNote coverage numbers checked above).
+    check(DATA.get('meta', {}).get('version') == '1.18.0',
+          'meta.version == 1.18.0')
+    check('語根シリーズ' in DATA.get('meta', {}).get('source', ''),
+          'meta.source mentions the Batch 8 root/prefix expansion')
+    check('語根シリーズ' in DATA.get('meta', {}).get('verifyNote', ''),
+          'meta.verifyNote mentions the Batch 8 decisions')
     check('総合パック化' in DATA.get('meta', {}).get('source', ''),
           'meta.source mentions the v1.16.0 comprehensive-pack merge')
     check('総合パック化' in DATA.get('meta', {}).get('verifyNote', ''),
@@ -1326,8 +1531,17 @@ def main():
 
         # A1: S1 statement verbatim
         m = re.search(r'\| S1 \| ([^|]+) \|', script)
-        check(m is not None and m.group(1).strip() == p['statement'],
-              f'statement verbatim: {p["statement"]!r}')
+        if pid in AUDIT_20261227_STATEMENT:
+            # 2026-12-27 multi-origin audit corrected the app statement
+            # after the video script was frozen; assert the audited text
+            # instead of the script's S1 line.
+            check(p['statement'] == AUDIT_20261227_STATEMENT[pid][1],
+                  f'statement == audited 2026-12-27 text: {p["statement"]!r}')
+            notes.append(f'{pid}: statement is the audited 2026-12-27 text; '
+                         'v3 script S1 still has the old wording')
+        else:
+            check(m is not None and m.group(1).strip() == p['statement'],
+                  f'statement verbatim: {p["statement"]!r}')
 
         # A2': decomposition morpheme texts + final word; how is a
         # substring of data how's first segment (or data how is None).
@@ -1400,7 +1614,12 @@ def main():
             asr = json.loads(fp.read_text(encoding='utf-8'))
             display_parts.append(' '.join(item.get('display', '') for item in asr))
         display = ' '.join(display_parts).replace(' / ', ' ')
-        check(p['statement'] in display, f'[ASR] statement in display text')
+        if pid in AUDIT_20261227_STATEMENT:
+            check(p['statement'] == AUDIT_20261227_STATEMENT[pid][1],
+                  f'[ASR] statement == audited 2026-12-27 text: {p["statement"]!r}')
+            notes.append(f'{pid}: ASR display still has the pre-audit statement wording')
+        else:
+            check(p['statement'] in display, f'[ASR] statement in display text')
         for w in video:
             check(w['word'] in display, f'[ASR] word {w["word"]} in display text')
             how_core = None
@@ -1636,6 +1855,24 @@ def main():
           'dropped: it duplicates grade2-ology; sociologist promoted '
           'from added)')
     for pid, words in RUN_G1_VIDEO.items():
+        p = by_id[pid]
+        video = [w for w in p['words'] if w.get('video') is True]
+        check([w['word'] for w in video] == words,
+              f'{pid}: video words == {words}')
+        check(len(video) == len(words), f'{pid}: {len(words)} video words flagged')
+        check(all(w.get('picto') and picto_ok(w['picto']) for w in video),
+              f'{pid}: video pictograms exist')
+
+    # --- v1.18.0 Batch 8 video words: dictionary-only + promotions ---
+    print('== Batch 8 video words (dictionary-only + promotions) ==')
+    notes.append('Batch 8 video words verified against dictionaries only '
+                 '(no scripts/ASR exist yet); Eiken-grade re-check is owed '
+                 'at future video production. Five video words duplicate '
+                 'existing packs by brief instruction and are kept: '
+                 'transport (pre2-trans), export (pre2-ex), project (pro), '
+                 'dictionary (pre2plus-ary video), benevolence '
+                 '(pre2plus-bene added).')
+    for pid, words in RUN_B8_VIDEO.items():
         p = by_id[pid]
         video = [w for w in p['words'] if w.get('video') is True]
         check([w['word'] for w in video] == words,

@@ -1,0 +1,3049 @@
+あなたは英単語リストを作るアシスタントです。
+ピクトグラム単語帳アプリ「Pictorary」のために、英検準
+2級の語根6つについて、各語根の単語リストを作ります。
+{
+"prefix": "vis",
+"video": [
+{
+"word": "visit",
+"meaning": "訪れる",
+"parts": [{"t": "vis-", "g": "見る"}, {"t": "-it", "g": "行く"}],
+"how": "「見に行く」→「訪れる」",
+"example": {"en": "We visit our grandparents on Sundays.", "ja": "私たちは日曜日に祖父母を
+訪ねます。"},
+"note": "候補の evidence は suf-ance パックと重複、video は A1、vision は B1 のため準
+2級相当の visit に置き換え",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+},
+{
+"word": "visible",
+"meaning": "見える",
+"parts": [{"t": "vis-", "g": "見る"}, {"t": "-ible", "g": "〜できる"}],
+"how": "「見ることができる」→「見える」",
+"example": {"en": "The stars are visible tonight.", "ja": "今夜は星が見えます。"},
+"note": "候補の vision は準2級より難しいため置き換え",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+},
+{
+"word": "view",
+expand_more
+あなたは英単語リストを作るアシスタントです。
+ピクトグラム単語帳アプリ「Pictorary」のために、英検準
+2級の語根6つについて、各語根の単語リストを作ります。
+{
+"prefix": "vis",
+"video": [
+{
+"word": "visit",
+"meaning": "訪れる",
+"parts": [{"t": "vis-", "g": "見る"}, {"t": "-it", "g": "行く"}],
+"how": "「見に行く」→「訪れる」",
+"example": {"en": "We visit our grandparents on Sundays.", "ja": "私たちは日曜日に祖父母を
+訪ねます。"},
+"note": "候補の evidence は suf-ance パックと重複、video は A1、vision は B1 のため準
+2級相当の visit に置き換え",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+},
+{
+"word": "visible",
+"meaning": "見える",
+"parts": [{"t": "vis-", "g": "見る"}, {"t": "-ible", "g": "〜できる"}],
+"how": "「見ることができる」→「見える」",
+"example": {"en": "The stars are visible tonight.", "ja": "今夜は星が見えます。"},
+"note": "候補の vision は準2級より難しいため置き換え",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+},
+{
+"word": "view",
+expand_more
+
+"meaning": "眺め",
+"parts": [{"t": "vid-", "g": "見る"}],
+"how": "「見ること」→「眺め」",
+"example": {"en": "We have a great view of the sea.", "ja": "私たちは海の素晴らしい眺めを
+楽しめます。"},
+"note": "候補の video は A1 相当のため、準2級相当の vid- 系語 view に置き換え",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+}
+],
+"added": [
+{
+"word": "video",
+"meaning": "動画",
+"parts": [{"t": "vid-", "g": "見る"}],
+"how": "「私が見るもの」→「動画」",
+"example": {"en": "She posted a short video online.", "ja": "彼女は短い動画をオンラインに
+投稿しました。"},
+"note": "",
+"grades": ["pre2"]
+},
+{
+"word": "vision",
+"meaning": "視力",
+"parts": [{"t": "vis-", "g": "見る"}, {"t": "-ion", "g": "こと・状態"}],
+"how": "「見ること」→「視力」",
+"example": {"en": "He has good vision.", "ja": "彼は視力が良い。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "visitor",
+"meaning": "訪問者",
+"parts": [{"t": "vis-", "g": "見る"}, {"t": "-or", "g": "人"}],
+"how": "「見に来る人」→「訪問者」",
+"example": {"en": "The museum welcomes many visitors.", "ja": "その博物館は多くの
+訪問者を迎えます。"},
+"meaning": "眺め",
+"parts": [{"t": "vid-", "g": "見る"}],
+"how": "「見ること」→「眺め」",
+"example": {"en": "We have a great view of the sea.", "ja": "私たちは海の素晴らしい眺めを
+楽しめます。"},
+"note": "候補の video は A1 相当のため、準2級相当の vid- 系語 view に置き換え",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+}
+],
+"added": [
+{
+"word": "video",
+"meaning": "動画",
+"parts": [{"t": "vid-", "g": "見る"}],
+"how": "「私が見るもの」→「動画」",
+"example": {"en": "She posted a short video online.", "ja": "彼女は短い動画をオンラインに
+投稿しました。"},
+"note": "",
+"grades": ["pre2"]
+},
+{
+"word": "vision",
+"meaning": "視力",
+"parts": [{"t": "vis-", "g": "見る"}, {"t": "-ion", "g": "こと・状態"}],
+"how": "「見ること」→「視力」",
+"example": {"en": "He has good vision.", "ja": "彼は視力が良い。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "visitor",
+"meaning": "訪問者",
+"parts": [{"t": "vis-", "g": "見る"}, {"t": "-or", "g": "人"}],
+"how": "「見に来る人」→「訪問者」",
+"example": {"en": "The museum welcomes many visitors.", "ja": "その博物館は多くの
+訪問者を迎えます。"},
+
+"note": "",
+"grades": ["pre2"]
+},
+{
+"word": "advisor",
+"meaning": "助言者",
+"parts": [{"t": "ad-", "g": "〜へ"}, {"t": "vis-", "g": "見る"}, {"t": "-or", "g": "人"}],
+"how": "「目を向けて助言する人」→「助言者」",
+"example": {"en": "Ask your academic advisor for help.", "ja": "指導教員に助けを
+求めてください。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "supervisor",
+"meaning": "監督者",
+"parts": [{"t": "super-", "g": "上から"}, {"t": "vis-", "g": "見る"}, {"t": "-or", "g": "人"}],
+"how": "「上から見守る人」→「監督者」",
+"example": {"en": "Report the issue to your supervisor.", "ja": "その問題を監督者に
+報告してください。"},
+"note": "",
+"grades": ["pre1"]
+},
+{
+"word": "television",
+"meaning": "テレビ",
+"parts": [{"t": "tele-", "g": "遠く"}, {"t": "vis-", "g": "見る"}, {"t": "-ion", "g": "こと・装置"}],
+"how": "「遠くを見る装置」→「テレビ」",
+"example": {"en": "They watch television after dinner.", "ja": "彼らは夕食後にテレビを
+見ます。"},
+"note": "",
+"grades": ["g3"]
+},
+{
+"word": "review",
+"meaning": "復習",
+"parts": [{"t": "re-", "g": "再び"}, {"t": "view", "g": "見る"}],
+"note": "",
+"grades": ["pre2"]
+},
+{
+"word": "advisor",
+"meaning": "助言者",
+"parts": [{"t": "ad-", "g": "〜へ"}, {"t": "vis-", "g": "見る"}, {"t": "-or", "g": "人"}],
+"how": "「目を向けて助言する人」→「助言者」",
+"example": {"en": "Ask your academic advisor for help.", "ja": "指導教員に助けを
+求めてください。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "supervisor",
+"meaning": "監督者",
+"parts": [{"t": "super-", "g": "上から"}, {"t": "vis-", "g": "見る"}, {"t": "-or", "g": "人"}],
+"how": "「上から見守る人」→「監督者」",
+"example": {"en": "Report the issue to your supervisor.", "ja": "その問題を監督者に
+報告してください。"},
+"note": "",
+"grades": ["pre1"]
+},
+{
+"word": "television",
+"meaning": "テレビ",
+"parts": [{"t": "tele-", "g": "遠く"}, {"t": "vis-", "g": "見る"}, {"t": "-ion", "g": "こと・装置"}],
+"how": "「遠くを見る装置」→「テレビ」",
+"example": {"en": "They watch television after dinner.", "ja": "彼らは夕食後にテレビを
+見ます。"},
+"note": "",
+"grades": ["g3"]
+},
+{
+"word": "review",
+"meaning": "復習",
+"parts": [{"t": "re-", "g": "再び"}, {"t": "view", "g": "見る"}],
+
+"how": "「再び見ること」→「復習」",
+"example": {"en": "Let us review today's lesson.", "ja": "今日の授業を復習しましょう。"},
+"note": "",
+"grades": ["pre2"]
+},
+{
+"word": "preview",
+"meaning": "予告編",
+"parts": [{"t": "pre-", "g": "前に"}, {"t": "view", "g": "見る"}],
+"how": "「前に見ること」→「予告編」",
+"example": {"en": "We watched the movie preview.", "ja": "私たちは映画の予告編を
+見ました。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "interview",
+"meaning": "面接",
+"parts": [{"t": "inter-", "g": "互いに"}, {"t": "view", "g": "見る"}],
+"how": "「互いに見合うこと」→「面接」",
+"example": {"en": "She has a job interview tomorrow.", "ja": "彼女は明日、就職面接が
+あります。"},
+"note": "",
+"grades": ["pre2"]
+},
+{
+"word": "overview",
+"meaning": "概要",
+"parts": [{"t": "over-", "g": "上から"}, {"t": "view", "g": "見る"}],
+"how": "「上から見渡すこと」→「概要」",
+"example": {"en": "Here is a brief overview of the plan.", "ja": "これが計画の簡単な
+概要です。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["pre1"]
+},
+{
+"word": "invisible",
+"how": "「再び見ること」→「復習」",
+"example": {"en": "Let us review today's lesson.", "ja": "今日の授業を復習しましょう。"},
+"note": "",
+"grades": ["pre2"]
+},
+{
+"word": "preview",
+"meaning": "予告編",
+"parts": [{"t": "pre-", "g": "前に"}, {"t": "view", "g": "見る"}],
+"how": "「前に見ること」→「予告編」",
+"example": {"en": "We watched the movie preview.", "ja": "私たちは映画の予告編を
+見ました。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "interview",
+"meaning": "面接",
+"parts": [{"t": "inter-", "g": "互いに"}, {"t": "view", "g": "見る"}],
+"how": "「互いに見合うこと」→「面接」",
+"example": {"en": "She has a job interview tomorrow.", "ja": "彼女は明日、就職面接が
+あります。"},
+"note": "",
+"grades": ["pre2"]
+},
+{
+"word": "overview",
+"meaning": "概要",
+"parts": [{"t": "over-", "g": "上から"}, {"t": "view", "g": "見る"}],
+"how": "「上から見渡すこと」→「概要」",
+"example": {"en": "Here is a brief overview of the plan.", "ja": "これが計画の簡単な
+概要です。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["pre1"]
+},
+{
+"word": "invisible",
+
+"meaning": "見えない",
+"parts": [{"t": "in-", "g": "否定"}, {"t": "vis-", "g": "見る"}, {"t": "-ible", "g": "〜できる"}],
+"how": "「見ることができない」→「見えない」",
+"example": {"en": "Air is invisible.", "ja": "空気は見えない。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "visual",
+"meaning": "視覚の",
+"parts": [{"t": "vis-", "g": "見る"}, {"t": "-ual", "g": "〜の"}],
+"how": "「見ることに属する」→「視覚の」",
+"example": {"en": "Charts provide helpful visual clues.", "ja": "図表は役立つ視覚的な手が
+かりを与えます。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "evident",
+"meaning": "明白な",
+"parts": [{"t": "e-", "g": "外へ"}, {"t": "vid-", "g": "見る"}, {"t": "-ent", "g": "〜である"}],
+"how": null,
+"example": {"en": "Her excitement was evident.", "ja": "彼女の興奮は明白だった。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["pre1"]
+},
+{
+"word": "provide",
+"meaning": "提供する",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "vid-", "g": "見る"}],
+"how": null,
+"example": {"en": "The hotel provides free Wi-Fi.", "ja": "そのホテルは無料Wi-Fiを
+提供します。"},
+"note": "橋渡しが間接的で絵にしにくい",
+"grades": ["pre2"]
+},
+{
+"meaning": "見えない",
+"parts": [{"t": "in-", "g": "否定"}, {"t": "vis-", "g": "見る"}, {"t": "-ible", "g": "〜できる"}],
+"how": "「見ることができない」→「見えない」",
+"example": {"en": "Air is invisible.", "ja": "空気は見えない。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "visual",
+"meaning": "視覚の",
+"parts": [{"t": "vis-", "g": "見る"}, {"t": "-ual", "g": "〜の"}],
+"how": "「見ることに属する」→「視覚の」",
+"example": {"en": "Charts provide helpful visual clues.", "ja": "図表は役立つ視覚的な手が
+かりを与えます。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "evident",
+"meaning": "明白な",
+"parts": [{"t": "e-", "g": "外へ"}, {"t": "vid-", "g": "見る"}, {"t": "-ent", "g": "〜である"}],
+"how": null,
+"example": {"en": "Her excitement was evident.", "ja": "彼女の興奮は明白だった。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["pre1"]
+},
+{
+"word": "provide",
+"meaning": "提供する",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "vid-", "g": "見る"}],
+"how": null,
+"example": {"en": "The hotel provides free Wi-Fi.", "ja": "そのホテルは無料Wi-Fiを
+提供します。"},
+"note": "橋渡しが間接的で絵にしにくい",
+"grades": ["pre2"]
+},
+{
+
+"word": "divide",
+"meaning": "分ける",
+"parts": [{"t": "di-", "g": "離れて"}, {"t": "vid-", "g": "見る"}],
+"how": null,
+"example": {"en": "Divide the cake into six pieces.", "ja": "ケーキを6つに分けてください。"},
+"note": "語源の橋渡しが間接的",
+"grades": ["pre2"]
+},
+{
+"word": "envy",
+"meaning": "うらやむ",
+"parts": [{"t": "in-", "g": "中に"}, {"t": "vid-", "g": "見る"}],
+"how": null,
+"example": {"en": "They envy her musical talent.", "ja": "彼らは彼女の音楽的才能を
+うらやんでいます。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["pre1"]
+},
+{
+"word": "survey",
+"meaning": "調査",
+"parts": [{"t": "sur-", "g": "上から"}, {"t": "vey", "g": "見る"}],
+"how": "「上から見渡すこと」→「調査」",
+"example": {"en": "We conducted a school survey.", "ja": "私たちは学校調査を
+実施しました。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "viewpoint",
+"meaning": "視点",
+"parts": [{"t": "view", "g": "眺め"}, {"t": "point", "g": "点"}],
+"how": "「見る地点」→「視点」",
+"example": {"en": "Try to understand another viewpoint.", "ja": "別の視点を理解しようと
+してください。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+"word": "divide",
+"meaning": "分ける",
+"parts": [{"t": "di-", "g": "離れて"}, {"t": "vid-", "g": "見る"}],
+"how": null,
+"example": {"en": "Divide the cake into six pieces.", "ja": "ケーキを6つに分けてください。"},
+"note": "語源の橋渡しが間接的",
+"grades": ["pre2"]
+},
+{
+"word": "envy",
+"meaning": "うらやむ",
+"parts": [{"t": "in-", "g": "中に"}, {"t": "vid-", "g": "見る"}],
+"how": null,
+"example": {"en": "They envy her musical talent.", "ja": "彼らは彼女の音楽的才能を
+うらやんでいます。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["pre1"]
+},
+{
+"word": "survey",
+"meaning": "調査",
+"parts": [{"t": "sur-", "g": "上から"}, {"t": "vey", "g": "見る"}],
+"how": "「上から見渡すこと」→「調査」",
+"example": {"en": "We conducted a school survey.", "ja": "私たちは学校調査を
+実施しました。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "viewpoint",
+"meaning": "視点",
+"parts": [{"t": "view", "g": "眺め"}, {"t": "point", "g": "点"}],
+"how": "「見る地点」→「視点」",
+"example": {"en": "Try to understand another viewpoint.", "ja": "別の視点を理解しようと
+してください。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+
+},
+{
+"word": "visor",
+"meaning": "ひさし",
+"parts": [{"t": "vis-", "g": "見る"}, {"t": "-or", "g": "もの"}],
+"how": "「目を守って見るもの」→「ひさし」",
+"example": {"en": "Pull down the sun visor.", "ja": "サンバイザーを下ろしてください。"},
+"note": "",
+"grades": ["g1"]
+},
+{
+"word": "revise",
+"meaning": "修正する",
+"parts": [{"t": "re-", "g": "再び"}, {"t": "vis-", "g": "見る"}],
+"how": "「再び見直す」→「修正する」",
+"example": {"en": "Please revise your essay.", "ja": "エッセイを修正してください。"},
+"note": "",
+"grades": ["g2"]
+}
+]
+}
+{
+"prefix": "phon",
+"video": [
+{
+"word": "microphone",
+"meaning": "マイク",
+"parts": [{"t": "micro-", "g": "小さい"}, {"t": "phon-", "g": "音"}],
+"how": "「小さな音を拾う装置」→「マイク」",
+"example": {"en": "Speak into the microphone.", "ja": "マイクに向かって話してください。"},
+"note": "候補の telephone は A1 相当のため、準2級相当の microphone に置き換え",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+},
+{
+"word": "symphony",
+"meaning": "交響曲",
+},
+{
+"word": "visor",
+"meaning": "ひさし",
+"parts": [{"t": "vis-", "g": "見る"}, {"t": "-or", "g": "もの"}],
+"how": "「目を守って見るもの」→「ひさし」",
+"example": {"en": "Pull down the sun visor.", "ja": "サンバイザーを下ろしてください。"},
+"note": "",
+"grades": ["g1"]
+},
+{
+"word": "revise",
+"meaning": "修正する",
+"parts": [{"t": "re-", "g": "再び"}, {"t": "vis-", "g": "見る"}],
+"how": "「再び見直す」→「修正する」",
+"example": {"en": "Please revise your essay.", "ja": "エッセイを修正してください。"},
+"note": "",
+"grades": ["g2"]
+}
+]
+}
+{
+"prefix": "phon",
+"video": [
+{
+"word": "microphone",
+"meaning": "マイク",
+"parts": [{"t": "micro-", "g": "小さい"}, {"t": "phon-", "g": "音"}],
+"how": "「小さな音を拾う装置」→「マイク」",
+"example": {"en": "Speak into the microphone.", "ja": "マイクに向かって話してください。"},
+"note": "候補の telephone は A1 相当のため、準2級相当の microphone に置き換え",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+},
+{
+"word": "symphony",
+"meaning": "交響曲",
+
+"parts": [{"t": "syn-", "g": "共に"}, {"t": "phon-", "g": "音"}],
+"how": "「音を合わせること」→「交響曲」",
+"example": {"en": "The orchestra played a famous symphony.", "ja": "そのオーケストラは
+有名な交響曲を演奏しました。"},
+"note": "",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+},
+{
+"word": "headphones",
+"meaning": "ヘッドホン",
+"parts": [{"t": "head", "g": "頭"}, {"t": "phone", "g": "音・装置"}],
+"how": "「頭につける音響装置」→「ヘッドホン」",
+"example": {"en": "Put on your headphones in the library.", "ja": "図書館ではヘッドホンを
+つけてください。"},
+"note": "候補の phonetic は条件付き（CEFR-J・NGSL になし）のため置き換え",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+}
+],
+"added": [
+{
+"word": "telephone",
+"meaning": "電話",
+"parts": [{"t": "tele-", "g": "遠く"}, {"t": "phon-", "g": "音"}],
+"how": "「遠くへ音を伝える装置」→「電話」",
+"example": {"en": "The telephone is ringing.", "ja": "電話が鳴っています。"},
+"note": "",
+"grades": ["g3"]
+},
+{
+"word": "phonetic",
+"meaning": "音声の",
+"parts": [{"t": "phon-", "g": "音"}, {"t": "-etic", "g": "〜の"}],
+"how": "「音に関する」→「音声の」",
+"example": {"en": "Check the phonetic spelling in the dictionary.", "ja": "辞書で発音記号の
+つづりを確認してください。"},
+"parts": [{"t": "syn-", "g": "共に"}, {"t": "phon-", "g": "音"}],
+"how": "「音を合わせること」→「交響曲」",
+"example": {"en": "The orchestra played a famous symphony.", "ja": "そのオーケストラは
+有名な交響曲を演奏しました。"},
+"note": "",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+},
+{
+"word": "headphones",
+"meaning": "ヘッドホン",
+"parts": [{"t": "head", "g": "頭"}, {"t": "phone", "g": "音・装置"}],
+"how": "「頭につける音響装置」→「ヘッドホン」",
+"example": {"en": "Put on your headphones in the library.", "ja": "図書館ではヘッドホンを
+つけてください。"},
+"note": "候補の phonetic は条件付き（CEFR-J・NGSL になし）のため置き換え",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+}
+],
+"added": [
+{
+"word": "telephone",
+"meaning": "電話",
+"parts": [{"t": "tele-", "g": "遠く"}, {"t": "phon-", "g": "音"}],
+"how": "「遠くへ音を伝える装置」→「電話」",
+"example": {"en": "The telephone is ringing.", "ja": "電話が鳴っています。"},
+"note": "",
+"grades": ["g3"]
+},
+{
+"word": "phonetic",
+"meaning": "音声の",
+"parts": [{"t": "phon-", "g": "音"}, {"t": "-etic", "g": "〜の"}],
+"how": "「音に関する」→「音声の」",
+"example": {"en": "Check the phonetic spelling in the dictionary.", "ja": "辞書で発音記号の
+つづりを確認してください。"},
+
+"note": "条件付き（CEFR-J・NGSL になし）",
+"grades": ["pre1"]
+},
+{
+"word": "megaphone",
+"meaning": "拡声器",
+"parts": [{"t": "mega-", "g": "大きい"}, {"t": "phon-", "g": "音"}],
+"how": "「音を大きくする装置」→「拡声器」",
+"example": {"en": "The coach spoke through a megaphone.", "ja": "コーチは拡声器で
+話しました。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "saxophone",
+"meaning": "サクソフォン",
+"parts": [{"t": "sax-", "g": "サックス（人名由来）"}, {"t": "phon-", "g": "音"}],
+"how": "「サックスの楽器」→「サクソフォン」",
+"example": {"en": "She plays the saxophone in a jazz band.", "ja": "彼女はジャズバンドで
+サックスを吹きます。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "xylophone",
+"meaning": "木琴",
+"parts": [{"t": "xylo-", "g": "木"}, {"t": "phon-", "g": "音"}],
+"how": "「木の音を出す楽器」→「木琴」",
+"example": {"en": "Children tapped the wooden xylophone.", "ja": "子どもたちは木琴を
+たたきました。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "gramophone",
+"meaning": "蓄音機",
+"parts": [{"t": "gram-", "g": "文字・記録"}, {"t": "phon-", "g": "音"}],
+"note": "条件付き（CEFR-J・NGSL になし）",
+"grades": ["pre1"]
+},
+{
+"word": "megaphone",
+"meaning": "拡声器",
+"parts": [{"t": "mega-", "g": "大きい"}, {"t": "phon-", "g": "音"}],
+"how": "「音を大きくする装置」→「拡声器」",
+"example": {"en": "The coach spoke through a megaphone.", "ja": "コーチは拡声器で
+話しました。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "saxophone",
+"meaning": "サクソフォン",
+"parts": [{"t": "sax-", "g": "サックス（人名由来）"}, {"t": "phon-", "g": "音"}],
+"how": "「サックスの楽器」→「サクソフォン」",
+"example": {"en": "She plays the saxophone in a jazz band.", "ja": "彼女はジャズバンドで
+サックスを吹きます。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "xylophone",
+"meaning": "木琴",
+"parts": [{"t": "xylo-", "g": "木"}, {"t": "phon-", "g": "音"}],
+"how": "「木の音を出す楽器」→「木琴」",
+"example": {"en": "Children tapped the wooden xylophone.", "ja": "子どもたちは木琴を
+たたきました。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "gramophone",
+"meaning": "蓄音機",
+"parts": [{"t": "gram-", "g": "文字・記録"}, {"t": "phon-", "g": "音"}],
+
+"how": "「音を記録して再生する装置」→「蓄音機」",
+"example": {"en": "They displayed an antique gramophone.", "ja": "彼らは骨董品の蓄音機を
+展示しました。"},
+"note": "",
+"grades": ["g1"]
+},
+{
+"word": "earphone",
+"meaning": "イヤホン",
+"parts": [{"t": "ear", "g": "耳"}, {"t": "phon-", "g": "音・装置"}],
+"how": "「耳に入れる音響装置」→「イヤホン」",
+"example": {"en": "One earphone stopped working.", "ja": "片方のイヤホンが
+動かなくなりました。"},
+"note": "",
+"grades": ["pre2"]
+},
+{
+"word": "smartphone",
+"meaning": "スマートフォン",
+"parts": [{"t": "smart", "g": "賢い"}, {"t": "phon-", "g": "電話・音"}],
+"how": "「高機能な電話機」→「スマートフォン」",
+"example": {"en": "I pay by smartphone at the shop.", "ja": "その店ではスマホで
+支払います。"},
+"note": "",
+"grades": ["g3"]
+},
+{
+"word": "phonics",
+"meaning": "フォニックス",
+"parts": [{"t": "phon-", "g": "音"}, {"t": "-ics", "g": "学・法"}],
+"how": "「つづりと音の学習法」→「フォニックス」",
+"example": {"en": "First graders learn reading with phonics.", "ja": "小学1年生は
+フォニックスで読み方を学びます。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"how": "「音を記録して再生する装置」→「蓄音機」",
+"example": {"en": "They displayed an antique gramophone.", "ja": "彼らは骨董品の蓄音機を
+展示しました。"},
+"note": "",
+"grades": ["g1"]
+},
+{
+"word": "earphone",
+"meaning": "イヤホン",
+"parts": [{"t": "ear", "g": "耳"}, {"t": "phon-", "g": "音・装置"}],
+"how": "「耳に入れる音響装置」→「イヤホン」",
+"example": {"en": "One earphone stopped working.", "ja": "片方のイヤホンが
+動かなくなりました。"},
+"note": "",
+"grades": ["pre2"]
+},
+{
+"word": "smartphone",
+"meaning": "スマートフォン",
+"parts": [{"t": "smart", "g": "賢い"}, {"t": "phon-", "g": "電話・音"}],
+"how": "「高機能な電話機」→「スマートフォン」",
+"example": {"en": "I pay by smartphone at the shop.", "ja": "その店ではスマホで
+支払います。"},
+"note": "",
+"grades": ["g3"]
+},
+{
+"word": "phonics",
+"meaning": "フォニックス",
+"parts": [{"t": "phon-", "g": "音"}, {"t": "-ics", "g": "学・法"}],
+"how": "「つづりと音の学習法」→「フォニックス」",
+"example": {"en": "First graders learn reading with phonics.", "ja": "小学1年生は
+フォニックスで読み方を学びます。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+
+"word": "phonology",
+"meaning": "音韻論",
+"parts": [{"t": "phon-", "g": "音"}, {"t": "-ology", "g": "学"}],
+"how": "「音の体系の研究」→「音韻論」",
+"example": {"en": "She took a course in phonology.", "ja": "彼女は音韻論の授業を
+受けました。"},
+"note": "専門的で絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "homophone",
+"meaning": "同音異義語",
+"parts": [{"t": "homo-", "g": "同じ"}, {"t": "phon-", "g": "音"}],
+"how": "「同じ音をもつ語」→「同音異義語」",
+"example": {"en": "'Sea' and 'see' are homophones.", "ja": "sea と see は同音異義語です。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "polyphonic",
+"meaning": "多声の",
+"parts": [{"t": "poly-", "g": "多い"}, {"t": "phon-", "g": "音"}],
+"how": "「多くの声部からなる」→「多声の」",
+"example": {"en": "The choir sang a polyphonic piece.", "ja": "合唱団は多声の曲を
+歌いました。"},
+"note": "専門的で絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "monophonic",
+"meaning": "単音の",
+"parts": [{"t": "mono-", "g": "単一の"}, {"t": "phon-", "g": "音"}],
+"how": "「単一の音からなる」→「単音の」",
+"example": {"en": "Old radios were monophonic.", "ja": "古いラジオは単音でした。"},
+"note": "専門的で絵にしにくい",
+"grades": ["g1"]
+},
+"word": "phonology",
+"meaning": "音韻論",
+"parts": [{"t": "phon-", "g": "音"}, {"t": "-ology", "g": "学"}],
+"how": "「音の体系の研究」→「音韻論」",
+"example": {"en": "She took a course in phonology.", "ja": "彼女は音韻論の授業を
+受けました。"},
+"note": "専門的で絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "homophone",
+"meaning": "同音異義語",
+"parts": [{"t": "homo-", "g": "同じ"}, {"t": "phon-", "g": "音"}],
+"how": "「同じ音をもつ語」→「同音異義語」",
+"example": {"en": "'Sea' and 'see' are homophones.", "ja": "sea と see は同音異義語です。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "polyphonic",
+"meaning": "多声の",
+"parts": [{"t": "poly-", "g": "多い"}, {"t": "phon-", "g": "音"}],
+"how": "「多くの声部からなる」→「多声の」",
+"example": {"en": "The choir sang a polyphonic piece.", "ja": "合唱団は多声の曲を
+歌いました。"},
+"note": "専門的で絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "monophonic",
+"meaning": "単音の",
+"parts": [{"t": "mono-", "g": "単一の"}, {"t": "phon-", "g": "音"}],
+"how": "「単一の音からなる」→「単音の」",
+"example": {"en": "Old radios were monophonic.", "ja": "古いラジオは単音でした。"},
+"note": "専門的で絵にしにくい",
+"grades": ["g1"]
+},
+
+{
+"word": "cacophony",
+"meaning": "不協和音",
+"parts": [{"t": "caco-", "g": "悪い"}, {"t": "phon-", "g": "音"}],
+"how": "「悪い音の響き」→「不協和音」",
+"example": {"en": "Traffic created a cacophony outside.", "ja": "外では交通が騒音を
+生み出していました。"},
+"note": "絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "euphony",
+"meaning": "調和音",
+"parts": [{"t": "eu-", "g": "良い"}, {"t": "phon-", "g": "音"}],
+"how": "「心地よい音の響き」→「調和音」",
+"example": {"en": "The poem is known for its euphony.", "ja": "その詩は音の調和で
+知られています。"},
+"note": "絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "dictaphone",
+"meaning": "録音機",
+"parts": [{"t": "dicta-", "g": "口述"}, {"t": "phon-", "g": "音"}],
+"how": "「口述を録音する装置」→「録音機」",
+"example": {"en": "The reporter recorded notes on a dictaphone.", "ja": "記者は録音機に
+メモを吹き込みました。"},
+"note": "",
+"grades": ["g1"]
+},
+{
+"word": "hydrophone",
+"meaning": "水中聴音機",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "phon-", "g": "音"}],
+"how": "「水中の音を聞く装置」→「水中聴音機」",
+"example": {"en": "Scientists used a hydrophone to track whales.", "ja": "科学者たちは
+クジラを追うために水中聴音機を使いました。"},
+{
+"word": "cacophony",
+"meaning": "不協和音",
+"parts": [{"t": "caco-", "g": "悪い"}, {"t": "phon-", "g": "音"}],
+"how": "「悪い音の響き」→「不協和音」",
+"example": {"en": "Traffic created a cacophony outside.", "ja": "外では交通が騒音を
+生み出していました。"},
+"note": "絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "euphony",
+"meaning": "調和音",
+"parts": [{"t": "eu-", "g": "良い"}, {"t": "phon-", "g": "音"}],
+"how": "「心地よい音の響き」→「調和音」",
+"example": {"en": "The poem is known for its euphony.", "ja": "その詩は音の調和で
+知られています。"},
+"note": "絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "dictaphone",
+"meaning": "録音機",
+"parts": [{"t": "dicta-", "g": "口述"}, {"t": "phon-", "g": "音"}],
+"how": "「口述を録音する装置」→「録音機」",
+"example": {"en": "The reporter recorded notes on a dictaphone.", "ja": "記者は録音機に
+メモを吹き込みました。"},
+"note": "",
+"grades": ["g1"]
+},
+{
+"word": "hydrophone",
+"meaning": "水中聴音機",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "phon-", "g": "音"}],
+"how": "「水中の音を聞く装置」→「水中聴音機」",
+"example": {"en": "Scientists used a hydrophone to track whales.", "ja": "科学者たちは
+クジラを追うために水中聴音機を使いました。"},
+
+"note": "",
+"grades": ["g1"]
+},
+{
+"word": "phonograph",
+"meaning": "蓄音機",
+"parts": [{"t": "phon-", "g": "音"}, {"t": "-graph", "g": "書く・記録"}],
+"how": "「音を記録する機械」→「蓄音機」",
+"example": {"en": "Edison invented the phonograph.", "ja": "エジソンは蓄音機を
+発明しました。"},
+"note": "",
+"grades": ["g1"]
+},
+{
+"word": "radiotelephone",
+"meaning": "無線電話",
+"parts": [{"t": "radio-", "g": "無線"}, {"t": "tele-", "g": "遠く"}, {"t": "phon-", "g": "音"}],
+"how": "「無線で遠くへ音を伝える装置」→「無線電話」",
+"example": {"en": "Ships communicate by radiotelephone.", "ja": "船は無線電話で
+交信します。"},
+"note": "やや専門的",
+"grades": ["g1"]
+},
+{
+"word": "symphonic",
+"meaning": "交響曲の",
+"parts": [{"t": "sym-", "g": "共に"}, {"t": "phon-", "g": "音"}, {"t": "-ic", "g": "〜の"}],
+"how": "「交響曲に関する」→「交響曲の」",
+"example": {"en": "We attended a symphonic concert.", "ja": "私たちは交響曲のコンサートに
+行きました。"},
+"note": "",
+"grades": ["pre1"]
+}
+]
+}
+{
+"prefix": "aqua",
+"note": "",
+"grades": ["g1"]
+},
+{
+"word": "phonograph",
+"meaning": "蓄音機",
+"parts": [{"t": "phon-", "g": "音"}, {"t": "-graph", "g": "書く・記録"}],
+"how": "「音を記録する機械」→「蓄音機」",
+"example": {"en": "Edison invented the phonograph.", "ja": "エジソンは蓄音機を
+発明しました。"},
+"note": "",
+"grades": ["g1"]
+},
+{
+"word": "radiotelephone",
+"meaning": "無線電話",
+"parts": [{"t": "radio-", "g": "無線"}, {"t": "tele-", "g": "遠く"}, {"t": "phon-", "g": "音"}],
+"how": "「無線で遠くへ音を伝える装置」→「無線電話」",
+"example": {"en": "Ships communicate by radiotelephone.", "ja": "船は無線電話で
+交信します。"},
+"note": "やや専門的",
+"grades": ["g1"]
+},
+{
+"word": "symphonic",
+"meaning": "交響曲の",
+"parts": [{"t": "sym-", "g": "共に"}, {"t": "phon-", "g": "音"}, {"t": "-ic", "g": "〜の"}],
+"how": "「交響曲に関する」→「交響曲の」",
+"example": {"en": "We attended a symphonic concert.", "ja": "私たちは交響曲のコンサートに
+行きました。"},
+"note": "",
+"grades": ["pre1"]
+}
+]
+}
+{
+"prefix": "aqua",
+
+"video": [
+{
+"word": "aquarium",
+"meaning": "水族館",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "-arium", "g": "場所・容器"}],
+"how": "「水の容器・施設」→「水族館」",
+"example": {"en": "We visited the city aquarium.", "ja": "私たちは市の水族館に
+行きました。"},
+"note": "条件付き（CEFR-J・NGSL になし）",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+},
+{
+"word": "aquatic",
+"meaning": "水生の",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "-atic", "g": "〜の"}],
+"how": "「水に関する」→「水生の」",
+"example": {"en": "Frogs are aquatic animals.", "ja": "カエルは水生動物です。"},
+"note": "条件付き（CEFR-J・NGSL になし）",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+},
+{
+"word": "aqueduct",
+"meaning": "水道橋",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "duct-", "g": "導く"}],
+"how": "「水を導く構造物」→「水道橋」",
+"example": {"en": "Ancient Romans built stone aqueducts.", "ja": "古代ローマ人は石造りの
+水道橋を造りました。"},
+"note": "条件付き（CEFR-J・NGSL になし）",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+}
+],
+"added": [
+{
+"word": "aquamarine",
+"video": [
+{
+"word": "aquarium",
+"meaning": "水族館",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "-arium", "g": "場所・容器"}],
+"how": "「水の容器・施設」→「水族館」",
+"example": {"en": "We visited the city aquarium.", "ja": "私たちは市の水族館に
+行きました。"},
+"note": "条件付き（CEFR-J・NGSL になし）",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+},
+{
+"word": "aquatic",
+"meaning": "水生の",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "-atic", "g": "〜の"}],
+"how": "「水に関する」→「水生の」",
+"example": {"en": "Frogs are aquatic animals.", "ja": "カエルは水生動物です。"},
+"note": "条件付き（CEFR-J・NGSL になし）",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+},
+{
+"word": "aqueduct",
+"meaning": "水道橋",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "duct-", "g": "導く"}],
+"how": "「水を導く構造物」→「水道橋」",
+"example": {"en": "Ancient Romans built stone aqueducts.", "ja": "古代ローマ人は石造りの
+水道橋を造りました。"},
+"note": "条件付き（CEFR-J・NGSL になし）",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+}
+],
+"added": [
+{
+"word": "aquamarine",
+
+"meaning": "アクアマリン",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "marine", "g": "海の"}],
+"how": "「海水のような青緑色」→「アクアマリン」",
+"example": {"en": "Her ring has an aquamarine stone.", "ja": "彼女の指輪にはアクアマリンの
+石がついています。"},
+"note": "",
+"grades": ["g1"]
+},
+{
+"word": "aquarelle",
+"meaning": "水彩画",
+"parts": [{"t": "aqua-", "g": "水"}],
+"how": "「水を使う絵」→「水彩画」",
+"example": {"en": "He painted a soft aquarelle.", "ja": "彼は柔らかな水彩画を描きました。"},
+"note": "やや専門的",
+"grades": ["g1"]
+},
+{
+"word": "aquaculture",
+"meaning": "養殖業",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "culture", "g": "栽培・養殖"}],
+"how": "「水中で生物を育てること」→「養殖業」",
+"example": {"en": "Aquaculture helps supply seafood.", "ja": "養殖業は海産物の供給を
+助けます。"},
+"note": "",
+"grades": ["pre1"]
+},
+{
+"word": "aquaplane",
+"meaning": "水上滑走板",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "plane", "g": "面・滑走"}],
+"how": "「水上を滑走する板」→「水上滑走板」",
+"example": {"en": "They rode an aquaplane across the bay.", "ja": "彼らは湾を水上滑走板で
+渡りました。"},
+"note": "",
+"grades": ["g1"]
+},
+"meaning": "アクアマリン",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "marine", "g": "海の"}],
+"how": "「海水のような青緑色」→「アクアマリン」",
+"example": {"en": "Her ring has an aquamarine stone.", "ja": "彼女の指輪にはアクアマリンの
+石がついています。"},
+"note": "",
+"grades": ["g1"]
+},
+{
+"word": "aquarelle",
+"meaning": "水彩画",
+"parts": [{"t": "aqua-", "g": "水"}],
+"how": "「水を使う絵」→「水彩画」",
+"example": {"en": "He painted a soft aquarelle.", "ja": "彼は柔らかな水彩画を描きました。"},
+"note": "やや専門的",
+"grades": ["g1"]
+},
+{
+"word": "aquaculture",
+"meaning": "養殖業",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "culture", "g": "栽培・養殖"}],
+"how": "「水中で生物を育てること」→「養殖業」",
+"example": {"en": "Aquaculture helps supply seafood.", "ja": "養殖業は海産物の供給を
+助けます。"},
+"note": "",
+"grades": ["pre1"]
+},
+{
+"word": "aquaplane",
+"meaning": "水上滑走板",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "plane", "g": "面・滑走"}],
+"how": "「水上を滑走する板」→「水上滑走板」",
+"example": {"en": "They rode an aquaplane across the bay.", "ja": "彼らは湾を水上滑走板で
+渡りました。"},
+"note": "",
+"grades": ["g1"]
+},
+
+{
+"word": "aquanaut",
+"meaning": "潜水士",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "-naut", "g": "航行者"}],
+"how": "「水中を航行する人」→「潜水士」",
+"example": {"en": "The aquanaut lived in an underwater lab.", "ja": "その潜水士は水中研
+究所で暮らしました。"},
+"note": "",
+"grades": ["g1"]
+},
+{
+"word": "aquatic",
+"meaning": "水中の",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "-atic", "g": "〜の"}],
+"how": "「水に関する」→「水中の」",
+"example": {"en": "We joined an aquatic sports club.", "ja": "私たちは水上スポーツクラブに
+入りました。"},
+"note": "video と意味が近いため注意",
+"grades": ["g2"]
+},
+{
+"word": "aqua",
+"meaning": "水色",
+"parts": [{"t": "aqua-", "g": "水"}],
+"how": "「水の色」→「水色」",
+"example": {"en": "She painted her room aqua.", "ja": "彼女は部屋を水色に塗りました。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "aquifer",
+"meaning": "帯水層",
+"parts": [{"t": "aqui-", "g": "水"}, {"t": "-fer", "g": "運ぶ・含む"}],
+"how": "「水を含む地層」→「帯水層」",
+"example": {"en": "Wells draw water from the aquifer.", "ja": "井戸は帯水層から水を
+くみ上げます。"},
+"note": "専門的で絵にしにくい",
+{
+"word": "aquanaut",
+"meaning": "潜水士",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "-naut", "g": "航行者"}],
+"how": "「水中を航行する人」→「潜水士」",
+"example": {"en": "The aquanaut lived in an underwater lab.", "ja": "その潜水士は水中研
+究所で暮らしました。"},
+"note": "",
+"grades": ["g1"]
+},
+{
+"word": "aquatic",
+"meaning": "水中の",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "-atic", "g": "〜の"}],
+"how": "「水に関する」→「水中の」",
+"example": {"en": "We joined an aquatic sports club.", "ja": "私たちは水上スポーツクラブに
+入りました。"},
+"note": "video と意味が近いため注意",
+"grades": ["g2"]
+},
+{
+"word": "aqua",
+"meaning": "水色",
+"parts": [{"t": "aqua-", "g": "水"}],
+"how": "「水の色」→「水色」",
+"example": {"en": "She painted her room aqua.", "ja": "彼女は部屋を水色に塗りました。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "aquifer",
+"meaning": "帯水層",
+"parts": [{"t": "aqui-", "g": "水"}, {"t": "-fer", "g": "運ぶ・含む"}],
+"how": "「水を含む地層」→「帯水層」",
+"example": {"en": "Wells draw water from the aquifer.", "ja": "井戸は帯水層から水を
+くみ上げます。"},
+"note": "専門的で絵にしにくい",
+
+"grades": ["g1"]
+},
+{
+"word": "aquatics",
+"meaning": "水上競技",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "-tics", "g": "競技・学"}],
+"how": "「水で行う競技」→「水上競技」",
+"example": {"en": "She competes in Olympic aquatics.", "ja": "彼女は五輪の水上競技に
+出場します。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "aquatint",
+"meaning": "アクアチント",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "tint", "g": "色合い"}],
+"how": "「酸と水で濃淡を出す版画技法」→「アクアチント」",
+"example": {"en": "The gallery showed an aquatint print.", "ja": "画廊はアクアチントの版画を
+展示しました。"},
+"note": "専門的で絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "aquaticism",
+"meaning": "水生生活",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "-ism", "g": "性質・状態"}],
+"how": "「水中で生きる性質」→「水生生活」",
+"example": {"en": "Otters show adaptations for aquaticism.", "ja": "カワウソは水生生活への
+適応を示します。"},
+"note": "まれな語で絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "aquiform",
+"meaning": "水状の",
+"parts": [{"t": "aqui-", "g": "水"}, {"t": "-form", "g": "形"}],
+"how": "「水の形をした」→「水状の」",
+"grades": ["g1"]
+},
+{
+"word": "aquatics",
+"meaning": "水上競技",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "-tics", "g": "競技・学"}],
+"how": "「水で行う競技」→「水上競技」",
+"example": {"en": "She competes in Olympic aquatics.", "ja": "彼女は五輪の水上競技に
+出場します。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "aquatint",
+"meaning": "アクアチント",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "tint", "g": "色合い"}],
+"how": "「酸と水で濃淡を出す版画技法」→「アクアチント」",
+"example": {"en": "The gallery showed an aquatint print.", "ja": "画廊はアクアチントの版画を
+展示しました。"},
+"note": "専門的で絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "aquaticism",
+"meaning": "水生生活",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "-ism", "g": "性質・状態"}],
+"how": "「水中で生きる性質」→「水生生活」",
+"example": {"en": "Otters show adaptations for aquaticism.", "ja": "カワウソは水生生活への
+適応を示します。"},
+"note": "まれな語で絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "aquiform",
+"meaning": "水状の",
+"parts": [{"t": "aqui-", "g": "水"}, {"t": "-form", "g": "形"}],
+"how": "「水の形をした」→「水状の」",
+
+"example": {"en": "The sample had an aquiform texture.", "ja": "その試料は水状の
+質感でした。"},
+"note": "まれな語で絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "aquaticist",
+"meaning": "水生生物学者",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "-ist", "g": "専門家"}],
+"how": "「水生生物の専門家」→「水生生物学者」",
+"example": {"en": "An aquaticist studied the river fish.", "ja": "水生生物学者が川の魚を
+調べました。"},
+"note": "まれな語",
+"grades": ["g1"]
+},
+{
+"word": "aquacade",
+"meaning": "水上ショー",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "-cade", "g": "行列・催し"}],
+"how": "「水上の催し」→「水上ショー」",
+"example": {"en": "The pool hosted an aquacade.", "ja": "プールで水上ショーが
+開かれました。"},
+"note": "ややまれ",
+"grades": ["g1"]
+},
+{
+"word": "aquariumist",
+"meaning": "水族館飼育員",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "-ist", "g": "人"}],
+"how": "「水槽・水族館に関わる人」→「水族館飼育員」",
+"example": {"en": "The aquariumist fed the rays.", "ja": "飼育員がエイにえさを
+やりました。"},
+"note": "ややまれ",
+"grades": ["g1"]
+},
+{
+"word": "aqueductal",
+"example": {"en": "The sample had an aquiform texture.", "ja": "その試料は水状の
+質感でした。"},
+"note": "まれな語で絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "aquaticist",
+"meaning": "水生生物学者",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "-ist", "g": "専門家"}],
+"how": "「水生生物の専門家」→「水生生物学者」",
+"example": {"en": "An aquaticist studied the river fish.", "ja": "水生生物学者が川の魚を
+調べました。"},
+"note": "まれな語",
+"grades": ["g1"]
+},
+{
+"word": "aquacade",
+"meaning": "水上ショー",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "-cade", "g": "行列・催し"}],
+"how": "「水上の催し」→「水上ショー」",
+"example": {"en": "The pool hosted an aquacade.", "ja": "プールで水上ショーが
+開かれました。"},
+"note": "ややまれ",
+"grades": ["g1"]
+},
+{
+"word": "aquariumist",
+"meaning": "水族館飼育員",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "-ist", "g": "人"}],
+"how": "「水槽・水族館に関わる人」→「水族館飼育員」",
+"example": {"en": "The aquariumist fed the rays.", "ja": "飼育員がエイにえさを
+やりました。"},
+"note": "ややまれ",
+"grades": ["g1"]
+},
+{
+"word": "aqueductal",
+
+"meaning": "水道橋の",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "duct-", "g": "導く"}],
+"how": "「水道橋に関する」→「水道橋の」",
+"example": {"en": "They inspected the aqueductal arches.", "ja": "彼らは水道橋のアーチを
+点検しました。"},
+"note": "まれな語",
+"grades": ["g1"]
+},
+{
+"word": "aquaticity",
+"meaning": "水性",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "-ity", "g": "性質"}],
+"how": "「水である性質」→「水性」",
+"example": {"en": "Aquaticity varies among amphibians.", "ja": "水性は両生類によって
+異なります。"},
+"note": "まれな語で絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "aquaponic",
+"meaning": "アクアポニックスの",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "ponic", "g": "栽培"}],
+"how": "「水耕と養殖を組み合わせた」→「アクアポニックスの」",
+"example": {"en": "They built an aquaponic garden.", "ja": "彼らはアクアポニックスの庭を
+作りました。"},
+"note": "専門的",
+"grades": ["g1"]
+},
+{
+"word": "aquarobics",
+"meaning": "水中エアロビクス",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "aerobics", "g": "有酸素運動"}],
+"how": "「水中で行うエアロビクス」→「水中エアロビクス」",
+"example": {"en": "My grandmother enjoys aquarobics.", "ja": "私の祖母は水中エ
+アロビクスを楽しんでいます。"},
+"note": "",
+"grades": ["g2"]
+"meaning": "水道橋の",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "duct-", "g": "導く"}],
+"how": "「水道橋に関する」→「水道橋の」",
+"example": {"en": "They inspected the aqueductal arches.", "ja": "彼らは水道橋のアーチを
+点検しました。"},
+"note": "まれな語",
+"grades": ["g1"]
+},
+{
+"word": "aquaticity",
+"meaning": "水性",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "-ity", "g": "性質"}],
+"how": "「水である性質」→「水性」",
+"example": {"en": "Aquaticity varies among amphibians.", "ja": "水性は両生類によって
+異なります。"},
+"note": "まれな語で絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "aquaponic",
+"meaning": "アクアポニックスの",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "ponic", "g": "栽培"}],
+"how": "「水耕と養殖を組み合わせた」→「アクアポニックスの」",
+"example": {"en": "They built an aquaponic garden.", "ja": "彼らはアクアポニックスの庭を
+作りました。"},
+"note": "専門的",
+"grades": ["g1"]
+},
+{
+"word": "aquarobics",
+"meaning": "水中エアロビクス",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "aerobics", "g": "有酸素運動"}],
+"how": "「水中で行うエアロビクス」→「水中エアロビクス」",
+"example": {"en": "My grandmother enjoys aquarobics.", "ja": "私の祖母は水中エ
+アロビクスを楽しんでいます。"},
+"note": "",
+"grades": ["g2"]
+
+},
+{
+"word": "aquatints",
+"meaning": "アクアチント版画群",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "tint", "g": "色合い"}],
+"how": "「アクアチントの作品群」→「アクアチント版画群」",
+"example": {"en": "The portfolio held ten aquatints.", "ja": "その作品集には10点の
+アクアチントが入っていました。"},
+"note": "専門的で絵にしにくい",
+"grades": ["g1"]
+}
+]
+}
+{
+"prefix": "audi",
+"video": [
+{
+"word": "audio",
+"meaning": "音声",
+"parts": [{"t": "audi-", "g": "聞く"}],
+"how": "「聞くこと・音」→「音声」",
+"example": {"en": "Turn on the audio for the listening test.", "ja": "リスニングテストの音声を
+オンにしてください。"},
+"note": "",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+},
+{
+"word": "audit",
+"meaning": "監査",
+"parts": [{"t": "audi-", "g": "聞く"}],
+"how": "「聞いて調べること」→「監査」",
+"example": {"en": "The company passed the annual audit.", "ja": "その会社は年次監査に
+合格しました。"},
+"note": "候補の audience は重複、audition は準1級相当のため置き換え",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+},
+{
+"word": "aquatints",
+"meaning": "アクアチント版画群",
+"parts": [{"t": "aqua-", "g": "水"}, {"t": "tint", "g": "色合い"}],
+"how": "「アクアチントの作品群」→「アクアチント版画群」",
+"example": {"en": "The portfolio held ten aquatints.", "ja": "その作品集には10点の
+アクアチントが入っていました。"},
+"note": "専門的で絵にしにくい",
+"grades": ["g1"]
+}
+]
+}
+{
+"prefix": "audi",
+"video": [
+{
+"word": "audio",
+"meaning": "音声",
+"parts": [{"t": "audi-", "g": "聞く"}],
+"how": "「聞くこと・音」→「音声」",
+"example": {"en": "Turn on the audio for the listening test.", "ja": "リスニングテストの音声を
+オンにしてください。"},
+"note": "",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+},
+{
+"word": "audit",
+"meaning": "監査",
+"parts": [{"t": "audi-", "g": "聞く"}],
+"how": "「聞いて調べること」→「監査」",
+"example": {"en": "The company passed the annual audit.", "ja": "その会社は年次監査に
+合格しました。"},
+"note": "候補の audience は重複、audition は準1級相当のため置き換え",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+
+},
+{
+"word": "audible",
+"meaning": "聞こえる",
+"parts": [{"t": "aud-", "g": "聞く"}, {"t": "-ible", "g": "〜できる"}],
+"how": "「聞くことができる」→「聞こえる」",
+"example": {"en": "A faint whisper was audible.", "ja": "かすかなささやき声が
+聞こえました。"},
+"note": "候補の audition は準1級相当のため置き換え",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+}
+],
+"added": [
+{
+"word": "audience",
+"meaning": "聴衆",
+"parts": [{"t": "audi-", "g": "聞く"}, {"t": "-ence", "g": "こと・集団"}],
+"how": "「聞く人々の集まり」→「聴衆」",
+"example": {"en": "The audience clapped loudly.", "ja": "聴衆は大きな拍手をしました。"},
+"note": "suf-ance パックと重複",
+"grades": ["pre2"]
+},
+{
+"word": "audition",
+"meaning": "オーディション",
+"parts": [{"t": "audit-", "g": "聞く"}, {"t": "-ion", "g": "こと"}],
+"how": "「実演を聞いて審査すること」→「オーディション」",
+"example": {"en": "She practiced for the choir audition.", "ja": "彼女は合唱団の
+オーディションに向けて練習しました。"},
+"note": "",
+"grades": ["pre1"]
+},
+{
+"word": "auditorium",
+"meaning": "講堂",
+"parts": [{"t": "audit-", "g": "聞く"}, {"t": "-orium", "g": "場所"}],
+},
+{
+"word": "audible",
+"meaning": "聞こえる",
+"parts": [{"t": "aud-", "g": "聞く"}, {"t": "-ible", "g": "〜できる"}],
+"how": "「聞くことができる」→「聞こえる」",
+"example": {"en": "A faint whisper was audible.", "ja": "かすかなささやき声が
+聞こえました。"},
+"note": "候補の audition は準1級相当のため置き換え",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+}
+],
+"added": [
+{
+"word": "audience",
+"meaning": "聴衆",
+"parts": [{"t": "audi-", "g": "聞く"}, {"t": "-ence", "g": "こと・集団"}],
+"how": "「聞く人々の集まり」→「聴衆」",
+"example": {"en": "The audience clapped loudly.", "ja": "聴衆は大きな拍手をしました。"},
+"note": "suf-ance パックと重複",
+"grades": ["pre2"]
+},
+{
+"word": "audition",
+"meaning": "オーディション",
+"parts": [{"t": "audit-", "g": "聞く"}, {"t": "-ion", "g": "こと"}],
+"how": "「実演を聞いて審査すること」→「オーディション」",
+"example": {"en": "She practiced for the choir audition.", "ja": "彼女は合唱団の
+オーディションに向けて練習しました。"},
+"note": "",
+"grades": ["pre1"]
+},
+{
+"word": "auditorium",
+"meaning": "講堂",
+"parts": [{"t": "audit-", "g": "聞く"}, {"t": "-orium", "g": "場所"}],
+
+"how": "「話を聞く場所」→「講堂」",
+"example": {"en": "Students gathered in the auditorium.", "ja": "生徒たちは講堂に
+集まりました。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "inaudible",
+"meaning": "聞こえない",
+"parts": [{"t": "in-", "g": "否定"}, {"t": "aud-", "g": "聞く"}, {"t": "-ible", "g": "〜できる"}],
+"how": "「聞くことができない」→「聞こえない」",
+"example": {"en": "His reply was almost inaudible.", "ja": "彼の返事はほとんど
+聞こえませんでした。"},
+"note": "",
+"grades": ["g1"]
+},
+{
+"word": "audiobook",
+"meaning": "オーディオブック",
+"parts": [{"t": "audio", "g": "音声"}, {"t": "book", "g": "本"}],
+"how": "「音声で聞く本」→「オーディオブック」",
+"example": {"en": "I listen to an audiobook on the train.", "ja": "電車の中で
+オーディオブックを聞きます。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "audiovisual",
+"meaning": "視聴覚の",
+"parts": [{"t": "audio", "g": "音声"}, {"t": "visual", "g": "視覚の"}],
+"how": "「聞くことと見ることを合わせた」→「視聴覚の」",
+"example": {"en": "The classroom has audiovisual equipment.", "ja": "その教室には
+視聴覚機器があります。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"how": "「話を聞く場所」→「講堂」",
+"example": {"en": "Students gathered in the auditorium.", "ja": "生徒たちは講堂に
+集まりました。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "inaudible",
+"meaning": "聞こえない",
+"parts": [{"t": "in-", "g": "否定"}, {"t": "aud-", "g": "聞く"}, {"t": "-ible", "g": "〜できる"}],
+"how": "「聞くことができない」→「聞こえない」",
+"example": {"en": "His reply was almost inaudible.", "ja": "彼の返事はほとんど
+聞こえませんでした。"},
+"note": "",
+"grades": ["g1"]
+},
+{
+"word": "audiobook",
+"meaning": "オーディオブック",
+"parts": [{"t": "audio", "g": "音声"}, {"t": "book", "g": "本"}],
+"how": "「音声で聞く本」→「オーディオブック」",
+"example": {"en": "I listen to an audiobook on the train.", "ja": "電車の中で
+オーディオブックを聞きます。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "audiovisual",
+"meaning": "視聴覚の",
+"parts": [{"t": "audio", "g": "音声"}, {"t": "visual", "g": "視覚の"}],
+"how": "「聞くことと見ることを合わせた」→「視聴覚の」",
+"example": {"en": "The classroom has audiovisual equipment.", "ja": "その教室には
+視聴覚機器があります。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+
+"word": "auditory",
+"meaning": "聴覚の",
+"parts": [{"t": "audit-", "g": "聞く"}, {"t": "-ory", "g": "〜の"}],
+"how": "「聞くことに関する」→「聴覚の」",
+"example": {"en": "Music stimulates the auditory sense.", "ja": "音楽は聴覚を刺激します。"},
+"note": "",
+"grades": ["pre1"]
+},
+{
+"word": "auditor",
+"meaning": "会計監査官",
+"parts": [{"t": "audit-", "g": "聞く・調べる"}, {"t": "-or", "g": "人"}],
+"how": "「帳簿を調べて確認する人」→「会計監査官」",
+"example": {"en": "An independent auditor checked the records.", "ja": "独立した監査官が
+記録を確認しました。"},
+"note": "",
+"grades": ["pre1"]
+},
+{
+"word": "audiences",
+"meaning": "観客層",
+"parts": [{"t": "audi-", "g": "聞く"}, {"t": "-ence", "g": "集団"}],
+"how": "「聞く人々の集団」→「観客層」",
+"example": {"en": "The film appeals to global audiences.", "ja": "その映画は世界の観客層に
+訴えます。"},
+"note": "",
+"grades": ["pre2"]
+},
+{
+"word": "audiofile",
+"meaning": "音声ファイル",
+"parts": [{"t": "audio", "g": "音声"}, {"t": "file", "g": "ファイル"}],
+"how": "「音声データのファイル」→「音声ファイル」",
+"example": {"en": "Download the audiofile from the site.", "ja": "サイトから音声ファイルを
+ダウンロードしてください。"},
+"note": "",
+"grades": ["g2"]
+"word": "auditory",
+"meaning": "聴覚の",
+"parts": [{"t": "audit-", "g": "聞く"}, {"t": "-ory", "g": "〜の"}],
+"how": "「聞くことに関する」→「聴覚の」",
+"example": {"en": "Music stimulates the auditory sense.", "ja": "音楽は聴覚を刺激します。"},
+"note": "",
+"grades": ["pre1"]
+},
+{
+"word": "auditor",
+"meaning": "会計監査官",
+"parts": [{"t": "audit-", "g": "聞く・調べる"}, {"t": "-or", "g": "人"}],
+"how": "「帳簿を調べて確認する人」→「会計監査官」",
+"example": {"en": "An independent auditor checked the records.", "ja": "独立した監査官が
+記録を確認しました。"},
+"note": "",
+"grades": ["pre1"]
+},
+{
+"word": "audiences",
+"meaning": "観客層",
+"parts": [{"t": "audi-", "g": "聞く"}, {"t": "-ence", "g": "集団"}],
+"how": "「聞く人々の集団」→「観客層」",
+"example": {"en": "The film appeals to global audiences.", "ja": "その映画は世界の観客層に
+訴えます。"},
+"note": "",
+"grades": ["pre2"]
+},
+{
+"word": "audiofile",
+"meaning": "音声ファイル",
+"parts": [{"t": "audio", "g": "音声"}, {"t": "file", "g": "ファイル"}],
+"how": "「音声データのファイル」→「音声ファイル」",
+"example": {"en": "Download the audiofile from the site.", "ja": "サイトから音声ファイルを
+ダウンロードしてください。"},
+"note": "",
+"grades": ["g2"]
+
+},
+{
+"word": "audiometer",
+"meaning": "聴力計",
+"parts": [{"t": "audio", "g": "音"}, {"t": "-meter", "g": "計器"}],
+"how": "「聞こえ方を測る計器」→「聴力計」",
+"example": {"en": "The nurse tested hearing with an audiometer.", "ja": "看護師は聴力計で
+聴力を検査しました。"},
+"note": "",
+"grades": ["g1"]
+},
+{
+"word": "audiometry",
+"meaning": "聴力測定",
+"parts": [{"t": "audio", "g": "音"}, {"t": "-metry", "g": "測定"}],
+"how": "「聴力を測ること」→「聴力測定」",
+"example": {"en": "Audiometry is part of the checkup.", "ja": "聴力測定は健康診断の
+一部です。"},
+"note": "専門的",
+"grades": ["g1"]
+},
+{
+"word": "auditioned",
+"meaning": "審査を受けた",
+"parts": [{"t": "audit-", "g": "聞く"}, {"t": "-ion", "g": "こと"}],
+"how": "「聞いて審査された」→「審査を受けた」",
+"example": {"en": "Fifty singers auditioned for the role.", "ja": "50人の歌手がその役の
+オーディションを受けました。"},
+"note": "",
+"grades": ["pre1"]
+},
+{
+"word": "audibility",
+"meaning": "可聴性",
+"parts": [{"t": "aud-", "g": "聞く"}, {"t": "-ibility", "g": "〜できる性質"}],
+"how": "「聞こえる度合い」→「可聴性」",
+"example": {"en": "Check the audibility of the speaker.", "ja": "スピーカーの聞こえ具合を
+},
+{
+"word": "audiometer",
+"meaning": "聴力計",
+"parts": [{"t": "audio", "g": "音"}, {"t": "-meter", "g": "計器"}],
+"how": "「聞こえ方を測る計器」→「聴力計」",
+"example": {"en": "The nurse tested hearing with an audiometer.", "ja": "看護師は聴力計で
+聴力を検査しました。"},
+"note": "",
+"grades": ["g1"]
+},
+{
+"word": "audiometry",
+"meaning": "聴力測定",
+"parts": [{"t": "audio", "g": "音"}, {"t": "-metry", "g": "測定"}],
+"how": "「聴力を測ること」→「聴力測定」",
+"example": {"en": "Audiometry is part of the checkup.", "ja": "聴力測定は健康診断の
+一部です。"},
+"note": "専門的",
+"grades": ["g1"]
+},
+{
+"word": "auditioned",
+"meaning": "審査を受けた",
+"parts": [{"t": "audit-", "g": "聞く"}, {"t": "-ion", "g": "こと"}],
+"how": "「聞いて審査された」→「審査を受けた」",
+"example": {"en": "Fifty singers auditioned for the role.", "ja": "50人の歌手がその役の
+オーディションを受けました。"},
+"note": "",
+"grades": ["pre1"]
+},
+{
+"word": "audibility",
+"meaning": "可聴性",
+"parts": [{"t": "aud-", "g": "聞く"}, {"t": "-ibility", "g": "〜できる性質"}],
+"how": "「聞こえる度合い」→「可聴性」",
+"example": {"en": "Check the audibility of the speaker.", "ja": "スピーカーの聞こえ具合を
+
+確認してください。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "audiocassette",
+"meaning": "オーディオカセット",
+"parts": [{"t": "audio", "g": "音声"}, {"t": "cassette", "g": "カセット"}],
+"how": "「音声を記録するカセット」→「オーディオカセット」",
+"example": {"en": "We found an old audiocassette.", "ja": "私たちは古い
+オーディオカセットを見つけました。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "audial",
+"meaning": "聴覚の",
+"parts": [{"t": "audi-", "g": "聞く"}, {"t": "-al", "g": "〜の"}],
+"how": "「聞くことに関する」→「聴覚の」",
+"example": {"en": "He has a strong audial memory.", "ja": "彼は聴覚的な記憶力が強い。"},
+"note": "ややまれ",
+"grades": ["g1"]
+},
+{
+"word": "auditive",
+"meaning": "聴覚の",
+"parts": [{"t": "audit-", "g": "聞く"}, {"t": "-ive", "g": "〜の"}],
+"how": "「聞く性質の」→「聴覚の」",
+"example": {"en": "Auditive cues helped the runner.", "ja": "聴覚の手がかりがその走者を
+助けました。"},
+"note": "ややまれ",
+"grades": ["g1"]
+},
+{
+"word": "auditing",
+"meaning": "監査すること",
+"parts": [{"t": "audit-", "g": "聞く・調べる"}, {"t": "-ing", "g": "こと"}],
+確認してください。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "audiocassette",
+"meaning": "オーディオカセット",
+"parts": [{"t": "audio", "g": "音声"}, {"t": "cassette", "g": "カセット"}],
+"how": "「音声を記録するカセット」→「オーディオカセット」",
+"example": {"en": "We found an old audiocassette.", "ja": "私たちは古い
+オーディオカセットを見つけました。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "audial",
+"meaning": "聴覚の",
+"parts": [{"t": "audi-", "g": "聞く"}, {"t": "-al", "g": "〜の"}],
+"how": "「聞くことに関する」→「聴覚の」",
+"example": {"en": "He has a strong audial memory.", "ja": "彼は聴覚的な記憶力が強い。"},
+"note": "ややまれ",
+"grades": ["g1"]
+},
+{
+"word": "auditive",
+"meaning": "聴覚の",
+"parts": [{"t": "audit-", "g": "聞く"}, {"t": "-ive", "g": "〜の"}],
+"how": "「聞く性質の」→「聴覚の」",
+"example": {"en": "Auditive cues helped the runner.", "ja": "聴覚の手がかりがその走者を
+助けました。"},
+"note": "ややまれ",
+"grades": ["g1"]
+},
+{
+"word": "auditing",
+"meaning": "監査すること",
+"parts": [{"t": "audit-", "g": "聞く・調べる"}, {"t": "-ing", "g": "こと"}],
+
+"how": "「調べて確認すること」→「監査すること」",
+"example": {"en": "Auditing takes several weeks.", "ja": "監査には数週間かかります。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["pre1"]
+},
+{
+"word": "audiology",
+"meaning": "聴覚学",
+"parts": [{"t": "audio", "g": "音"}, {"t": "-ology", "g": "学"}],
+"how": "「聴覚の研究」→「聴覚学」",
+"example": {"en": "She studied audiology in college.", "ja": "彼女は大学で聴覚学を
+学びました。"},
+"note": "専門的",
+"grades": ["g1"]
+},
+{
+"word": "audiophile",
+"meaning": "オーディオ愛好家",
+"parts": [{"t": "audio", "g": "音"}, {"t": "-phile", "g": "愛好家"}],
+"how": "「高音質を好む人」→「オーディオ愛好家」",
+"example": {"en": "An audiophile tested the speakers.", "ja": "オーディオ愛好家が
+スピーカーを試聴しました。"},
+"note": "",
+"grades": ["g1"]
+}
+]
+}
+{
+"prefix": "sci",
+"video": [
+{
+"word": "scientist",
+"meaning": "科学者",
+"parts": [{"t": "sci-", "g": "知る"}, {"t": "-ent", "g": "〜する"}, {"t": "-ist", "g": "人"}],
+"how": "「知識を探究する人」→「科学者」",
+"example": {"en": "The scientist studied ocean currents.", "ja": "その科学者は海流を
+研究しました。"},
+"how": "「調べて確認すること」→「監査すること」",
+"example": {"en": "Auditing takes several weeks.", "ja": "監査には数週間かかります。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["pre1"]
+},
+{
+"word": "audiology",
+"meaning": "聴覚学",
+"parts": [{"t": "audio", "g": "音"}, {"t": "-ology", "g": "学"}],
+"how": "「聴覚の研究」→「聴覚学」",
+"example": {"en": "She studied audiology in college.", "ja": "彼女は大学で聴覚学を
+学びました。"},
+"note": "専門的",
+"grades": ["g1"]
+},
+{
+"word": "audiophile",
+"meaning": "オーディオ愛好家",
+"parts": [{"t": "audio", "g": "音"}, {"t": "-phile", "g": "愛好家"}],
+"how": "「高音質を好む人」→「オーディオ愛好家」",
+"example": {"en": "An audiophile tested the speakers.", "ja": "オーディオ愛好家が
+スピーカーを試聴しました。"},
+"note": "",
+"grades": ["g1"]
+}
+]
+}
+{
+"prefix": "sci",
+"video": [
+{
+"word": "scientist",
+"meaning": "科学者",
+"parts": [{"t": "sci-", "g": "知る"}, {"t": "-ent", "g": "〜する"}, {"t": "-ist", "g": "人"}],
+"how": "「知識を探究する人」→「科学者」",
+"example": {"en": "The scientist studied ocean currents.", "ja": "その科学者は海流を
+研究しました。"},
+
+"note": "候補の science は重複・A1、conscious・conscience は難しいため置き換え",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+},
+{
+"word": "scientific",
+"meaning": "科学的な",
+"parts": [{"t": "sci-", "g": "知る"}, {"t": "-ific", "g": "〜を作る"}],
+"how": "「知識に基づく」→「科学的な」",
+"example": {"en": "We need scientific evidence.", "ja": "私たちは科学的な証拠が必要です。"},
+"note": "候補から置き換え",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+},
+{
+"word": "conscience",
+"meaning": "良心",
+"parts": [{"t": "con-", "g": "共に"}, {"t": "sci-", "g": "知る"}, {"t": "-ence", "g": "こと"}],
+"how": null,
+"example": {"en": "My conscience told me to apologize.", "ja": "良心が私に謝るように
+促しました。"},
+"note": "条件付き（本来は準1級相当だが候補から採用、橋渡しは間接的）",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+}
+],
+"added": [
+{
+"word": "science",
+"meaning": "科学",
+"parts": [{"t": "sci-", "g": "知る"}, {"t": "-ence", "g": "こと"}],
+"how": "「知ること・体系的知識」→「科学」",
+"example": {"en": "Science helps us understand nature.", "ja": "科学は私たちが自然を
+理解するのを助けます。"},
+"note": "suf-ance パックと重複",
+"grades": ["g3"]
+},
+"note": "候補の science は重複・A1、conscious・conscience は難しいため置き換え",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+},
+{
+"word": "scientific",
+"meaning": "科学的な",
+"parts": [{"t": "sci-", "g": "知る"}, {"t": "-ific", "g": "〜を作る"}],
+"how": "「知識に基づく」→「科学的な」",
+"example": {"en": "We need scientific evidence.", "ja": "私たちは科学的な証拠が必要です。"},
+"note": "候補から置き換え",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+},
+{
+"word": "conscience",
+"meaning": "良心",
+"parts": [{"t": "con-", "g": "共に"}, {"t": "sci-", "g": "知る"}, {"t": "-ence", "g": "こと"}],
+"how": null,
+"example": {"en": "My conscience told me to apologize.", "ja": "良心が私に謝るように
+促しました。"},
+"note": "条件付き（本来は準1級相当だが候補から採用、橋渡しは間接的）",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+}
+],
+"added": [
+{
+"word": "science",
+"meaning": "科学",
+"parts": [{"t": "sci-", "g": "知る"}, {"t": "-ence", "g": "こと"}],
+"how": "「知ること・体系的知識」→「科学」",
+"example": {"en": "Science helps us understand nature.", "ja": "科学は私たちが自然を
+理解するのを助けます。"},
+"note": "suf-ance パックと重複",
+"grades": ["g3"]
+},
+
+{
+"word": "conscious",
+"meaning": "意識している",
+"parts": [{"t": "con-", "g": "共に"}, {"t": "sci-", "g": "知る"}, {"t": "-ous", "g": "〜の"}],
+"how": null,
+"example": {"en": "Be conscious of the time limit.", "ja": "制限時間を意識してください。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "subconscious",
+"meaning": "潜在意識の",
+"parts": [{"t": "sub-", "g": "下に"}, {"t": "conscious", "g": "意識している"}],
+"how": "「意識の下にある」→「潜在意識の」",
+"example": {"en": "Dreams reflect subconscious thoughts.", "ja": "夢は潜在意識の考えを
+映し出します。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["pre1"]
+},
+{
+"word": "unconscious",
+"meaning": "意識を失った",
+"parts": [{"t": "un-", "g": "否定"}, {"t": "conscious", "g": "意識している"}],
+"how": "「意識がない」→「意識を失った」",
+"example": {"en": "He fell unconscious after the hit.", "ja": "彼はその打撃のあと意識を
+失いました。"},
+"note": "",
+"grades": ["pre1"]
+},
+{
+"word": "omniscient",
+"meaning": "全知の",
+"parts": [{"t": "omni-", "g": "すべて"}, {"t": "sci-", "g": "知る"}, {"t": "-ent", "g": "〜である"}],
+"how": "「すべてを知っている」→「全知の」",
+"example": {"en": "The novel uses an omniscient narrator.", "ja": "その小説は全知の語り手を
+使っています。"},
+"note": "抽象的で絵にしにくい",
+{
+"word": "conscious",
+"meaning": "意識している",
+"parts": [{"t": "con-", "g": "共に"}, {"t": "sci-", "g": "知る"}, {"t": "-ous", "g": "〜の"}],
+"how": null,
+"example": {"en": "Be conscious of the time limit.", "ja": "制限時間を意識してください。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "subconscious",
+"meaning": "潜在意識の",
+"parts": [{"t": "sub-", "g": "下に"}, {"t": "conscious", "g": "意識している"}],
+"how": "「意識の下にある」→「潜在意識の」",
+"example": {"en": "Dreams reflect subconscious thoughts.", "ja": "夢は潜在意識の考えを
+映し出します。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["pre1"]
+},
+{
+"word": "unconscious",
+"meaning": "意識を失った",
+"parts": [{"t": "un-", "g": "否定"}, {"t": "conscious", "g": "意識している"}],
+"how": "「意識がない」→「意識を失った」",
+"example": {"en": "He fell unconscious after the hit.", "ja": "彼はその打撃のあと意識を
+失いました。"},
+"note": "",
+"grades": ["pre1"]
+},
+{
+"word": "omniscient",
+"meaning": "全知の",
+"parts": [{"t": "omni-", "g": "すべて"}, {"t": "sci-", "g": "知る"}, {"t": "-ent", "g": "〜である"}],
+"how": "「すべてを知っている」→「全知の」",
+"example": {"en": "The novel uses an omniscient narrator.", "ja": "その小説は全知の語り手を
+使っています。"},
+"note": "抽象的で絵にしにくい",
+
+"grades": ["g1"]
+},
+{
+"word": "prescient",
+"meaning": "予知の",
+"parts": [{"t": "pre-", "g": "前に"}, {"t": "sci-", "g": "知る"}, {"t": "-ent", "g": "〜である"}],
+"how": "「前もって知っている」→「予知の」",
+"example": {"en": "Her warning proved prescient.", "ja": "彼女の警告は予知的なものだと
+分かりました。"},
+"note": "絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "nescience",
+"meaning": "無知",
+"parts": [{"t": "ne-", "g": "否定"}, {"t": "sci-", "g": "知る"}, {"t": "-ence", "g": "こと"}],
+"how": "「知らないこと」→「無知」",
+"example": {"en": "They admitted their nescience of the law.", "ja": "彼らは法律についての
+無知を認めました。"},
+"note": "まれな語で絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "conscientious",
+"meaning": "良心的な",
+"parts": [{"t": "conscience", "g": "良心"}, {"t": "-tious", "g": "〜に満ちた"}],
+"how": "「良心に従って働く」→「良心的な」",
+"example": {"en": "She is a conscientious worker.", "ja": "彼女は良心的な働き手です。"},
+"note": "",
+"grades": ["pre1"]
+},
+{
+"word": "bioscience",
+"meaning": "生命科学",
+"parts": [{"t": "bio-", "g": "生命"}, {"t": "science", "g": "科学"}],
+"how": "「生命に関する科学」→「生命科学」",
+"example": {"en": "Bioscience advances medicine.", "ja": "生命科学は医学を
+"grades": ["g1"]
+},
+{
+"word": "prescient",
+"meaning": "予知の",
+"parts": [{"t": "pre-", "g": "前に"}, {"t": "sci-", "g": "知る"}, {"t": "-ent", "g": "〜である"}],
+"how": "「前もって知っている」→「予知の」",
+"example": {"en": "Her warning proved prescient.", "ja": "彼女の警告は予知的なものだと
+分かりました。"},
+"note": "絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "nescience",
+"meaning": "無知",
+"parts": [{"t": "ne-", "g": "否定"}, {"t": "sci-", "g": "知る"}, {"t": "-ence", "g": "こと"}],
+"how": "「知らないこと」→「無知」",
+"example": {"en": "They admitted their nescience of the law.", "ja": "彼らは法律についての
+無知を認めました。"},
+"note": "まれな語で絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "conscientious",
+"meaning": "良心的な",
+"parts": [{"t": "conscience", "g": "良心"}, {"t": "-tious", "g": "〜に満ちた"}],
+"how": "「良心に従って働く」→「良心的な」",
+"example": {"en": "She is a conscientious worker.", "ja": "彼女は良心的な働き手です。"},
+"note": "",
+"grades": ["pre1"]
+},
+{
+"word": "bioscience",
+"meaning": "生命科学",
+"parts": [{"t": "bio-", "g": "生命"}, {"t": "science", "g": "科学"}],
+"how": "「生命に関する科学」→「生命科学」",
+"example": {"en": "Bioscience advances medicine.", "ja": "生命科学は医学を
+
+進歩させます。"},
+"note": "",
+"grades": ["pre1"]
+},
+{
+"word": "geoscience",
+"meaning": "地球科学",
+"parts": [{"t": "geo-", "g": "地球"}, {"t": "science", "g": "科学"}],
+"how": "「地球に関する科学」→「地球科学」",
+"example": {"en": "Geoscience explains earthquakes.", "ja": "地球科学は地震を
+説明します。"},
+"note": "",
+"grades": ["pre1"]
+},
+{
+"word": "neuroscience",
+"meaning": "神経科学",
+"parts": [{"t": "neuro-", "g": "神経"}, {"t": "science", "g": "科学"}],
+"how": "「神経系の科学」→「神経科学」",
+"example": {"en": "Neuroscience studies memory.", "ja": "神経科学は記憶を研究します。"},
+"note": "",
+"grades": ["pre1"]
+},
+{
+"word": "pseudoscience",
+"meaning": "疑似科学",
+"parts": [{"t": "pseudo-", "g": "偽の"}, {"t": "science", "g": "科学"}],
+"how": "「偽の科学」→「疑似科学」",
+"example": {"en": "Avoid claims based on pseudoscience.", "ja": "疑似科学に基づく主張は
+避けてください。"},
+"note": "",
+"grades": ["g1"]
+},
+{
+"word": "conscience-stricken",
+"meaning": "良心のとがめる",
+"parts": [{"t": "conscience", "g": "良心"}, {"t": "stricken", "g": "打たれた"}],
+進歩させます。"},
+"note": "",
+"grades": ["pre1"]
+},
+{
+"word": "geoscience",
+"meaning": "地球科学",
+"parts": [{"t": "geo-", "g": "地球"}, {"t": "science", "g": "科学"}],
+"how": "「地球に関する科学」→「地球科学」",
+"example": {"en": "Geoscience explains earthquakes.", "ja": "地球科学は地震を
+説明します。"},
+"note": "",
+"grades": ["pre1"]
+},
+{
+"word": "neuroscience",
+"meaning": "神経科学",
+"parts": [{"t": "neuro-", "g": "神経"}, {"t": "science", "g": "科学"}],
+"how": "「神経系の科学」→「神経科学」",
+"example": {"en": "Neuroscience studies memory.", "ja": "神経科学は記憶を研究します。"},
+"note": "",
+"grades": ["pre1"]
+},
+{
+"word": "pseudoscience",
+"meaning": "疑似科学",
+"parts": [{"t": "pseudo-", "g": "偽の"}, {"t": "science", "g": "科学"}],
+"how": "「偽の科学」→「疑似科学」",
+"example": {"en": "Avoid claims based on pseudoscience.", "ja": "疑似科学に基づく主張は
+避けてください。"},
+"note": "",
+"grades": ["g1"]
+},
+{
+"word": "conscience-stricken",
+"meaning": "良心のとがめる",
+"parts": [{"t": "conscience", "g": "良心"}, {"t": "stricken", "g": "打たれた"}],
+
+"how": "「良心に打たれた」→「良心のとがめる」",
+"example": {"en": "He looked conscience-stricken.", "ja": "彼は良心のとがめる
+様子でした。"},
+"note": "絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "consciousness",
+"meaning": "意識",
+"parts": [{"t": "conscious", "g": "意識している"}, {"t": "-ness", "g": "状態"}],
+"how": "「意識している状態」→「意識」",
+"example": {"en": "Public consciousness is growing.", "ja": "世間の意識が高まっています。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "scientifically",
+"meaning": "科学的に",
+"parts": [{"t": "scientific", "g": "科学的な"}, {"t": "-ly", "g": "〜に"}],
+"how": "「科学的な方法で」→「科学的に」",
+"example": {"en": "The claim is scientifically tested.", "ja": "その主張は科学的に
+検証されています。"},
+"note": "",
+"grades": ["pre2"]
+},
+{
+"word": "sciolism",
+"meaning": "生兵法",
+"parts": [{"t": "sci-", "g": "知る"}, {"t": "-ism", "g": "傾向"}],
+"how": "「浅い知識のひけらかし」→「生兵法」",
+"example": {"en": "Sciolism can mislead beginners.", "ja": "生兵法は初心者を誤らせる
+ことがあります。"},
+"note": "まれな語で絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "conscientiously",
+"how": "「良心に打たれた」→「良心のとがめる」",
+"example": {"en": "He looked conscience-stricken.", "ja": "彼は良心のとがめる
+様子でした。"},
+"note": "絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "consciousness",
+"meaning": "意識",
+"parts": [{"t": "conscious", "g": "意識している"}, {"t": "-ness", "g": "状態"}],
+"how": "「意識している状態」→「意識」",
+"example": {"en": "Public consciousness is growing.", "ja": "世間の意識が高まっています。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "scientifically",
+"meaning": "科学的に",
+"parts": [{"t": "scientific", "g": "科学的な"}, {"t": "-ly", "g": "〜に"}],
+"how": "「科学的な方法で」→「科学的に」",
+"example": {"en": "The claim is scientifically tested.", "ja": "その主張は科学的に
+検証されています。"},
+"note": "",
+"grades": ["pre2"]
+},
+{
+"word": "sciolism",
+"meaning": "生兵法",
+"parts": [{"t": "sci-", "g": "知る"}, {"t": "-ism", "g": "傾向"}],
+"how": "「浅い知識のひけらかし」→「生兵法」",
+"example": {"en": "Sciolism can mislead beginners.", "ja": "生兵法は初心者を誤らせる
+ことがあります。"},
+"note": "まれな語で絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "conscientiously",
+
+"meaning": "誠実に",
+"parts": [{"t": "conscientious", "g": "良心的な"}, {"t": "-ly", "g": "〜に"}],
+"how": "「良心的に」→「誠実に」",
+"example": {"en": "She completed the task conscientiously.", "ja": "彼女はその課題を誠実に
+終えました。"},
+"note": "絵にしにくい",
+"grades": ["pre1"]
+},
+{
+"word": "nescient",
+"meaning": "無知な",
+"parts": [{"t": "ne-", "g": "否定"}, {"t": "sci-", "g": "知る"}, {"t": "-ent", "g": "〜である"}],
+"how": "「知らない」→「無知な」",
+"example": {"en": "They were nescient of the risk.", "ja": "彼らはその危険を
+知りませんでした。"},
+"note": "まれな語",
+"grades": ["g1"]
+},
+{
+"word": "social science",
+"meaning": "社会科学",
+"parts": [{"t": "social", "g": "社会の"}, {"t": "science", "g": "科学"}],
+"how": "「社会を扱う科学」→「社会科学」",
+"example": {"en": "Economics is a social science.", "ja": "経済学は社会科学です。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "computer science",
+"meaning": "計算機科学",
+"parts": [{"t": "computer", "g": "計算機"}, {"t": "science", "g": "科学"}],
+"how": "「計算機に関する科学」→「計算機科学」",
+"example": {"en": "He majors in computer science.", "ja": "彼は計算機科学を
+専攻しています。"},
+"note": "",
+"grades": ["pre2"]
+}
+"meaning": "誠実に",
+"parts": [{"t": "conscientious", "g": "良心的な"}, {"t": "-ly", "g": "〜に"}],
+"how": "「良心的に」→「誠実に」",
+"example": {"en": "She completed the task conscientiously.", "ja": "彼女はその課題を誠実に
+終えました。"},
+"note": "絵にしにくい",
+"grades": ["pre1"]
+},
+{
+"word": "nescient",
+"meaning": "無知な",
+"parts": [{"t": "ne-", "g": "否定"}, {"t": "sci-", "g": "知る"}, {"t": "-ent", "g": "〜である"}],
+"how": "「知らない」→「無知な」",
+"example": {"en": "They were nescient of the risk.", "ja": "彼らはその危険を
+知りませんでした。"},
+"note": "まれな語",
+"grades": ["g1"]
+},
+{
+"word": "social science",
+"meaning": "社会科学",
+"parts": [{"t": "social", "g": "社会の"}, {"t": "science", "g": "科学"}],
+"how": "「社会を扱う科学」→「社会科学」",
+"example": {"en": "Economics is a social science.", "ja": "経済学は社会科学です。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "computer science",
+"meaning": "計算機科学",
+"parts": [{"t": "computer", "g": "計算機"}, {"t": "science", "g": "科学"}],
+"how": "「計算機に関する科学」→「計算機科学」",
+"example": {"en": "He majors in computer science.", "ja": "彼は計算機科学を
+専攻しています。"},
+"note": "",
+"grades": ["pre2"]
+}
+
+]
+}
+{
+"prefix": "techn",
+"video": [
+{
+"word": "technician",
+"meaning": "技術者",
+"parts": [{"t": "techn-", "g": "技術"}, {"t": "-ician", "g": "専門家"}],
+"how": "「技術を持つ人」→「技術者」",
+"example": {"en": "A technician fixed the printer.", "ja": "技術者がプリンターを
+直しました。"},
+"note": "候補の technology は A1、technique・technical は準2級より難しいため置き換え",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+},
+{
+"word": "technological",
+"meaning": "技術上の",
+"parts": [{"t": "technology", "g": "技術"}, {"t": "-ical", "g": "〜の"}],
+"how": "「技術に関する」→「技術上の」",
+"example": {"en": "Technological progress changed daily life.", "ja": "技術の進歩が
+日常生活を変えました。"},
+"note": "候補から置き換え",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+},
+{
+"word": "technically",
+"meaning": "技術的には",
+"parts": [{"t": "technical", "g": "技術的な"}, {"t": "-ly", "g": "〜に"}],
+"how": "「技術的な観点から」→「技術的には」",
+"example": {"en": "Technically, the file is ready.", "ja": "技術的には、そのファイルの準備が
+できています。"},
+"note": "候補から置き換え",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+]
+}
+{
+"prefix": "techn",
+"video": [
+{
+"word": "technician",
+"meaning": "技術者",
+"parts": [{"t": "techn-", "g": "技術"}, {"t": "-ician", "g": "専門家"}],
+"how": "「技術を持つ人」→「技術者」",
+"example": {"en": "A technician fixed the printer.", "ja": "技術者がプリンターを
+直しました。"},
+"note": "候補の technology は A1、technique・technical は準2級より難しいため置き換え",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+},
+{
+"word": "technological",
+"meaning": "技術上の",
+"parts": [{"t": "technology", "g": "技術"}, {"t": "-ical", "g": "〜の"}],
+"how": "「技術に関する」→「技術上の」",
+"example": {"en": "Technological progress changed daily life.", "ja": "技術の進歩が
+日常生活を変えました。"},
+"note": "候補から置き換え",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+},
+{
+"word": "technically",
+"meaning": "技術的には",
+"parts": [{"t": "technical", "g": "技術的な"}, {"t": "-ly", "g": "〜に"}],
+"how": "「技術的な観点から」→「技術的には」",
+"example": {"en": "Technically, the file is ready.", "ja": "技術的には、そのファイルの準備が
+できています。"},
+"note": "候補から置き換え",
+"grades": ["pre2"],
+"videoGrades": ["pre2"]
+
+}
+],
+"added": [
+{
+"word": "technology",
+"meaning": "技術",
+"parts": [{"t": "techno-", "g": "技術"}, {"t": "-logy", "g": "学・体系"}],
+"how": "「技術に関する体系」→「技術」",
+"example": {"en": "Digital technology saves time.", "ja": "デジタル技術は時間を
+節約します。"},
+"note": "",
+"grades": ["g3"]
+},
+{
+"word": "technique",
+"meaning": "手法",
+"parts": [{"t": "techn-", "g": "技術"}, {"t": "-ique", "g": "方法"}],
+"how": "「具体的なやり方」→「手法」",
+"example": {"en": "Learn a safe lifting technique.", "ja": "安全な持ち上げ方を
+学びましょう。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "technical",
+"meaning": "技術的な",
+"parts": [{"t": "techn-", "g": "技術"}, {"t": "-ical", "g": "〜の"}],
+"how": "「技術に関する」→「技術的な」",
+"example": {"en": "We had a technical problem.", "ja": "私たちは技術的な問題を
+抱えました。"},
+"note": "",
+"grades": ["pre1"]
+},
+{
+"word": "biotechnology",
+"meaning": "バイオテクノロジー",
+"parts": [{"t": "bio-", "g": "生命"}, {"t": "technology", "g": "技術"}],
+}
+],
+"added": [
+{
+"word": "technology",
+"meaning": "技術",
+"parts": [{"t": "techno-", "g": "技術"}, {"t": "-logy", "g": "学・体系"}],
+"how": "「技術に関する体系」→「技術」",
+"example": {"en": "Digital technology saves time.", "ja": "デジタル技術は時間を
+節約します。"},
+"note": "",
+"grades": ["g3"]
+},
+{
+"word": "technique",
+"meaning": "手法",
+"parts": [{"t": "techn-", "g": "技術"}, {"t": "-ique", "g": "方法"}],
+"how": "「具体的なやり方」→「手法」",
+"example": {"en": "Learn a safe lifting technique.", "ja": "安全な持ち上げ方を
+学びましょう。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "technical",
+"meaning": "技術的な",
+"parts": [{"t": "techn-", "g": "技術"}, {"t": "-ical", "g": "〜の"}],
+"how": "「技術に関する」→「技術的な」",
+"example": {"en": "We had a technical problem.", "ja": "私たちは技術的な問題を
+抱えました。"},
+"note": "",
+"grades": ["pre1"]
+},
+{
+"word": "biotechnology",
+"meaning": "バイオテクノロジー",
+"parts": [{"t": "bio-", "g": "生命"}, {"t": "technology", "g": "技術"}],
+
+"how": "「生物を利用した技術」→「バイオテクノロジー」",
+"example": {"en": "Biotechnology supports new crops.", "ja": "バイオテクノロジーは新しい
+作物を支えます。"},
+"note": "",
+"grades": ["pre1"]
+},
+{
+"word": "nanotechnology",
+"meaning": "ナノテクノロジー",
+"parts": [{"t": "nano-", "g": "超小型"}, {"t": "technology", "g": "技術"}],
+"how": "「極小スケールの技術」→「ナノテクノロジー」",
+"example": {"en": "Nanotechnology creates tiny sensors.", "ja": "ナノテクノロジーは小さな
+センサーを作ります。"},
+"note": "",
+"grades": ["g1"]
+},
+{
+"word": "technophile",
+"meaning": "技術愛好家",
+"parts": [{"t": "techno-", "g": "技術"}, {"t": "-phile", "g": "愛好家"}],
+"how": "「新技術を好む人」→「技術愛好家」",
+"example": {"en": "As a technophile, he tries every gadget.", "ja": "技術愛好家として、彼は
+何でもガジェットを試します。"},
+"note": "",
+"grades": ["g1"]
+},
+{
+"word": "technophobe",
+"meaning": "機械嫌い",
+"parts": [{"t": "techno-", "g": "技術"}, {"t": "-phobe", "g": "嫌悪する人"}],
+"how": "「技術を恐れる・嫌う人」→「機械嫌い」",
+"example": {"en": "My uncle is a technophobe.", "ja": "私の叔父は機械嫌いです。"},
+"note": "",
+"grades": ["g1"]
+},
+{
+"word": "technocracy",
+"how": "「生物を利用した技術」→「バイオテクノロジー」",
+"example": {"en": "Biotechnology supports new crops.", "ja": "バイオテクノロジーは新しい
+作物を支えます。"},
+"note": "",
+"grades": ["pre1"]
+},
+{
+"word": "nanotechnology",
+"meaning": "ナノテクノロジー",
+"parts": [{"t": "nano-", "g": "超小型"}, {"t": "technology", "g": "技術"}],
+"how": "「極小スケールの技術」→「ナノテクノロジー」",
+"example": {"en": "Nanotechnology creates tiny sensors.", "ja": "ナノテクノロジーは小さな
+センサーを作ります。"},
+"note": "",
+"grades": ["g1"]
+},
+{
+"word": "technophile",
+"meaning": "技術愛好家",
+"parts": [{"t": "techno-", "g": "技術"}, {"t": "-phile", "g": "愛好家"}],
+"how": "「新技術を好む人」→「技術愛好家」",
+"example": {"en": "As a technophile, he tries every gadget.", "ja": "技術愛好家として、彼は
+何でもガジェットを試します。"},
+"note": "",
+"grades": ["g1"]
+},
+{
+"word": "technophobe",
+"meaning": "機械嫌い",
+"parts": [{"t": "techno-", "g": "技術"}, {"t": "-phobe", "g": "嫌悪する人"}],
+"how": "「技術を恐れる・嫌う人」→「機械嫌い」",
+"example": {"en": "My uncle is a technophobe.", "ja": "私の叔父は機械嫌いです。"},
+"note": "",
+"grades": ["g1"]
+},
+{
+"word": "technocracy",
+
+"meaning": "技術官僚制",
+"parts": [{"t": "techno-", "g": "技術"}, {"t": "-cracy", "g": "支配"}],
+"how": "「技術者による統治」→「技術官僚制」",
+"example": {"en": "The debate mentioned technocracy.", "ja": "その議論では技術官僚制が
+言及されました。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "technocrat",
+"meaning": "テクノクラート",
+"parts": [{"t": "techno-", "g": "技術"}, {"t": "-crat", "g": "支配者"}],
+"how": "「専門技術に基づく政策担当者」→「テクノクラート」",
+"example": {"en": "Technocrats drafted the energy plan.", "ja": "テクノクラートが
+エネルギー計画を起案しました。"},
+"note": "絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "technologicality",
+"meaning": "技術的性質",
+"parts": [{"t": "technological", "g": "技術上の"}, {"t": "-ity", "g": "性質"}],
+"how": "「技術的であること」→「技術的性質」",
+"example": {"en": "Discussions focused on technologicality.", "ja": "議論は技術的性質に
+集中しました。"},
+"note": "まれな語で絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "technetium",
+"meaning": "テクネチウム",
+"parts": [{"t": "techn-", "g": "人工・技術"}, {"t": "-ium", "g": "元素"}],
+"how": "「人工的に作られた元素」→「テクネチウム」",
+"example": {"en": "Technetium is used in medical scans.", "ja": "テクネチウムは
+医療スキャンで使われます。"},
+"note": "化学元素名で絵にしにくい",
+"grades": ["g1"]
+"meaning": "技術官僚制",
+"parts": [{"t": "techno-", "g": "技術"}, {"t": "-cracy", "g": "支配"}],
+"how": "「技術者による統治」→「技術官僚制」",
+"example": {"en": "The debate mentioned technocracy.", "ja": "その議論では技術官僚制が
+言及されました。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "technocrat",
+"meaning": "テクノクラート",
+"parts": [{"t": "techno-", "g": "技術"}, {"t": "-crat", "g": "支配者"}],
+"how": "「専門技術に基づく政策担当者」→「テクノクラート」",
+"example": {"en": "Technocrats drafted the energy plan.", "ja": "テクノクラートが
+エネルギー計画を起案しました。"},
+"note": "絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "technologicality",
+"meaning": "技術的性質",
+"parts": [{"t": "technological", "g": "技術上の"}, {"t": "-ity", "g": "性質"}],
+"how": "「技術的であること」→「技術的性質」",
+"example": {"en": "Discussions focused on technologicality.", "ja": "議論は技術的性質に
+集中しました。"},
+"note": "まれな語で絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "technetium",
+"meaning": "テクネチウム",
+"parts": [{"t": "techn-", "g": "人工・技術"}, {"t": "-ium", "g": "元素"}],
+"how": "「人工的に作られた元素」→「テクネチウム」",
+"example": {"en": "Technetium is used in medical scans.", "ja": "テクネチウムは
+医療スキャンで使われます。"},
+"note": "化学元素名で絵にしにくい",
+"grades": ["g1"]
+
+},
+{
+"word": "technicality",
+"meaning": "細かい規約",
+"parts": [{"t": "technical", "g": "技術的な"}, {"t": "-ity", "g": "こと"}],
+"how": "「専門的・形式的な細部」→「細かい規約」",
+"example": {"en": "The appeal failed on a technicality.", "ja": "その上訴は形式的な細部で
+退けられました。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["pre1"]
+},
+{
+"word": "technobabble",
+"meaning": "専門用語の羅列",
+"parts": [{"t": "techno-", "g": "技術"}, {"t": "babble", "g": "早口の意味不明な話"}],
+"how": "「分かりにくいIT用語」→「専門用語の羅列」",
+"example": {"en": "Translate the technobabble for clients.", "ja": "顧客向けに専門用語を
+分かりやすく言い換えてください。"},
+"note": "絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "technopark",
+"meaning": "技術研究団地",
+"parts": [{"t": "techno-", "g": "技術"}, {"t": "park", "g": "区画・団地"}],
+"how": "「技術企業が集まる区画」→「技術研究団地」",
+"example": {"en": "Startups moved into the technopark.", "ja": "スタートアップが
+技術研究団地に移転しました。"},
+"note": "",
+"grades": ["g1"]
+},
+{
+"word": "technophile-friendly",
+"meaning": "テック志向向けの",
+"parts": [{"t": "technophile", "g": "技術愛好家"}, {"t": "friendly", "g": "親しみやすい"}],
+"how": "「技術好きに合う」→「テック志向向けの」",
+"example": {"en": "The app has a technophile-friendly UI.", "ja": "そのアプリは
+},
+{
+"word": "technicality",
+"meaning": "細かい規約",
+"parts": [{"t": "technical", "g": "技術的な"}, {"t": "-ity", "g": "こと"}],
+"how": "「専門的・形式的な細部」→「細かい規約」",
+"example": {"en": "The appeal failed on a technicality.", "ja": "その上訴は形式的な細部で
+退けられました。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["pre1"]
+},
+{
+"word": "technobabble",
+"meaning": "専門用語の羅列",
+"parts": [{"t": "techno-", "g": "技術"}, {"t": "babble", "g": "早口の意味不明な話"}],
+"how": "「分かりにくいIT用語」→「専門用語の羅列」",
+"example": {"en": "Translate the technobabble for clients.", "ja": "顧客向けに専門用語を
+分かりやすく言い換えてください。"},
+"note": "絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "technopark",
+"meaning": "技術研究団地",
+"parts": [{"t": "techno-", "g": "技術"}, {"t": "park", "g": "区画・団地"}],
+"how": "「技術企業が集まる区画」→「技術研究団地」",
+"example": {"en": "Startups moved into the technopark.", "ja": "スタートアップが
+技術研究団地に移転しました。"},
+"note": "",
+"grades": ["g1"]
+},
+{
+"word": "technophile-friendly",
+"meaning": "テック志向向けの",
+"parts": [{"t": "technophile", "g": "技術愛好家"}, {"t": "friendly", "g": "親しみやすい"}],
+"how": "「技術好きに合う」→「テック志向向けの」",
+"example": {"en": "The app has a technophile-friendly UI.", "ja": "そのアプリは
+
+テック志向向けのUIです。"},
+"note": "複合語としてやや不自然",
+"grades": ["g1"]
+},
+{
+"word": "techno",
+"meaning": "テクノ",
+"parts": [{"t": "techno-", "g": "電子・技術"}],
+"how": "「電子音楽のジャンル」→「テクノ」",
+"example": {"en": "They danced to techno music.", "ja": "彼らはテクノ音楽に合わせて
+踊りました。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "technophobia",
+"meaning": "機械恐怖症",
+"parts": [{"t": "techno-", "g": "技術"}, {"t": "-phobia", "g": "恐怖症"}],
+"how": "「新技術への強い不安」→「機械恐怖症」",
+"example": {"en": "Training helps reduce technophobia.", "ja": "研修は機械恐怖症を
+減らすのに役立ちます。"},
+"note": "",
+"grades": ["g1"]
+},
+{
+"word": "technologicalism",
+"meaning": "技術至上主義",
+"parts": [{"t": "technological", "g": "技術上の"}, {"t": "-ism", "g": "主義"}],
+"how": "「技術を最優先する考え」→「技術至上主義」",
+"example": {"en": "Critics warned against technologicalism.", "ja": "批評家は技術至上主義に
+警鐘を鳴らしました。"},
+"note": "まれな語で絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "techno-optimist",
+"meaning": "技術楽観論者",
+テック志向向けのUIです。"},
+"note": "複合語としてやや不自然",
+"grades": ["g1"]
+},
+{
+"word": "techno",
+"meaning": "テクノ",
+"parts": [{"t": "techno-", "g": "電子・技術"}],
+"how": "「電子音楽のジャンル」→「テクノ」",
+"example": {"en": "They danced to techno music.", "ja": "彼らはテクノ音楽に合わせて
+踊りました。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "technophobia",
+"meaning": "機械恐怖症",
+"parts": [{"t": "techno-", "g": "技術"}, {"t": "-phobia", "g": "恐怖症"}],
+"how": "「新技術への強い不安」→「機械恐怖症」",
+"example": {"en": "Training helps reduce technophobia.", "ja": "研修は機械恐怖症を
+減らすのに役立ちます。"},
+"note": "",
+"grades": ["g1"]
+},
+{
+"word": "technologicalism",
+"meaning": "技術至上主義",
+"parts": [{"t": "technological", "g": "技術上の"}, {"t": "-ism", "g": "主義"}],
+"how": "「技術を最優先する考え」→「技術至上主義」",
+"example": {"en": "Critics warned against technologicalism.", "ja": "批評家は技術至上主義に
+警鐘を鳴らしました。"},
+"note": "まれな語で絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "techno-optimist",
+"meaning": "技術楽観論者",
+
+"parts": [{"t": "techno-", "g": "技術"}, {"t": "optimist", "g": "楽観論者"}],
+"how": "「技術が課題を解決すると信じる人」→「技術楽観論者」",
+"example": {"en": "A techno-optimist expects rapid cures.", "ja": "技術楽観論者は迅速な
+治療法を期待します。"},
+"note": "絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "technicalities",
+"meaning": "技術的詳細",
+"parts": [{"t": "technical", "g": "技術的な"}, {"t": "-ities", "g": "事項"}],
+"how": "「細かな規定や手順」→「技術的詳細」",
+"example": {"en": "Leave the technicalities to engineers.", "ja": "技術的詳細はエンジニアに
+任せましょう。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["pre1"]
+}
+]
+}
+確認表
+語根
+video の3語
+候補からの置
+き換えと理由
+追
+加
+語
+数
+絵にしにくい語
+分解が不確か
+な語
+vis
+visit, visible,
+view
+evidence（重
+複）、video
+（A1）、vision
+（B1）を準2級
+相当へ置換
+20
+overview, evident,
+provide, envy,
+viewpoint
+evident,
+provide,
+divide, envy
+（橋渡しが間
+接的）
+"parts": [{"t": "techno-", "g": "技術"}, {"t": "optimist", "g": "楽観論者"}],
+"how": "「技術が課題を解決すると信じる人」→「技術楽観論者」",
+"example": {"en": "A techno-optimist expects rapid cures.", "ja": "技術楽観論者は迅速な
+治療法を期待します。"},
+"note": "絵にしにくい",
+"grades": ["g1"]
+},
+{
+"word": "technicalities",
+"meaning": "技術的詳細",
+"parts": [{"t": "technical", "g": "技術的な"}, {"t": "-ities", "g": "事項"}],
+"how": "「細かな規定や手順」→「技術的詳細」",
+"example": {"en": "Leave the technicalities to engineers.", "ja": "技術的詳細はエンジニアに
+任せましょう。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["pre1"]
+}
+]
+}
+確認表
+語根
+video の3語
+候補からの置
+き換えと理由
+追
+加
+語
+数
+絵にしにくい語
+分解が不確か
+な語
+vis
+visit, visible,
+view
+evidence（重
+複）、video
+（A1）、vision
+（B1）を準2級
+相当へ置換
+20
+overview, evident,
+provide, envy,
+viewpoint
+evident,
+provide,
+divide, envy
+（橋渡しが間
+接的）
+
+語根
+video の3語
+候補からの置
+き換えと理由
+追
+加
+語
+数
+絵にしにくい語
+分解が不確か
+な語
+phon
+microphone,
+symphony,
+headphones
+telephone
+（A1）、
+phonetic（条件
+付き）を準2級
+相当へ置換
+20
+phonics, phonology,
+homophone,
+polyphonic,
+monophonic,
+cacophony, euphony
+なし
+aqua
+aquarium,
+aquatic,
+aqueduct
+なし（条件付
+きのまま3語維
+持）
+20
+aquifer, aquatint,
+aquaticism, aquiform,
+aquaticity, aquatints
+なし
+audi
+audio, audit,
+audible
+audience（重
+複）、audition
+（B2）を準2級
+相当へ置換
+20
+audibility, auditing
+なし
+i
+i
+i
+i
+（重
+20
+i
+i
+語根
+video の3語
+候補からの置
+き換えと理由
+追
+加
+語
+数
+絵にしにくい語
+分解が不確か
+な語
+phon
+microphone,
+symphony,
+headphones
+telephone
+（A1）、
+phonetic（条件
+付き）を準2級
+相当へ置換
+20
+phonics, phonology,
+homophone,
+polyphonic,
+monophonic,
+cacophony, euphony
+なし
+aqua
+aquarium,
+aquatic,
+aqueduct
+なし（条件付
+きのまま3語維
+持）
+20
+aquifer, aquatint,
+aquaticism, aquiform,
+aquaticity, aquatints
+なし
+audi
+audio, audit,
+audible
+audience（重
+複）、audition
+（B2）を準2級
+相当へ置換
+20
+audibility, auditing
+なし
+i
+i
+i
+i
+（重
+20
+i
+i

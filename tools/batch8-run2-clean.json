@@ -1,0 +1,3071 @@
+[
+  {
+    "prefix": "chron",
+    "video": [
+      {
+        "word": "chronic",
+        "meaning": "慢性の",
+        "parts": [
+          {
+            "t": "chron-",
+            "g": "時間"
+          },
+          {
+            "t": "-ic",
+            "g": "〜に関する"
+          }
+        ],
+        "how": "「時間に関わるもの」→「長く続く・慢性の」",
+        "example": {
+          "en": "She suffers from chronic back pain.",
+          "ja": "彼女は慢性の腰痛に悩まされている。"
+        },
+        "note": "条件付き（CEFR-J・NGSLになし）。時間に関わる→長く続く・慢性のという橋渡しが間接的。",
+        "grades": [
+          "pre1"
+        ],
+        "videoGrades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "chronology",
+        "meaning": "年代順・年表",
+        "parts": [
+          {
+            "t": "chrono-",
+            "g": "時間"
+          },
+          {
+            "t": "-logy",
+            "g": "学・体系"
+          }
+        ],
+        "how": "「時間の並び」→「年代順・年表」",
+        "example": {
+          "en": "The book presents the events in strict chronology.",
+          "ja": "その本は出来事を厳密な年代順で提示している。"
+        },
+        "note": "条件付き（CEFR-J・NGSLになし）。",
+        "grades": [
+          "pre1"
+        ],
+        "videoGrades": [
+          "pre1"
+        ]
+      }
+    ],
+    "added": [
+      {
+        "word": "chronological",
+        "meaning": "年代順の",
+        "parts": [
+          {
+            "t": "chrono-",
+            "g": "時間"
+          },
+          {
+            "t": "-logical",
+            "g": "順序の"
+          }
+        ],
+        "how": "「時間の順序の」→「年代順の」",
+        "example": {
+          "en": "List the files in chronological order.",
+          "ja": "ファイルを年代順に並べてください。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "chronicle",
+        "meaning": "年代記",
+        "parts": [
+          {
+            "t": "chron-",
+            "g": "時間"
+          },
+          {
+            "t": "-icle",
+            "g": "指小辞"
+          }
+        ],
+        "how": "「時の記録」→「年代記」",
+        "example": {
+          "en": "The monk kept a chronicle of the town.",
+          "ja": "その修道士は町の年代記をつけ続けた。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "chronometer",
+        "meaning": "精密時計",
+        "parts": [
+          {
+            "t": "chrono-",
+            "g": "時間"
+          },
+          {
+            "t": "-meter",
+            "g": "測るもの"
+          }
+        ],
+        "how": "「時間を測るもの」→「精密時計」",
+        "example": {
+          "en": "Marine chronometers helped sailors find longitude.",
+          "ja": "船舶用クロノメーターは船乗りが経度を見つけるのに役立った。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "anachronistic",
+        "meaning": "時代錯誤の",
+        "parts": [
+          {
+            "t": "ana-",
+            "g": "逆・反"
+          },
+          {
+            "t": "chron-",
+            "g": "時間"
+          },
+          {
+            "t": "-istic",
+            "g": "〜的な"
+          }
+        ],
+        "how": "「時代に合わない」→「時代錯誤の」",
+        "example": {
+          "en": "His views on office work sound anachronistic.",
+          "ja": "彼のオフィスワーク観は時代錯誤に聞こえる。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "asynchronous",
+        "meaning": "非同期の",
+        "parts": [
+          {
+            "t": "a-",
+            "g": "〜でない"
+          },
+          {
+            "t": "syn-",
+            "g": "共に"
+          },
+          {
+            "t": "chron-",
+            "g": "時間"
+          },
+          {
+            "t": "-ous",
+            "g": "〜の"
+          }
+        ],
+        "how": "「同時に起きていない」→「非同期の」",
+        "example": {
+          "en": "The course uses asynchronous video lectures.",
+          "ja": "その講座は非同期のビデオ講義を使っている。"
+        },
+        "note": "抽象的・技術的で絵にしにくい。",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "synchronous",
+        "meaning": "同期の",
+        "parts": [
+          {
+            "t": "syn-",
+            "g": "共に"
+          },
+          {
+            "t": "chron-",
+            "g": "時間"
+          },
+          {
+            "t": "-ous",
+            "g": "〜の"
+          }
+        ],
+        "how": "「同じ時間の」→「同期の」",
+        "example": {
+          "en": "They held a synchronous online meeting.",
+          "ja": "彼らは同期型のオンライン会議を開いた。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "synchronization",
+        "meaning": "同期化",
+        "parts": [
+          {
+            "t": "syn-",
+            "g": "共に"
+          },
+          {
+            "t": "chron-",
+            "g": "時間"
+          },
+          {
+            "t": "-ization",
+            "g": "〜化すること"
+          }
+        ],
+        "how": "「時間を合わせる行為」→「同期化」",
+        "example": {
+          "en": "Cloud synchronization keeps files updated.",
+          "ja": "クラウド同期でファイルを最新に保つ。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "isochronous",
+        "meaning": "等時性の",
+        "parts": [
+          {
+            "t": "iso-",
+            "g": "等しい"
+          },
+          {
+            "t": "chron-",
+            "g": "時間"
+          },
+          {
+            "t": "-ous",
+            "g": "〜の"
+          }
+        ],
+        "how": "「同じ時間の」→「等時性の」",
+        "example": {
+          "en": "A pendulum shows nearly isochronous swings.",
+          "ja": "振り子はほぼ等時性の揺れを示す。"
+        },
+        "note": "やや専門的で絵にしにくい。",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "chronograph",
+        "meaning": "ストップウォッチ付き時計",
+        "parts": [
+          {
+            "t": "chrono-",
+            "g": "時間"
+          },
+          {
+            "t": "-graph",
+            "g": "記録するもの"
+          }
+        ],
+        "how": "「時間を記録するもの」→「ストップウォッチ付き時計」",
+        "example": {
+          "en": "He wore a steel chronograph.",
+          "ja": "彼はスチールのクロノグラフを着けていた。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "chronobiology",
+        "meaning": "時間生物学",
+        "parts": [
+          {
+            "t": "chrono-",
+            "g": "時間"
+          },
+          {
+            "t": "bio-",
+            "g": "生命"
+          },
+          {
+            "t": "-logy",
+            "g": "学問"
+          }
+        ],
+        "how": "「生命と時間の学問」→「時間生物学」",
+        "example": {
+          "en": "Chronobiology studies circadian rhythms.",
+          "ja": "時間生物学は概日リズムを研究する。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "synchrony",
+        "meaning": "同時性",
+        "parts": [
+          {
+            "t": "syn-",
+            "g": "共に"
+          },
+          {
+            "t": "chron-",
+            "g": "時間"
+          },
+          {
+            "t": "-y",
+            "g": "状態"
+          }
+        ],
+        "how": "「時間の一致」→「同時性」",
+        "example": {
+          "en": "The dancers moved in striking synchrony.",
+          "ja": "ダンサーたちは驚くほど息を合わせて動いた。"
+        },
+        "note": "抽象的で絵にしにくい。",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "synchronic",
+        "meaning": "共時的な",
+        "parts": [
+          {
+            "t": "syn-",
+            "g": "共に"
+          },
+          {
+            "t": "chron-",
+            "g": "時間"
+          },
+          {
+            "t": "-ic",
+            "g": "〜的な"
+          }
+        ],
+        "how": "「同時点の」→「共時的な」",
+        "example": {
+          "en": "They compared the dialects from a synchronic view.",
+          "ja": "彼らは共時的視点から方言を比較した。"
+        },
+        "note": "専門的で絵にしにくい。",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "chronogram",
+        "meaning": "年紀銘",
+        "parts": [
+          {
+            "t": "chrono-",
+            "g": "時間"
+          },
+          {
+            "t": "-gram",
+            "g": "文字・記録"
+          }
+        ],
+        "how": "「年を示す文字」→「年紀銘」",
+        "example": {
+          "en": "An inscription on the gate formed a chronogram.",
+          "ja": "門の碑文がクロノグラムになっていた。"
+        },
+        "note": "まれな語で絵にしにくい。",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "microchronometer",
+        "meaning": "超精密計時器",
+        "parts": [
+          {
+            "t": "micro-",
+            "g": "微小な"
+          },
+          {
+            "t": "chrono-",
+            "g": "時間"
+          },
+          {
+            "t": "-meter",
+            "g": "測るもの"
+          }
+        ],
+        "how": "「微小時間を測る計器」→「超精密計時器」",
+        "example": {
+          "en": "Labs rely on a microchronometer for timing.",
+          "ja": "研究所は計測にマイクロクロノメーターを使う。"
+        },
+        "note": "専門的で絵にしにくい。",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "chronometric",
+        "meaning": "時間測定の",
+        "parts": [
+          {
+            "t": "chrono-",
+            "g": "時間"
+          },
+          {
+            "t": "-metric",
+            "g": "測定の"
+          }
+        ],
+        "how": "「時間を測る」→「時間測定の」",
+        "example": {
+          "en": "Chronometric dating estimates rock age.",
+          "ja": "時間測定年代法は岩石の年代を推定する。"
+        },
+        "note": "専門的で絵にしにくい。",
+        "grades": [
+          "pre1"
+        ]
+      }
+    ]
+  },
+  {
+    "prefix": "psych",
+    "video": [
+      {
+        "word": "psychic",
+        "meaning": "超能力の・霊感がある",
+        "parts": [
+          {
+            "t": "psych-",
+            "g": "心・魂"
+          },
+          {
+            "t": "-ic",
+            "g": "〜の"
+          }
+        ],
+        "how": "「心の働きに関わる」→「超能力の」",
+        "example": {
+          "en": "He claims to have psychic powers.",
+          "ja": "彼は超能力があると主張している。"
+        },
+        "note": "条件付き（CEFR-J・NGSLになし）。",
+        "grades": [
+          "pre1"
+        ],
+        "videoGrades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "psychiatrist",
+        "meaning": "精神科医",
+        "parts": [
+          {
+            "t": "psych-",
+            "g": "心"
+          },
+          {
+            "t": "iatr-",
+            "g": "治療"
+          },
+          {
+            "t": "-ist",
+            "g": "人"
+          }
+        ],
+        "how": "「心を治療する人」→「精神科医」",
+        "example": {
+          "en": "She consulted a psychiatrist about her insomnia.",
+          "ja": "彼女は不眠について精神科医に相談した。"
+        },
+        "note": "候補の psychological は2級相当（B1）で psychology と意味が近いため置き換え。条件付き（CEFR-J・NGSLになし）。",
+        "grades": [
+          "pre1"
+        ],
+        "videoGrades": [
+          "pre1"
+        ]
+      }
+    ],
+    "added": [
+      {
+        "word": "psychiatry",
+        "meaning": "精神医学",
+        "parts": [
+          {
+            "t": "psych-",
+            "g": "心"
+          },
+          {
+            "t": "iatry",
+            "g": "治療学"
+          }
+        ],
+        "how": "「心の治療学」→「精神医学」",
+        "example": {
+          "en": "Psychiatry treats mental disorders.",
+          "ja": "精神医学は精神障害を治療する。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "psyche",
+        "meaning": "精神・魂",
+        "parts": [
+          {
+            "t": "psyche",
+            "g": "心・魂"
+          }
+        ],
+        "how": "「心そのもの」→「精神・魂」",
+        "example": {
+          "en": "Fear can deeply affect the human psyche.",
+          "ja": "恐怖は人間の精神に深く影響しうる。"
+        },
+        "note": "抽象的で絵にしにくい。",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "psychedelic",
+        "meaning": "幻覚性の・サイケデリックな",
+        "parts": [
+          {
+            "t": "psyche",
+            "g": "心・魂"
+          },
+          {
+            "t": "del-",
+            "g": "現す"
+          },
+          {
+            "t": "-ic",
+            "g": "〜の"
+          }
+        ],
+        "how": "「心を現す」→「サイケデリックな」",
+        "example": {
+          "en": "The poster featured psychedelic colors.",
+          "ja": "そのポスターはサイケデリックな色彩だった。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "psychosis",
+        "meaning": "精神病",
+        "parts": [
+          {
+            "t": "psych-",
+            "g": "心"
+          },
+          {
+            "t": "-osis",
+            "g": "病態"
+          }
+        ],
+        "how": "「心の病態」→「精神病」",
+        "example": {
+          "en": "Severe stress can trigger psychosis.",
+          "ja": "強いストレスが精神病を引き起こすことがある。"
+        },
+        "note": "医療用語で絵にしにくい。",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "psychotic",
+        "meaning": "精神病質の",
+        "parts": [
+          {
+            "t": "psych-",
+            "g": "心"
+          },
+          {
+            "t": "-otic",
+            "g": "〜の"
+          }
+        ],
+        "how": "「精神病に関わる」→「精神病質の」",
+        "example": {
+          "en": "The character showed psychotic tendencies.",
+          "ja": "その登場人物は精神病質の傾向を示した。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "psychopathy",
+        "meaning": "精神病質",
+        "parts": [
+          {
+            "t": "psycho-",
+            "g": "心・魂"
+          },
+          {
+            "t": "-pathy",
+            "g": "病"
+          }
+        ],
+        "how": "「心の病質」→「精神病質」",
+        "example": {
+          "en": "Researchers study psychopathy in adults.",
+          "ja": "研究者たちは成人の精神病質を研究している。"
+        },
+        "note": "抽象的で絵にしにくい。",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "psychosomatic",
+        "meaning": "心身症の",
+        "parts": [
+          {
+            "t": "psycho-",
+            "g": "心・魂"
+          },
+          {
+            "t": "somat-",
+            "g": "体"
+          },
+          {
+            "t": "-ic",
+            "g": "〜の"
+          }
+        ],
+        "how": "「心と体の」→「心身症の」",
+        "example": {
+          "en": "The doctor diagnosed a psychosomatic illness.",
+          "ja": "医師は心身症と診断した。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "psychotherapy",
+        "meaning": "心理療法",
+        "parts": [
+          {
+            "t": "psycho-",
+            "g": "心・魂"
+          },
+          {
+            "t": "therapy",
+            "g": "治療"
+          }
+        ],
+        "how": "「心の治療」→「心理療法」",
+        "example": {
+          "en": "Psychotherapy helps patients cope with trauma.",
+          "ja": "心理療法は患者がトラウマに対処するのを助ける。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "psychotherapist",
+        "meaning": "心理療法士",
+        "parts": [
+          {
+            "t": "psycho-",
+            "g": "心・魂"
+          },
+          {
+            "t": "therapist",
+            "g": "治療士"
+          }
+        ],
+        "how": "「心の治療士」→「心理療法士」",
+        "example": {
+          "en": "She works as a licensed psychotherapist.",
+          "ja": "彼女は資格を持つ心理療法士として働いている。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "psychometrics",
+        "meaning": "心理測定学",
+        "parts": [
+          {
+            "t": "psycho-",
+            "g": "心・魂"
+          },
+          {
+            "t": "metrics",
+            "g": "測定"
+          }
+        ],
+        "how": "「心の測定」→「心理測定学」",
+        "example": {
+          "en": "Psychometrics designs standardized tests.",
+          "ja": "心理測定学は標準化テストを設計する。"
+        },
+        "note": "抽象的で絵にしにくい。",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "psycholinguistics",
+        "meaning": "心理言語学",
+        "parts": [
+          {
+            "t": "psycho-",
+            "g": "心・魂"
+          },
+          {
+            "t": "linguistics",
+            "g": "言語学"
+          }
+        ],
+        "how": "「心と言語学」→「心理言語学」",
+        "example": {
+          "en": "Psycholinguistics examines how we process speech.",
+          "ja": "心理言語学は発話処理の仕組みを調べる。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "psychomotor",
+        "meaning": "精神運動の",
+        "parts": [
+          {
+            "t": "psycho-",
+            "g": "心・魂"
+          },
+          {
+            "t": "motor",
+            "g": "運動"
+          }
+        ],
+        "how": "「心と運動の」→「精神運動の」",
+        "example": {
+          "en": "Flight simulators test psychomotor skills.",
+          "ja": "フライトシミュレーターは精神運動技能を試す。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "psychodrama",
+        "meaning": "心理劇",
+        "parts": [
+          {
+            "t": "psycho-",
+            "g": "心・魂"
+          },
+          {
+            "t": "drama",
+            "g": "劇"
+          }
+        ],
+        "how": "「心の劇」→「心理劇」",
+        "example": {
+          "en": "The workshop used psychodrama techniques.",
+          "ja": "そのワークショップは心理劇の手法を用いた。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "psychohistory",
+        "meaning": "心理歴史学",
+        "parts": [
+          {
+            "t": "psycho-",
+            "g": "心・魂"
+          },
+          {
+            "t": "history",
+            "g": "歴史"
+          }
+        ],
+        "how": "「心の歴史」→「心理歴史学」",
+        "example": {
+          "en": "Psychohistory analyzes leaders' motives.",
+          "ja": "心理歴史学は指導者の動機を分析する。"
+        },
+        "note": "専門的で絵にしにくい。",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "psychotropic",
+        "meaning": "向精神性の",
+        "parts": [
+          {
+            "t": "psycho-",
+            "g": "心・魂"
+          },
+          {
+            "t": "trop-",
+            "g": "作用する"
+          },
+          {
+            "t": "-ic",
+            "g": "〜の"
+          }
+        ],
+        "how": "「心に作用する」→「向精神性の」",
+        "example": {
+          "en": "The clinic regulates psychotropic drugs.",
+          "ja": "その診療所は向精神薬を管理している。"
+        },
+        "note": "医療用語で絵にしにくい。",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "psychokinesis",
+        "meaning": "念力",
+        "parts": [
+          {
+            "t": "psycho-",
+            "g": "心・魂"
+          },
+          {
+            "t": "kinesis",
+            "g": "運動"
+          }
+        ],
+        "how": "「心による運動」→「念力」",
+        "example": {
+          "en": "Sci-fi stories often feature psychokinesis.",
+          "ja": "SF物語は念力を描くことが多い。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "psychogeography",
+        "meaning": "心理地理学",
+        "parts": [
+          {
+            "t": "psycho-",
+            "g": "心・魂"
+          },
+          {
+            "t": "geography",
+            "g": "地理"
+          }
+        ],
+        "how": "「心と地理」→「心理地理学」",
+        "example": {
+          "en": "Urban walkers explore psychogeography.",
+          "ja": "都市を歩く人々は心理地理学を探求する。"
+        },
+        "note": "抽象的で絵にしにくい。",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "psychoneurosis",
+        "meaning": "精神神経症",
+        "parts": [
+          {
+            "t": "psycho-",
+            "g": "心・魂"
+          },
+          {
+            "t": "neur-",
+            "g": "神経"
+          },
+          {
+            "t": "-osis",
+            "g": "病態"
+          }
+        ],
+        "how": "「心と神経の病態」→「精神神経症」",
+        "example": {
+          "en": "Older textbooks use the term psychoneurosis.",
+          "ja": "古い教科書は精神神経症という語を使う。"
+        },
+        "note": "やや古い医学用語。",
+        "grades": [
+          "pre1"
+        ]
+      }
+    ]
+  },
+  {
+    "prefix": "mort",
+    "video": [
+      {
+        "word": "mortal",
+        "meaning": "死ぬ運命の・人間的な",
+        "parts": [
+          {
+            "t": "mort-",
+            "g": "死"
+          },
+          {
+            "t": "-al",
+            "g": "〜の"
+          }
+        ],
+        "how": "「死すべき」→「死ぬ運命の」",
+        "example": {
+          "en": "All mortals must face aging.",
+          "ja": "すべての人間は老いに直面する。"
+        },
+        "note": "CEFR-J B2。",
+        "grades": [
+          "pre1"
+        ],
+        "videoGrades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "mortgage",
+        "meaning": "住宅ローン・抵当",
+        "parts": [
+          {
+            "t": "mort-",
+            "g": "死"
+          },
+          {
+            "t": "gage",
+            "g": "誓い・担保"
+          }
+        ],
+        "how": "「死の誓い（返済完了か債務不履行で消える担保）」→「住宅ローン」",
+        "example": {
+          "en": "They took out a 30-year mortgage.",
+          "ja": "彼らは30年ローンを組んだ。"
+        },
+        "note": "古フランス語由来で「死の誓い」という語源の意外性がある。CEFR-J B2。",
+        "grades": [
+          "pre1"
+        ],
+        "videoGrades": [
+          "pre1"
+        ]
+      }
+    ],
+    "added": [
+      {
+        "word": "mortality",
+        "meaning": "死亡率・死すべき運命",
+        "parts": [
+          {
+            "t": "mort-",
+            "g": "死"
+          },
+          {
+            "t": "-ality",
+            "g": "性質・率"
+          }
+        ],
+        "how": "「死ぬ性質」→「死亡率」",
+        "example": {
+          "en": "Infant mortality has fallen sharply.",
+          "ja": "乳児死亡率は急減した。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "immortality",
+        "meaning": "不死・不朽",
+        "parts": [
+          {
+            "t": "im-",
+            "g": "ない"
+          },
+          {
+            "t": "mort-",
+            "g": "死"
+          },
+          {
+            "t": "-ality",
+            "g": "性質"
+          }
+        ],
+        "how": "「死なない性質」→「不死」",
+        "example": {
+          "en": "Poets dream of artistic immortality.",
+          "ja": "詩人たちは芸術的不朽を夢見る。"
+        },
+        "note": "抽象的で絵にしにくい。",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "mortuary",
+        "meaning": "死体安置所",
+        "parts": [
+          {
+            "t": "mort-",
+            "g": "死"
+          },
+          {
+            "t": "-uary",
+            "g": "場所"
+          }
+        ],
+        "how": "「遺体の場所」→「死体安置所」",
+        "example": {
+          "en": "The body was taken to the hospital mortuary.",
+          "ja": "遺体は病院の霊安室へ運ばれた。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "mortify",
+        "meaning": "ひどく恥をかかせる",
+        "parts": [
+          {
+            "t": "mort-",
+            "g": "死"
+          },
+          {
+            "t": "-ify",
+            "g": "〜にする"
+          }
+        ],
+        "how": "「死ぬほど恥ずかしめる」→「恥をかかせる」",
+        "example": {
+          "en": "Don't mortify her in front of her friends.",
+          "ja": "友達の前で彼女に恥をかかせないで。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "mortification",
+        "meaning": "屈辱・苦行",
+        "parts": [
+          {
+            "t": "mort-",
+            "g": "死"
+          },
+          {
+            "t": "-ification",
+            "g": "行為"
+          }
+        ],
+        "how": "「屈辱を与えること」→「屈辱」",
+        "example": {
+          "en": "To his mortification, his mic stayed muted.",
+          "ja": "恥ずかしいことに、彼のマイクはミュートのままだった。"
+        },
+        "note": "抽象的で絵にしにくい。",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "moribund",
+        "meaning": "死にかけている・衰退しつつある",
+        "parts": [
+          {
+            "t": "mori-",
+            "g": "死"
+          },
+          {
+            "t": "-bund",
+            "g": "〜しつつある"
+          }
+        ],
+        "how": "「死に向かう」→「死にかけている」",
+        "example": {
+          "en": "The company tried to revive a moribund brand.",
+          "ja": "その会社は衰退しかけたブランドを立て直そうとした。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "amortize",
+        "meaning": "分割償還する",
+        "parts": [
+          {
+            "t": "a-",
+            "g": "〜へ"
+          },
+          {
+            "t": "mort-",
+            "g": "死（借金を消す）"
+          },
+          {
+            "t": "-ize",
+            "g": "〜する"
+          }
+        ],
+        "how": "「借金を少しずつ消す」→「分割償還する」",
+        "example": {
+          "en": "They amortize the loan over ten years.",
+          "ja": "彼らは10年かけてローンを償還する。"
+        },
+        "note": "金融用語で絵にしにくい。",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "amortization",
+        "meaning": "償却・分割返済",
+        "parts": [
+          {
+            "t": "a-",
+            "g": "〜へ"
+          },
+          {
+            "t": "mort-",
+            "g": "死"
+          },
+          {
+            "t": "-ization",
+            "g": "過程"
+          }
+        ],
+        "how": "「償還の過程」→「償却」",
+        "example": {
+          "en": "Amortization spreads the loan cost over many years.",
+          "ja": "償却はローンのコストを長年にわたって分散させる。"
+        },
+        "note": "抽象的で絵にしにくい。",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "immortalize",
+        "meaning": "不朽のものにする",
+        "parts": [
+          {
+            "t": "im-",
+            "g": "〜でない"
+          },
+          {
+            "t": "mort-",
+            "g": "死"
+          },
+          {
+            "t": "-al-",
+            "g": "〜の"
+          },
+          {
+            "t": "-ize",
+            "g": "〜化する"
+          }
+        ],
+        "how": "「不死にする」→「不朽にする」",
+        "example": {
+          "en": "The mural immortalized the local hero.",
+          "ja": "その壁画は地元の英雄を不朽のものにした。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "mortmain",
+        "meaning": "死手領（不動産の譲渡制限）",
+        "parts": [
+          {
+            "t": "mort-",
+            "g": "死"
+          },
+          {
+            "t": "main",
+            "g": "手"
+          }
+        ],
+        "how": "「死んだ手」→「死手領」",
+        "example": {
+          "en": "Historical laws restricted mortmain property.",
+          "ja": "歴史的な法は死手領の財産を制限した。"
+        },
+        "note": "法律史用語で絵にしにくい。",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "mortician",
+        "meaning": "葬儀屋・納棺師",
+        "parts": [
+          {
+            "t": "mort-",
+            "g": "死"
+          },
+          {
+            "t": "-ician",
+            "g": "専門家"
+          }
+        ],
+        "how": "「葬儀の専門家」→「葬儀屋」",
+        "example": {
+          "en": "The mortician prepared the service.",
+          "ja": "葬儀屋が式の手配をした。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "mortalize",
+        "meaning": "死すべきものにする",
+        "parts": [
+          {
+            "t": "mort-",
+            "g": "死"
+          },
+          {
+            "t": "-al-",
+            "g": "〜の"
+          },
+          {
+            "t": "-ize",
+            "g": "〜化する"
+          }
+        ],
+        "how": "「死ぬ運命にする」→「死すべきものにする」",
+        "example": {
+          "en": "Age mortalizes even the proudest rulers.",
+          "ja": "老いは最も誇り高い支配者さえ死すべきものにする。"
+        },
+        "note": "まれな語。",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "mortally",
+        "meaning": "致命的に",
+        "parts": [
+          {
+            "t": "mort-",
+            "g": "死"
+          },
+          {
+            "t": "-ally",
+            "g": "〜に"
+          }
+        ],
+        "how": "「死ぬほどに」→「致命的に」",
+        "example": {
+          "en": "He was mortally wounded in battle.",
+          "ja": "彼は戦いで致命傷を負った。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "mortgagor",
+        "meaning": "抵当設定者",
+        "parts": [
+          {
+            "t": "mortgag-",
+            "g": "抵当に入れる"
+          },
+          {
+            "t": "-or",
+            "g": "〜する人"
+          }
+        ],
+        "how": "「抵当に入れる人」→「抵当設定者」",
+        "example": {
+          "en": "The mortgagor pays monthly interest.",
+          "ja": "抵当設定者は毎月の利息を払う。"
+        },
+        "note": "法律用語で絵にしにくい。",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "mortgagee",
+        "meaning": "抵当権者",
+        "parts": [
+          {
+            "t": "mortgag-",
+            "g": "抵当に入れる"
+          },
+          {
+            "t": "-ee",
+            "g": "〜される人"
+          }
+        ],
+        "how": "「抵当を取る側」→「抵当権者」",
+        "example": {
+          "en": "The bank acted as the mortgagee.",
+          "ja": "銀行が抵当権者として動いた。"
+        },
+        "note": "法律用語で絵にしにくい。",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "remortgage",
+        "meaning": "借り換えローンを組む",
+        "parts": [
+          {
+            "t": "re-",
+            "g": "再び"
+          },
+          {
+            "t": "mort-",
+            "g": "死"
+          },
+          {
+            "t": "gage",
+            "g": "誓い"
+          }
+        ],
+        "how": "「ローンを結び直す」→「借り換えローンを組む」",
+        "example": {
+          "en": "They decided to remortgage at a lower rate.",
+          "ja": "彼らはより低い金利で借り換えることにした。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "mortifying",
+        "meaning": "屈辱的な",
+        "parts": [
+          {
+            "t": "mort-",
+            "g": "死"
+          },
+          {
+            "t": "-ifying",
+            "g": "〜させる"
+          }
+        ],
+        "how": "「死ぬほど恥ずかしい」→「屈辱的な」",
+        "example": {
+          "en": "It was a mortifying moment on stage.",
+          "ja": "それは舞台上で屈辱的な瞬間だった。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      }
+    ]
+  },
+  {
+    "prefix": "cred",
+    "video": [
+      {
+        "word": "credible",
+        "meaning": "信用できる・もっともらしい",
+        "parts": [
+          {
+            "t": "cred-",
+            "g": "信じる"
+          },
+          {
+            "t": "-ible",
+            "g": "〜できる"
+          }
+        ],
+        "how": "「信じられる」→「信用できる」",
+        "example": {
+          "en": "The witness gave a credible account.",
+          "ja": "目撃者は信用できる証言をした。"
+        },
+        "note": "候補の credit は準2級相当（A2）のため置き換え。条件付き（CEFR-J・NGSLになし）。",
+        "grades": [
+          "pre1"
+        ],
+        "videoGrades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "credulous",
+        "meaning": "だまされやすい・信じやすい",
+        "parts": [
+          {
+            "t": "cred-",
+            "g": "信じる"
+          },
+          {
+            "t": "-ulous",
+            "g": "〜しがちな"
+          }
+        ],
+        "how": "「すぐ信じる性質の」→「だまされやすい」",
+        "example": {
+          "en": "Credulous buyers fell for the online scam.",
+          "ja": "だまされやすい買い手はネット詐欺に引っかかった。"
+        },
+        "note": "候補の incredible は2級相当（B1）のため置き換え。条件付き（CEFR-J・NGSLになし）。",
+        "grades": [
+          "pre1"
+        ],
+        "videoGrades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "credential",
+        "meaning": "資格・証明書",
+        "parts": [
+          {
+            "t": "cred-",
+            "g": "信じる"
+          },
+          {
+            "t": "-ential",
+            "g": "〜を示すもの"
+          }
+        ],
+        "how": "「信頼を裏付けるもの」→「資格・証明書」",
+        "example": {
+          "en": "Check the applicant's credential carefully.",
+          "ja": "応募者の資格をよく確認してください。"
+        },
+        "note": "条件付き（CEFR-J・NGSLになし）。",
+        "grades": [
+          "pre1"
+        ],
+        "videoGrades": [
+          "pre1"
+        ]
+      }
+    ],
+    "added": [
+      {
+        "word": "credibility",
+        "meaning": "信頼性",
+        "parts": [
+          {
+            "t": "cred-",
+            "g": "信じる"
+          },
+          {
+            "t": "-ibility",
+            "g": "性質"
+          }
+        ],
+        "how": "「信じられる度合い」→「信頼性」",
+        "example": {
+          "en": "The scandal damaged the agency's credibility.",
+          "ja": "その不祥事は機関の信頼性を損なった。"
+        },
+        "note": "抽象的で絵にしにくい。",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "incredulous",
+        "meaning": "疑い深い・信じられない様子の",
+        "parts": [
+          {
+            "t": "in-",
+            "g": "ない"
+          },
+          {
+            "t": "cred-",
+            "g": "信じる"
+          },
+          {
+            "t": "-ulous",
+            "g": "〜しがちな"
+          }
+        ],
+        "how": "「信じられない様子の」→「疑い深い」",
+        "example": {
+          "en": "She stared at him with an incredulous look.",
+          "ja": "彼女は信じられないという顔で彼を見つめた。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "credence",
+        "meaning": "信用・信じること",
+        "parts": [
+          {
+            "t": "cred-",
+            "g": "信じる"
+          },
+          {
+            "t": "-ence",
+            "g": "状態"
+          }
+        ],
+        "how": "「信じること」→「信用」",
+        "example": {
+          "en": "Scientists gave little credence to the rumor.",
+          "ja": "科学者たちはその噂をほとんど信用しなかった。"
+        },
+        "note": "抽象的で絵にしにくい。",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "credo",
+        "meaning": "信条",
+        "parts": [
+          {
+            "t": "cred-",
+            "g": "信じる"
+          },
+          {
+            "t": "-o",
+            "g": "名詞語尾"
+          }
+        ],
+        "how": "「私が信じるもの」→「信条」",
+        "example": {
+          "en": "Honesty is the company's credo.",
+          "ja": "誠実さがその会社の信条だ。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "accredit",
+        "meaning": "認定する・公認する",
+        "parts": [
+          {
+            "t": "ac-",
+            "g": "〜へ"
+          },
+          {
+            "t": "cred-",
+            "g": "信じる"
+          },
+          {
+            "t": "-it",
+            "g": "動詞語尾"
+          }
+        ],
+        "how": "「信用を与える」→「認定する」",
+        "example": {
+          "en": "The board accredited the university.",
+          "ja": "委員会はその大学を認定した。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "accreditation",
+        "meaning": "認定・公認",
+        "parts": [
+          {
+            "t": "ac-",
+            "g": "〜へ"
+          },
+          {
+            "t": "cred-",
+            "g": "信じる"
+          },
+          {
+            "t": "-it-",
+            "g": "信じる"
+          },
+          {
+            "t": "-ation",
+            "g": "〜すること"
+          }
+        ],
+        "how": "「認定すること」→「認定」",
+        "example": {
+          "en": "The lab earned international accreditation.",
+          "ja": "その研究所は国際認定を取得した。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "discredit",
+        "meaning": "信用を落とす",
+        "parts": [
+          {
+            "t": "dis-",
+            "g": "否定"
+          },
+          {
+            "t": "cred-",
+            "g": "信じる"
+          },
+          {
+            "t": "-it",
+            "g": "名詞・動詞語尾"
+          }
+        ],
+        "how": "「信用を打ち消す」→「信用を落とす」",
+        "example": {
+          "en": "New evidence discredited the theory.",
+          "ja": "新たな証拠がその説の信用を失わせた。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "credulity",
+        "meaning": "信じやすさ",
+        "parts": [
+          {
+            "t": "cred-",
+            "g": "信じる"
+          },
+          {
+            "t": "-ulity",
+            "g": "性質"
+          }
+        ],
+        "how": "「だまされやすい性質」→「信じやすさ」",
+        "example": {
+          "en": "Fraudsters prey on credulity.",
+          "ja": "詐欺師は信じやすさにつけ込む。"
+        },
+        "note": "抽象的で絵にしにくい。",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "incredulity",
+        "meaning": "懐疑・不信",
+        "parts": [
+          {
+            "t": "in-",
+            "g": "ない"
+          },
+          {
+            "t": "cred-",
+            "g": "信じる"
+          },
+          {
+            "t": "-ulity",
+            "g": "性質"
+          }
+        ],
+        "how": "「信じられない気持ち」→「不信」",
+        "example": {
+          "en": "He shook his head in incredulity.",
+          "ja": "彼は信じられないといった様子で首を振った。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "creditable",
+        "meaning": "立派な・称賛に値する",
+        "parts": [
+          {
+            "t": "cred-",
+            "g": "信じる"
+          },
+          {
+            "t": "-itable",
+            "g": "〜できる"
+          }
+        ],
+        "how": "「信用・評価に値する」→「立派な」",
+        "example": {
+          "en": "She finished in a creditable third place.",
+          "ja": "彼女は立派な3位で終えた。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "creditor",
+        "meaning": "債権者",
+        "parts": [
+          {
+            "t": "cred-",
+            "g": "信じる"
+          },
+          {
+            "t": "-it-",
+            "g": "信じる"
+          },
+          {
+            "t": "-or",
+            "g": "〜する人"
+          }
+        ],
+        "how": "「信用して貸す人」→「債権者」",
+        "example": {
+          "en": "The firm negotiated with its creditors.",
+          "ja": "その企業は債権者と交渉した。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "credibly",
+        "meaning": "もっともらしく",
+        "parts": [
+          {
+            "t": "cred-",
+            "g": "信じる"
+          },
+          {
+            "t": "-ibly",
+            "g": "〜に"
+          }
+        ],
+        "how": "「信じられるように」→「もっともらしく」",
+        "example": {
+          "en": "He credibly denied the accusation.",
+          "ja": "彼はもっともらしく疑惑を否定した。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "incredibly",
+        "meaning": "信じられないほど",
+        "parts": [
+          {
+            "t": "in-",
+            "g": "ない"
+          },
+          {
+            "t": "cred-",
+            "g": "信じる"
+          },
+          {
+            "t": "-ibly",
+            "g": "〜に"
+          }
+        ],
+        "how": "「信じがたいほど」→「信じられないほど」",
+        "example": {
+          "en": "The train arrived incredibly fast.",
+          "ja": "電車は信じられないほど速く到着した。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "unaccredited",
+        "meaning": "非認定の",
+        "parts": [
+          {
+            "t": "un-",
+            "g": "〜でない"
+          },
+          {
+            "t": "ac-",
+            "g": "〜へ"
+          },
+          {
+            "t": "cred-",
+            "g": "信じる"
+          },
+          {
+            "t": "-it-",
+            "g": "信じる"
+          },
+          {
+            "t": "-ed",
+            "g": "〜された"
+          }
+        ],
+        "how": "「認定されていない」→「非認定の」",
+        "example": {
+          "en": "Avoid unaccredited online degrees.",
+          "ja": "非認定のオンライン学位は避けよう。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "noncredible",
+        "meaning": "信憑性のない",
+        "parts": [
+          {
+            "t": "non-",
+            "g": "非"
+          },
+          {
+            "t": "cred-",
+            "g": "信じる"
+          },
+          {
+            "t": "-ible",
+            "g": "〜できる"
+          }
+        ],
+        "how": "「信用できない」→「信憑性のない」",
+        "example": {
+          "en": "The committee dismissed noncredible claims.",
+          "ja": "委員会は信憑性のない主張を退けた。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "miscredit",
+        "meaning": "誤って帰属させる",
+        "parts": [
+          {
+            "t": "mis-",
+            "g": "誤って"
+          },
+          {
+            "t": "cred-",
+            "g": "信じる"
+          },
+          {
+            "t": "-it",
+            "g": "信じる"
+          }
+        ],
+        "how": "「誤って信用・帰属させる」→「誤って帰属させる」",
+        "example": {
+          "en": "The discovery was long miscredited to the wrong inventor.",
+          "ja": "その発見は長らく誤って別の発明家に帰せられていた。"
+        },
+        "note": "やや古い語（Collins では obsolete）。discredit（信用を落とす）とは別義。",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "recredit",
+        "meaning": "再入金する",
+        "parts": [
+          {
+            "t": "re-",
+            "g": "再び"
+          },
+          {
+            "t": "cred-",
+            "g": "信じる・貸す"
+          },
+          {
+            "t": "-it",
+            "g": "信じる"
+          }
+        ],
+        "how": "「再び信用・残高を与える」→「再入金する」",
+        "example": {
+          "en": "The bank recredited the fee.",
+          "ja": "銀行はその手数料を再入金した。"
+        },
+        "note": "金融・契約用語。",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "credentialed",
+        "meaning": "資格を持った",
+        "parts": [
+          {
+            "t": "cred-",
+            "g": "信じる"
+          },
+          {
+            "t": "-ential",
+            "g": "資格"
+          },
+          {
+            "t": "-ed",
+            "g": "〜を持った"
+          }
+        ],
+        "how": "「資格を持つ」→「資格を持った」",
+        "example": {
+          "en": "Only credentialed journalists entered.",
+          "ja": "資格を持つジャーナリストだけが入場した。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      }
+    ]
+  },
+  {
+    "prefix": "spir",
+    "video": [
+      {
+        "word": "respiratory",
+        "meaning": "呼吸の",
+        "parts": [
+          {
+            "t": "re-",
+            "g": "再び・完全に"
+          },
+          {
+            "t": "spir-",
+            "g": "呼吸する"
+          },
+          {
+            "t": "-atory",
+            "g": "〜の"
+          }
+        ],
+        "how": "「呼吸に関わる」→「呼吸の」",
+        "example": {
+          "en": "Smoking harms the respiratory system.",
+          "ja": "喫煙は呼吸器系に害を与える。"
+        },
+        "note": "分解の re- + spir- + -atory はやや複雑。CEFR-J B2。",
+        "grades": [
+          "pre1"
+        ],
+        "videoGrades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "conspire",
+        "meaning": "共謀する・たくらむ",
+        "parts": [
+          {
+            "t": "con-",
+            "g": "共に"
+          },
+          {
+            "t": "spir-",
+            "g": "息をする"
+          },
+          {
+            "t": "-e",
+            "g": "（語尾）"
+          }
+        ],
+        "how": "「息を合わせて相談する」→「共謀する」",
+        "example": {
+          "en": "They conspired to overthrow the regime.",
+          "ja": "彼らは政権打倒を共謀した。"
+        },
+        "note": "候補の inspire は2級相当（B1）のため置き換え。条件付き（CEFR-J・NGSLになし）。",
+        "grades": [
+          "pre1"
+        ],
+        "videoGrades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "perspire",
+        "meaning": "汗をかく",
+        "parts": [
+          {
+            "t": "per-",
+            "g": "〜を通して"
+          },
+          {
+            "t": "spir-",
+            "g": "息をする"
+          },
+          {
+            "t": "-e",
+            "g": "（語尾）"
+          }
+        ],
+        "how": "「皮膚を通して息をする」→「汗をかく」",
+        "example": {
+          "en": "Runners perspire heavily in summer.",
+          "ja": "ランナーは夏に大量の汗をかく。"
+        },
+        "note": "候補の spirit は2級相当（B1）のため置き換え。条件付き（CEFR-J・NGSLになし）。",
+        "grades": [
+          "pre1"
+        ],
+        "videoGrades": [
+          "pre1"
+        ]
+      }
+    ],
+    "added": [
+      {
+        "word": "inspiration",
+        "meaning": "ひらめき・刺激",
+        "parts": [
+          {
+            "t": "in-",
+            "g": "中へ"
+          },
+          {
+            "t": "spir-",
+            "g": "息"
+          },
+          {
+            "t": "-ation",
+            "g": "行為"
+          }
+        ],
+        "how": "「息を吹き込むこと」→「ひらめき」",
+        "example": {
+          "en": "Nature is a rich source of inspiration.",
+          "ja": "自然はひらめきの豊かな源だ。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "expiration",
+        "meaning": "満了・呼気",
+        "parts": [
+          {
+            "t": "ex-",
+            "g": "外へ"
+          },
+          {
+            "t": "spir-",
+            "g": "息"
+          },
+          {
+            "t": "-ation",
+            "g": "行為"
+          }
+        ],
+        "how": "「息を吐き出すこと・期限切れ」→「満了」",
+        "example": {
+          "en": "Check the expiration date on the milk.",
+          "ja": "牛乳の消費期限を確認してください。"
+        },
+        "note": "ex-＋spir- の連結で s が脱落（ラテン語 exspirare → expirare）。",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "expire",
+        "meaning": "期限が切れる・息を引き取る",
+        "parts": [
+          {
+            "t": "ex-",
+            "g": "外へ"
+          },
+          {
+            "t": "spir-",
+            "g": "息をする"
+          },
+          {
+            "t": "-e",
+            "g": "（語尾）"
+          }
+        ],
+        "how": "「息を吐き切る」→「期限が切れる」",
+        "example": {
+          "en": "My passport will expire next month.",
+          "ja": "私のパスポートは来月期限が切れる。"
+        },
+        "note": "ex-＋spir- の連結で s が脱落（ラテン語 exspirare → expirare）。",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "aspiring",
+        "meaning": "志望する・向上心のある",
+        "parts": [
+          {
+            "t": "a-",
+            "g": "〜へ"
+          },
+          {
+            "t": "spir-",
+            "g": "息"
+          },
+          {
+            "t": "-ing",
+            "g": "〜する"
+          }
+        ],
+        "how": "「息を吹きかけるように求める」→「志望する」",
+        "example": {
+          "en": "The workshop welcomes aspiring writers.",
+          "ja": "そのワークショップは作家志望者を歓迎する。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "aspiration",
+        "meaning": "熱望・抱負",
+        "parts": [
+          {
+            "t": "a-",
+            "g": "〜へ"
+          },
+          {
+            "t": "spir-",
+            "g": "息"
+          },
+          {
+            "t": "-ation",
+            "g": "状態"
+          }
+        ],
+        "how": "「強く求めること」→「抱負」",
+        "example": {
+          "en": "She has aspirations to become a surgeon.",
+          "ja": "彼女は外科医になる抱負を持っている。"
+        },
+        "note": "抽象的で絵にしにくい。",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "perspiration",
+        "meaning": "汗",
+        "parts": [
+          {
+            "t": "per-",
+            "g": "通して"
+          },
+          {
+            "t": "spir-",
+            "g": "息"
+          },
+          {
+            "t": "-ation",
+            "g": "状態"
+          }
+        ],
+        "how": "「染み出る息・汗」→「汗」",
+        "example": {
+          "en": "Beads of perspiration formed on his brow.",
+          "ja": "彼の額に汗の粒が浮かんだ。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "transpire",
+        "meaning": "明らかになる・起こる",
+        "parts": [
+          {
+            "t": "trans-",
+            "g": "〜を越えて"
+          },
+          {
+            "t": "spir-",
+            "g": "息をする"
+          },
+          {
+            "t": "-e",
+            "g": "（語尾）"
+          }
+        ],
+        "how": "「漏れ出る」→「明らかになる」",
+        "example": {
+          "en": "It later transpired that the file was lost.",
+          "ja": "後にそのファイルが紛失していたことが分かった。"
+        },
+        "note": "抽象的で絵にしにくい。trans-＋spir- の連結で s が脱落（ラテン語 transpirare）。",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "spiritual",
+        "meaning": "精神的な・霊的な",
+        "parts": [
+          {
+            "t": "spir-",
+            "g": "息・魂"
+          },
+          {
+            "t": "-itual",
+            "g": "〜の"
+          }
+        ],
+        "how": "「魂に関わる」→「精神的な」",
+        "example": {
+          "en": "Meditation offers spiritual calm.",
+          "ja": "瞑想は精神的な落ち着きをもたらす。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "spirituality",
+        "meaning": "霊性・精神性",
+        "parts": [
+          {
+            "t": "spir-",
+            "g": "魂"
+          },
+          {
+            "t": "-it-",
+            "g": "魂"
+          },
+          {
+            "t": "-uality",
+            "g": "性質"
+          }
+        ],
+        "how": "「魂の性質」→「霊性」",
+        "example": {
+          "en": "Art can express deep spirituality.",
+          "ja": "芸術は深い精神性を表現できる。"
+        },
+        "note": "抽象的で絵にしにくい。",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "respiration",
+        "meaning": "呼吸",
+        "parts": [
+          {
+            "t": "re-",
+            "g": "再び"
+          },
+          {
+            "t": "spir-",
+            "g": "呼吸"
+          },
+          {
+            "t": "-ation",
+            "g": "行為"
+          }
+        ],
+        "how": "「呼吸すること」→「呼吸」",
+        "example": {
+          "en": "Cellular respiration produces energy.",
+          "ja": "細胞呼吸はエネルギーを生み出す。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "respirator",
+        "meaning": "人工呼吸器・防毒マスク",
+        "parts": [
+          {
+            "t": "re-",
+            "g": "再び"
+          },
+          {
+            "t": "spir-",
+            "g": "呼吸"
+          },
+          {
+            "t": "-ator",
+            "g": "装置"
+          }
+        ],
+        "how": "「呼吸を助ける装置」→「人工呼吸器」",
+        "example": {
+          "en": "Workers wore respirators in the tunnel.",
+          "ja": "作業員はトンネル内で防じんマスクを着けた。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "dispirited",
+        "meaning": "気落ちした",
+        "parts": [
+          {
+            "t": "dis-",
+            "g": "奪う"
+          },
+          {
+            "t": "spir-",
+            "g": "気力"
+          },
+          {
+            "t": "-ited",
+            "g": "〜された"
+          }
+        ],
+        "how": "「気力を奪われた」→「気落ちした」",
+        "example": {
+          "en": "The team looked dispirited after the loss.",
+          "ja": "チームは敗戦後、気落ちした様子だった。"
+        },
+        "note": "dis-＋spir- の連結で s が脱落。",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "spirited",
+        "meaning": "活気ある・元気な",
+        "parts": [
+          {
+            "t": "spir-",
+            "g": "気力"
+          },
+          {
+            "t": "-ited",
+            "g": "〜のある"
+          }
+        ],
+        "how": "「気力に満ちた」→「活気ある」",
+        "example": {
+          "en": "They had a spirited debate.",
+          "ja": "彼らは活気ある討論をした。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "inspirer",
+        "meaning": "鼓舞する人",
+        "parts": [
+          {
+            "t": "in-",
+            "g": "中へ"
+          },
+          {
+            "t": "spir-",
+            "g": "息"
+          },
+          {
+            "t": "-er",
+            "g": "人"
+          }
+        ],
+        "how": "「刺激を与える人」→「鼓舞する人」",
+        "example": {
+          "en": "She was an inspirer to young coders.",
+          "ja": "彼女は若いプログラマーを鼓舞する存在だった。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "conspirator",
+        "meaning": "共謀者",
+        "parts": [
+          {
+            "t": "con-",
+            "g": "共に"
+          },
+          {
+            "t": "spir-",
+            "g": "息"
+          },
+          {
+            "t": "-ator",
+            "g": "人"
+          }
+        ],
+        "how": "「共謀する人」→「共謀者」",
+        "example": {
+          "en": "Police arrested the main conspirator.",
+          "ja": "警察は主犯の共謀者を逮捕した。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "expiratory",
+        "meaning": "呼気の",
+        "parts": [
+          {
+            "t": "ex-",
+            "g": "外へ"
+          },
+          {
+            "t": "spir-",
+            "g": "息"
+          },
+          {
+            "t": "-atory",
+            "g": "〜の"
+          }
+        ],
+        "how": "「息を吐く」→「呼気の」",
+        "example": {
+          "en": "Expiratory airflow was measured.",
+          "ja": "呼気流量が測定された。"
+        },
+        "note": "医療用語で絵にしにくい。ex-＋spir- の連結で s が脱落（ラテン語 exspirare → expirare）。",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "inspiratory",
+        "meaning": "吸気の",
+        "parts": [
+          {
+            "t": "in-",
+            "g": "中へ"
+          },
+          {
+            "t": "spir-",
+            "g": "息"
+          },
+          {
+            "t": "-atory",
+            "g": "〜の"
+          }
+        ],
+        "how": "「息を吸う」→「吸気の」",
+        "example": {
+          "en": "Inspiratory muscle training helps athletes.",
+          "ja": "吸気筋トレーニングは運動選手に役立つ。"
+        },
+        "note": "医療用語で絵にしにくい。",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "spiritless",
+        "meaning": "気力のない",
+        "parts": [
+          {
+            "t": "spir-",
+            "g": "魂"
+          },
+          {
+            "t": "-it-",
+            "g": "魂"
+          },
+          {
+            "t": "-less",
+            "g": "〜のない"
+          }
+        ],
+        "how": "「気力がない」→「気力のない」",
+        "example": {
+          "en": "The speech felt spiritless.",
+          "ja": "そのスピーチは気力がなく感じられた。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      }
+    ]
+  },
+  {
+    "prefix": "tract",
+    "video": [
+      {
+        "word": "tractor",
+        "meaning": "トラクター",
+        "parts": [
+          {
+            "t": "tract-",
+            "g": "引く"
+          },
+          {
+            "t": "-or",
+            "g": "もの"
+          }
+        ],
+        "how": "「引く機械」→「トラクター」",
+        "example": {
+          "en": "A tractor plowed the field at dawn.",
+          "ja": "トラクターが夜明けに畑を耕した。"
+        },
+        "note": "条件付き（CEFR-J・NGSLになし）。attract・extract は既存パックと重複するため除外。",
+        "grades": [
+          "pre1"
+        ],
+        "videoGrades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "contract",
+        "meaning": "契約・縮む",
+        "parts": [
+          {
+            "t": "con-",
+            "g": "共に"
+          },
+          {
+            "t": "tract-",
+            "g": "引く"
+          }
+        ],
+        "how": "「引き寄せる・縮める」→「契約・縮む」",
+        "example": {
+          "en": "Metals contract when cooled.",
+          "ja": "金属は冷えると収縮する。"
+        },
+        "note": "attract・extract の代替として採用。CEFR-J B2。NGSL 714。",
+        "grades": [
+          "pre1"
+        ],
+        "videoGrades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "distract",
+        "meaning": "そらす・気を散らす",
+        "parts": [
+          {
+            "t": "dis-",
+            "g": "離れて"
+          },
+          {
+            "t": "tract-",
+            "g": "引く"
+          }
+        ],
+        "how": "「別の方向へ引く」→「気を散らす」",
+        "example": {
+          "en": "Loud notifications distract students.",
+          "ja": "大きな通知は学生の気を散らす。"
+        },
+        "note": "attract・extract の代替として採用。CEFR-J B2。",
+        "grades": [
+          "pre1"
+        ],
+        "videoGrades": [
+          "pre1"
+        ]
+      }
+    ],
+    "added": [
+      {
+        "word": "retract",
+        "meaning": "撤回する・引き込む",
+        "parts": [
+          {
+            "t": "re-",
+            "g": "後ろへ"
+          },
+          {
+            "t": "tract-",
+            "g": "引く"
+          }
+        ],
+        "how": "「後ろへ引く」→「撤回する」",
+        "example": {
+          "en": "The claws retract into the paw.",
+          "ja": "爪は肉球の中に引き込まれる。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "traction",
+        "meaning": "けん引・摩擦力",
+        "parts": [
+          {
+            "t": "tract-",
+            "g": "引く"
+          },
+          {
+            "t": "-ion",
+            "g": "行為"
+          }
+        ],
+        "how": "「引く力」→「けん引」",
+        "example": {
+          "en": "Snow tires improve traction on ice.",
+          "ja": "スタッドレスタイヤは氷上のグリップ力を高める。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "contractor",
+        "meaning": "請負業者",
+        "parts": [
+          {
+            "t": "con-",
+            "g": "共に"
+          },
+          {
+            "t": "tract-",
+            "g": "引く"
+          },
+          {
+            "t": "-or",
+            "g": "人"
+          }
+        ],
+        "how": "「契約を結ぶ人」→「請負業者」",
+        "example": {
+          "en": "They hired a general contractor.",
+          "ja": "彼らはゼネコンを雇った。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "contraction",
+        "meaning": "収縮・短縮",
+        "parts": [
+          {
+            "t": "con-",
+            "g": "共に"
+          },
+          {
+            "t": "tract-",
+            "g": "引く"
+          },
+          {
+            "t": "-ion",
+            "g": "状態"
+          }
+        ],
+        "how": "「引き締まること」→「収縮」",
+        "example": {
+          "en": "Muscle contraction moves the joint.",
+          "ja": "筋収縮が関節を動かす。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "distraction",
+        "meaning": "気晴らし・妨げ",
+        "parts": [
+          {
+            "t": "dis-",
+            "g": "離れて"
+          },
+          {
+            "t": "tract-",
+            "g": "引く"
+          },
+          {
+            "t": "-ion",
+            "g": "こと"
+          }
+        ],
+        "how": "「注意を引くもの」→「気晴らし」",
+        "example": {
+          "en": "Turn off alerts to avoid distraction.",
+          "ja": "集中を妨げないよう通知を切ろう。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "retraction",
+        "meaning": "撤回・引き込み",
+        "parts": [
+          {
+            "t": "re-",
+            "g": "後ろへ"
+          },
+          {
+            "t": "tract-",
+            "g": "引く"
+          },
+          {
+            "t": "-ion",
+            "g": "行為"
+          }
+        ],
+        "how": "「引き戻すこと」→「撤回」",
+        "example": {
+          "en": "The paper issued a retraction.",
+          "ja": "その論文誌は撤回を発表した。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "subtraction",
+        "meaning": "引き算",
+        "parts": [
+          {
+            "t": "sub-",
+            "g": "下から"
+          },
+          {
+            "t": "tract-",
+            "g": "引く"
+          },
+          {
+            "t": "-ion",
+            "g": "行為"
+          }
+        ],
+        "how": "「差し引くこと」→「引き算」",
+        "example": {
+          "en": "Kids practice subtraction with blocks.",
+          "ja": "子どもたちはブロックで引き算を練習する。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "protract",
+        "meaning": "長引かせる",
+        "parts": [
+          {
+            "t": "pro-",
+            "g": "前へ"
+          },
+          {
+            "t": "tract-",
+            "g": "引く"
+          }
+        ],
+        "how": "「前へ引き延ばす」→「長引かせる」",
+        "example": {
+          "en": "Legal disputes can protract for years.",
+          "ja": "法廷闘争は何年も長引くことがある。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "protracted",
+        "meaning": "長期にわたる",
+        "parts": [
+          {
+            "t": "pro-",
+            "g": "前へ"
+          },
+          {
+            "t": "tract-",
+            "g": "引く"
+          },
+          {
+            "t": "-ed",
+            "g": "〜された"
+          }
+        ],
+        "how": "「引き延ばされた」→「長期にわたる」",
+        "example": {
+          "en": "They faced a protracted negotiation.",
+          "ja": "彼らは長期の交渉に直面した。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "tractable",
+        "meaning": "扱いやすい・従順な",
+        "parts": [
+          {
+            "t": "tract-",
+            "g": "引く"
+          },
+          {
+            "t": "-able",
+            "g": "〜できる"
+          }
+        ],
+        "how": "「引きやすい」→「扱いやすい」",
+        "example": {
+          "en": "The problem proved tractable.",
+          "ja": "その問題は扱いやすいことが分かった。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "intractable",
+        "meaning": "扱いにくい・手に負えない",
+        "parts": [
+          {
+            "t": "in-",
+            "g": "ない"
+          },
+          {
+            "t": "tract-",
+            "g": "引く"
+          },
+          {
+            "t": "-able",
+            "g": "〜できる"
+          }
+        ],
+        "how": "「制御しにくい」→「手に負えない」",
+        "example": {
+          "en": "Traffic congestion remains intractable.",
+          "ja": "交通渋滞は依然として解決しがたい。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "abstraction",
+        "meaning": "抽象化・抽象概念",
+        "parts": [
+          {
+            "t": "abs-",
+            "g": "離れて"
+          },
+          {
+            "t": "tract-",
+            "g": "引く"
+          },
+          {
+            "t": "-ion",
+            "g": "行為"
+          }
+        ],
+        "how": "「引き離してまとめること」→「抽象化」",
+        "example": {
+          "en": "Software relies on layers of abstraction.",
+          "ja": "ソフトウェアは抽象化の層に依存している。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "detract",
+        "meaning": "損なう・減じる",
+        "parts": [
+          {
+            "t": "de-",
+            "g": "下に・離れて"
+          },
+          {
+            "t": "tract-",
+            "g": "引く"
+          }
+        ],
+        "how": "「引き下ろす」→「損なう」",
+        "example": {
+          "en": "Typos detract from a resume.",
+          "ja": "誤字は履歴書の印象を損なう。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "detractor",
+        "meaning": "批判者",
+        "parts": [
+          {
+            "t": "de-",
+            "g": "下に"
+          },
+          {
+            "t": "tract-",
+            "g": "引く"
+          },
+          {
+            "t": "-or",
+            "g": "人"
+          }
+        ],
+        "how": "「引き下ろそうとする人」→「批判者」",
+        "example": {
+          "en": "Detractors questioned the budget.",
+          "ja": "批判者たちは予算に疑問を呈した。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "subtractor",
+        "meaning": "減算器",
+        "parts": [
+          {
+            "t": "sub-",
+            "g": "下から"
+          },
+          {
+            "t": "tract-",
+            "g": "引く"
+          },
+          {
+            "t": "-or",
+            "g": "もの"
+          }
+        ],
+        "how": "「差し引く装置」→「減算器」",
+        "example": {
+          "en": "A digital subtractor computes differences.",
+          "ja": "デジタル減算器は差を計算する。"
+        },
+        "note": "工学用語で絵にしにくい。",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "contractile",
+        "meaning": "収縮性の",
+        "parts": [
+          {
+            "t": "con-",
+            "g": "共に"
+          },
+          {
+            "t": "tract-",
+            "g": "引く"
+          },
+          {
+            "t": "-ile",
+            "g": "〜できる"
+          }
+        ],
+        "how": "「縮む性質の」→「収縮性の」",
+        "example": {
+          "en": "Contractile fibers drive movement.",
+          "ja": "収縮性繊維が動きを生み出す。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      },
+      {
+        "word": "attractant",
+        "meaning": "誘引物質",
+        "parts": [
+          {
+            "t": "at-",
+            "g": "〜へ"
+          },
+          {
+            "t": "tract-",
+            "g": "引く"
+          },
+          {
+            "t": "-ant",
+            "g": "もの"
+          }
+        ],
+        "how": "「引きつけるもの」→「誘引物質」",
+        "example": {
+          "en": "The trap uses a floral attractant.",
+          "ja": "そのわなは花の誘引物質を使っている。"
+        },
+        "note": "",
+        "grades": [
+          "pre1"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,2920 @@
+[
+ {
+  "prefix": "liber",
+  "video": [
+   {
+    "word": "liberal",
+    "meaning": "自由な",
+    "parts": [
+     {
+      "t": "liber-",
+      "g": "自由"
+     },
+     {
+      "t": "-al",
+      "g": "〜の"
+     }
+    ],
+    "how": "「自由の」→「自由な」",
+    "example": {
+     "en": "She has liberal views on education.",
+     "ja": "彼女は教育に関して自由な考えを持っている。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ],
+    "videoGrades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "liberation",
+    "meaning": "解放",
+    "parts": [
+     {
+      "t": "liber-",
+      "g": "自由"
+     },
+     {
+      "t": "-ation",
+      "g": "こと・状態"
+     }
+    ],
+    "how": "「自由にすること」→「解放」",
+    "example": {
+     "en": "The city celebrated its liberation.",
+     "ja": "その都市は解放を祝った。"
+    },
+    "note": "条件付き：B1相当のため準1級基準より易しい語として代替採用",
+    "grades": [
+     "pre1"
+    ],
+    "videoGrades": [
+     "pre1"
+    ]
+   }
+  ],
+  "added": [
+   {
+    "word": "deliver",
+    "meaning": "配達する",
+    "parts": [
+     {
+      "t": "de-",
+      "g": "離れて"
+     },
+     {
+      "t": "liber-",
+      "g": "自由にする"
+     }
+    ],
+    "how": "「解放して引き渡す」→「配達する」",
+    "example": {
+     "en": "They deliver groceries every morning.",
+     "ja": "彼らは毎朝食料品を配達する。"
+    },
+    "note": "b→v の音変化：ラテン語 dēlīberāre（de-＋liberare「自由にする」）→ deliver",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "liberate",
+    "meaning": "解放する",
+    "parts": [
+     {
+      "t": "liber-",
+      "g": "自由"
+     },
+     {
+      "t": "-ate",
+      "g": "〜にする"
+     }
+    ],
+    "how": "「自由にする」→「解放する」",
+    "example": {
+     "en": "Soldiers liberated the village.",
+     "ja": "兵士たちが村を解放した。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "liberated",
+    "meaning": "解放された",
+    "parts": [
+     {
+      "t": "liberat-",
+      "g": "解放する"
+     },
+     {
+      "t": "-ed",
+      "g": "〜された"
+     }
+    ],
+    "how": "「解放された」→「解放された」",
+    "example": {
+     "en": "She leads a liberated life.",
+     "ja": "彼女は自由でとらわれない生き方をしている。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "libertine",
+    "meaning": "放蕩者",
+    "parts": [
+     {
+      "t": "liber-",
+      "g": "自由"
+     },
+     {
+      "t": "-tine",
+      "g": "〜する人"
+     }
+    ],
+    "how": "「好き勝手に振る舞う人」→「放蕩者」",
+    "example": {
+     "en": "He lived like a libertine in his youth.",
+     "ja": "彼は若い頃、放蕩者のように暮らした。"
+    },
+    "note": "やや文語的・抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "liberalism",
+    "meaning": "自由主義",
+    "parts": [
+     {
+      "t": "liberal",
+      "g": "自由な"
+     },
+     {
+      "t": "-ism",
+      "g": "主義"
+     }
+    ],
+    "how": "「自由を重んじる思想」→「自由主義」",
+    "example": {
+     "en": "Classical liberalism shaped modern politics.",
+     "ja": "古典的自由主義は近代政治を形作った。"
+    },
+    "note": "抽象的でピクトグラム化しにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "liberally",
+    "meaning": "気前よく",
+    "parts": [
+     {
+      "t": "liberal",
+      "g": "自由な・豊富な"
+     },
+     {
+      "t": "-ly",
+      "g": "〜に"
+     }
+    ],
+    "how": "「たっぷり与えるように」→「気前よく」",
+    "example": {
+     "en": "Season the soup liberally with pepper.",
+     "ja": "スープにこしょうをたっぷりと振ってください。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "liberator",
+    "meaning": "解放者",
+    "parts": [
+     {
+      "t": "liberat-",
+      "g": "解放する"
+     },
+     {
+      "t": "-or",
+      "g": "〜する人"
+     }
+    ],
+    "how": "「解放する人」→「解放者」",
+    "example": {
+     "en": "They hailed him as a liberator.",
+     "ja": "彼らはその彼を解放者としてたたえた。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "deliverance",
+    "meaning": "救出",
+    "parts": [
+     {
+      "t": "deliver",
+      "g": "解放する"
+     },
+     {
+      "t": "-ance",
+      "g": "こと"
+     }
+    ],
+    "how": "「苦境から解放されること」→「救出」",
+    "example": {
+     "en": "They prayed for deliverance.",
+     "ja": "彼らは救済を祈った。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "redeliver",
+    "meaning": "再配達する",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "再び"
+     },
+     {
+      "t": "deliver",
+      "g": "配達する"
+     }
+    ],
+    "how": "「再び配達する」→「再配達する」",
+    "example": {
+     "en": "Please redeliver the parcel tomorrow.",
+     "ja": "明日その荷物を再配達してください。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "undelivered",
+    "meaning": "未配達の",
+    "parts": [
+     {
+      "t": "un-",
+      "g": "〜でない"
+     },
+     {
+      "t": "delivered",
+      "g": "配達された"
+     }
+    ],
+    "how": "「配達されていない」→「未配達の」",
+    "example": {
+     "en": "The letter remained undelivered.",
+     "ja": "その手紙は未配達のままだ。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "nonliberal",
+    "meaning": "非自由主義的な",
+    "parts": [
+     {
+      "t": "non-",
+      "g": "非〜"
+     },
+     {
+      "t": "liberal",
+      "g": "自由な"
+     }
+    ],
+    "how": "「自由主義的でない」→「非自由主義的な」",
+    "example": {
+     "en": "The policy drew criticism as nonliberal.",
+     "ja": "その政策は非自由主義的だとして批判を浴びた。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "illiberal",
+    "meaning": "偏狭な",
+    "parts": [
+     {
+      "t": "il-",
+      "g": "〜でない"
+     },
+     {
+      "t": "liberal",
+      "g": "寛容な"
+     }
+    ],
+    "how": "「寛容でない」→「偏狭な」",
+    "example": {
+     "en": "They opposed illiberal censorship.",
+     "ja": "彼らは不寛容な検閲に反対した。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "liberationist",
+    "meaning": "解放運動家",
+    "parts": [
+     {
+      "t": "liberation",
+      "g": "解放"
+     },
+     {
+      "t": "-ist",
+      "g": "〜する人"
+     }
+    ],
+    "how": "「解放を求める人」→「解放運動家」",
+    "example": {
+     "en": "She worked with liberationist groups.",
+     "ja": "彼女は解放運動グループと活動した。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "liberalize",
+    "meaning": "自由化する",
+    "parts": [
+     {
+      "t": "liberal",
+      "g": "自由な"
+     },
+     {
+      "t": "-ize",
+      "g": "〜化する"
+     }
+    ],
+    "how": "「自由にする」→「自由化する」",
+    "example": {
+     "en": "The government moved to liberalize trade.",
+     "ja": "政府は貿易の自由化に動いた。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   }
+  ]
+ },
+ {
+  "prefix": "migr",
+  "video": [
+   {
+    "word": "migrate",
+    "meaning": "移住する",
+    "parts": [
+     {
+      "t": "migr-",
+      "g": "移る"
+     },
+     {
+      "t": "-ate",
+      "g": "〜する"
+     }
+    ],
+    "how": "「場所を移る」→「移住する」",
+    "example": {
+     "en": "Birds migrate south for the winter.",
+     "ja": "鳥たちは冬のために南へ渡る。"
+    },
+    "note": "条件付き：CEFR-J・NGSL 未収録のため辞書確認ベース",
+    "grades": [
+     "pre1"
+    ],
+    "videoGrades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "migration",
+    "meaning": "移住",
+    "parts": [
+     {
+      "t": "migr-",
+      "g": "移る"
+     },
+     {
+      "t": "-ation",
+      "g": "こと"
+     }
+    ],
+    "how": "「移ること」→「移住」",
+    "example": {
+     "en": "Seasonal migration is common in whales.",
+     "ja": "季節移動はクジラによく見られる。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ],
+    "videoGrades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "emigrate",
+    "meaning": "国外へ移住する",
+    "parts": [
+     {
+      "t": "e-",
+      "g": "外へ"
+     },
+     {
+      "t": "migr-",
+      "g": "移る"
+     },
+     {
+      "t": "-ate",
+      "g": "〜する"
+     }
+    ],
+    "how": "「外へ移る」→「国外へ移住する」",
+    "example": {
+     "en": "Many families emigrated to Canada.",
+     "ja": "多くの家族がカナダへ移住した。"
+    },
+    "note": "条件付き：CEFR-J・NGSL 未収録のため辞書確認ベース",
+    "grades": [
+     "pre1"
+    ],
+    "videoGrades": [
+     "pre1"
+    ]
+   }
+  ],
+  "added": [
+   {
+    "word": "immigration",
+    "meaning": "入国管理",
+    "parts": [
+     {
+      "t": "im-",
+      "g": "中へ"
+     },
+     {
+      "t": "migr-",
+      "g": "移る"
+     },
+     {
+      "t": "-ation",
+      "g": "こと"
+     }
+    ],
+    "how": "「中へ移ってくること」→「入国管理」",
+    "example": {
+     "en": "Please go through immigration.",
+     "ja": "入国審査を通ってください。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "emigration",
+    "meaning": "出国移住",
+    "parts": [
+     {
+      "t": "e-",
+      "g": "外へ"
+     },
+     {
+      "t": "migr-",
+      "g": "移る"
+     },
+     {
+      "t": "-ation",
+      "g": "こと"
+     }
+    ],
+    "how": "「外へ移ること」→「出国移住」",
+    "example": {
+     "en": "Emigration rose during the recession.",
+     "ja": "景気後退期に海外移住が増えた。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "migratory",
+    "meaning": "移住性の",
+    "parts": [
+     {
+      "t": "migr-",
+      "g": "移る"
+     },
+     {
+      "t": "-atory",
+      "g": "〜の性質の"
+     }
+    ],
+    "how": "「移り住む性質の」→「移住性の」",
+    "example": {
+     "en": "Swallows are migratory birds.",
+     "ja": "ツバメは渡り鳥だ。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "migrant",
+    "meaning": "移住者",
+    "parts": [
+     {
+      "t": "migr-",
+      "g": "移る"
+     },
+     {
+      "t": "-ant",
+      "g": "〜する人"
+     }
+    ],
+    "how": "「移る人」→「移住者」",
+    "example": {
+     "en": "Migrant workers harvest the crops.",
+     "ja": "出稼ぎ労働者が作物を収穫する。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "transmigrate",
+    "meaning": "転生する",
+    "parts": [
+     {
+      "t": "trans-",
+      "g": "横切って"
+     },
+     {
+      "t": "migr-",
+      "g": "移る"
+     },
+     {
+      "t": "-ate",
+      "g": "〜する"
+     }
+    ],
+    "how": "「別の体へ移る」→「転生する」",
+    "example": {
+     "en": "Some beliefs hold that souls transmigrate.",
+     "ja": "魂は転生するという信仰がある。"
+    },
+    "note": "抽象的・宗教的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "transmigration",
+    "meaning": "輪廻転生",
+    "parts": [
+     {
+      "t": "trans-",
+      "g": "横切って"
+     },
+     {
+      "t": "migr-",
+      "g": "移る"
+     },
+     {
+      "t": "-ation",
+      "g": "こと"
+     }
+    ],
+    "how": "「別の体へ移ること」→「輪廻転生」",
+    "example": {
+     "en": "The essay discusses transmigration.",
+     "ja": "その随筆は輪廻転生を論じている。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "remigrate",
+    "meaning": "帰還移住する",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "再び"
+     },
+     {
+      "t": "migr-",
+      "g": "移る"
+     },
+     {
+      "t": "-ate",
+      "g": "〜する"
+     }
+    ],
+    "how": "「再び移る」→「帰還移住する」",
+    "example": {
+     "en": "Some retirees remigrate to their hometowns.",
+     "ja": "退職者の中には故郷へ戻る人もいる。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "remigration",
+    "meaning": "帰還移住",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "再び"
+     },
+     {
+      "t": "migr-",
+      "g": "移る"
+     },
+     {
+      "t": "-ation",
+      "g": "こと"
+     }
+    ],
+    "how": "「再び移ること」→「帰還移住」",
+    "example": {
+     "en": "Remigration trends are studied closely.",
+     "ja": "帰還移住の動向は詳しく調べられている。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "immigrate",
+    "meaning": "移住してくる",
+    "parts": [
+     {
+      "t": "im-",
+      "g": "中へ"
+     },
+     {
+      "t": "migr-",
+      "g": "移る"
+     },
+     {
+      "t": "-ate",
+      "g": "〜する"
+     }
+    ],
+    "how": "「中へ移ってくる」→「移住してくる」",
+    "example": {
+     "en": "Her grandparents immigrated in 1955.",
+     "ja": "彼女の祖父母は1955年に移住してきた。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "commigrate",
+    "meaning": "集団移住する",
+    "parts": [
+     {
+      "t": "com-",
+      "g": "共に"
+     },
+     {
+      "t": "migr-",
+      "g": "移る"
+     },
+     {
+      "t": "-ate",
+      "g": "〜する"
+     }
+    ],
+    "how": "「共に移る」→「集団移住する」",
+    "example": {
+     "en": "The clans commigrated across the valley.",
+     "ja": "氏族たちは谷を越えて集団移住した。"
+    },
+    "note": "ややまれな語で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "intermigrate",
+    "meaning": "相互移住する",
+    "parts": [
+     {
+      "t": "inter-",
+      "g": "相互に"
+     },
+     {
+      "t": "migr-",
+      "g": "移る"
+     },
+     {
+      "t": "-ate",
+      "g": "〜する"
+     }
+    ],
+    "how": "「互いに移り合う」→「相互移住する」",
+    "example": {
+     "en": "Communities intermigrate along the border.",
+     "ja": "国境沿いで地域住民が相互に行き来する。"
+    },
+    "note": "まれな語で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "nonmigratory",
+    "meaning": "非渡り性の",
+    "parts": [
+     {
+      "t": "non-",
+      "g": "非〜"
+     },
+     {
+      "t": "migratory",
+      "g": "移住性の"
+     }
+    ],
+    "how": "「移住しない性質の」→「非渡り性の」",
+    "example": {
+     "en": "Pigeons are largely nonmigratory.",
+     "ja": "ハトは基本的に非渡り性だ。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "migrationist",
+    "meaning": "移住論者",
+    "parts": [
+     {
+      "t": "migration",
+      "g": "移住"
+     },
+     {
+      "t": "-ist",
+      "g": "〜する人"
+     }
+    ],
+    "how": "「移住を唱える人」→「移住論者」",
+    "example": {
+     "en": "Early anthropologists debated migrationist views.",
+     "ja": "初期の人類学者は移住説を議論した。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "emigrant",
+    "meaning": "出国移民",
+    "parts": [
+     {
+      "t": "e-",
+      "g": "外へ"
+     },
+     {
+      "t": "migr-",
+      "g": "移る"
+     },
+     {
+      "t": "-ant",
+      "g": "〜する人"
+     }
+    ],
+    "how": "「外へ移る人」→「出国移民」",
+    "example": {
+     "en": "Many emigrants sent money home.",
+     "ja": "多くの出国移民が本国へ送金した。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "pre-migration",
+    "meaning": "移住前の",
+    "parts": [
+     {
+      "t": "pre-",
+      "g": "前の"
+     },
+     {
+      "t": "migration",
+      "g": "移住"
+     }
+    ],
+    "how": "「移住より前の」→「移住前の」",
+    "example": {
+     "en": "Pre-migration training helps adaptation.",
+     "ja": "移住前の研修は適応に役立つ。"
+    },
+    "note": "抽象的で絵にしにくい（見出し語はハイフン付き）",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "post-migration",
+    "meaning": "移住後の",
+    "parts": [
+     {
+      "t": "post-",
+      "g": "後の"
+     },
+     {
+      "t": "migration",
+      "g": "移住"
+     }
+    ],
+    "how": "「移住より後の」→「移住後の」",
+    "example": {
+     "en": "Post-migration support is vital.",
+     "ja": "移住後の支援は不可欠だ。"
+    },
+    "note": "抽象的で絵にしにくい（見出し語はハイフン付き）",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "out-migration",
+    "meaning": "人口流出",
+    "parts": [
+     {
+      "t": "out-",
+      "g": "外へ"
+     },
+     {
+      "t": "migration",
+      "g": "移住"
+     }
+    ],
+    "how": "「外へ移ること」→「人口流出」",
+    "example": {
+     "en": "Rural out-migration slowed this year.",
+     "ja": "農村部の人口流出は今年鈍化した。"
+    },
+    "note": "抽象的で絵にしにくい（見出し語はハイフン付き）",
+    "grades": [
+     "pre1"
+    ]
+   }
+  ]
+ },
+ {
+  "prefix": "equi",
+  "video": [
+   {
+    "word": "equal",
+    "meaning": "等しい",
+    "parts": [
+     {
+      "t": "equ-",
+      "g": "等しい"
+     },
+     {
+      "t": "-al",
+      "g": "〜の"
+     }
+    ],
+    "how": "「同じ状態である」→「等しい」",
+    "example": {
+     "en": "All citizens are equal under the law.",
+     "ja": "すべての市民は法の下で平等だ。"
+    },
+    "note": "条件付き：形容詞は B1（名詞・動詞は B2）のため品詞による級差あり",
+    "grades": [
+     "pre1"
+    ],
+    "videoGrades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "equivalent",
+    "meaning": "同等の",
+    "parts": [
+     {
+      "t": "equi-",
+      "g": "等しい"
+     },
+     {
+      "t": "val-",
+      "g": "価値"
+     },
+     {
+      "t": "-ent",
+      "g": "〜の"
+     }
+    ],
+    "how": "「価値が等しい」→「同等の」",
+    "example": {
+     "en": "One mile is roughly equivalent to 1.6 kilometers.",
+     "ja": "1マイルはおよそ1.6キロメートルに相当する。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ],
+    "videoGrades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "equation",
+    "meaning": "方程式",
+    "parts": [
+     {
+      "t": "equ-",
+      "g": "等しい"
+     },
+     {
+      "t": "-ation",
+      "g": "こと・式"
+     }
+    ],
+    "how": "「等しくすること」→「方程式」",
+    "example": {
+     "en": "She solved the quadratic equation.",
+     "ja": "彼女は二次方程式を解いた。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ],
+    "videoGrades": [
+     "pre1"
+    ]
+   }
+  ],
+  "added": [
+   {
+    "word": "equator",
+    "meaning": "赤道",
+    "parts": [
+     {
+      "t": "equ-",
+      "g": "等しい"
+     },
+     {
+      "t": "-ator",
+      "g": "もの"
+     }
+    ],
+    "how": "「昼と夜を等しく分ける線」→「赤道」",
+    "example": {
+     "en": "Kenya lies on the equator.",
+     "ja": "ケニアは赤道上に位置する。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "equilibrium",
+    "meaning": "平衡",
+    "parts": [
+     {
+      "t": "equi-",
+      "g": "等しい"
+     },
+     {
+      "t": "libr-",
+      "g": "天秤"
+     },
+     {
+      "t": "-ium",
+      "g": "状態"
+     }
+    ],
+    "how": "「天秤が等しい状態」→「平衡」",
+    "example": {
+     "en": "The ecosystem reached a delicate equilibrium.",
+     "ja": "生態系は微妙な均衡に達した。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "equinox",
+    "meaning": "昼夜平分時",
+    "parts": [
+     {
+      "t": "equi-",
+      "g": "等しい"
+     },
+     {
+      "t": "nox",
+      "g": "夜"
+     }
+    ],
+    "how": "「昼と夜が等しい時」→「春分・秋分」",
+    "example": {
+     "en": "Spring begins at the vernal equinox.",
+     "ja": "春は春分の日から始まる。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "equilateral",
+    "meaning": "等辺の",
+    "parts": [
+     {
+      "t": "equi-",
+      "g": "等しい"
+     },
+     {
+      "t": "later-",
+      "g": "辺"
+     },
+     {
+      "t": "-al",
+      "g": "〜の"
+     }
+    ],
+    "how": "「辺がすべて等しい」→「等辺の」",
+    "example": {
+     "en": "Draw an equilateral triangle.",
+     "ja": "正三角形を描きなさい。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "equity",
+    "meaning": "公平さ",
+    "parts": [
+     {
+      "t": "equi-",
+      "g": "等しい"
+     },
+     {
+      "t": "-ty",
+      "g": "状態"
+     }
+    ],
+    "how": "「等しく扱う状態」→「公平さ」",
+    "example": {
+     "en": "The reform aims at tax equity.",
+     "ja": "その改革は税の公平性を目指している。"
+    },
+    "note": "抽象的でピクトグラム化しにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "equitable",
+    "meaning": "公平な",
+    "parts": [
+     {
+      "t": "equit-",
+      "g": "公平な"
+     },
+     {
+      "t": "-able",
+      "g": "〜できる"
+     }
+    ],
+    "how": "「公平である」→「公平な」",
+    "example": {
+     "en": "We need an equitable distribution of funds.",
+     "ja": "資金の公平な配分が必要だ。"
+    },
+    "note": "抽象的でピクトグラム化しにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "equidistant",
+    "meaning": "等距離の",
+    "parts": [
+     {
+      "t": "equi-",
+      "g": "等しい"
+     },
+     {
+      "t": "distant",
+      "g": "離れた"
+     }
+    ],
+    "how": "「距離が等しい」→「等距離の」",
+    "example": {
+     "en": "The park is equidistant from both stations.",
+     "ja": "その公園は両方の駅から等距離にある。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "equatorial",
+    "meaning": "赤道直下の",
+    "parts": [
+     {
+      "t": "equator",
+      "g": "赤道"
+     },
+     {
+      "t": "-ial",
+      "g": "〜の"
+     }
+    ],
+    "how": "「赤道の近くの」→「赤道直下の」",
+    "example": {
+     "en": "Equatorial regions receive heavy rain.",
+     "ja": "赤道地域は降水量が多い。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "equivocal",
+    "meaning": "あいまいな",
+    "parts": [
+     {
+      "t": "equi-",
+      "g": "等しい"
+     },
+     {
+      "t": "voc-",
+      "g": "声・言葉"
+     },
+     {
+      "t": "-al",
+      "g": "〜の"
+     }
+    ],
+    "how": "「二つの意味に等しく聞こえる」→「あいまいな」",
+    "example": {
+     "en": "He gave an equivocal answer.",
+     "ja": "彼はあいまいな返事をした。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "equanimity",
+    "meaning": "心の平静",
+    "parts": [
+     {
+      "t": "equ-",
+      "g": "等しい"
+     },
+     {
+      "t": "anim-",
+      "g": "心"
+     },
+     {
+      "t": "-ity",
+      "g": "状態"
+     }
+    ],
+    "how": "「心が平らな状態」→「心の平静」",
+    "example": {
+     "en": "She faced the crisis with equanimity.",
+     "ja": "彼女は冷静に危機に立ち向かった。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "inequality",
+    "meaning": "不平等",
+    "parts": [
+     {
+      "t": "in-",
+      "g": "〜でない"
+     },
+     {
+      "t": "equality",
+      "g": "平等"
+     }
+    ],
+    "how": "「平等でない状態」→「不平等」",
+    "example": {
+     "en": "Income inequality remains a global issue.",
+     "ja": "所得の不平等は依然として世界的な課題だ。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "equally",
+    "meaning": "等しく",
+    "parts": [
+     {
+      "t": "equal",
+      "g": "等しい"
+     },
+     {
+      "t": "-ly",
+      "g": "〜に"
+     }
+    ],
+    "how": "「等しく」→「同様に」",
+    "example": {
+     "en": "Share the workload equally.",
+     "ja": "仕事量を均等に分担してください。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "equivalence",
+    "meaning": "同等性",
+    "parts": [
+     {
+      "t": "equi-",
+      "g": "等しい"
+     },
+     {
+      "t": "val-",
+      "g": "価値"
+     },
+     {
+      "t": "-ence",
+      "g": "こと"
+     }
+    ],
+    "how": "「同等であること」→「同等性」",
+    "example": {
+     "en": "The treaty recognizes equivalence of degrees.",
+     "ja": "その条約は学位の同等性を認めている。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "equate",
+    "meaning": "同一視する",
+    "parts": [
+     {
+      "t": "equ-",
+      "g": "等しい"
+     },
+     {
+      "t": "-ate",
+      "g": "〜する"
+     }
+    ],
+    "how": "「等しいとする」→「同一視する」",
+    "example": {
+     "en": "Do not equate wealth with happiness.",
+     "ja": "富を幸福と同一視してはいけない。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   }
+  ]
+ },
+ {
+  "prefix": "lev",
+  "video": [
+   {
+    "word": "elevate",
+    "meaning": "高める",
+    "parts": [
+     {
+      "t": "e-",
+      "g": "外へ・上へ"
+     },
+     {
+      "t": "lev-",
+      "g": "持ち上げる"
+     },
+     {
+      "t": "-ate",
+      "g": "〜\nする"
+     }
+    ],
+    "how": "「上へ持ち上げる」→「高める」",
+    "example": {
+     "en": "Good lighting can elevate the mood.",
+     "ja": "良い照明は雰囲気を高めてくれる。"
+    },
+    "note": "条件付き：CEFR-J・NGSL 未収録のため辞書確認ベース",
+    "grades": [
+     "pre1"
+    ],
+    "videoGrades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "elevator",
+    "meaning": "エレベーター",
+    "parts": [
+     {
+      "t": "e-",
+      "g": "上へ"
+     },
+     {
+      "t": "lev-",
+      "g": "持ち上げる"
+     },
+     {
+      "t": "-ator",
+      "g": "もの"
+     }
+    ],
+    "how": "「上へ持ち上げるもの」→「エレベーター」",
+    "example": {
+     "en": "Take the elevator to the fifth floor.",
+     "ja": "エレベーターで5階へ上がってください。"
+    },
+    "note": "条件付き：A2相当のため準1級基準より易しい語",
+    "grades": [
+     "pre1"
+    ],
+    "videoGrades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "relevant",
+    "meaning": "関連する",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "再び"
+     },
+     {
+      "t": "lev-",
+      "g": "持ち上げる"
+     },
+     {
+      "t": "-ant",
+      "g": "〜の"
+     }
+    ],
+    "how": "「再び持ち上げてくる」→「関連する」",
+    "example": {
+     "en": "Please submit all relevant documents.",
+     "ja": "関連する書類をすべて提出してください。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ],
+    "videoGrades": [
+     "pre1"
+    ]
+   }
+  ],
+  "added": [
+   {
+    "word": "relieve",
+    "meaning": "和らげる",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "再び"
+     },
+     {
+      "t": "lev-",
+      "g": "軽くする・持ち上げる"
+     }
+    ],
+    "how": "「重荷を持ち上げて軽くする」→「和らげる」",
+    "example": {
+     "en": "This medicine helps relieve pain.",
+     "ja": "この薬は痛みを和らげるのに役立つ。"
+    },
+    "note": "lev- は relieve では liev- の形（e→ie；ラテン語 relevare 由来）",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "relief",
+    "meaning": "安心",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "再び"
+     },
+     {
+      "t": "lev-",
+      "g": "軽くする"
+     }
+    ],
+    "how": "「心が軽くなること」→「安心・安堵」",
+    "example": {
+     "en": "I sighed with relief.",
+     "ja": "私はほっとしてため息をついた。"
+    },
+    "note": "lev- は relief では lief- の形（e→ie；ラテン語 relevare 由来）",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "lever",
+    "meaning": "てこ",
+    "parts": [
+     {
+      "t": "lev-",
+      "g": "持ち上げる"
+     },
+     {
+      "t": "-er",
+      "g": "もの"
+     }
+    ],
+    "how": "「持ち上げる道具」→「てこ・レバー」",
+    "example": {
+     "en": "Pull the lever to start the machine.",
+     "ja": "機械を動かすためにレバーを引いてください。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "leverage",
+    "meaning": "てこの力",
+    "parts": [
+     {
+      "t": "lever",
+      "g": "てこ"
+     },
+     {
+      "t": "-age",
+      "g": "働き"
+     }
+    ],
+    "how": "「てこを使う働き」→「てこの力・影響力」",
+    "example": {
+     "en": "Use your skills as leverage.",
+     "ja": "自分のスキルを強みとして活かしなさい。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "levitate",
+    "meaning": "宙に浮く",
+    "parts": [
+     {
+      "t": "lev-",
+      "g": "軽い・持ち上げる"
+     },
+     {
+      "t": "-itate",
+      "g": "〜する"
+     }
+    ],
+    "how": "「軽くなって上がる」→「宙に浮く」",
+    "example": {
+     "en": "The magician appeared to levitate.",
+     "ja": "その奇術師は宙に浮いているように見えた。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "levitation",
+    "meaning": "空中浮揚",
+    "parts": [
+     {
+      "t": "lev-",
+      "g": "軽い・持ち上げる"
+     },
+     {
+      "t": "-itation",
+      "g": "〜すること"
+     }
+    ],
+    "how": "「宙に浮くこと」→「空中浮揚」",
+    "example": {
+     "en": "Magnetic levitation trains run smoothly.",
+     "ja": "磁気浮上式鉄道は滑らかに走る。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "alleviate",
+    "meaning": "軽減する",
+    "parts": [
+     {
+      "t": "al-",
+      "g": "〜へ"
+     },
+     {
+      "t": "lev-",
+      "g": "軽くする"
+     },
+     {
+      "t": "-iate",
+      "g": "〜する"
+     }
+    ],
+    "how": "「軽くしてやる」→「軽減する」",
+    "example": {
+     "en": "Policies aim to alleviate poverty.",
+     "ja": "その政策は貧困を軽減することを目指している。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "alleviation",
+    "meaning": "軽減",
+    "parts": [
+     {
+      "t": "allevi-",
+      "g": "軽くする"
+     },
+     {
+      "t": "-ation",
+      "g": "こと"
+     }
+    ],
+    "how": "「軽減すること」→「軽減」",
+    "example": {
+     "en": "Pain alleviation is a priority.",
+     "ja": "痛みの軽減が最優先だ。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "elevation",
+    "meaning": "標高",
+    "parts": [
+     {
+      "t": "elevat-",
+      "g": "高める"
+     },
+     {
+      "t": "-ion",
+      "g": "状態"
+     }
+    ],
+    "how": "「高くなっている高さ」→「標高」",
+    "example": {
+     "en": "The camp is at high elevation.",
+     "ja": "そのキャンプ場は標高が高いところにある。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "elevated",
+    "meaning": "高架の",
+    "parts": [
+     {
+      "t": "elevat-",
+      "g": "高める"
+     },
+     {
+      "t": "-ed",
+      "g": "〜された"
+     }
+    ],
+    "how": "「高く持ち上げられた」→「高架の」",
+    "example": {
+     "en": "The train runs on an elevated track.",
+     "ja": "その電車は高架線路を走る。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "relevance",
+    "meaning": "関連性",
+    "parts": [
+     {
+      "t": "relevan-",
+      "g": "関連する"
+     },
+     {
+      "t": "-ce",
+      "g": "こと"
+     }
+    ],
+    "how": "「関連していること」→「関連性」",
+    "example": {
+     "en": "What is the relevance of this data?",
+     "ja": "このデータにはどんな関連性があるのか。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "levity",
+    "meaning": "軽率さ",
+    "parts": [
+     {
+      "t": "lev-",
+      "g": "軽い"
+     },
+     {
+      "t": "-ity",
+      "g": "状態"
+     }
+    ],
+    "how": "「心が軽すぎること」→「軽率さ・軽口」",
+    "example": {
+     "en": "This is no time for levity.",
+     "ja": "今はふざけている場合ではない。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "levy",
+    "meaning": "課税する",
+    "parts": [
+     {
+      "t": "lev-",
+      "g": "持ち上げる・集める"
+     },
+     {
+      "t": "-y",
+      "g": "行為"
+     }
+    ],
+    "how": "「税を取り上げる」→「課税する」",
+    "example": {
+     "en": "The city will levy a new tax.",
+     "ja": "市は新しい税金を課す予定だ。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "leaven",
+    "meaning": "パン種",
+    "parts": [
+     {
+      "t": "lev-",
+      "g": "持ち上げる"
+     },
+     {
+      "t": "-en",
+      "g": "もの"
+     }
+    ],
+    "how": "「生地を膨らませて持ち上げるもの」→「パン種」",
+    "example": {
+     "en": "Yeast acts as a leaven in bread.",
+     "ja": "イーストはパンの中で発酵剤として働く。"
+    },
+    "note": "lev- は leaven では leav- の形（ラテン語 levamen 由来で a が残る）",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "relevantly",
+    "meaning": "関連して",
+    "parts": [
+     {
+      "t": "relevant",
+      "g": "関連する"
+     },
+     {
+      "t": "-ly",
+      "g": "〜に"
+     }
+    ],
+    "how": "「関連するように」→「関連して」",
+    "example": {
+     "en": "She spoke relevantly on the issue.",
+     "ja": "彼女はその問題について的を射た発言をした。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "irrelevance",
+    "meaning": "無関係であること",
+    "parts": [
+     {
+      "t": "ir-",
+      "g": "〜でない"
+     },
+     {
+      "t": "relevance",
+      "g": "関連性"
+     }
+    ],
+    "how": "「関連性のないこと」→「無関係であること」",
+    "example": {
+     "en": "They dismissed the point as an irrelevance.",
+     "ja": "彼らはその点を無関係だとして退けた。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "cantilever",
+    "meaning": "片持ち梁",
+    "parts": [
+     {
+      "t": "canti-",
+      "g": "支え・角"
+     },
+     {
+      "t": "lever",
+      "g": "てこ"
+     }
+    ],
+    "how": "「片側で支えて持ち上げる梁」→「片持ち梁」",
+    "example": {
+     "en": "The bridge uses a cantilever design.",
+     "ja": "その橋は片持ち梁の設計を採用している。"
+    },
+    "note": "やや専門的だが構造物として絵にしやすい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "unrelieved",
+    "meaning": "和らげられない",
+    "parts": [
+     {
+      "t": "un-",
+      "g": "〜でない"
+     },
+     {
+      "t": "relieved",
+      "g": "和らげられた"
+     }
+    ],
+    "how": "「軽くならない」→「和らげられない・単調な」",
+    "example": {
+     "en": "The work was unrelieved monotony.",
+     "ja": "その作業は救いようのない単調さだった。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "relievable",
+    "meaning": "軽減できる",
+    "parts": [
+     {
+      "t": "reliev-",
+      "g": "和らげる"
+     },
+     {
+      "t": "-able",
+      "g": "〜できる"
+     }
+    ],
+    "how": "「和らげることができる」→「軽減できる」",
+    "example": {
+     "en": "Most symptoms are relievable with rest.",
+     "ja": "ほとんどの症状は休息で軽減できる。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   }
+  ]
+ },
+ {
+  "prefix": "vor",
+  "video": [
+   {
+    "word": "carnivore",
+    "meaning": "肉食動物",
+    "parts": [
+     {
+      "t": "carni-",
+      "g": "肉"
+     },
+     {
+      "t": "vor-",
+      "g": "食べる"
+     },
+     {
+      "t": "-e",
+      "g": "名詞語尾"
+     }
+    ],
+    "how": "「肉を食べるもの」→「肉食動物」",
+    "example": {
+     "en": "Lions are large carnivores.",
+     "ja": "ライオンは大型の肉食動物だ。"
+    },
+    "note": "条件付き：CEFR-J・NGSL 未収録、C1相当の標準辞書語",
+    "grades": [
+     "pre1"
+    ],
+    "videoGrades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "herbivore",
+    "meaning": "草食動物",
+    "parts": [
+     {
+      "t": "herbi-",
+      "g": "草"
+     },
+     {
+      "t": "vor-",
+      "g": "食べる"
+     },
+     {
+      "t": "-e",
+      "g": "名詞語尾"
+     }
+    ],
+    "how": "「草を食べるもの」→「草食動物」",
+    "example": {
+     "en": "Giraffes are gentle herbivores.",
+     "ja": "キリンはおとなしい草食動物だ。"
+    },
+    "note": "条件付き：CEFR-J・NGSL 未収録、C1相当の標準辞書語",
+    "grades": [
+     "pre1"
+    ],
+    "videoGrades": [
+     "pre1"
+    ]
+   }
+  ],
+  "added": [
+   {
+    "word": "devour",
+    "meaning": "むさぼり食う",
+    "parts": [
+     {
+      "t": "de-",
+      "g": "完全に"
+     },
+     {
+      "t": "vor-",
+      "g": "食べる"
+     }
+    ],
+    "how": "「すっかり飲み込んでしまう」→「むさぼり食う」",
+    "example": {
+     "en": "He devoured the entire pizza.",
+     "ja": "彼はピザを丸ごとむさぼり食った。"
+    },
+    "note": "vor- は devour では vour- の形（母音変化；ラテン語 devorare 由来）",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "voracious",
+    "meaning": "貪欲な",
+    "parts": [
+     {
+      "t": "vor-",
+      "g": "食べる"
+     },
+     {
+      "t": "-acious",
+      "g": "〜しやすい"
+     }
+    ],
+    "how": "「何でも食べ尽くす」→「大食の・貪欲な」",
+    "example": {
+     "en": "She is a voracious reader.",
+     "ja": "彼女は活字中毒のような読書家だ。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "carnivorous",
+    "meaning": "肉食性の",
+    "parts": [
+     {
+      "t": "carni-",
+      "g": "肉"
+     },
+     {
+      "t": "vor-",
+      "g": "食べる"
+     },
+     {
+      "t": "-ous",
+      "g": "〜の"
+     }
+    ],
+    "how": "「肉を食べる性質の」→「肉食性の」",
+    "example": {
+     "en": "The Venus flytrap is a carnivorous plant.",
+     "ja": "ハエトリグサは食虫植物（肉食植物）だ。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "herbivorous",
+    "meaning": "草食性の",
+    "parts": [
+     {
+      "t": "herbi-",
+      "g": "草"
+     },
+     {
+      "t": "vor-",
+      "g": "食べる"
+     },
+     {
+      "t": "-ous",
+      "g": "〜の"
+     }
+    ],
+    "how": "「草を食べる性質の」→「草食性の」",
+    "example": {
+     "en": "Many dinosaurs were herbivorous.",
+     "ja": "多くの恐竜は草食性だった。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "insectivore",
+    "meaning": "食虫動物",
+    "parts": [
+     {
+      "t": "insecti-",
+      "g": "昆虫"
+     },
+     {
+      "t": "vor-",
+      "g": "食べる"
+     },
+     {
+      "t": "-e",
+      "g": "名詞語尾"
+     }
+    ],
+    "how": "「昆虫を食べるもの」→「食虫動物」",
+    "example": {
+     "en": "Bats are important insectivores.",
+     "ja": "コウモリは重要な食虫動物だ。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "insectivorous",
+    "meaning": "食虫性の",
+    "parts": [
+     {
+      "t": "insecti-",
+      "g": "昆虫"
+     },
+     {
+      "t": "vor-",
+      "g": "食べる"
+     },
+     {
+      "t": "-ous",
+      "g": "〜の"
+     }
+    ],
+    "how": "「昆虫を食べる性質の」→「食虫性の」",
+    "example": {
+     "en": "Swallows are insectivorous birds.",
+     "ja": "ツバメは食虫性の鳥だ。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "locavore",
+    "meaning": "地産地消主義者",
+    "parts": [
+     {
+      "t": "loca-",
+      "g": "地元の"
+     },
+     {
+      "t": "vor-",
+      "g": "食べる"
+     },
+     {
+      "t": "-e",
+      "g": "名詞語尾"
+     }
+    ],
+    "how": "「地元のものを食べる人」→「地産地消主義者」",
+    "example": {
+     "en": "As a locavore, he shops at farmers markets.",
+     "ja": "地産地消主義者として、彼は直売所で買い物をする。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "frugivore",
+    "meaning": "果実食動物",
+    "parts": [
+     {
+      "t": "frugi-",
+      "g": "果実"
+     },
+     {
+      "t": "vor-",
+      "g": "食べる"
+     },
+     {
+      "t": "-e",
+      "g": "名詞語尾"
+     }
+    ],
+    "how": "「果実を食べるもの」→「果実食動物」",
+    "example": {
+     "en": "Some fruit bats are frugivores.",
+     "ja": "オオコウモリの一部は果実食動物だ。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "piscivore",
+    "meaning": "魚食動物",
+    "parts": [
+     {
+      "t": "pisci-",
+      "g": "魚"
+     },
+     {
+      "t": "vor-",
+      "g": "食べる"
+     },
+     {
+      "t": "-e",
+      "g": "名詞語尾"
+     }
+    ],
+    "how": "「魚を食べるもの」→「魚食動物」",
+    "example": {
+     "en": "Ospreys are specialized piscivores.",
+     "ja": "ミサゴは魚食に特化した鳥だ。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "detritivore",
+    "meaning": "デトリタス食動物",
+    "parts": [
+     {
+      "t": "detriti-",
+      "g": "破片・腐植"
+     },
+     {
+      "t": "vor-",
+      "g": "食べる"
+     },
+     {
+      "t": "-e",
+      "g": "名詞語尾"
+     }
+    ],
+    "how": "「有機物の破片を食べるもの」→「デトリタス食動物」",
+    "example": {
+     "en": "Earthworms act as detritivores in soil.",
+     "ja": "ミミズは土壌中で腐植を食べる分解者として働く。"
+    },
+    "note": "やや専門的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "granivore",
+    "meaning": "穀物食動物",
+    "parts": [
+     {
+      "t": "grani-",
+      "g": "穀粒"
+     },
+     {
+      "t": "vor-",
+      "g": "食べる"
+     },
+     {
+      "t": "-e",
+      "g": "名詞語尾"
+     }
+    ],
+    "how": "「種子や穀物を食べるもの」→「穀物食動物」",
+    "example": {
+     "en": "Finches are common granivores.",
+     "ja": "フィンチは一般的な穀物食の鳥だ。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "nectarivore",
+    "meaning": "蜜食動物",
+    "parts": [
+     {
+      "t": "nectari-",
+      "g": "花蜜"
+     },
+     {
+      "t": "vor-",
+      "g": "食べる"
+     },
+     {
+      "t": "-e",
+      "g": "名詞語尾"
+     }
+    ],
+    "how": "「花の蜜を食べるもの」→「蜜食動物」",
+    "example": {
+     "en": "Hummingbirds are tiny nectarivores.",
+     "ja": "ハチドリは小さな蜜食動物だ。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "folivore",
+    "meaning": "葉食動物",
+    "parts": [
+     {
+      "t": "foli-",
+      "g": "葉"
+     },
+     {
+      "t": "vor-",
+      "g": "食べる"
+     },
+     {
+      "t": "-e",
+      "g": "名詞語尾"
+     }
+    ],
+    "how": "「葉を食べるもの」→「葉食動物」",
+    "example": {
+     "en": "Koalas are well-known folivores.",
+     "ja": "コアラはよく知られた葉食動物だ。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "voracity",
+    "meaning": "大食",
+    "parts": [
+     {
+      "t": "vor-",
+      "g": "食べる"
+     },
+     {
+      "t": "-acity",
+      "g": "性質"
+     }
+    ],
+    "how": "「貪欲に食べる性質」→「大食・貪欲」",
+    "example": {
+     "en": "He ate with alarming voracity.",
+     "ja": "彼は驚くほどの大食ぶりで食べた。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "voraciously",
+    "meaning": "むさぼるように",
+    "parts": [
+     {
+      "t": "voracious",
+      "g": "貪欲な"
+     },
+     {
+      "t": "-ly",
+      "g": "〜に"
+     }
+    ],
+    "how": "「むさぼるように」→「貪欲に」",
+    "example": {
+     "en": "They read voraciously as children.",
+     "ja": "彼らは子どもの頃、むさぼるように本を読んだ。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "devourer",
+    "meaning": "むさぼり食うもの",
+    "parts": [
+     {
+      "t": "devour",
+      "g": "むさぼり食う"
+     },
+     {
+      "t": "-er",
+      "g": "〜する人・もの"
+     }
+    ],
+    "how": "「食い尽くすもの」→「むさぼり食うもの」",
+    "example": {
+     "en": "Fire is a relentless devourer of timber.",
+     "ja": "火は木材を容赦なく焼き尽くすものだ。"
+    },
+    "note": "やや抽象的・比喩的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   }
+  ]
+ },
+ {
+  "prefix": "luc",
+  "video": [
+   {
+    "word": "lucid",
+    "meaning": "明快な",
+    "parts": [
+     {
+      "t": "luc-",
+      "g": "光"
+     },
+     {
+      "t": "-id",
+      "g": "〜の状態の"
+     }
+    ],
+    "how": "「光のように透き通った」→「明快な」",
+    "example": {
+     "en": "She gave a lucid explanation of the rule.",
+     "ja": "彼女はその規則について明快な説明をした。"
+    },
+    "note": "条件付き：CEFR-J・NGSL 未収録のため辞書確認ベース",
+    "grades": [
+     "pre1"
+    ],
+    "videoGrades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "illuminate",
+    "meaning": "照らす",
+    "parts": [
+     {
+      "t": "il-",
+      "g": "中へ"
+     },
+     {
+      "t": "lum-",
+      "g": "光"
+     },
+     {
+      "t": "-inate",
+      "g": "〜する"
+     }
+    ],
+    "how": "「光を注ぐ」→「照らす」",
+    "example": {
+     "en": "Streetlights illuminate the sidewalk.",
+     "ja": "街灯が歩道を照らしている。"
+    },
+    "note": "条件付き：B1相当のため準1級基準より易しい語",
+    "grades": [
+     "pre1"
+    ],
+    "videoGrades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "luminous",
+    "meaning": "光る",
+    "parts": [
+     {
+      "t": "lum-",
+      "g": "光"
+     },
+     {
+      "t": "-inous",
+      "g": "〜に満ちた"
+     }
+    ],
+    "how": "「光に満ちた」→「光る・輝く」",
+    "example": {
+     "en": "The clock has luminous hands.",
+     "ja": "その時計は針が光る。"
+    },
+    "note": "条件付き：CEFR-J・NGSL 未収録のため辞書確認ベース",
+    "grades": [
+     "pre1"
+    ],
+    "videoGrades": [
+     "pre1"
+    ]
+   }
+  ],
+  "added": [
+   {
+    "word": "illumination",
+    "meaning": "照明",
+    "parts": [
+     {
+      "t": "illuminat-",
+      "g": "照らす"
+     },
+     {
+      "t": "-ion",
+      "g": "こと・もの"
+     }
+    ],
+    "how": "「照らすこと」→「照明・イルミネーション」",
+    "example": {
+     "en": "Winter illumination attracts many visitors.",
+     "ja": "冬のイルミネーションは多くの来訪者をひきつける。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "translucent",
+    "meaning": "半透明の",
+    "parts": [
+     {
+      "t": "trans-",
+      "g": "通して"
+     },
+     {
+      "t": "luc-",
+      "g": "光"
+     },
+     {
+      "t": "-ent",
+      "g": "〜の"
+     }
+    ],
+    "how": "「光を通す」→「半透明の」",
+    "example": {
+     "en": "Frosted glass is translucent.",
+     "ja": "すりガラスは半透明だ。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "luminary",
+    "meaning": "権威者",
+    "parts": [
+     {
+      "t": "lum-",
+      "g": "光"
+     },
+     {
+      "t": "-inary",
+      "g": "〜に関する人"
+     }
+    ],
+    "how": "「光り輝く存在」→「発光体・各界の権威者」",
+    "example": {
+     "en": "She is a luminary in astrophysics.",
+     "ja": "彼女は天体物理学の権威だ。"
+    },
+    "note": "抽象的・比喩的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "luminosity",
+    "meaning": "輝度",
+    "parts": [
+     {
+      "t": "luminos-",
+      "g": "光る"
+     },
+     {
+      "t": "-ity",
+      "g": "状態"
+     }
+    ],
+    "how": "「光っている度合い」→「輝度・光度」",
+    "example": {
+     "en": "Astronomers measured the star's luminosity.",
+     "ja": "天文学者たちはその星の光度を測定した。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "luminescence",
+    "meaning": "発光",
+    "parts": [
+     {
+      "t": "lumin-",
+      "g": "光"
+     },
+     {
+      "t": "-escence",
+      "g": "〜し始めること"
+     }
+    ],
+    "how": "「光を出すこと」→「冷光・発光」",
+    "example": {
+     "en": "Fireflies produce natural luminescence.",
+     "ja": "ホタルは自然な発光を生み出す。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "luminescent",
+    "meaning": "発光する",
+    "parts": [
+     {
+      "t": "lumin-",
+      "g": "光"
+     },
+     {
+      "t": "-escent",
+      "g": "〜する性質の"
+     }
+    ],
+    "how": "「光を発する」→「発光する」",
+    "example": {
+     "en": "Deep-sea jellyfish can be luminescent.",
+     "ja": "深海のクラゲは発光するものがある。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "elucidate",
+    "meaning": "解明する",
+    "parts": [
+     {
+      "t": "e-",
+      "g": "外へ"
+     },
+     {
+      "t": "luc-",
+      "g": "光"
+     },
+     {
+      "t": "-idate",
+      "g": "〜する"
+     }
+    ],
+    "how": "「光の中へ引き出す」→「解明する」",
+    "example": {
+     "en": "The diagram helps elucidate the process.",
+     "ja": "その図は仕組みを解明するのに役立つ。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "elucidation",
+    "meaning": "解明",
+    "parts": [
+     {
+      "t": "elucidat-",
+      "g": "解明する"
+     },
+     {
+      "t": "-ion",
+      "g": "こと"
+     }
+    ],
+    "how": "「明らかにすること」→「解明・説明」",
+    "example": {
+     "en": "This point needs further elucidation.",
+     "ja": "この点はさらなる解明が必要だ。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "lucidity",
+    "meaning": "明晰さ",
+    "parts": [
+     {
+      "t": "lucid",
+      "g": "明快な"
+     },
+     {
+      "t": "-ity",
+      "g": "状態"
+     }
+    ],
+    "how": "「光のように澄んだ状態」→「明晰さ」",
+    "example": {
+     "en": "He writes with remarkable lucidity.",
+     "ja": "彼は驚くほど明晰な文章を書く。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "lucidly",
+    "meaning": "明快に",
+    "parts": [
+     {
+      "t": "lucid",
+      "g": "明快な"
+     },
+     {
+      "t": "-ly",
+      "g": "〜に"
+     }
+    ],
+    "how": "「明快に」→「分かりやすく」",
+    "example": {
+     "en": "She argued her case lucidly.",
+     "ja": "彼女は自分の主張を明快に論じた。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "pellucid",
+    "meaning": "透き通った",
+    "parts": [
+     {
+      "t": "pel-",
+      "g": "完全に通して（per- の l 同化形）"
+     },
+     {
+      "t": "lucid",
+      "g": "透き通った"
+     }
+    ],
+    "how": "「光が完全に通り抜ける」→「透き通った」",
+    "example": {
+     "en": "We swam in the pellucid stream.",
+     "ja": "私たちは透き通った小川で泳いだ。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "bioluminescence",
+    "meaning": "生物発光",
+    "parts": [
+     {
+      "t": "bio-",
+      "g": "生命"
+     },
+     {
+      "t": "lumin-",
+      "g": "光"
+     },
+     {
+      "t": "-escence",
+      "g": "発光"
+     }
+    ],
+    "how": "「生き物が光を出すこと」→「生物発光」",
+    "example": {
+     "en": "Bioluminescence glows in the ocean at night.",
+     "ja": "夜の海では生物発光が輝く。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "lumen",
+    "meaning": "ルーメン",
+    "parts": [
+     {
+      "t": "lum-",
+      "g": "光"
+     },
+     {
+      "t": "-en",
+      "g": "名詞語尾"
+     }
+    ],
+    "how": "「光の量」→「ルーメン（光束の単位）」",
+    "example": {
+     "en": "This bulb produces 800 lumens.",
+     "ja": "この電球は800ルーメンの明るさを出す。"
+    },
+    "note": "単位名のため絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "illuminant",
+    "meaning": "光源",
+    "parts": [
+     {
+      "t": "illumin-",
+      "g": "照らす"
+     },
+     {
+      "t": "-ant",
+      "g": "もの"
+     }
+    ],
+    "how": "「照らすもの」→「光源・照明剤」",
+    "example": {
+     "en": "Daylight is a natural illuminant.",
+     "ja": "日光は自然な光源だ。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "illuminating",
+    "meaning": "啓発的な",
+    "parts": [
+     {
+      "t": "illuminat-",
+      "g": "照らす"
+     },
+     {
+      "t": "-ing",
+      "g": "〜する"
+     }
+    ],
+    "how": "「理解を明るく照らす」→「啓発的な」",
+    "example": {
+     "en": "It was an illuminating lecture.",
+     "ja": "それは啓発的な講義だった。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "luciferin",
+    "meaning": "ルシフェリン",
+    "parts": [
+     {
+      "t": "lucifer-",
+      "g": "光を運ぶもの"
+     },
+     {
+      "t": "-in",
+      "g": "物質"
+     }
+    ],
+    "how": "「光を運ぶ物質」→「ルシフェリン（発光物質）」",
+    "example": {
+     "en": "Luciferin helps fireflies glow.",
+     "ja": "ルシフェリンはホタルが光るのを助ける。"
+    },
+    "note": "やや専門的な科学用語",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "noctilucent",
+    "meaning": "夜光の",
+    "parts": [
+     {
+      "t": "nocti-",
+      "g": "夜"
+     },
+     {
+      "t": "luc-",
+      "g": "光"
+     },
+     {
+      "t": "-ent",
+      "g": "〜の"
+     }
+    ],
+    "how": "「夜に光る」→「夜光の」",
+    "example": {
+     "en": "Noctilucent clouds appear at high altitudes.",
+     "ja": "夜光雲は高い高度に現れる。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "lucent",
+    "meaning": "輝く",
+    "parts": [
+     {
+      "t": "luc-",
+      "g": "光"
+     },
+     {
+      "t": "-ent",
+      "g": "〜の"
+     }
+    ],
+    "how": "「光を放つ」→「輝く・澄んだ」",
+    "example": {
+     "en": "The lucent moon lit up the bay.",
+     "ja": "輝く月が湾を照らした。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "luminaire",
+    "meaning": "照明器具",
+    "parts": [
+     {
+      "t": "lum-",
+      "g": "光"
+     },
+     {
+      "t": "-inaire",
+      "g": "〜に関するもの"
+     }
+    ],
+    "how": "「光を発するもの」→「照明器具」",
+    "example": {
+     "en": "The architect chose minimalist luminaires for the lobby.",
+     "ja": "建築家はロビーにシンプルな照明器具を選んだ。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "relucent",
+    "meaning": "反射して光る",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "再び"
+     },
+     {
+      "t": "luc-",
+      "g": "光"
+     },
+     {
+      "t": "-ent",
+      "g": "〜の"
+     }
+    ],
+    "how": "「光を跳ね返す」→「反射して光る」",
+    "example": {
+     "en": "The calm lake was relucent in the morning sun.",
+     "ja": "穏やかな湖は朝日に反射して輝いていた。"
+    },
+    "note": "やや文語的",
+    "grades": [
+     "pre1"
+    ]
+   }
+  ]
+ }
+]

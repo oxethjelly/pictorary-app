@@ -1,0 +1,3241 @@
+あなたは英単語リストを作るアシスタントです。
+ピクトグラム単語帳アプリ「Pictorary」のために、英検
+2級の語根6つについて、各語根の単語リストを作ります。
+{
+"prefix": "viv",
+"video": [
+{
+"word": "vivid",
+"meaning": "鮮やかな",
+"parts": [{"t": "viv-", "g": "生きる"}, {"t": "-id", "g": "形容詞語尾"}],
+"how": "「生きる・生き生きとした」→「鮮やかな」",
+"example": {"en": "She has vivid memories of the trip.", "ja": "彼女はその旅行の鮮やかな
+記憶を持っている。"},
+"note": "",
+"grades": ["g2"],
+"videoGrades": ["g2"]
+},
+{
+"word": "vital",
+"meaning": "生命に不可欠な",
+"parts": [{"t": "vit-", "g": "生きる"}, {"t": "-al", "g": "形容詞語尾"}],
+"how": "「生きる」→「生命に不可欠な」",
+"example": {"en": "Water is vital for all living things.", "ja": "水はすべての生き物に
+不可欠だ。"},
+"note": "条件付き：CEFR B2 相当のため2級動画枠として条件付き採用",
+"grades": ["g2"],
+"videoGrades": ["g2"]
+},
+{
+"word": "revive",
+expand_more
+あなたは英単語リストを作るアシスタントです。
+ピクトグラム単語帳アプリ「Pictorary」のために、英検
+2級の語根6つについて、各語根の単語リストを作ります。
+{
+"prefix": "viv",
+"video": [
+{
+"word": "vivid",
+"meaning": "鮮やかな",
+"parts": [{"t": "viv-", "g": "生きる"}, {"t": "-id", "g": "形容詞語尾"}],
+"how": "「生きる・生き生きとした」→「鮮やかな」",
+"example": {"en": "She has vivid memories of the trip.", "ja": "彼女はその旅行の鮮やかな
+記憶を持っている。"},
+"note": "",
+"grades": ["g2"],
+"videoGrades": ["g2"]
+},
+{
+"word": "vital",
+"meaning": "生命に不可欠な",
+"parts": [{"t": "vit-", "g": "生きる"}, {"t": "-al", "g": "形容詞語尾"}],
+"how": "「生きる」→「生命に不可欠な」",
+"example": {"en": "Water is vital for all living things.", "ja": "水はすべての生き物に
+不可欠だ。"},
+"note": "条件付き：CEFR B2 相当のため2級動画枠として条件付き採用",
+"grades": ["g2"],
+"videoGrades": ["g2"]
+},
+{
+"word": "revive",
+expand_more
+
+"meaning": "生き返らせる",
+"parts": [{"t": "re-", "g": "再び"}, {"t": "viv-", "g": "生きる"}],
+"how": "「再び生きる」→「生き返らせる」",
+"example": {"en": "The rain revived the dry plants.", "ja": "雨が乾いた植物を
+生き返らせた。"},
+"note": "条件付き：survive は重複使用不可のため代替候補から採用（B2相当）",
+"grades": ["g2"],
+"videoGrades": ["g2"]
+}
+],
+"added": [
+{
+"word": "vitamin",
+"meaning": "ビタミン",
+"parts": [{"t": "vit-", "g": "生きる"}, {"t": "-amin", "g": "アミン（化学）"}],
+"how": "「生命に必要な成分」→「ビタミン」",
+"example": {"en": "Oranges are rich in vitamin C.", "ja": "オレンジはビタミンCが豊富だ。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "vividly",
+"meaning": "鮮やかに",
+"parts": [{"t": "viv-", "g": "生きる"}, {"t": "-id", "g": "形容詞語尾"}, {"t": "-ly", "g": "副詞語尾"}],
+"how": "「鮮やかに」→「鮮やかに」",
+"example": {"en": "I remember that day vividly.", "ja": "その日を鮮やかに覚えている。"},
+"note": "抽象度が高く、単体では絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "vivacious",
+"meaning": "快活な",
+"parts": [{"t": "viv-", "g": "生きる"}, {"t": "-acious", "g": "〜に富んだ"}],
+"how": "「生命力に満ちた」→「快活な」",
+"example": {"en": "She has a vivacious personality.", "ja": "彼女は快活な性格だ。"},
+"note": "",
+"grades": ["g2"]
+"meaning": "生き返らせる",
+"parts": [{"t": "re-", "g": "再び"}, {"t": "viv-", "g": "生きる"}],
+"how": "「再び生きる」→「生き返らせる」",
+"example": {"en": "The rain revived the dry plants.", "ja": "雨が乾いた植物を
+生き返らせた。"},
+"note": "条件付き：survive は重複使用不可のため代替候補から採用（B2相当）",
+"grades": ["g2"],
+"videoGrades": ["g2"]
+}
+],
+"added": [
+{
+"word": "vitamin",
+"meaning": "ビタミン",
+"parts": [{"t": "vit-", "g": "生きる"}, {"t": "-amin", "g": "アミン（化学）"}],
+"how": "「生命に必要な成分」→「ビタミン」",
+"example": {"en": "Oranges are rich in vitamin C.", "ja": "オレンジはビタミンCが豊富だ。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "vividly",
+"meaning": "鮮やかに",
+"parts": [{"t": "viv-", "g": "生きる"}, {"t": "-id", "g": "形容詞語尾"}, {"t": "-ly", "g": "副詞語尾"}],
+"how": "「鮮やかに」→「鮮やかに」",
+"example": {"en": "I remember that day vividly.", "ja": "その日を鮮やかに覚えている。"},
+"note": "抽象度が高く、単体では絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "vivacious",
+"meaning": "快活な",
+"parts": [{"t": "viv-", "g": "生きる"}, {"t": "-acious", "g": "〜に富んだ"}],
+"how": "「生命力に満ちた」→「快活な」",
+"example": {"en": "She has a vivacious personality.", "ja": "彼女は快活な性格だ。"},
+"note": "",
+"grades": ["g2"]
+
+},
+{
+"word": "survival",
+"meaning": "生存",
+"parts": [{"t": "sur-", "g": "超えて"}, {"t": "viv-", "g": "生きる"}, {"t": "-al", "g": "名詞語尾"}],
+"how": "「生き残ること」→「生存」",
+"example": {"en": "Water is essential for survival.", "ja": "水は生存に不可欠だ。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "survivor",
+"meaning": "生存者",
+"parts": [{"t": "sur-", "g": "超えて"}, {"t": "viv-", "g": "生きる"}, {"t": "-or", "g": "人"}],
+"how": "「生き残った人」→「生存者」",
+"example": {"en": "He was the only survivor of the crash.", "ja": "彼はその墜落事故の唯一の
+生存者だった。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "revival",
+"meaning": "復活",
+"parts": [{"t": "re-", "g": "再び"}, {"t": "viv-", "g": "生きる"}, {"t": "-al", "g": "名詞語尾"}],
+"how": "「再び生きること」→「復活」",
+"example": {"en": "There is a revival of interest in vinyl records.", "ja": "レコードへの関心が
+復活している。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "vitality",
+"meaning": "活力",
+"parts": [{"t": "vit-", "g": "生きる"}, {"t": "-ality", "g": "状態"}],
+"how": "「生きている状態」→「活力」",
+"example": {"en": "The children are full of vitality.", "ja": "子どもたちは活力に満ちている。"},
+"note": "",
+},
+{
+"word": "survival",
+"meaning": "生存",
+"parts": [{"t": "sur-", "g": "超えて"}, {"t": "viv-", "g": "生きる"}, {"t": "-al", "g": "名詞語尾"}],
+"how": "「生き残ること」→「生存」",
+"example": {"en": "Water is essential for survival.", "ja": "水は生存に不可欠だ。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "survivor",
+"meaning": "生存者",
+"parts": [{"t": "sur-", "g": "超えて"}, {"t": "viv-", "g": "生きる"}, {"t": "-or", "g": "人"}],
+"how": "「生き残った人」→「生存者」",
+"example": {"en": "He was the only survivor of the crash.", "ja": "彼はその墜落事故の唯一の
+生存者だった。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "revival",
+"meaning": "復活",
+"parts": [{"t": "re-", "g": "再び"}, {"t": "viv-", "g": "生きる"}, {"t": "-al", "g": "名詞語尾"}],
+"how": "「再び生きること」→「復活」",
+"example": {"en": "There is a revival of interest in vinyl records.", "ja": "レコードへの関心が
+復活している。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "vitality",
+"meaning": "活力",
+"parts": [{"t": "vit-", "g": "生きる"}, {"t": "-ality", "g": "状態"}],
+"how": "「生きている状態」→「活力」",
+"example": {"en": "The children are full of vitality.", "ja": "子どもたちは活力に満ちている。"},
+"note": "",
+
+"grades": ["g2"]
+},
+{
+"word": "vitalize",
+"meaning": "活気づける",
+"parts": [{"t": "vit-", "g": "生きる"}, {"t": "-al", "g": "形容詞語尾"}, {"t": "-ize", "g": "動詞化"}],
+"how": "「生命を与える」→「活気づける」",
+"example": {"en": "New parks can vitalize a neighborhood.", "ja": "新しい公園は地域を
+活気づけられる。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "convivial",
+"meaning": "陽気な",
+"parts": [{"t": "con-", "g": "共に"}, {"t": "viv-", "g": "生きる"}, {"t": "-ial", "g": "形容詞語尾"}],
+"how": "「共に生き生きと過ごす」→「陽気な」",
+"example": {"en": "They enjoyed a convivial dinner.", "ja": "彼らは陽気な夕食を楽しんだ。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "vividness",
+"meaning": "鮮明さ",
+"parts": [{"t": "viv-", "g": "生きる"}, {"t": "-id", "g": "形容詞語尾"}, {"t": "-ness", "g": "性質"}],
+"how": "「鮮やかなこと」→「鮮明さ」",
+"example": {"en": "I was struck by the vividness of the colors.", "ja": "色の鮮明さに
+驚いた。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "vivarium",
+"meaning": "飼育箱",
+"parts": [{"t": "viv-", "g": "生きる"}, {"t": "-arium", "g": "場所"}],
+"how": "「生き物を飼う場所」→「飼育箱」",
+"example": {"en": "We keep frogs in a glass vivarium.", "ja": "私たちはガラスの飼育箱で
+"grades": ["g2"]
+},
+{
+"word": "vitalize",
+"meaning": "活気づける",
+"parts": [{"t": "vit-", "g": "生きる"}, {"t": "-al", "g": "形容詞語尾"}, {"t": "-ize", "g": "動詞化"}],
+"how": "「生命を与える」→「活気づける」",
+"example": {"en": "New parks can vitalize a neighborhood.", "ja": "新しい公園は地域を
+活気づけられる。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "convivial",
+"meaning": "陽気な",
+"parts": [{"t": "con-", "g": "共に"}, {"t": "viv-", "g": "生きる"}, {"t": "-ial", "g": "形容詞語尾"}],
+"how": "「共に生き生きと過ごす」→「陽気な」",
+"example": {"en": "They enjoyed a convivial dinner.", "ja": "彼らは陽気な夕食を楽しんだ。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "vividness",
+"meaning": "鮮明さ",
+"parts": [{"t": "viv-", "g": "生きる"}, {"t": "-id", "g": "形容詞語尾"}, {"t": "-ness", "g": "性質"}],
+"how": "「鮮やかなこと」→「鮮明さ」",
+"example": {"en": "I was struck by the vividness of the colors.", "ja": "色の鮮明さに
+驚いた。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "vivarium",
+"meaning": "飼育箱",
+"parts": [{"t": "viv-", "g": "生きる"}, {"t": "-arium", "g": "場所"}],
+"how": "「生き物を飼う場所」→「飼育箱」",
+"example": {"en": "We keep frogs in a glass vivarium.", "ja": "私たちはガラスの飼育箱で
+
+カエルを飼っている。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "revitalize",
+"meaning": "再活性化する",
+"parts": [{"t": "re-", "g": "再び"}, {"t": "vit-", "g": "生きる"}, {"t": "-alize", "g": "動詞化"}],
+"how": "「再び生命を与える」→「再活性化する」",
+"example": {"en": "The city plans to revitalize the old port.", "ja": "市は古い港を再活性化する
+計画だ。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "vitalism",
+"meaning": "生気論",
+"parts": [{"t": "vit-", "g": "生きる"}, {"t": "-alism", "g": "主義"}],
+"how": "「生命力中心の考え」→「生気論」",
+"example": {"en": "Vitalism is mostly of historical interest today.", "ja": "生気論は今日では
+主に歴史的関心事だ。"},
+"note": "専門的・抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "vivisection",
+"meaning": "生体解剖",
+"parts": [{"t": "viv-", "g": "生きる"}, {"t": "sect-", "g": "切る"}, {"t": "-ion", "g": "行為"}],
+"how": "「生きているものを切ること」→「生体解剖」",
+"example": {"en": "Debates over vivisection have a long history.", "ja": "生体解剖をめぐる
+議論には長い歴史がある。"},
+"note": "刺激が強くピクトグラムには不向き",
+"grades": ["g2"]
+},
+{
+"word": "vita",
+"meaning": "履歴書",
+カエルを飼っている。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "revitalize",
+"meaning": "再活性化する",
+"parts": [{"t": "re-", "g": "再び"}, {"t": "vit-", "g": "生きる"}, {"t": "-alize", "g": "動詞化"}],
+"how": "「再び生命を与える」→「再活性化する」",
+"example": {"en": "The city plans to revitalize the old port.", "ja": "市は古い港を再活性化する
+計画だ。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "vitalism",
+"meaning": "生気論",
+"parts": [{"t": "vit-", "g": "生きる"}, {"t": "-alism", "g": "主義"}],
+"how": "「生命力中心の考え」→「生気論」",
+"example": {"en": "Vitalism is mostly of historical interest today.", "ja": "生気論は今日では
+主に歴史的関心事だ。"},
+"note": "専門的・抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "vivisection",
+"meaning": "生体解剖",
+"parts": [{"t": "viv-", "g": "生きる"}, {"t": "sect-", "g": "切る"}, {"t": "-ion", "g": "行為"}],
+"how": "「生きているものを切ること」→「生体解剖」",
+"example": {"en": "Debates over vivisection have a long history.", "ja": "生体解剖をめぐる
+議論には長い歴史がある。"},
+"note": "刺激が強くピクトグラムには不向き",
+"grades": ["g2"]
+},
+{
+"word": "vita",
+"meaning": "履歴書",
+
+"parts": [{"t": "vit-", "g": "生きる"}],
+"how": "「生涯の記録」→「履歴書」",
+"example": {"en": "Please attach your curriculum vitae.", "ja": "履歴書を
+添付してください。"},
+"note": "ラテン語由来表現の一部で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "revivify",
+"meaning": "生き返らせる",
+"parts": [{"t": "re-", "g": "再び"}, {"t": "viv-", "g": "生きる"}, {"t": "-ify", "g": "動詞化"}],
+"how": "「再び生かす」→「生き返らせる」",
+"example": {"en": "A short nap revivified her.", "ja": "短い昼寝が彼女を生き返らせた。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "viviparous",
+"meaning": "胎生の",
+"parts": [{"t": "viv-", "g": "生きる"}, {"t": "par-", "g": "産む"}, {"t": "-ous", "g": "形容詞語尾"}],
+"how": "「生きた子を産む」→「胎生の」",
+"example": {"en": "Most mammals are viviparous.", "ja": "ほとんどの哺乳類は胎生だ。"},
+"note": "専門用語寄り",
+"grades": ["g2"]
+},
+{
+"word": "vitally",
+"meaning": "極めて",
+"parts": [{"t": "vit-", "g": "生きる"}, {"t": "-al", "g": "形容詞語尾"}, {"t": "-ly", "g": "副詞語尾"}],
+"how": "「生命に関わるほど」→「極めて」",
+"example": {"en": "Timing is vitally important.", "ja": "タイミングは極めて重要だ。"},
+"note": "副詞のため絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "survivable",
+"meaning": "生存可能な",
+"parts": [{"t": "vit-", "g": "生きる"}],
+"how": "「生涯の記録」→「履歴書」",
+"example": {"en": "Please attach your curriculum vitae.", "ja": "履歴書を
+添付してください。"},
+"note": "ラテン語由来表現の一部で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "revivify",
+"meaning": "生き返らせる",
+"parts": [{"t": "re-", "g": "再び"}, {"t": "viv-", "g": "生きる"}, {"t": "-ify", "g": "動詞化"}],
+"how": "「再び生かす」→「生き返らせる」",
+"example": {"en": "A short nap revivified her.", "ja": "短い昼寝が彼女を生き返らせた。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "viviparous",
+"meaning": "胎生の",
+"parts": [{"t": "viv-", "g": "生きる"}, {"t": "par-", "g": "産む"}, {"t": "-ous", "g": "形容詞語尾"}],
+"how": "「生きた子を産む」→「胎生の」",
+"example": {"en": "Most mammals are viviparous.", "ja": "ほとんどの哺乳類は胎生だ。"},
+"note": "専門用語寄り",
+"grades": ["g2"]
+},
+{
+"word": "vitally",
+"meaning": "極めて",
+"parts": [{"t": "vit-", "g": "生きる"}, {"t": "-al", "g": "形容詞語尾"}, {"t": "-ly", "g": "副詞語尾"}],
+"how": "「生命に関わるほど」→「極めて」",
+"example": {"en": "Timing is vitally important.", "ja": "タイミングは極めて重要だ。"},
+"note": "副詞のため絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "survivable",
+"meaning": "生存可能な",
+
+"parts": [{"t": "sur-", "g": "超えて"}, {"t": "viv-", "g": "生きる"}, {"t": "-able", "g": "可能"}],
+"how": "「生き残れる」→「生存可能な」",
+"example": {"en": "The injury was severe but survivable.", "ja": "そのけがは重かったが
+生存可能だった。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "devisualize",
+"meaning": "分からない",
+"parts": [{"t": "viv-", "g": "生きる"}],
+"how": null,
+"example": {"en": "N/A", "ja": "該当なし"},
+"note": "分解・語根対応が不確かなため参考除外相当",
+"grades": ["g2"]
+}
+]
+}
+{
+"prefix": "scrib",
+"video": [
+{
+"word": "inscription",
+"meaning": "碑文",
+"parts": [{"t": "in-", "g": "中に"}, {"t": "script-", "g": "書く"}, {"t": "-ion", "g": "名詞語尾"}],
+"how": "「刻み込むこと」→「碑文」",
+"example": {"en": "We read the inscription on the stone.", "ja": "私たちは石に刻まれた碑文を
+読んだ。"},
+"note": "",
+"grades": ["g2"],
+"videoGrades": ["g2"]
+},
+{
+"word": "prescription",
+"meaning": "処方箋",
+"parts": [{"t": "pre-", "g": "前に"}, {"t": "script-", "g": "書く"}, {"t": "-ion", "g": "名詞語尾"}],
+"how": "「あらかじめ書くこと」→「処方箋」",
+"parts": [{"t": "sur-", "g": "超えて"}, {"t": "viv-", "g": "生きる"}, {"t": "-able", "g": "可能"}],
+"how": "「生き残れる」→「生存可能な」",
+"example": {"en": "The injury was severe but survivable.", "ja": "そのけがは重かったが
+生存可能だった。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "devisualize",
+"meaning": "分からない",
+"parts": [{"t": "viv-", "g": "生きる"}],
+"how": null,
+"example": {"en": "N/A", "ja": "該当なし"},
+"note": "分解・語根対応が不確かなため参考除外相当",
+"grades": ["g2"]
+}
+]
+}
+{
+"prefix": "scrib",
+"video": [
+{
+"word": "inscription",
+"meaning": "碑文",
+"parts": [{"t": "in-", "g": "中に"}, {"t": "script-", "g": "書く"}, {"t": "-ion", "g": "名詞語尾"}],
+"how": "「刻み込むこと」→「碑文」",
+"example": {"en": "We read the inscription on the stone.", "ja": "私たちは石に刻まれた碑文を
+読んだ。"},
+"note": "",
+"grades": ["g2"],
+"videoGrades": ["g2"]
+},
+{
+"word": "prescription",
+"meaning": "処方箋",
+"parts": [{"t": "pre-", "g": "前に"}, {"t": "script-", "g": "書く"}, {"t": "-ion", "g": "名詞語尾"}],
+"how": "「あらかじめ書くこと」→「処方箋」",
+
+"example": {"en": "Take the prescription to the pharmacy.", "ja": "処方箋を薬局に持って
+行ってください。"},
+"note": "代替候補から採用",
+"grades": ["g2"],
+"videoGrades": ["g2"]
+},
+{
+"word": "transcript",
+"meaning": "写し",
+"parts": [{"t": "trans-", "g": "越えて"}, {"t": "script-", "g": "書く"}],
+"how": "「書き写したもの」→「写し」",
+"example": {"en": "She requested an official transcript.", "ja": "彼女は公式の成績証明書を
+請求した。"},
+"note": "条件付き：代替候補から採用（B2相当）",
+"grades": ["g2"],
+"videoGrades": ["g2"]
+}
+],
+"added": [
+{
+"word": "describe",
+"meaning": "描写する",
+"parts": [{"t": "de-", "g": "下に"}, {"t": "scrib-", "g": "書く"}],
+"how": "「書き下ろす」→「描写する」",
+"example": {"en": "Can you describe the man?", "ja": "その男の人を描写できますか。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "script",
+"meaning": "台本",
+"parts": [{"t": "script-", "g": "書く"}],
+"how": "「書かれたもの」→「台本」",
+"example": {"en": "The actors read the script.", "ja": "俳優たちは台本を読んだ。"},
+"note": "",
+"grades": ["g2"]
+},
+"example": {"en": "Take the prescription to the pharmacy.", "ja": "処方箋を薬局に持って
+行ってください。"},
+"note": "代替候補から採用",
+"grades": ["g2"],
+"videoGrades": ["g2"]
+},
+{
+"word": "transcript",
+"meaning": "写し",
+"parts": [{"t": "trans-", "g": "越えて"}, {"t": "script-", "g": "書く"}],
+"how": "「書き写したもの」→「写し」",
+"example": {"en": "She requested an official transcript.", "ja": "彼女は公式の成績証明書を
+請求した。"},
+"note": "条件付き：代替候補から採用（B2相当）",
+"grades": ["g2"],
+"videoGrades": ["g2"]
+}
+],
+"added": [
+{
+"word": "describe",
+"meaning": "描写する",
+"parts": [{"t": "de-", "g": "下に"}, {"t": "scrib-", "g": "書く"}],
+"how": "「書き下ろす」→「描写する」",
+"example": {"en": "Can you describe the man?", "ja": "その男の人を描写できますか。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "script",
+"meaning": "台本",
+"parts": [{"t": "script-", "g": "書く"}],
+"how": "「書かれたもの」→「台本」",
+"example": {"en": "The actors read the script.", "ja": "俳優たちは台本を読んだ。"},
+"note": "",
+"grades": ["g2"]
+},
+
+{
+"word": "subscribe",
+"meaning": "定期購読する",
+"parts": [{"t": "sub-", "g": "下に"}, {"t": "scrib-", "g": "書く"}],
+"how": "「下に署名する」→「定期購読する」",
+"example": {"en": "I subscribe to a science magazine.", "ja": "私は科学雑誌を
+定期購読している。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "subscription",
+"meaning": "定期購読",
+"parts": [{"t": "sub-", "g": "下に"}, {"t": "script-", "g": "書く"}, {"t": "-ion", "g": "名詞語尾"}],
+"how": "「署名して申し込むこと」→「定期購読」",
+"example": {"en": "My magazine subscription ends next month.", "ja": "雑誌の定期購読は
+来月切れる。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "prescribe",
+"meaning": "処方する",
+"parts": [{"t": "pre-", "g": "前に"}, {"t": "scrib-", "g": "書く"}],
+"how": "「あらかじめ書き示す」→「処方する」",
+"example": {"en": "The doctor prescribed some medicine.", "ja": "医師は薬を処方した。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "manuscript",
+"meaning": "手稿",
+"parts": [{"t": "manu-", "g": "手"}, {"t": "script-", "g": "書く"}],
+"how": "「手で書いたもの」→「手稿」",
+"example": {"en": "The museum holds an old manuscript.", "ja": "その博物館は古い手稿を
+所蔵している。"},
+"note": "",
+{
+"word": "subscribe",
+"meaning": "定期購読する",
+"parts": [{"t": "sub-", "g": "下に"}, {"t": "scrib-", "g": "書く"}],
+"how": "「下に署名する」→「定期購読する」",
+"example": {"en": "I subscribe to a science magazine.", "ja": "私は科学雑誌を
+定期購読している。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "subscription",
+"meaning": "定期購読",
+"parts": [{"t": "sub-", "g": "下に"}, {"t": "script-", "g": "書く"}, {"t": "-ion", "g": "名詞語尾"}],
+"how": "「署名して申し込むこと」→「定期購読」",
+"example": {"en": "My magazine subscription ends next month.", "ja": "雑誌の定期購読は
+来月切れる。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "prescribe",
+"meaning": "処方する",
+"parts": [{"t": "pre-", "g": "前に"}, {"t": "scrib-", "g": "書く"}],
+"how": "「あらかじめ書き示す」→「処方する」",
+"example": {"en": "The doctor prescribed some medicine.", "ja": "医師は薬を処方した。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "manuscript",
+"meaning": "手稿",
+"parts": [{"t": "manu-", "g": "手"}, {"t": "script-", "g": "書く"}],
+"how": "「手で書いたもの」→「手稿」",
+"example": {"en": "The museum holds an old manuscript.", "ja": "その博物館は古い手稿を
+所蔵している。"},
+"note": "",
+
+"grades": ["g2"]
+},
+{
+"word": "postscript",
+"meaning": "追伸",
+"parts": [{"t": "post-", "g": "後に"}, {"t": "script-", "g": "書く"}],
+"how": "「後に書かれたもの」→「追伸」",
+"example": {"en": "She added a postscript to the letter.", "ja": "彼女は手紙に追伸を
+書き足した。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "scribble",
+"meaning": "走り書きする",
+"parts": [{"t": "scrib-", "g": "書く"}, {"t": "-le", "g": "反復"}],
+"how": "「何度も書く」→「走り書きする」",
+"example": {"en": "The child scribbled on the notepad.", "ja": "子どもはメモ帳に走り書きを
+した。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "scribe",
+"meaning": "書記",
+"parts": [{"t": "scrib-", "g": "書く"}],
+"how": "「書く人」→「書記」",
+"example": {"en": "Ancient scribes copied books by hand.", "ja": "古代の書記は手作業で本を
+書き写した。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "inscribe",
+"meaning": "刻む",
+"parts": [{"t": "in-", "g": "中に"}, {"t": "scrib-", "g": "書く"}],
+"how": "「中に書き込む」→「刻む」",
+"grades": ["g2"]
+},
+{
+"word": "postscript",
+"meaning": "追伸",
+"parts": [{"t": "post-", "g": "後に"}, {"t": "script-", "g": "書く"}],
+"how": "「後に書かれたもの」→「追伸」",
+"example": {"en": "She added a postscript to the letter.", "ja": "彼女は手紙に追伸を
+書き足した。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "scribble",
+"meaning": "走り書きする",
+"parts": [{"t": "scrib-", "g": "書く"}, {"t": "-le", "g": "反復"}],
+"how": "「何度も書く」→「走り書きする」",
+"example": {"en": "The child scribbled on the notepad.", "ja": "子どもはメモ帳に走り書きを
+した。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "scribe",
+"meaning": "書記",
+"parts": [{"t": "scrib-", "g": "書く"}],
+"how": "「書く人」→「書記」",
+"example": {"en": "Ancient scribes copied books by hand.", "ja": "古代の書記は手作業で本を
+書き写した。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "inscribe",
+"meaning": "刻む",
+"parts": [{"t": "in-", "g": "中に"}, {"t": "scrib-", "g": "書く"}],
+"how": "「中に書き込む」→「刻む」",
+
+"example": {"en": "His name was inscribed on the cup.", "ja": "杯に彼の名前が
+刻まれていた。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "description",
+"meaning": "描写",
+"parts": [{"t": "de-", "g": "下に"}, {"t": "script-", "g": "書く"}, {"t": "-ion", "g": "名詞語尾"}],
+"how": "「書き表すこと」→「描写」",
+"example": {"en": "Give a brief description of the scene.", "ja": "その場面の簡単な描写を
+してください。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "transcribe",
+"meaning": "書き写す",
+"parts": [{"t": "trans-", "g": "越えて"}, {"t": "scrib-", "g": "書く"}],
+"how": "「移して書く」→「書き写す」",
+"example": {"en": "She transcribed the recorded interview.", "ja": "彼女は録音された
+インタビューを書き写した。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "conscript",
+"meaning": "徴兵する",
+"parts": [{"t": "con-", "g": "共に"}, {"t": "script-", "g": "書く"}],
+"how": "「名簿に書き連ねる」→「徴兵する」",
+"example": {"en": "Young men were conscripted into the army.", "ja": "若い男性たちが軍に
+徴兵された。"},
+"note": "制度・歴史的文脈で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "proscribe",
+"example": {"en": "His name was inscribed on the cup.", "ja": "杯に彼の名前が
+刻まれていた。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "description",
+"meaning": "描写",
+"parts": [{"t": "de-", "g": "下に"}, {"t": "script-", "g": "書く"}, {"t": "-ion", "g": "名詞語尾"}],
+"how": "「書き表すこと」→「描写」",
+"example": {"en": "Give a brief description of the scene.", "ja": "その場面の簡単な描写を
+してください。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "transcribe",
+"meaning": "書き写す",
+"parts": [{"t": "trans-", "g": "越えて"}, {"t": "scrib-", "g": "書く"}],
+"how": "「移して書く」→「書き写す」",
+"example": {"en": "She transcribed the recorded interview.", "ja": "彼女は録音された
+インタビューを書き写した。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "conscript",
+"meaning": "徴兵する",
+"parts": [{"t": "con-", "g": "共に"}, {"t": "script-", "g": "書く"}],
+"how": "「名簿に書き連ねる」→「徴兵する」",
+"example": {"en": "Young men were conscripted into the army.", "ja": "若い男性たちが軍に
+徴兵された。"},
+"note": "制度・歴史的文脈で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "proscribe",
+
+"meaning": "禁止する",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "scrib-", "g": "書く"}],
+"how": "「公に書き出す」→「禁止する」",
+"example": {"en": "The law proscribes such acts.", "ja": "その法律はそのような行為を
+禁止している。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "superscribe",
+"meaning": "表書きする",
+"parts": [{"t": "super-", "g": "上に"}, {"t": "scrib-", "g": "書く"}],
+"how": "「上に書く」→「表書きする」",
+"example": {"en": "Superscribe the envelope clearly.", "ja": "封筒にわかりやすく表書きを
+しなさい。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "circumscribe",
+"meaning": "制限する",
+"parts": [{"t": "circum-", "g": "周りに"}, {"t": "scrib-", "g": "書く"}],
+"how": "「周りに線を引く」→「制限する」",
+"example": {"en": "Their freedom was circumscribed by rules.", "ja": "彼らの自由は規則に
+よって制限されていた。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "scripture",
+"meaning": "聖典",
+"parts": [{"t": "script-", "g": "書く"}, {"t": "-ure", "g": "名詞語尾"}],
+"how": "「書かれたもの」→「聖典」",
+"example": {"en": "They studied ancient scripture.", "ja": "彼らは古代の聖典を学んだ。"},
+"note": "",
+"grades": ["g2"]
+},
+"meaning": "禁止する",
+"parts": [{"t": "pro-", "g": "前に"}, {"t": "scrib-", "g": "書く"}],
+"how": "「公に書き出す」→「禁止する」",
+"example": {"en": "The law proscribes such acts.", "ja": "その法律はそのような行為を
+禁止している。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "superscribe",
+"meaning": "表書きする",
+"parts": [{"t": "super-", "g": "上に"}, {"t": "scrib-", "g": "書く"}],
+"how": "「上に書く」→「表書きする」",
+"example": {"en": "Superscribe the envelope clearly.", "ja": "封筒にわかりやすく表書きを
+しなさい。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "circumscribe",
+"meaning": "制限する",
+"parts": [{"t": "circum-", "g": "周りに"}, {"t": "scrib-", "g": "書く"}],
+"how": "「周りに線を引く」→「制限する」",
+"example": {"en": "Their freedom was circumscribed by rules.", "ja": "彼らの自由は規則に
+よって制限されていた。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "scripture",
+"meaning": "聖典",
+"parts": [{"t": "script-", "g": "書く"}, {"t": "-ure", "g": "名詞語尾"}],
+"how": "「書かれたもの」→「聖典」",
+"example": {"en": "They studied ancient scripture.", "ja": "彼らは古代の聖典を学んだ。"},
+"note": "",
+"grades": ["g2"]
+},
+
+{
+"word": "postscriptum",
+"meaning": "追伸",
+"parts": [{"t": "post-", "g": "後に"}, {"t": "script-", "g": "書く"}],
+"how": null,
+"example": {"en": "See the postscriptum at the end.", "ja": "末尾の追伸を
+参照してください。"},
+"note": "ラテン語形のため一般語彙としては扱い注意",
+"grades": ["g2"]
+},
+{
+"word": "descriptive",
+"meaning": "描写的な",
+"parts": [{"t": "de-", "g": "下に"}, {"t": "script-", "g": "書く"}, {"t": "-ive", "g": "形容詞語尾"}],
+"how": "「描写する性質の」→「描写的な」",
+"example": {"en": "The novel has descriptive passages.", "ja": "その小説には描写的な一節が
+ある。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "subscriber",
+"meaning": "購読者",
+"parts": [{"t": "sub-", "g": "下に"}, {"t": "scrib-", "g": "書く"}, {"t": "-er", "g": "人"}],
+"how": "「定期購読する人」→「購読者」",
+"example": {"en": "The channel has a million subscribers.", "ja": "そのチャンネルには
+100万人の購読者がいる。"},
+"note": "",
+"grades": ["g2"]
+}
+]
+}
+確認表
+{
+"word": "postscriptum",
+"meaning": "追伸",
+"parts": [{"t": "post-", "g": "後に"}, {"t": "script-", "g": "書く"}],
+"how": null,
+"example": {"en": "See the postscriptum at the end.", "ja": "末尾の追伸を
+参照してください。"},
+"note": "ラテン語形のため一般語彙としては扱い注意",
+"grades": ["g2"]
+},
+{
+"word": "descriptive",
+"meaning": "描写的な",
+"parts": [{"t": "de-", "g": "下に"}, {"t": "script-", "g": "書く"}, {"t": "-ive", "g": "形容詞語尾"}],
+"how": "「描写する性質の」→「描写的な」",
+"example": {"en": "The novel has descriptive passages.", "ja": "その小説には描写的な一節が
+ある。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "subscriber",
+"meaning": "購読者",
+"parts": [{"t": "sub-", "g": "下に"}, {"t": "scrib-", "g": "書く"}, {"t": "-er", "g": "人"}],
+"how": "「定期購読する人」→「購読者」",
+"example": {"en": "The channel has a million subscribers.", "ja": "そのチャンネルには
+100万人の購読者がいる。"},
+"note": "",
+"grades": ["g2"]
+}
+]
+}
+確認表
+
+語根
+videoの3語
+候補からの置き換え
+追
+加
+語
+数
+絵にしにくい
+語
+分解が不確
+かな語
+viv
+vivid, vital
+（条件付
+survive→revive（sur-パック
+重複のため）
+20
+vividly,
+revival,
+devisualize
+（参考除外
+Pictoraryの英検2級語根リストとして、duc-とmit-の
+JSONと確認表を出力してください。
+{
+"prefix": "duc",
+"video": [
+{
+"word": "educate",
+"meaning": "教育する",
+"parts": [{"t": "e-", "g": "外へ"}, {"t": "duc-", "g": "導く"}, {"t": "-ate", "g": "動詞化"}],
+"how": "「外へ導き出す」→「教育する」",
+"example": {"en": "Schools educate children.", "ja": "学校は子どもたちを教育する。"},
+"note": "重複注意：-ate パックの追加語に収録あり",
+"grades": ["g2"],
+"videoGrades": ["g2"]
+},
+{
+"word": "conduct",
+"meaning": "行う",
+"parts": [{"t": "con-", "g": "共に"}, {"t": "duct-", "g": "導く"}],
+"how": "「まとめて導く」→「行う・指揮する」",
+"example": {"en": "They conducted a survey.", "ja": "彼らは調査を行った。"},
+"note": "produce は pro- パックの video 語のため代替候補から採用",
+"grades": ["g2"],
+語根
+videoの3語
+候補からの置き換え
+追
+加
+語
+数
+絵にしにくい
+語
+分解が不確
+かな語
+viv
+vivid, vital
+（条件付
+survive→revive（sur-パック
+重複のため）
+20
+vividly,
+revival,
+devisualize
+（参考除外
+Pictoraryの英検2級語根リストとして、duc-とmit-の
+JSONと確認表を出力してください。
+{
+"prefix": "duc",
+"video": [
+{
+"word": "educate",
+"meaning": "教育する",
+"parts": [{"t": "e-", "g": "外へ"}, {"t": "duc-", "g": "導く"}, {"t": "-ate", "g": "動詞化"}],
+"how": "「外へ導き出す」→「教育する」",
+"example": {"en": "Schools educate children.", "ja": "学校は子どもたちを教育する。"},
+"note": "重複注意：-ate パックの追加語に収録あり",
+"grades": ["g2"],
+"videoGrades": ["g2"]
+},
+{
+"word": "conduct",
+"meaning": "行う",
+"parts": [{"t": "con-", "g": "共に"}, {"t": "duct-", "g": "導く"}],
+"how": "「まとめて導く」→「行う・指揮する」",
+"example": {"en": "They conducted a survey.", "ja": "彼らは調査を行った。"},
+"note": "produce は pro- パックの video 語のため代替候補から採用",
+"grades": ["g2"],
+
+"videoGrades": ["g2"]
+},
+{
+"word": "reduce",
+"meaning": "減らす",
+"parts": [{"t": "re-", "g": "後ろへ"}, {"t": "duc-", "g": "導く"}],
+"how": "「後ろへ導く・戻す」→「減らす」",
+"example": {"en": "We must reduce plastic waste.", "ja": "私たちはプラスチックごみを
+減らさなければならない。"},
+"note": "introduce は intro- パックの video 語のため代替候補から採用",
+"grades": ["g2"],
+"videoGrades": ["g2"]
+}
+],
+"added": [
+{
+"word": "conductor",
+"meaning": "指揮者",
+"parts": [{"t": "con-", "g": "共に"}, {"t": "duct-", "g": "導く"}, {"t": "-or", "g": "人"}],
+"how": "「共に導く人」→「指揮者」",
+"example": {"en": "The conductor raised his baton.", "ja": "指揮者は指揮棒を上げた。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "education",
+"meaning": "教育",
+"parts": [{"t": "e-", "g": "外へ"}, {"t": "duc-", "g": "導く"}, {"t": "-ation", "g": "名詞語尾"}],
+"how": "「外へ導くこと」→「教育」",
+"example": {"en": "Education is important for everyone.", "ja": "教育はすべての人にとって
+重要だ。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "reduction",
+"meaning": "削減",
+"videoGrades": ["g2"]
+},
+{
+"word": "reduce",
+"meaning": "減らす",
+"parts": [{"t": "re-", "g": "後ろへ"}, {"t": "duc-", "g": "導く"}],
+"how": "「後ろへ導く・戻す」→「減らす」",
+"example": {"en": "We must reduce plastic waste.", "ja": "私たちはプラスチックごみを
+減らさなければならない。"},
+"note": "introduce は intro- パックの video 語のため代替候補から採用",
+"grades": ["g2"],
+"videoGrades": ["g2"]
+}
+],
+"added": [
+{
+"word": "conductor",
+"meaning": "指揮者",
+"parts": [{"t": "con-", "g": "共に"}, {"t": "duct-", "g": "導く"}, {"t": "-or", "g": "人"}],
+"how": "「共に導く人」→「指揮者」",
+"example": {"en": "The conductor raised his baton.", "ja": "指揮者は指揮棒を上げた。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "education",
+"meaning": "教育",
+"parts": [{"t": "e-", "g": "外へ"}, {"t": "duc-", "g": "導く"}, {"t": "-ation", "g": "名詞語尾"}],
+"how": "「外へ導くこと」→「教育」",
+"example": {"en": "Education is important for everyone.", "ja": "教育はすべての人にとって
+重要だ。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "reduction",
+"meaning": "削減",
+
+"parts": [{"t": "re-", "g": "後ろへ"}, {"t": "duct-", "g": "導く"}, {"t": "-ion", "g": "名詞語尾"}],
+"how": "「戻して少なくすること」→「削減」",
+"example": {"en": "There was a reduction in price.", "ja": "価格の引き下げがあった。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "product",
+"meaning": "製品",
+"parts": [{"t": "pro-", "g": "前へ"}, {"t": "duct-", "g": "導く"}],
+"how": "「前へ導き出されたもの」→「製品」",
+"example": {"en": "This is a popular product.", "ja": "これは人気のある製品だ。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "production",
+"meaning": "生産",
+"parts": [{"t": "pro-", "g": "前へ"}, {"t": "duct-", "g": "導く"}, {"t": "-ion", "g": "名詞語尾"}],
+"how": "「前へ導き出すこと」→「生産」",
+"example": {"en": "Car production increased this year.", "ja": "今年は自動車の生産が
+増えた。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "producer",
+"meaning": "生産者",
+"parts": [{"t": "pro-", "g": "前へ"}, {"t": "duc-", "g": "導く"}, {"t": "-er", "g": "人"}],
+"how": "「生み出す人」→「生産者」",
+"example": {"en": "He is a famous movie producer.", "ja": "彼は有名な
+映画プロデューサーだ。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "productive",
+"parts": [{"t": "re-", "g": "後ろへ"}, {"t": "duct-", "g": "導く"}, {"t": "-ion", "g": "名詞語尾"}],
+"how": "「戻して少なくすること」→「削減」",
+"example": {"en": "There was a reduction in price.", "ja": "価格の引き下げがあった。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "product",
+"meaning": "製品",
+"parts": [{"t": "pro-", "g": "前へ"}, {"t": "duct-", "g": "導く"}],
+"how": "「前へ導き出されたもの」→「製品」",
+"example": {"en": "This is a popular product.", "ja": "これは人気のある製品だ。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "production",
+"meaning": "生産",
+"parts": [{"t": "pro-", "g": "前へ"}, {"t": "duct-", "g": "導く"}, {"t": "-ion", "g": "名詞語尾"}],
+"how": "「前へ導き出すこと」→「生産」",
+"example": {"en": "Car production increased this year.", "ja": "今年は自動車の生産が
+増えた。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "producer",
+"meaning": "生産者",
+"parts": [{"t": "pro-", "g": "前へ"}, {"t": "duc-", "g": "導く"}, {"t": "-er", "g": "人"}],
+"how": "「生み出す人」→「生産者」",
+"example": {"en": "He is a famous movie producer.", "ja": "彼は有名な
+映画プロデューサーだ。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "productive",
+
+"meaning": "生産的な",
+"parts": [{"t": "pro-", "g": "前へ"}, {"t": "duct-", "g": "導く"}, {"t": "-ive", "g": "形容詞語尾"}],
+"how": "「多くを生み出す性質の」→「生産的な」",
+"example": {"en": "We had a productive meeting.", "ja": "私たちは生産的な会議をした。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "introduction",
+"meaning": "紹介",
+"parts": [{"t": "intro-", "g": "中へ"}, {"t": "duct-", "g": "導く"}, {"t": "-ion", "g": "名詞語尾"}],
+"how": "「中へ導き入れること」→「紹介」",
+"example": {"en": "Thank you for the warm introduction.", "ja": "温かい紹介をありがとう。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "educator",
+"meaning": "教育者",
+"parts": [{"t": "e-", "g": "外へ"}, {"t": "duc-", "g": "導く"}, {"t": "-ator", "g": "人"}],
+"how": "「導き出す人」→「教育者」",
+"example": {"en": "She is a respected educator.", "ja": "彼女は尊敬される教育者だ。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "induce",
+"meaning": "引き起こす",
+"parts": [{"t": "in-", "g": "中へ"}, {"t": "duc-", "g": "導く"}],
+"how": "「中へ導く」→「引き起こす」",
+"example": {"en": "The medicine may induce sleep.", "ja": "その薬は眠気を
+引き起こすかもしれない。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "deduce",
+"meaning": "生産的な",
+"parts": [{"t": "pro-", "g": "前へ"}, {"t": "duct-", "g": "導く"}, {"t": "-ive", "g": "形容詞語尾"}],
+"how": "「多くを生み出す性質の」→「生産的な」",
+"example": {"en": "We had a productive meeting.", "ja": "私たちは生産的な会議をした。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "introduction",
+"meaning": "紹介",
+"parts": [{"t": "intro-", "g": "中へ"}, {"t": "duct-", "g": "導く"}, {"t": "-ion", "g": "名詞語尾"}],
+"how": "「中へ導き入れること」→「紹介」",
+"example": {"en": "Thank you for the warm introduction.", "ja": "温かい紹介をありがとう。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "educator",
+"meaning": "教育者",
+"parts": [{"t": "e-", "g": "外へ"}, {"t": "duc-", "g": "導く"}, {"t": "-ator", "g": "人"}],
+"how": "「導き出す人」→「教育者」",
+"example": {"en": "She is a respected educator.", "ja": "彼女は尊敬される教育者だ。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "induce",
+"meaning": "引き起こす",
+"parts": [{"t": "in-", "g": "中へ"}, {"t": "duc-", "g": "導く"}],
+"how": "「中へ導く」→「引き起こす」",
+"example": {"en": "The medicine may induce sleep.", "ja": "その薬は眠気を
+引き起こすかもしれない。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "deduce",
+
+"meaning": "推論する",
+"parts": [{"t": "de-", "g": "下へ"}, {"t": "duc-", "g": "導く"}],
+"how": "「下に導き出す」→「推論する」",
+"example": {"en": "From the clues, we deduced the truth.", "ja": "手がかりから私たちは
+真実を推論した。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "deduct",
+"meaning": "差し引く",
+"parts": [{"t": "de-", "g": "下へ"}, {"t": "duct-", "g": "導く"}],
+"how": "「下へ取り去る」→「差し引く」",
+"example": {"en": "Taxes are deducted from your pay.", "ja": "税金は給与から
+差し引かれる。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "deduction",
+"meaning": "控除",
+"parts": [{"t": "de-", "g": "下へ"}, {"t": "duct-", "g": "導く"}, {"t": "-ion", "g": "名詞語尾"}],
+"how": "「差し引くこと」→「控除」",
+"example": {"en": "You can claim a tax deduction.", "ja": "税額控除を申請できる。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "seduce",
+"meaning": "誘惑する",
+"parts": [{"t": "se-", "g": "離れて"}, {"t": "duc-", "g": "導く"}],
+"how": "「脇道へ導く」→「誘惑する」",
+"example": {"en": "He was seduced by the offer.", "ja": "彼はその申し出に誘惑された。"},
+"note": "文脈によってはピクトグラムに不向き",
+"grades": ["g2"]
+},
+{
+"meaning": "推論する",
+"parts": [{"t": "de-", "g": "下へ"}, {"t": "duc-", "g": "導く"}],
+"how": "「下に導き出す」→「推論する」",
+"example": {"en": "From the clues, we deduced the truth.", "ja": "手がかりから私たちは
+真実を推論した。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "deduct",
+"meaning": "差し引く",
+"parts": [{"t": "de-", "g": "下へ"}, {"t": "duct-", "g": "導く"}],
+"how": "「下へ取り去る」→「差し引く」",
+"example": {"en": "Taxes are deducted from your pay.", "ja": "税金は給与から
+差し引かれる。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "deduction",
+"meaning": "控除",
+"parts": [{"t": "de-", "g": "下へ"}, {"t": "duct-", "g": "導く"}, {"t": "-ion", "g": "名詞語尾"}],
+"how": "「差し引くこと」→「控除」",
+"example": {"en": "You can claim a tax deduction.", "ja": "税額控除を申請できる。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "seduce",
+"meaning": "誘惑する",
+"parts": [{"t": "se-", "g": "離れて"}, {"t": "duc-", "g": "導く"}],
+"how": "「脇道へ導く」→「誘惑する」",
+"example": {"en": "He was seduced by the offer.", "ja": "彼はその申し出に誘惑された。"},
+"note": "文脈によってはピクトグラムに不向き",
+"grades": ["g2"]
+},
+{
+
+"word": "abduct",
+"meaning": "誘拐する",
+"parts": [{"t": "ab-", "g": "離れて"}, {"t": "duct-", "g": "導く"}],
+"how": "「無理やり引き離す」→「誘拐する」",
+"example": {"en": "The child was abducted near the park.", "ja": "その子どもは公園の近くで
+誘拐された。"},
+"note": "刺激が強くピクトグラムには不向き",
+"grades": ["g2"]
+},
+{
+"word": "aqueduct",
+"meaning": "水道橋",
+"parts": [{"t": "aqu-", "g": "水"}, {"t": "duct-", "g": "導く"}],
+"how": "「水を導くもの」→「水道橋」",
+"example": {"en": "Romans built massive stone aqueducts.", "ja": "ローマ人は巨大な
+石造りの水道橋を造った。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "viaduct",
+"meaning": "高架橋",
+"parts": [{"t": "via-", "g": "道"}, {"t": "duct-", "g": "導く"}],
+"how": "「道を導く橋」→「高架橋」",
+"example": {"en": "The train crossed a long viaduct.", "ja": "列車は長い高架橋を渡った。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "duct",
+"meaning": "管",
+"parts": [{"t": "duct-", "g": "導く"}],
+"how": "「空気や液体を導く通り道」→「管」",
+"example": {"en": "Clean the air duct regularly.", "ja": "換気ダクトを定期的に
+掃除してください。"},
+"note": "",
+"grades": ["g2"]
+"word": "abduct",
+"meaning": "誘拐する",
+"parts": [{"t": "ab-", "g": "離れて"}, {"t": "duct-", "g": "導く"}],
+"how": "「無理やり引き離す」→「誘拐する」",
+"example": {"en": "The child was abducted near the park.", "ja": "その子どもは公園の近くで
+誘拐された。"},
+"note": "刺激が強くピクトグラムには不向き",
+"grades": ["g2"]
+},
+{
+"word": "aqueduct",
+"meaning": "水道橋",
+"parts": [{"t": "aqu-", "g": "水"}, {"t": "duct-", "g": "導く"}],
+"how": "「水を導くもの」→「水道橋」",
+"example": {"en": "Romans built massive stone aqueducts.", "ja": "ローマ人は巨大な
+石造りの水道橋を造った。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "viaduct",
+"meaning": "高架橋",
+"parts": [{"t": "via-", "g": "道"}, {"t": "duct-", "g": "導く"}],
+"how": "「道を導く橋」→「高架橋」",
+"example": {"en": "The train crossed a long viaduct.", "ja": "列車は長い高架橋を渡った。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "duct",
+"meaning": "管",
+"parts": [{"t": "duct-", "g": "導く"}],
+"how": "「空気や液体を導く通り道」→「管」",
+"example": {"en": "Clean the air duct regularly.", "ja": "換気ダクトを定期的に
+掃除してください。"},
+"note": "",
+"grades": ["g2"]
+
+},
+{
+"word": "duke",
+"meaning": "公爵",
+"parts": [{"t": "duc-", "g": "導く"}],
+"how": "「人々を率いる指導者」→「公爵」",
+"example": {"en": "The duke lived in a grand castle.", "ja": "公爵は壮大な城に住んでいた。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "induct",
+"meaning": "就任させる",
+"parts": [{"t": "in-", "g": "中へ"}, {"t": "duct-", "g": "導く"}],
+"how": "「中へ導き入れる」→「就任させる」",
+"example": {"en": "He was inducted into the Hall of Fame.", "ja": "彼は殿堂入りした。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+}
+]
+}
+{
+"prefix": "mit",
+"video": [
+{
+"word": "mission",
+"meaning": "任務",
+"parts": [{"t": "miss-", "g": "送る"}, {"t": "-ion", "g": "名詞語尾"}],
+"how": "「送り出されて果たすこと」→「任務」",
+"example": {"en": "The team completed its mission.", "ja": "チームは任務を完了した。"},
+"note": "",
+"grades": ["g2"],
+"videoGrades": ["g2"]
+},
+{
+"word": "transmit",
+"meaning": "送る",
+},
+{
+"word": "duke",
+"meaning": "公爵",
+"parts": [{"t": "duc-", "g": "導く"}],
+"how": "「人々を率いる指導者」→「公爵」",
+"example": {"en": "The duke lived in a grand castle.", "ja": "公爵は壮大な城に住んでいた。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "induct",
+"meaning": "就任させる",
+"parts": [{"t": "in-", "g": "中へ"}, {"t": "duct-", "g": "導く"}],
+"how": "「中へ導き入れる」→「就任させる」",
+"example": {"en": "He was inducted into the Hall of Fame.", "ja": "彼は殿堂入りした。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+}
+]
+}
+{
+"prefix": "mit",
+"video": [
+{
+"word": "mission",
+"meaning": "任務",
+"parts": [{"t": "miss-", "g": "送る"}, {"t": "-ion", "g": "名詞語尾"}],
+"how": "「送り出されて果たすこと」→「任務」",
+"example": {"en": "The team completed its mission.", "ja": "チームは任務を完了した。"},
+"note": "",
+"grades": ["g2"],
+"videoGrades": ["g2"]
+},
+{
+"word": "transmit",
+"meaning": "送る",
+
+"parts": [{"t": "trans-", "g": "越えて"}, {"t": "mit-", "g": "送る"}],
+"how": "「越えて送る」→「送信・伝達する」",
+"example": {"en": "The satellite transmits data to Earth.", "ja": "衛星は地球にデータを
+送信する。"},
+"note": "条件付き：CEFR B2 相当。重複注意：trans- パック（準2級）の追加語に収録
+あり",
+"grades": ["g2"],
+"videoGrades": ["g2"]
+},
+{
+"word": "permit",
+"meaning": "許可する",
+"parts": [{"t": "per-", "g": "通して"}, {"t": "mit-", "g": "送る"}],
+"how": "「通して送り出す」→「許可する」",
+"example": {"en": "Smoking is not permitted here.", "ja": "ここは喫煙が
+許可されていない。"},
+"note": "重複注意：per- パック（準2級プラス）の追加語に収録あり",
+"grades": ["g2"],
+"videoGrades": ["g2"]
+}
+],
+"added": [
+{
+"word": "admit",
+"meaning": "認める",
+"parts": [{"t": "ad-", "g": "へ"}, {"t": "mit-", "g": "送る"}],
+"how": "「受け入れるように送る」→「認める」",
+"example": {"en": "He admitted his mistake.", "ja": "彼は自分の過ちを認めた。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "admission",
+"meaning": "入場",
+"parts": [{"t": "ad-", "g": "へ"}, {"t": "miss-", "g": "送る"}, {"t": "-ion", "g": "名詞語尾"}],
+"how": "「中へ送ること」→「入場」",
+"example": {"en": "Admission to the museum is free.", "ja": "その博物館の入場料は
+"parts": [{"t": "trans-", "g": "越えて"}, {"t": "mit-", "g": "送る"}],
+"how": "「越えて送る」→「送信・伝達する」",
+"example": {"en": "The satellite transmits data to Earth.", "ja": "衛星は地球にデータを
+送信する。"},
+"note": "条件付き：CEFR B2 相当。重複注意：trans- パック（準2級）の追加語に収録
+あり",
+"grades": ["g2"],
+"videoGrades": ["g2"]
+},
+{
+"word": "permit",
+"meaning": "許可する",
+"parts": [{"t": "per-", "g": "通して"}, {"t": "mit-", "g": "送る"}],
+"how": "「通して送り出す」→「許可する」",
+"example": {"en": "Smoking is not permitted here.", "ja": "ここは喫煙が
+許可されていない。"},
+"note": "重複注意：per- パック（準2級プラス）の追加語に収録あり",
+"grades": ["g2"],
+"videoGrades": ["g2"]
+}
+],
+"added": [
+{
+"word": "admit",
+"meaning": "認める",
+"parts": [{"t": "ad-", "g": "へ"}, {"t": "mit-", "g": "送る"}],
+"how": "「受け入れるように送る」→「認める」",
+"example": {"en": "He admitted his mistake.", "ja": "彼は自分の過ちを認めた。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "admission",
+"meaning": "入場",
+"parts": [{"t": "ad-", "g": "へ"}, {"t": "miss-", "g": "送る"}, {"t": "-ion", "g": "名詞語尾"}],
+"how": "「中へ送ること」→「入場」",
+"example": {"en": "Admission to the museum is free.", "ja": "その博物館の入場料は
+
+無料だ。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "commit",
+"meaning": "犯す",
+"parts": [{"t": "com-", "g": "共に"}, {"t": "mit-", "g": "送る"}],
+"how": "「自らを委ねて行う」→「犯す・約束する」",
+"example": {"en": "He committed a serious crime.", "ja": "彼は重大な罪を犯した。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "committee",
+"meaning": "委員会",
+"parts": [{"t": "com-", "g": "共に"}, {"t": "mit-", "g": "送る"}, {"t": "-tee", "g": "受け手"}],
+"how": "「任務を託された集まり」→「委員会」",
+"example": {"en": "The committee met yesterday.", "ja": "委員会は昨日開かれた。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "dismiss",
+"meaning": "解雇する",
+"parts": [{"t": "dis-", "g": "離れて"}, {"t": "miss-", "g": "送る"}],
+"how": "「離して送り去る」→「解雇・解散する」",
+"example": {"en": "The teacher dismissed the class early.", "ja": "先生は授業を早めに
+解散した。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "emit",
+"meaning": "放出する",
+"parts": [{"t": "e-", "g": "外へ"}, {"t": "mit-", "g": "送る"}],
+"how": "「外へ送り出す」→「放出する」",
+無料だ。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "commit",
+"meaning": "犯す",
+"parts": [{"t": "com-", "g": "共に"}, {"t": "mit-", "g": "送る"}],
+"how": "「自らを委ねて行う」→「犯す・約束する」",
+"example": {"en": "He committed a serious crime.", "ja": "彼は重大な罪を犯した。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "committee",
+"meaning": "委員会",
+"parts": [{"t": "com-", "g": "共に"}, {"t": "mit-", "g": "送る"}, {"t": "-tee", "g": "受け手"}],
+"how": "「任務を託された集まり」→「委員会」",
+"example": {"en": "The committee met yesterday.", "ja": "委員会は昨日開かれた。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "dismiss",
+"meaning": "解雇する",
+"parts": [{"t": "dis-", "g": "離れて"}, {"t": "miss-", "g": "送る"}],
+"how": "「離して送り去る」→「解雇・解散する」",
+"example": {"en": "The teacher dismissed the class early.", "ja": "先生は授業を早めに
+解散した。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "emit",
+"meaning": "放出する",
+"parts": [{"t": "e-", "g": "外へ"}, {"t": "mit-", "g": "送る"}],
+"how": "「外へ送り出す」→「放出する」",
+
+"example": {"en": "Cars emit exhaust gases.", "ja": "車は排気ガスを放出する。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "emission",
+"meaning": "排出",
+"parts": [{"t": "e-", "g": "外へ"}, {"t": "miss-", "g": "送る"}, {"t": "-ion", "g": "名詞語尾"}],
+"how": "「外へ出すこと」→「排出」",
+"example": {"en": "We need to cut carbon emissions.", "ja": "私たちは二酸化炭素の排出を
+減らす必要がある。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "omit",
+"meaning": "省略する",
+"parts": [{"t": "o-", "g": "離れて"}, {"t": "mit-", "g": "送る"}],
+"how": "「脇へ送りやる」→「省略する」",
+"example": {"en": "Please do not omit any details.", "ja": "詳細を省かないでください。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "permission",
+"meaning": "許可",
+"parts": [{"t": "per-", "g": "通して"}, {"t": "miss-", "g": "送る"}, {"t": "-ion", "g": "名詞語尾"}],
+"how": "「通して送り出すこと」→「許可」",
+"example": {"en": "You need permission to enter.", "ja": "入るには許可が必要だ。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "promise",
+"meaning": "約束",
+"parts": [{"t": "pro-", "g": "前へ"}, {"t": "mis-", "g": "送る"}],
+"how": "「前もって送り出す言葉」→「約束」",
+"example": {"en": "Cars emit exhaust gases.", "ja": "車は排気ガスを放出する。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "emission",
+"meaning": "排出",
+"parts": [{"t": "e-", "g": "外へ"}, {"t": "miss-", "g": "送る"}, {"t": "-ion", "g": "名詞語尾"}],
+"how": "「外へ出すこと」→「排出」",
+"example": {"en": "We need to cut carbon emissions.", "ja": "私たちは二酸化炭素の排出を
+減らす必要がある。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "omit",
+"meaning": "省略する",
+"parts": [{"t": "o-", "g": "離れて"}, {"t": "mit-", "g": "送る"}],
+"how": "「脇へ送りやる」→「省略する」",
+"example": {"en": "Please do not omit any details.", "ja": "詳細を省かないでください。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "permission",
+"meaning": "許可",
+"parts": [{"t": "per-", "g": "通して"}, {"t": "miss-", "g": "送る"}, {"t": "-ion", "g": "名詞語尾"}],
+"how": "「通して送り出すこと」→「許可」",
+"example": {"en": "You need permission to enter.", "ja": "入るには許可が必要だ。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "promise",
+"meaning": "約束",
+"parts": [{"t": "pro-", "g": "前へ"}, {"t": "mis-", "g": "送る"}],
+"how": "「前もって送り出す言葉」→「約束」",
+
+"example": {"en": "She always keeps her promises.", "ja": "彼女はいつも約束を守る。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "missile",
+"meaning": "ミサイル",
+"parts": [{"t": "miss-", "g": "送る"}, {"t": "-ile", "g": "物"}],
+"how": "「遠くへ送るもの」→「ミサイル」",
+"example": {"en": "The missile flew across the sky.", "ja": "ミサイルが空を飛んだ。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "missionary",
+"meaning": "宣教師",
+"parts": [{"t": "miss-", "g": "送る"}, {"t": "-ion", "g": "名詞語尾"}, {"t": "-ary", "g": "人"}],
+"how": "「使命を帯びて送られた人」→「宣教師」",
+"example": {"en": "He worked as a missionary abroad.", "ja": "彼は海外で宣教師として
+働いた。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "transmission",
+"meaning": "送信",
+"parts": [{"t": "trans-", "g": "越えて"}, {"t": "miss-", "g": "送る"}, {"t": "-ion", "g": "名詞語尾"}],
+"how": "「越えて送ること」→「送信・伝達」",
+"example": {"en": "The live transmission was clear.", "ja": "生中継の送信は鮮明だった。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "submit",
+"meaning": "提出する",
+"parts": [{"t": "sub-", "g": "下に"}, {"t": "mit-", "g": "送る"}],
+"how": "「下から送る」→「提出する」",
+"example": {"en": "She always keeps her promises.", "ja": "彼女はいつも約束を守る。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "missile",
+"meaning": "ミサイル",
+"parts": [{"t": "miss-", "g": "送る"}, {"t": "-ile", "g": "物"}],
+"how": "「遠くへ送るもの」→「ミサイル」",
+"example": {"en": "The missile flew across the sky.", "ja": "ミサイルが空を飛んだ。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "missionary",
+"meaning": "宣教師",
+"parts": [{"t": "miss-", "g": "送る"}, {"t": "-ion", "g": "名詞語尾"}, {"t": "-ary", "g": "人"}],
+"how": "「使命を帯びて送られた人」→「宣教師」",
+"example": {"en": "He worked as a missionary abroad.", "ja": "彼は海外で宣教師として
+働いた。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "transmission",
+"meaning": "送信",
+"parts": [{"t": "trans-", "g": "越えて"}, {"t": "miss-", "g": "送る"}, {"t": "-ion", "g": "名詞語尾"}],
+"how": "「越えて送ること」→「送信・伝達」",
+"example": {"en": "The live transmission was clear.", "ja": "生中継の送信は鮮明だった。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "submit",
+"meaning": "提出する",
+"parts": [{"t": "sub-", "g": "下に"}, {"t": "mit-", "g": "送る"}],
+"how": "「下から送る」→「提出する」",
+
+"example": {"en": "Submit your report by Friday.", "ja": "金曜日までにレポートを
+提出してください。"},
+"note": "重複注意：sub- パックの追加語に収録あり",
+"grades": ["g2"]
+},
+{
+"word": "submission",
+"meaning": "提出",
+"parts": [{"t": "sub-", "g": "下に"}, {"t": "miss-", "g": "送る"}, {"t": "-ion", "g": "名詞語尾"}],
+"how": "「差し出すこと」→「提出」",
+"example": {"en": "The deadline for submission is tomorrow.", "ja": "提出期限は明日だ。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "intermission",
+"meaning": "休憩時間",
+"parts": [{"t": "inter-", "g": "間に"}, {"t": "miss-", "g": "送る"}, {"t": "-ion", "g": "名詞語尾"}],
+"how": "「間に挟んで休ませること」→「休憩時間」",
+"example": {"en": "There is a short intermission.", "ja": "短い休憩時間がある。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "remit",
+"meaning": "送金する",
+"parts": [{"t": "re-", "g": "戻す"}, {"t": "mit-", "g": "送る"}],
+"how": "「送り届ける」→「送金する」",
+"example": {"en": "Please remit the fee by bank transfer.", "ja": "銀行振込で料金を
+送金してください。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "compromise",
+"meaning": "妥協する",
+"parts": [{"t": "com-", "g": "共に"}, {"t": "pro-", "g": "前に"}, {"t": "mis-", "g": "送る"}],
+"example": {"en": "Submit your report by Friday.", "ja": "金曜日までにレポートを
+提出してください。"},
+"note": "重複注意：sub- パックの追加語に収録あり",
+"grades": ["g2"]
+},
+{
+"word": "submission",
+"meaning": "提出",
+"parts": [{"t": "sub-", "g": "下に"}, {"t": "miss-", "g": "送る"}, {"t": "-ion", "g": "名詞語尾"}],
+"how": "「差し出すこと」→「提出」",
+"example": {"en": "The deadline for submission is tomorrow.", "ja": "提出期限は明日だ。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "intermission",
+"meaning": "休憩時間",
+"parts": [{"t": "inter-", "g": "間に"}, {"t": "miss-", "g": "送る"}, {"t": "-ion", "g": "名詞語尾"}],
+"how": "「間に挟んで休ませること」→「休憩時間」",
+"example": {"en": "There is a short intermission.", "ja": "短い休憩時間がある。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "remit",
+"meaning": "送金する",
+"parts": [{"t": "re-", "g": "戻す"}, {"t": "mit-", "g": "送る"}],
+"how": "「送り届ける」→「送金する」",
+"example": {"en": "Please remit the fee by bank transfer.", "ja": "銀行振込で料金を
+送金してください。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "compromise",
+"meaning": "妥協する",
+"parts": [{"t": "com-", "g": "共に"}, {"t": "pro-", "g": "前に"}, {"t": "mis-", "g": "送る"}],
+
+"how": "「互いに約束し合う」→「妥協する」",
+"example": {"en": "Both sides agreed to compromise.", "ja": "双方は妥協することに
+同意した。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "message",
+"meaning": "メッセージ",
+"parts": [{"t": "miss-", "g": "送る"}, {"t": "-age", "g": "名詞語尾"}],
+"how": "「送られるもの」→「メッセージ」",
+"example": {"en": "I received a message from Ken.", "ja": "ケンからメッセージを
+受け取った。"},
+"note": "重複注意：-age パック等で収録の可能性あり",
+"grades": ["g2"]
+},
+{
+"word": "messenger",
+"meaning": "使者",
+"parts": [{"t": "miss-", "g": "送る"}, {"t": "-er", "g": "人"}],
+"how": "「メッセージを送る人」→「使者」",
+"example": {"en": "A messenger delivered the letter.", "ja": "使者がその手紙を届けた。"},
+"note": "",
+"grades": ["g2"]
+}
+]
+}
+確認表
+"how": "「互いに約束し合う」→「妥協する」",
+"example": {"en": "Both sides agreed to compromise.", "ja": "双方は妥協することに
+同意した。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "message",
+"meaning": "メッセージ",
+"parts": [{"t": "miss-", "g": "送る"}, {"t": "-age", "g": "名詞語尾"}],
+"how": "「送られるもの」→「メッセージ」",
+"example": {"en": "I received a message from Ken.", "ja": "ケンからメッセージを
+受け取った。"},
+"note": "重複注意：-age パック等で収録の可能性あり",
+"grades": ["g2"]
+},
+{
+"word": "messenger",
+"meaning": "使者",
+"parts": [{"t": "miss-", "g": "送る"}, {"t": "-er", "g": "人"}],
+"how": "「メッセージを送る人」→「使者」",
+"example": {"en": "A messenger delivered the letter.", "ja": "使者がその手紙を届けた。"},
+"note": "",
+"grades": ["g2"]
+}
+]
+}
+確認表
+
+語
+videoの3語
+候補からの置き換え
+追
+絵にしにくい語
+分解
+Pictoraryの英検2級語根リストとして、flu-とgen-のJSONと
+確認表を出力してください。
+{
+"prefix": "flu",
+"video": [
+{
+"word": "fluent",
+"meaning": "流ちょうな",
+"parts": [{"t": "flu-", "g": "流れる"}, {"t": "-ent", "g": "形容詞語尾"}],
+"how": "「言葉が流れるような」→「流ちょうな」",
+"example": {"en": "She is fluent in English and Japanese.", "ja": "彼女は英語と日本語が
+流ちょうだ。"},
+"note": "",
+"grades": ["g2"],
+"videoGrades": ["g2"]
+},
+{
+"word": "influence",
+"meaning": "影響",
+"parts": [{"t": "in-", "g": "中へ"}, {"t": "flu-", "g": "流れる"}, {"t": "-ence", "g": "名詞語尾"}],
+"how": "「中へ流れ込むもの」→「影響」",
+"example": {"en": "Parents have a strong influence on children.", "ja": "親は子どもに強い
+影響を与える。"},
+"note": "条件付き：名詞は A2、動詞は B2 と級が品詞で分かれるため条件付き（ここでは
+名詞で採用）",
+"grades": ["g2"],
+"videoGrades": ["g2"]
+},
+{
+語
+videoの3語
+候補からの置き換え
+追
+絵にしにくい語
+分解
+Pictoraryの英検2級語根リストとして、flu-とgen-のJSONと
+確認表を出力してください。
+{
+"prefix": "flu",
+"video": [
+{
+"word": "fluent",
+"meaning": "流ちょうな",
+"parts": [{"t": "flu-", "g": "流れる"}, {"t": "-ent", "g": "形容詞語尾"}],
+"how": "「言葉が流れるような」→「流ちょうな」",
+"example": {"en": "She is fluent in English and Japanese.", "ja": "彼女は英語と日本語が
+流ちょうだ。"},
+"note": "",
+"grades": ["g2"],
+"videoGrades": ["g2"]
+},
+{
+"word": "influence",
+"meaning": "影響",
+"parts": [{"t": "in-", "g": "中へ"}, {"t": "flu-", "g": "流れる"}, {"t": "-ence", "g": "名詞語尾"}],
+"how": "「中へ流れ込むもの」→「影響」",
+"example": {"en": "Parents have a strong influence on children.", "ja": "親は子どもに強い
+影響を与える。"},
+"note": "条件付き：名詞は A2、動詞は B2 と級が品詞で分かれるため条件付き（ここでは
+名詞で採用）",
+"grades": ["g2"],
+"videoGrades": ["g2"]
+},
+{
+
+"word": "fluid",
+"meaning": "流体",
+"parts": [{"t": "flu-", "g": "流れる"}, {"t": "-id", "g": "形容詞・名詞語尾"}],
+"how": "「流れるもの」→「流体」",
+"example": {"en": "Drink plenty of fluids when you have a fever.", "ja": "熱があるときは十分な
+水分（流体）をとってください。"},
+"note": "条件付き：CEFR B2 相当のため2級動画枠として条件付き採用",
+"grades": ["g2"],
+"videoGrades": ["g2"]
+}
+],
+"added": [
+{
+"word": "fluency",
+"meaning": "流ちょうさ",
+"parts": [{"t": "flu-", "g": "流れる"}, {"t": "-ency", "g": "状態"}],
+"how": "「言葉がスムーズに流れる状態」→「流ちょうさ」",
+"example": {"en": "Practice improves your fluency.", "ja": "練習すれば流ちょうさが
+向上する。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "fluently",
+"meaning": "流ちょうに",
+"parts": [{"t": "flu-", "g": "流れる"}, {"t": "-ent", "g": "形容詞語尾"}, {"t": "-ly", "g": "副詞語尾"}],
+"how": "「流れるように」→「流ちょうに」",
+"example": {"en": "He speaks Spanish fluently.", "ja": "彼はスペイン語を流ちょうに話す。"},
+"note": "副詞のため絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "influential",
+"meaning": "影響力のある",
+"parts": [{"t": "in-", "g": "中へ"}, {"t": "flu-", "g": "流れる"}, {"t": "-ential", "g": "形容詞語尾"}],
+"how": "「影響が流れ込む」→「影響力のある」",
+"example": {"en": "She is an influential writer.", "ja": "彼女は影響力のある作家だ。"},
+"word": "fluid",
+"meaning": "流体",
+"parts": [{"t": "flu-", "g": "流れる"}, {"t": "-id", "g": "形容詞・名詞語尾"}],
+"how": "「流れるもの」→「流体」",
+"example": {"en": "Drink plenty of fluids when you have a fever.", "ja": "熱があるときは十分な
+水分（流体）をとってください。"},
+"note": "条件付き：CEFR B2 相当のため2級動画枠として条件付き採用",
+"grades": ["g2"],
+"videoGrades": ["g2"]
+}
+],
+"added": [
+{
+"word": "fluency",
+"meaning": "流ちょうさ",
+"parts": [{"t": "flu-", "g": "流れる"}, {"t": "-ency", "g": "状態"}],
+"how": "「言葉がスムーズに流れる状態」→「流ちょうさ」",
+"example": {"en": "Practice improves your fluency.", "ja": "練習すれば流ちょうさが
+向上する。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "fluently",
+"meaning": "流ちょうに",
+"parts": [{"t": "flu-", "g": "流れる"}, {"t": "-ent", "g": "形容詞語尾"}, {"t": "-ly", "g": "副詞語尾"}],
+"how": "「流れるように」→「流ちょうに」",
+"example": {"en": "He speaks Spanish fluently.", "ja": "彼はスペイン語を流ちょうに話す。"},
+"note": "副詞のため絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "influential",
+"meaning": "影響力のある",
+"parts": [{"t": "in-", "g": "中へ"}, {"t": "flu-", "g": "流れる"}, {"t": "-ential", "g": "形容詞語尾"}],
+"how": "「影響が流れ込む」→「影響力のある」",
+"example": {"en": "She is an influential writer.", "ja": "彼女は影響力のある作家だ。"},
+
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "flu",
+"meaning": "インフルエンザ",
+"parts": [{"t": "flu-", "g": "流れる"}],
+"how": "「星から流れ込む影響（influenza の短縮形）」→「インフルエンザ」",
+"example": {"en": "I caught the flu last week.", "ja": "先週インフルエンザにかかった。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "flux",
+"meaning": "流動",
+"parts": [{"t": "flux-", "g": "流れる"}],
+"how": "「流れること」→「流動・絶え間ない変化」",
+"example": {"en": "The situation is still in flux.", "ja": "状況はまだ流動的だ。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "influx",
+"meaning": "流入",
+"parts": [{"t": "in-", "g": "中へ"}, {"t": "flux-", "g": "流れる"}],
+"how": "「中へ流れ込むこと」→「流入」",
+"example": {"en": "The city saw an influx of tourists.", "ja": "その街には観光客が流入した。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "reflux",
+"meaning": "逆流",
+"parts": [{"t": "re-", "g": "後ろへ"}, {"t": "flux-", "g": "流れる"}],
+"how": "「後ろへ流れること」→「逆流」",
+"example": {"en": "Acid reflux can cause heartburn.", "ja": "胃酸の逆流は胸やけの原因に
+なる。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "flu",
+"meaning": "インフルエンザ",
+"parts": [{"t": "flu-", "g": "流れる"}],
+"how": "「星から流れ込む影響（influenza の短縮形）」→「インフルエンザ」",
+"example": {"en": "I caught the flu last week.", "ja": "先週インフルエンザにかかった。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "flux",
+"meaning": "流動",
+"parts": [{"t": "flux-", "g": "流れる"}],
+"how": "「流れること」→「流動・絶え間ない変化」",
+"example": {"en": "The situation is still in flux.", "ja": "状況はまだ流動的だ。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "influx",
+"meaning": "流入",
+"parts": [{"t": "in-", "g": "中へ"}, {"t": "flux-", "g": "流れる"}],
+"how": "「中へ流れ込むこと」→「流入」",
+"example": {"en": "The city saw an influx of tourists.", "ja": "その街には観光客が流入した。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "reflux",
+"meaning": "逆流",
+"parts": [{"t": "re-", "g": "後ろへ"}, {"t": "flux-", "g": "流れる"}],
+"how": "「後ろへ流れること」→「逆流」",
+"example": {"en": "Acid reflux can cause heartburn.", "ja": "胃酸の逆流は胸やけの原因に
+なる。"},
+
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "affluent",
+"meaning": "裕福な",
+"parts": [{"t": "af-", "g": "へ"}, {"t": "flu-", "g": "流れる"}, {"t": "-ent", "g": "形容詞語尾"}],
+"how": "「富が流れ込んでくる」→「裕福な」",
+"example": {"en": "They live in an affluent neighborhood.", "ja": "彼らは裕福な地域に
+住んでいる。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "affluence",
+"meaning": "富裕",
+"parts": [{"t": "af-", "g": "へ"}, {"t": "flu-", "g": "流れる"}, {"t": "-ence", "g": "名詞語尾"}],
+"how": "「富が流れ込む状態」→「富裕」",
+"example": {"en": "He grew up in affluence.", "ja": "彼は裕福な環境で育った。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "effluent",
+"meaning": "排水",
+"parts": [{"t": "ef-", "g": "外へ"}, {"t": "flu-", "g": "流れる"}, {"t": "-ent", "g": "名詞・
+形容詞語尾"}],
+"how": "「外へ流れ出るもの」→「排水」",
+"example": {"en": "The factory treated its effluent before release.", "ja": "工場は放流前に
+排水を処理した。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "confluence",
+"meaning": "合流",
+"parts": [{"t": "con-", "g": "共に"}, {"t": "flu-", "g": "流れる"}, {"t": "-ence", "g": "名詞語尾"}],
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "affluent",
+"meaning": "裕福な",
+"parts": [{"t": "af-", "g": "へ"}, {"t": "flu-", "g": "流れる"}, {"t": "-ent", "g": "形容詞語尾"}],
+"how": "「富が流れ込んでくる」→「裕福な」",
+"example": {"en": "They live in an affluent neighborhood.", "ja": "彼らは裕福な地域に
+住んでいる。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "affluence",
+"meaning": "富裕",
+"parts": [{"t": "af-", "g": "へ"}, {"t": "flu-", "g": "流れる"}, {"t": "-ence", "g": "名詞語尾"}],
+"how": "「富が流れ込む状態」→「富裕」",
+"example": {"en": "He grew up in affluence.", "ja": "彼は裕福な環境で育った。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "effluent",
+"meaning": "排水",
+"parts": [{"t": "ef-", "g": "外へ"}, {"t": "flu-", "g": "流れる"}, {"t": "-ent", "g": "名詞・
+形容詞語尾"}],
+"how": "「外へ流れ出るもの」→「排水」",
+"example": {"en": "The factory treated its effluent before release.", "ja": "工場は放流前に
+排水を処理した。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "confluence",
+"meaning": "合流",
+"parts": [{"t": "con-", "g": "共に"}, {"t": "flu-", "g": "流れる"}, {"t": "-ence", "g": "名詞語尾"}],
+
+"how": "「共に流れ込むこと」→「合流」",
+"example": {"en": "The town lies at the confluence of two rivers.", "ja": "その町は二つの川の
+合流点にある。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "fluctuate",
+"meaning": "変動する",
+"parts": [{"t": "fluctu-", "g": "波打って流れる"}, {"t": "-ate", "g": "動詞化"}],
+"how": "「波のように揺れ動く」→「変動する」",
+"example": {"en": "Vegetable prices fluctuate with the season.", "ja": "野菜の価格は季節に
+よって変動する。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "fluctuation",
+"meaning": "変動",
+"parts": [{"t": "fluctu-", "g": "波打って流れる"}, {"t": "-ation", "g": "名詞語尾"}],
+"how": "「揺れ動くこと」→「変動」",
+"example": {"en": "There were sharp fluctuations in temperature.", "ja": "気温に急激な変動が
+あった。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "superfluous",
+"meaning": "余分な",
+"parts": [{"t": "super-", "g": "上に"}, {"t": "flu-", "g": "流れる"}, {"t": "-ous", "g": "形容詞語尾"}],
+"how": "「あふれ流れるほど多い」→「余分な」",
+"example": {"en": "Cut out any superfluous words.", "ja": "余分な言葉を削りなさい。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "fluidity",
+"how": "「共に流れ込むこと」→「合流」",
+"example": {"en": "The town lies at the confluence of two rivers.", "ja": "その町は二つの川の
+合流点にある。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "fluctuate",
+"meaning": "変動する",
+"parts": [{"t": "fluctu-", "g": "波打って流れる"}, {"t": "-ate", "g": "動詞化"}],
+"how": "「波のように揺れ動く」→「変動する」",
+"example": {"en": "Vegetable prices fluctuate with the season.", "ja": "野菜の価格は季節に
+よって変動する。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "fluctuation",
+"meaning": "変動",
+"parts": [{"t": "fluctu-", "g": "波打って流れる"}, {"t": "-ation", "g": "名詞語尾"}],
+"how": "「揺れ動くこと」→「変動」",
+"example": {"en": "There were sharp fluctuations in temperature.", "ja": "気温に急激な変動が
+あった。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "superfluous",
+"meaning": "余分な",
+"parts": [{"t": "super-", "g": "上に"}, {"t": "flu-", "g": "流れる"}, {"t": "-ous", "g": "形容詞語尾"}],
+"how": "「あふれ流れるほど多い」→「余分な」",
+"example": {"en": "Cut out any superfluous words.", "ja": "余分な言葉を削りなさい。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "fluidity",
+
+"meaning": "流動性",
+"parts": [{"t": "flu-", "g": "流れる"}, {"t": "-idity", "g": "状態"}],
+"how": "「流れやすい性質」→「流動性」",
+"example": {"en": "The dance was praised for its fluidity.", "ja": "そのダンスは滑らかな
+流動性が高く評価された。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "flume",
+"meaning": "水路",
+"parts": [{"t": "flu-", "g": "流れる"}],
+"how": "「水が流れる溝」→「水路」",
+"example": {"en": "Logs floated down the wooden flume.", "ja": "丸太が木製の水路を
+流れていった。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "fluoride",
+"meaning": "フッ化物",
+"parts": [{"t": "flu-", "g": "流れる"}, {"t": "-ide", "g": "化合物"}],
+"how": "「鉱石を溶かして流しやすくする元素由来」→「フッ化物」",
+"example": {"en": "Most toothpastes contain fluoride.", "ja": "ほとんどの歯磨き粉に
+フッ化物が含まれている。"},
+"note": "専門的・化学的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "fluorescent",
+"meaning": "蛍光の",
+"parts": [{"t": "flu-", "g": "流れる"}, {"t": "-escent", "g": "〜し始める"}],
+"how": "「蛍石（fluorite）のように光る」→「蛍光の」",
+"example": {"en": "The office has bright fluorescent lights.", "ja": "そのオフィスには明るい
+蛍光灯がある。"},
+"note": "",
+"grades": ["g2"]
+"meaning": "流動性",
+"parts": [{"t": "flu-", "g": "流れる"}, {"t": "-idity", "g": "状態"}],
+"how": "「流れやすい性質」→「流動性」",
+"example": {"en": "The dance was praised for its fluidity.", "ja": "そのダンスは滑らかな
+流動性が高く評価された。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "flume",
+"meaning": "水路",
+"parts": [{"t": "flu-", "g": "流れる"}],
+"how": "「水が流れる溝」→「水路」",
+"example": {"en": "Logs floated down the wooden flume.", "ja": "丸太が木製の水路を
+流れていった。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "fluoride",
+"meaning": "フッ化物",
+"parts": [{"t": "flu-", "g": "流れる"}, {"t": "-ide", "g": "化合物"}],
+"how": "「鉱石を溶かして流しやすくする元素由来」→「フッ化物」",
+"example": {"en": "Most toothpastes contain fluoride.", "ja": "ほとんどの歯磨き粉に
+フッ化物が含まれている。"},
+"note": "専門的・化学的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "fluorescent",
+"meaning": "蛍光の",
+"parts": [{"t": "flu-", "g": "流れる"}, {"t": "-escent", "g": "〜し始める"}],
+"how": "「蛍石（fluorite）のように光る」→「蛍光の」",
+"example": {"en": "The office has bright fluorescent lights.", "ja": "そのオフィスには明るい
+蛍光灯がある。"},
+"note": "",
+"grades": ["g2"]
+
+},
+{
+"word": "mellifluous",
+"meaning": "甘く滑らかな",
+"parts": [{"t": "mell-", "g": "蜜"}, {"t": "flu-", "g": "流れる"}, {"t": "-ous", "g": "形容詞語尾"}],
+"how": "「蜜のように流れる」→「甘く滑らかな」",
+"example": {"en": "She spoke in a mellifluous voice.", "ja": "彼女は甘く滑らかな声で
+話した。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "uninfluenced",
+"meaning": "影響を受けていない",
+"parts": [{"t": "un-", "g": "否定"}, {"t": "in-", "g": "中へ"}, {"t": "flu-", "g": "流れる"}, {"t": "-enced",
+"g": "形容詞語尾"}],
+"how": "「流れ込みを受けていない」→「影響を受けていない」",
+"example": {"en": "His style remained uninfluenced by trends.", "ja": "彼の作風は流行に
+影響されないままだった。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+}
+]
+}
+{
+"prefix": "gen",
+"video": [
+{
+"word": "generate",
+"meaning": "生み出す",
+"parts": [{"t": "gen-", "g": "生む"}, {"t": "-ate", "g": "動詞化"}],
+"how": "「生み出す」→「生み出す・発生させる」",
+"example": {"en": "Wind turbines generate electricity.", "ja": "風力タービンは電気を
+生み出す。"},
+"note": "",
+"grades": ["g2"],
+"videoGrades": ["g2"]
+},
+{
+"word": "mellifluous",
+"meaning": "甘く滑らかな",
+"parts": [{"t": "mell-", "g": "蜜"}, {"t": "flu-", "g": "流れる"}, {"t": "-ous", "g": "形容詞語尾"}],
+"how": "「蜜のように流れる」→「甘く滑らかな」",
+"example": {"en": "She spoke in a mellifluous voice.", "ja": "彼女は甘く滑らかな声で
+話した。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "uninfluenced",
+"meaning": "影響を受けていない",
+"parts": [{"t": "un-", "g": "否定"}, {"t": "in-", "g": "中へ"}, {"t": "flu-", "g": "流れる"}, {"t": "-enced",
+"g": "形容詞語尾"}],
+"how": "「流れ込みを受けていない」→「影響を受けていない」",
+"example": {"en": "His style remained uninfluenced by trends.", "ja": "彼の作風は流行に
+影響されないままだった。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+}
+]
+}
+{
+"prefix": "gen",
+"video": [
+{
+"word": "generate",
+"meaning": "生み出す",
+"parts": [{"t": "gen-", "g": "生む"}, {"t": "-ate", "g": "動詞化"}],
+"how": "「生み出す」→「生み出す・発生させる」",
+"example": {"en": "Wind turbines generate electricity.", "ja": "風力タービンは電気を
+生み出す。"},
+"note": "",
+"grades": ["g2"],
+"videoGrades": ["g2"]
+
+},
+{
+"word": "gene",
+"meaning": "遺伝子",
+"parts": [{"t": "gen-", "g": "生む"}],
+"how": "「生命を生み伝えるもの」→「遺伝子」",
+"example": {"en": "Eye color is determined by genes.", "ja": "目の色は遺伝子によって
+決まる。"},
+"note": "",
+"grades": ["g2"],
+"videoGrades": ["g2"]
+},
+{
+"word": "generous",
+"meaning": "気前のよい",
+"parts": [{"t": "gen-", "g": "生む・生まれ"}, {"t": "-erous", "g": "〜に富んだ"}],
+"how": "「生まれが立派な」→「気前のよい」",
+"example": {"en": "It was generous of you to share your lunch.", "ja": "昼食を
+分けてくれるとはあなたは気前がいい。"},
+"note": "重複注意：-ous パックの追加語に収録あり",
+"grades": ["g2"],
+"videoGrades": ["g2"]
+}
+],
+"added": [
+{
+"word": "generation",
+"meaning": "世代",
+"parts": [{"t": "gen-", "g": "生む"}, {"t": "-eration", "g": "名詞語尾"}],
+"how": "「生み出されたひとまとまり」→「世代」",
+"example": {"en": "Three generations live in this house.", "ja": "この家には3世代が
+住んでいる。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "generator",
+},
+{
+"word": "gene",
+"meaning": "遺伝子",
+"parts": [{"t": "gen-", "g": "生む"}],
+"how": "「生命を生み伝えるもの」→「遺伝子」",
+"example": {"en": "Eye color is determined by genes.", "ja": "目の色は遺伝子によって
+決まる。"},
+"note": "",
+"grades": ["g2"],
+"videoGrades": ["g2"]
+},
+{
+"word": "generous",
+"meaning": "気前のよい",
+"parts": [{"t": "gen-", "g": "生む・生まれ"}, {"t": "-erous", "g": "〜に富んだ"}],
+"how": "「生まれが立派な」→「気前のよい」",
+"example": {"en": "It was generous of you to share your lunch.", "ja": "昼食を
+分けてくれるとはあなたは気前がいい。"},
+"note": "重複注意：-ous パックの追加語に収録あり",
+"grades": ["g2"],
+"videoGrades": ["g2"]
+}
+],
+"added": [
+{
+"word": "generation",
+"meaning": "世代",
+"parts": [{"t": "gen-", "g": "生む"}, {"t": "-eration", "g": "名詞語尾"}],
+"how": "「生み出されたひとまとまり」→「世代」",
+"example": {"en": "Three generations live in this house.", "ja": "この家には3世代が
+住んでいる。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "generator",
+
+"meaning": "発電機",
+"parts": [{"t": "gen-", "g": "生む"}, {"t": "-erator", "g": "装置"}],
+"how": "「生み出す装置」→「発電機」",
+"example": {"en": "We used a generator during the blackout.", "ja": "停電の間、私たちは
+発電機を使った。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "genetic",
+"meaning": "遺伝の",
+"parts": [{"t": "gen-", "g": "生む"}, {"t": "-etic", "g": "形容詞語尾"}],
+"how": "「遺伝子に関する」→「遺伝の」",
+"example": {"en": "Scientists study genetic diseases.", "ja": "科学者たちは遺伝性の病気を
+研究している。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "genetics",
+"meaning": "遺伝学",
+"parts": [{"t": "gen-", "g": "生む"}, {"t": "-etics", "g": "学問"}],
+"how": "「遺伝についての学問」→「遺伝学」",
+"example": {"en": "She is majoring in genetics.", "ja": "彼女は遺伝学を専攻している。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "genuine",
+"meaning": "本物の",
+"parts": [{"t": "gen-", "g": "生む・生まれ"}, {"t": "-uine", "g": "形容詞語尾"}],
+"how": "「生まれながらの」→「本物の」",
+"example": {"en": "Is this a genuine leather bag?", "ja": "これは本革のかばんですか。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"meaning": "発電機",
+"parts": [{"t": "gen-", "g": "生む"}, {"t": "-erator", "g": "装置"}],
+"how": "「生み出す装置」→「発電機」",
+"example": {"en": "We used a generator during the blackout.", "ja": "停電の間、私たちは
+発電機を使った。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "genetic",
+"meaning": "遺伝の",
+"parts": [{"t": "gen-", "g": "生む"}, {"t": "-etic", "g": "形容詞語尾"}],
+"how": "「遺伝子に関する」→「遺伝の」",
+"example": {"en": "Scientists study genetic diseases.", "ja": "科学者たちは遺伝性の病気を
+研究している。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "genetics",
+"meaning": "遺伝学",
+"parts": [{"t": "gen-", "g": "生む"}, {"t": "-etics", "g": "学問"}],
+"how": "「遺伝についての学問」→「遺伝学」",
+"example": {"en": "She is majoring in genetics.", "ja": "彼女は遺伝学を専攻している。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "genuine",
+"meaning": "本物の",
+"parts": [{"t": "gen-", "g": "生む・生まれ"}, {"t": "-uine", "g": "形容詞語尾"}],
+"how": "「生まれながらの」→「本物の」",
+"example": {"en": "Is this a genuine leather bag?", "ja": "これは本革のかばんですか。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+
+"word": "genius",
+"meaning": "天才",
+"parts": [{"t": "gen-", "g": "生む"}, {"t": "-ius", "g": "名詞語尾"}],
+"how": "「生まれ持った才能」→「天才」",
+"example": {"en": "Mozart was a musical genius.", "ja": "モーツァルトは音楽の
+天才だった。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "gender",
+"meaning": "性別",
+"parts": [{"t": "gen-", "g": "生む・種類"}, {"t": "-der", "g": "名詞語尾"}],
+"how": "「生まれによる区分」→「性別」",
+"example": {"en": "The form asks for your age and gender.", "ja": "その用紙は年齢と性別を
+尋ねている。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "genre",
+"meaning": "ジャンル",
+"parts": [{"t": "gen-", "g": "生む・種類"}],
+"how": "「種類」→「ジャンル」",
+"example": {"en": "What genre of music do you like?", "ja": "どのジャンルの音楽が
+好きですか。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "general",
+"meaning": "一般的な",
+"parts": [{"t": "gen-", "g": "生む・種類"}, {"t": "-eral", "g": "形容詞語尾"}],
+"how": "「種族全体にわたる」→「一般的な」",
+"example": {"en": "This is the general opinion.", "ja": "これが一般的な意見だ。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+"word": "genius",
+"meaning": "天才",
+"parts": [{"t": "gen-", "g": "生む"}, {"t": "-ius", "g": "名詞語尾"}],
+"how": "「生まれ持った才能」→「天才」",
+"example": {"en": "Mozart was a musical genius.", "ja": "モーツァルトは音楽の
+天才だった。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "gender",
+"meaning": "性別",
+"parts": [{"t": "gen-", "g": "生む・種類"}, {"t": "-der", "g": "名詞語尾"}],
+"how": "「生まれによる区分」→「性別」",
+"example": {"en": "The form asks for your age and gender.", "ja": "その用紙は年齢と性別を
+尋ねている。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "genre",
+"meaning": "ジャンル",
+"parts": [{"t": "gen-", "g": "生む・種類"}],
+"how": "「種類」→「ジャンル」",
+"example": {"en": "What genre of music do you like?", "ja": "どのジャンルの音楽が
+好きですか。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "general",
+"meaning": "一般的な",
+"parts": [{"t": "gen-", "g": "生む・種類"}, {"t": "-eral", "g": "形容詞語尾"}],
+"how": "「種族全体にわたる」→「一般的な」",
+"example": {"en": "This is the general opinion.", "ja": "これが一般的な意見だ。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+
+},
+{
+"word": "generally",
+"meaning": "一般的に",
+"parts": [{"t": "gen-", "g": "生む・種類"}, {"t": "-eral", "g": "形容詞語尾"}, {"t": "-ly", "g": "
+副詞語尾"}],
+"how": "「全体として」→「一般的に」",
+"example": {"en": "He is generally on time.", "ja": "彼はたいてい時間通りに来る。"},
+"note": "副詞のため絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "generic",
+"meaning": "一般的な",
+"parts": [{"t": "gen-", "g": "生む・種類"}, {"t": "-eric", "g": "形容詞語尾"}],
+"how": "「種類全体に共通の」→「一般的な」",
+"example": {"en": "I bought a generic brand of medicine.", "ja": "私はジェネリック
+（汎用ブランド）の薬を買った。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "generosity",
+"meaning": "気前のよさ",
+"parts": [{"t": "gen-", "g": "生む・生まれ"}, {"t": "-erosity", "g": "性質"}],
+"how": "「気前がよいこと」→「気前のよさ」",
+"example": {"en": "We thanked her for her generosity.", "ja": "私たちは彼女の気前のよさに
+感謝した。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "genesis",
+"meaning": "起源",
+"parts": [{"t": "gen-", "g": "生む"}, {"t": "-esis", "g": "名詞語尾"}],
+"how": "「生まれること」→「起源」",
+"example": {"en": "The genesis of the project was a simple idea.", "ja": "その計画の起源は
+},
+{
+"word": "generally",
+"meaning": "一般的に",
+"parts": [{"t": "gen-", "g": "生む・種類"}, {"t": "-eral", "g": "形容詞語尾"}, {"t": "-ly", "g": "
+副詞語尾"}],
+"how": "「全体として」→「一般的に」",
+"example": {"en": "He is generally on time.", "ja": "彼はたいてい時間通りに来る。"},
+"note": "副詞のため絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "generic",
+"meaning": "一般的な",
+"parts": [{"t": "gen-", "g": "生む・種類"}, {"t": "-eric", "g": "形容詞語尾"}],
+"how": "「種類全体に共通の」→「一般的な」",
+"example": {"en": "I bought a generic brand of medicine.", "ja": "私はジェネリック
+（汎用ブランド）の薬を買った。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "generosity",
+"meaning": "気前のよさ",
+"parts": [{"t": "gen-", "g": "生む・生まれ"}, {"t": "-erosity", "g": "性質"}],
+"how": "「気前がよいこと」→「気前のよさ」",
+"example": {"en": "We thanked her for her generosity.", "ja": "私たちは彼女の気前のよさに
+感謝した。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "genesis",
+"meaning": "起源",
+"parts": [{"t": "gen-", "g": "生む"}, {"t": "-esis", "g": "名詞語尾"}],
+"how": "「生まれること」→「起源」",
+"example": {"en": "The genesis of the project was a simple idea.", "ja": "その計画の起源は
+
+単純なアイデアだった。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "gentle",
+"meaning": "優しい",
+"parts": [{"t": "gen-", "g": "生む・生まれ"}, {"t": "-tle", "g": "形容詞語尾"}],
+"how": "「育ちのよい」→「優しい・穏やかな」",
+"example": {"en": "Be gentle with the puppy.", "ja": "子犬には優しくしなさい。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "gentleman",
+"meaning": "紳士",
+"parts": [{"t": "gen-", "g": "生む・生まれ"}, {"t": "man", "g": "男性"}],
+"how": "「育ちのよい男性」→「紳士」",
+"example": {"en": "He is a true gentleman.", "ja": "彼は真の紳士だ。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "oxygen",
+"meaning": "酸素",
+"parts": [{"t": "oxy-", "g": "酸"}, {"t": "gen-", "g": "生む"}],
+"how": "「酸を生むもの」→「酸素」",
+"example": {"en": "Humans need oxygen to live.", "ja": "人間は生きるのに酸素が必要だ。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "hydrogen",
+"meaning": "水素",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "gen-", "g": "生む"}],
+"how": "「水を生むもの」→「水素」",
+"example": {"en": "Water is made of hydrogen and oxygen.", "ja": "水は水素と酸素で
+単純なアイデアだった。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "gentle",
+"meaning": "優しい",
+"parts": [{"t": "gen-", "g": "生む・生まれ"}, {"t": "-tle", "g": "形容詞語尾"}],
+"how": "「育ちのよい」→「優しい・穏やかな」",
+"example": {"en": "Be gentle with the puppy.", "ja": "子犬には優しくしなさい。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "gentleman",
+"meaning": "紳士",
+"parts": [{"t": "gen-", "g": "生む・生まれ"}, {"t": "man", "g": "男性"}],
+"how": "「育ちのよい男性」→「紳士」",
+"example": {"en": "He is a true gentleman.", "ja": "彼は真の紳士だ。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "oxygen",
+"meaning": "酸素",
+"parts": [{"t": "oxy-", "g": "酸"}, {"t": "gen-", "g": "生む"}],
+"how": "「酸を生むもの」→「酸素」",
+"example": {"en": "Humans need oxygen to live.", "ja": "人間は生きるのに酸素が必要だ。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "hydrogen",
+"meaning": "水素",
+"parts": [{"t": "hydro-", "g": "水"}, {"t": "gen-", "g": "生む"}],
+"how": "「水を生むもの」→「水素」",
+"example": {"en": "Water is made of hydrogen and oxygen.", "ja": "水は水素と酸素で
+
+できている。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "regenerate",
+"meaning": "再生する",
+"parts": [{"t": "re-", "g": "再び"}, {"t": "gen-", "g": "生む"}, {"t": "-erate", "g": "動詞化"}],
+"how": "「再び生み出す」→「再生する」",
+"example": {"en": "A starfish can regenerate a lost arm.", "ja": "ヒトデは失った腕を
+再生できる。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "degenerate",
+"meaning": "退化する",
+"parts": [{"t": "de-", "g": "下へ"}, {"t": "gen-", "g": "生む"}, {"t": "-erate", "g": "動詞化"}],
+"how": "「質が落ちる」→「退化する・悪化する」",
+"example": {"en": "The discussion degenerated into an argument.", "ja": "議論は口論に
+悪化した。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "indigenous",
+"meaning": "固有の",
+"parts": [{"t": "indi-", "g": "中に"}, {"t": "gen-", "g": "生む"}, {"t": "-ous", "g": "形容詞語尾"}],
+"how": "「その土地で生まれた」→「固有の・先住の」",
+"example": {"en": "Kangaroos are indigenous to Australia.", "ja": "カンガルーは
+オーストラリア固有の動物だ。"},
+"note": "",
+"grades": ["g2"]
+}
+]
+}
+できている。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "regenerate",
+"meaning": "再生する",
+"parts": [{"t": "re-", "g": "再び"}, {"t": "gen-", "g": "生む"}, {"t": "-erate", "g": "動詞化"}],
+"how": "「再び生み出す」→「再生する」",
+"example": {"en": "A starfish can regenerate a lost arm.", "ja": "ヒトデは失った腕を
+再生できる。"},
+"note": "",
+"grades": ["g2"]
+},
+{
+"word": "degenerate",
+"meaning": "退化する",
+"parts": [{"t": "de-", "g": "下へ"}, {"t": "gen-", "g": "生む"}, {"t": "-erate", "g": "動詞化"}],
+"how": "「質が落ちる」→「退化する・悪化する」",
+"example": {"en": "The discussion degenerated into an argument.", "ja": "議論は口論に
+悪化した。"},
+"note": "抽象的で絵にしにくい",
+"grades": ["g2"]
+},
+{
+"word": "indigenous",
+"meaning": "固有の",
+"parts": [{"t": "indi-", "g": "中に"}, {"t": "gen-", "g": "生む"}, {"t": "-ous", "g": "形容詞語尾"}],
+"how": "「その土地で生まれた」→「固有の・先住の」",
+"example": {"en": "Kangaroos are indigenous to Australia.", "ja": "カンガルーは
+オーストラリア固有の動物だ。"},
+"note": "",
+"grades": ["g2"]
+}
+]
+}
+
+確認表
+語
+根
+videoの3語
+候補からの
+置き換え
+追
+加
+語
+数
+絵にしにくい語
+分解
+が不
+確か
+な語
+flu
+fluent, influence（条
+件付き・名詞A2/動詞
+なし（候補3
+語を使用、
+20
+fluency, fluently, influential,
+flux, affluence, superfluous,
+なし
+今回作成したviv・scrib・duc・mit・flu・genの
+6語根すべてについて、videoの3語・置き換え・追加語数・
+絵にしにくい語・分解が不確かな語をまとめた
+統合確認表を出力してください。
+今回作成した英検2級の6語根（viv ・scrib ・duc ・mit ・flu ・gen ）の
+統合確認表です。
+語根
+videoの3語
+候補からの置き
+換え・理由
+追
+加
+語
+数
+絵にしにくい語（抽
+象・専門・刺激強など）
+分解が不
+確かな
+語・扱い
+注意
+viv
+vivid, vital（条件付
+き）, revive（条件
+付き）
+survive →
+revive （sur-
+パック重複のた
+め）
+20
+vividly, revival,
+vividness, vitalism,
+vivisection, vita, vitally,
+survivable（計8語）
+devisua
+lize
+（参考除
+外相当）
+確認表
+語
+根
+videoの3語
+候補からの
+置き換え
+追
+加
+語
+数
+絵にしにくい語
+分解
+が不
+確か
+な語
+flu
+fluent, influence（条
+件付き・名詞A2/動詞
+なし（候補3
+語を使用、
+20
+fluency, fluently, influential,
+flux, affluence, superfluous,
+なし
+今回作成したviv・scrib・duc・mit・flu・genの
+6語根すべてについて、videoの3語・置き換え・追加語数・
+絵にしにくい語・分解が不確かな語をまとめた
+統合確認表を出力してください。
+今回作成した英検2級の6語根（viv ・scrib ・duc ・mit ・flu ・gen ）の
+統合確認表です。
+語根
+videoの3語
+候補からの置き
+換え・理由
+追
+加
+語
+数
+絵にしにくい語（抽
+象・専門・刺激強など）
+分解が不
+確かな
+語・扱い
+注意
+viv
+vivid, vital（条件付
+き）, revive（条件
+付き）
+survive →
+revive （sur-
+パック重複のた
+め）
+20
+vividly, revival,
+vividness, vitalism,
+vivisection, vita, vitally,
+survivable（計8語）
+devisua
+lize
+（参考除
+外相当）
+
+語根
+videoの3語
+候補からの置き
+換え・理由
+追
+加
+語
+数
+絵にしにくい語（抽
+象・専門・刺激強など）
+分解が不
+確かな
+語・扱い
+注意
+scrib
+inscription,
+prescription,
+transcript（条件付
+き）
+describe /
+script →
+prescription
+, transcript
+（級調整のた
+め）
+20
+conscript, proscribe,
+circumscribe,
+descriptive（計4語）
+postscr
+iptum
+（ラテン
+語形のた
+め扱い注
+意）
+duc
+educate（重複注
+意）, conduct,
+reduce
+produce →
+conduct
+（pro-パック重
+複）
+introduce →
+reduce
+（intro-パック
+重複）
+20
+productive, induce,
+deduce, deduction,
+seduce, abduct, induct
+（計7語）
+なし
+mit
+mission, transmit
+（条件付き・重複
+注意）, permit（重
+複注意）
+なし（候補3語
+を使用、条件付
+き・重複注記あ
+り）
+20
+admit, commit,
+permission,
+compromise（計4語）
+なし
+flu
+fluent, influence
+（条件付き：名詞
+A2/動詞B2）, fluid
+（条件付き）
+なし（候補3語
+を使用、条件付
+き注記あり）
+20
+fluency, fluently,
+influential, flux,
+affluence, superfluous,
+fluidity, fluoride,
+mellifluous,
+uninfluenced（計10語）
+なし
+gen
+generate, gene,
+generous（重複注
+なし（候補3語
+を使用、重複注
+20
+genetics, general,
+generally, generic,
+なし
+語根
+videoの3語
+候補からの置き
+換え・理由
+追
+加
+語
+数
+絵にしにくい語（抽
+象・専門・刺激強など）
+分解が不
+確かな
+語・扱い
+注意
+scrib
+inscription,
+prescription,
+transcript（条件付
+き）
+describe /
+script →
+prescription
+, transcript
+（級調整のた
+め）
+20
+conscript, proscribe,
+circumscribe,
+descriptive（計4語）
+postscr
+iptum
+（ラテン
+語形のた
+め扱い注
+意）
+duc
+educate（重複注
+意）, conduct,
+reduce
+produce →
+conduct
+（pro-パック重
+複）
+introduce →
+reduce
+（intro-パック
+重複）
+20
+productive, induce,
+deduce, deduction,
+seduce, abduct, induct
+（計7語）
+なし
+mit
+mission, transmit
+（条件付き・重複
+注意）, permit（重
+複注意）
+なし（候補3語
+を使用、条件付
+き・重複注記あ
+り）
+20
+admit, commit,
+permission,
+compromise（計4語）
+なし
+flu
+fluent, influence
+（条件付き：名詞
+A2/動詞B2）, fluid
+（条件付き）
+なし（候補3語
+を使用、条件付
+き注記あり）
+20
+fluency, fluently,
+influential, flux,
+affluence, superfluous,
+fluidity, fluoride,
+mellifluous,
+uninfluenced（計10語）
+なし
+gen
+generate, gene,
+generous（重複注
+なし（候補3語
+を使用、重複注
+20
+genetics, general,
+generally, generic,
+なし
+
+語根
+videoの3語
+候補からの置き
+換え・理由
+追
+加
+語
+数
+絵にしにくい語（抽
+象・専門・刺激強など）
+分解が不
+確かな
+語・扱い
+注意
+意）
+記あり）
+generosity, genesis,
+（計
+）
+語根
+videoの3語
+候補からの置き
+換え・理由
+追
+加
+語
+数
+絵にしにくい語（抽
+象・専門・刺激強など）
+分解が不
+確かな
+語・扱い
+注意
+意）
+記あり）
+generosity, genesis,
+（計
+）

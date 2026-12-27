@@ -1,0 +1,1997 @@
+あなたは英単語リストを作るアシスタントです。
+ピクトグラム単語帳アプリ「Pictorary」のために、英検準
+1級の語根6つについて、各語根の単語リストを作ります。
+{
+"prefix": "manu",
+"video": [
+{
+"word": "manufacture",
+"meaning": "製造する",
+"parts": [{"t": "manu-", "g": "手"}, {"t": "fact", "g": "作る"}],
+"how": "「手で作る」→「製造する」",
+"example": {"en": "The company manufactures solar panels.", "ja": "その会社は
+ソーラーパネルを製造している。"},
+"grades": ["pre1"],
+"videoGrades": ["pre1"],
+"note": ""
+},
+{
+"word": "manipulate",
+"meaning": "操作する",
+"parts": [{"t": "mani-", "g": "手"}, {"t": "pul", "g": "満たす・握る"}],
+"how": "「手で扱う」→「操作する」",
+"example": {"en": "He tried to manipulate the public opinion.", "ja": "彼世論を
+操作しようとした。"},
+"grades": ["pre1"],
+"videoGrades": ["pre1"],
+"note": "候補の manual は重複注意のため回避し、代替候補の manipulate を採用"
+},
+{
+"word": "manuscript",
+expand_more
+あなたは英単語リストを作るアシスタントです。
+ピクトグラム単語帳アプリ「Pictorary」のために、英検準
+1級の語根6つについて、各語根の単語リストを作ります。
+{
+"prefix": "manu",
+"video": [
+{
+"word": "manufacture",
+"meaning": "製造する",
+"parts": [{"t": "manu-", "g": "手"}, {"t": "fact", "g": "作る"}],
+"how": "「手で作る」→「製造する」",
+"example": {"en": "The company manufactures solar panels.", "ja": "その会社は
+ソーラーパネルを製造している。"},
+"grades": ["pre1"],
+"videoGrades": ["pre1"],
+"note": ""
+},
+{
+"word": "manipulate",
+"meaning": "操作する",
+"parts": [{"t": "mani-", "g": "手"}, {"t": "pul", "g": "満たす・握る"}],
+"how": "「手で扱う」→「操作する」",
+"example": {"en": "He tried to manipulate the public opinion.", "ja": "彼世論を
+操作しようとした。"},
+"grades": ["pre1"],
+"videoGrades": ["pre1"],
+"note": "候補の manual は重複注意のため回避し、代替候補の manipulate を採用"
+},
+{
+"word": "manuscript",
+expand_more
+
+"meaning": "原稿",
+"parts": [{"t": "manu-", "g": "手"}, {"t": "script", "g": "書く"}],
+"how": "「手で書いたもの」→「原稿」",
+"example": {"en": "She submitted the manuscript to the publisher.", "ja": "彼女は出版社に
+原稿を提出した。"},
+"grades": ["pre1"],
+"videoGrades": ["pre1"],
+"note": "条件付き：CEFR-J・NGSL 未収載の標準辞書語"
+}
+],
+"added": [
+{"word": "manual", "meaning": "手動の", "parts": [{"t": "manu-", "g": "手"}, {"t": "-al", "g": "〜
+の"}], "how": "「手の」→「手動の」", "example": {"en": "Turn the manual switch off.", "ja": "
+手動スイッチを切れ。"}, "grades": ["pre1"], "note": "重複注意（-al パックの追加語と
+重複）"},
+{"word": "manicure", "meaning": "マニキュア", "parts": [{"t": "mani-", "g": "手"}, {"t": "cure",
+"g": "手入れ"}], "how": "「手の手入れ」→「マニキュア」", "example": {"en": "She got a
+manicure before the wedding.", "ja": "彼女は結婚式の前にマニキュアをした。"}, "grades":
+["pre1"], "note": ""},
+{"word": "emancipate", "meaning": "解放する", "parts": [{"t": "e-", "g": "外へ"}, {"t": "mancip",
+"g": "手・所有権"}], "how": "「手から解き放つ」→「解放する」", "example": {"en": "The law
+emancipated enslaved workers.", "ja": "その法は奴隷化された労働者を解放した。"},
+"grades": ["pre1"], "note": "抽象的で絵にしにくい"},
+{"word": "maneuver", "meaning": "操縦する", "parts": [{"t": "manu-", "g": "手"}, {"t": "opera",
+"g": "仕事"}], "how": "「手仕事」→「操縦する」", "example": {"en": "The pilot maneuvered
+the plane safely.", "ja": "操縦士は飛行機を安全に操縦した。"}, "grades": ["pre1"], "note": ""},
+{"word": "manacle", "meaning": "手錠", "parts": [{"t": "man-", "g": "手"}, {"t": "-acle", "g": "
+道具"}], "how": "「手にかける道具」→「手錠」", "example": {"en": "The guard fastened the
+manacles.", "ja": "看守は手錠をかけた。"}, "grades": ["pre1"], "note": ""},
+{"word": "mandate", "meaning": "命令", "parts": [{"t": "man-", "g": "手"}, {"t": "dare", "g": "
+与える"}], "how": "「手に委ねる」→「命令」", "example": {"en": "The government issued a
+new mandate.", "ja": "政府は新しい命令を出した。"}, "grades": ["pre1"], "note": "抽象的で
+絵にしにくい"},
+{"word": "command", "meaning": "命じる", "parts": [{"t": "com-", "g": "完全に"}, {"t": "mand",
+"g": "委ねる"}], "how": "「委ねる」→「命じる」", "example": {"en": "The captain
+commanded the crew.", "ja": "船長は乗組員に命じた。"}, "grades": ["pre1"], "note": ""},
+{"word": "demand", "meaning": "要求する", "parts": [{"t": "de-", "g": "強く"}, {"t": "mand", "g": "
+"meaning": "原稿",
+"parts": [{"t": "manu-", "g": "手"}, {"t": "script", "g": "書く"}],
+"how": "「手で書いたもの」→「原稿」",
+"example": {"en": "She submitted the manuscript to the publisher.", "ja": "彼女は出版社に
+原稿を提出した。"},
+"grades": ["pre1"],
+"videoGrades": ["pre1"],
+"note": "条件付き：CEFR-J・NGSL 未収載の標準辞書語"
+}
+],
+"added": [
+{"word": "manual", "meaning": "手動の", "parts": [{"t": "manu-", "g": "手"}, {"t": "-al", "g": "〜
+の"}], "how": "「手の」→「手動の」", "example": {"en": "Turn the manual switch off.", "ja": "
+手動スイッチを切れ。"}, "grades": ["pre1"], "note": "重複注意（-al パックの追加語と
+重複）"},
+{"word": "manicure", "meaning": "マニキュア", "parts": [{"t": "mani-", "g": "手"}, {"t": "cure",
+"g": "手入れ"}], "how": "「手の手入れ」→「マニキュア」", "example": {"en": "She got a
+manicure before the wedding.", "ja": "彼女は結婚式の前にマニキュアをした。"}, "grades":
+["pre1"], "note": ""},
+{"word": "emancipate", "meaning": "解放する", "parts": [{"t": "e-", "g": "外へ"}, {"t": "mancip",
+"g": "手・所有権"}], "how": "「手から解き放つ」→「解放する」", "example": {"en": "The law
+emancipated enslaved workers.", "ja": "その法は奴隷化された労働者を解放した。"},
+"grades": ["pre1"], "note": "抽象的で絵にしにくい"},
+{"word": "maneuver", "meaning": "操縦する", "parts": [{"t": "manu-", "g": "手"}, {"t": "opera",
+"g": "仕事"}], "how": "「手仕事」→「操縦する」", "example": {"en": "The pilot maneuvered
+the plane safely.", "ja": "操縦士は飛行機を安全に操縦した。"}, "grades": ["pre1"], "note": ""},
+{"word": "manacle", "meaning": "手錠", "parts": [{"t": "man-", "g": "手"}, {"t": "-acle", "g": "
+道具"}], "how": "「手にかける道具」→「手錠」", "example": {"en": "The guard fastened the
+manacles.", "ja": "看守は手錠をかけた。"}, "grades": ["pre1"], "note": ""},
+{"word": "mandate", "meaning": "命令", "parts": [{"t": "man-", "g": "手"}, {"t": "dare", "g": "
+与える"}], "how": "「手に委ねる」→「命令」", "example": {"en": "The government issued a
+new mandate.", "ja": "政府は新しい命令を出した。"}, "grades": ["pre1"], "note": "抽象的で
+絵にしにくい"},
+{"word": "command", "meaning": "命じる", "parts": [{"t": "com-", "g": "完全に"}, {"t": "mand",
+"g": "委ねる"}], "how": "「委ねる」→「命じる」", "example": {"en": "The captain
+commanded the crew.", "ja": "船長は乗組員に命じた。"}, "grades": ["pre1"], "note": ""},
+{"word": "demand", "meaning": "要求する", "parts": [{"t": "de-", "g": "強く"}, {"t": "mand", "g": "
+
+委ねる"}], "how": "「強く求める」→「要求する」", "example": {"en": "Workers demanded
+higher wages.", "ja": "労働者は賃上げを要求した。"}, "grades": ["pre1"], "note": ""},
+{"word": "recommend", "meaning": "勧める", "parts": [{"t": "re-", "g": "再び"}, {"t": "commend",
+"g": "委ねる"}], "how": "「託す」→「勧める」", "example": {"en": "I recommend this book.",
+"ja": "この本を勧める。"}, "grades": ["pre1"], "note": ""},
+{"word": "remand", "meaning": "勾留する", "parts": [{"t": "re-", "g": "戻す"}, {"t": "mand", "g": "
+委ねる"}], "how": "「送り返す」→「勾留する」", "example": {"en": "The suspect was
+remanded in custody.", "ja": "容疑者は勾留された。"}, "grades": ["pre1"], "note": "法律用語で
+絵にしにくい"},
+{"word": "manufacture", "meaning": "製造業", "parts": [{"t": "manu-", "g": "手"}, {"t": "fact", "g":
+"作る"}], "how": null, "example": {"en": "Local manufacture is growing.", "ja": "地元の製造業が
+伸びている。"}, "grades": ["pre1"], "note": "video の語と品詞・意味が重なる
+ため運用上除外推奨"},
+{"word": "amanuensis", "meaning": "代筆者", "parts": [{"t": "a-", "g": "〜の"}, {"t": "manu-", "g":
+"手"}], "how": null, "example": {"en": "He hired an amanuensis for his memoirs.", "ja": "彼は
+回顧録のために代筆者を雇った。"}, "grades": ["pre1"], "note": "まれな語で絵にしにくい"},
+{"word": "manumit", "meaning": "解放する", "parts": [{"t": "manu-", "g": "手"}, {"t": "mit", "g": "
+放つ"}], "how": null, "example": {"en": "The estate manumitted its servants.", "ja": "その屋敷は
+使用人を解放した。"}, "grades": ["pre1"], "note": "まれな語"},
+{"word": "manciple", "meaning": "賄い方", "parts": [{"t": "man-", "g": "手"}, {"t": "cap", "g": "
+取る"}], "how": null, "example": {"en": "The manciple bought provisions.", "ja": "賄い方が
+食料を買った。"}, "grades": ["pre1"], "note": "古語で絵にしにくい"},
+{"word": "handicraft", "meaning": "手工芸", "parts": [{"t": "handi-", "g": "手"}, {"t": "craft", "g": "
+技"}], "how": "「手の技」→「手工芸」", "example": {"en": "She sells traditional
+handicrafts.", "ja": "彼女は伝統的な手工芸品を売っている。"}, "grades": ["pre1"], "note":
+"manu- ではなく英語固有語根"},
+{"word": "emancipation", "meaning": "解放", "parts": [{"t": "e-", "g": "外へ"}, {"t": "mancip", "g":
+"手"}], "how": null, "example": {"en": "Emancipation changed society.", "ja": "解放は社会を
+変えた。"}, "grades": ["pre1"], "note": "抽象的で絵にしにくい"},
+{"word": "manipulation", "meaning": "操作", "parts": [{"t": "mani-", "g": "手"}, {"t": "pul", "g": "
+握る"}], "how": null, "example": {"en": "Data manipulation is illegal.", "ja": "データの操作は
+違法だ。"}, "grades": ["pre1"], "note": "抽象的で絵にしにくい"},
+{"word": "countermand", "meaning": "取り消す", "parts": [{"t": "counter-", "g": "反対"}, {"t":
+"mand", "g": "命じる"}], "how": "「逆の命令を出す」→「取り消す」", "example": {"en": "The
+general countermanded the order.", "ja": "将軍はその命令を取り消した。"}, "grades":
+["pre1"], "note": "抽象的で絵にしにくい"},
+{"word": "mandarin", "meaning": "マンダリンオレンジ", "parts": [{"t": "mand", "g": "命じる"}],
+委ねる"}], "how": "「強く求める」→「要求する」", "example": {"en": "Workers demanded
+higher wages.", "ja": "労働者は賃上げを要求した。"}, "grades": ["pre1"], "note": ""},
+{"word": "recommend", "meaning": "勧める", "parts": [{"t": "re-", "g": "再び"}, {"t": "commend",
+"g": "委ねる"}], "how": "「託す」→「勧める」", "example": {"en": "I recommend this book.",
+"ja": "この本を勧める。"}, "grades": ["pre1"], "note": ""},
+{"word": "remand", "meaning": "勾留する", "parts": [{"t": "re-", "g": "戻す"}, {"t": "mand", "g": "
+委ねる"}], "how": "「送り返す」→「勾留する」", "example": {"en": "The suspect was
+remanded in custody.", "ja": "容疑者は勾留された。"}, "grades": ["pre1"], "note": "法律用語で
+絵にしにくい"},
+{"word": "manufacture", "meaning": "製造業", "parts": [{"t": "manu-", "g": "手"}, {"t": "fact", "g":
+"作る"}], "how": null, "example": {"en": "Local manufacture is growing.", "ja": "地元の製造業が
+伸びている。"}, "grades": ["pre1"], "note": "video の語と品詞・意味が重なる
+ため運用上除外推奨"},
+{"word": "amanuensis", "meaning": "代筆者", "parts": [{"t": "a-", "g": "〜の"}, {"t": "manu-", "g":
+"手"}], "how": null, "example": {"en": "He hired an amanuensis for his memoirs.", "ja": "彼は
+回顧録のために代筆者を雇った。"}, "grades": ["pre1"], "note": "まれな語で絵にしにくい"},
+{"word": "manumit", "meaning": "解放する", "parts": [{"t": "manu-", "g": "手"}, {"t": "mit", "g": "
+放つ"}], "how": null, "example": {"en": "The estate manumitted its servants.", "ja": "その屋敷は
+使用人を解放した。"}, "grades": ["pre1"], "note": "まれな語"},
+{"word": "manciple", "meaning": "賄い方", "parts": [{"t": "man-", "g": "手"}, {"t": "cap", "g": "
+取る"}], "how": null, "example": {"en": "The manciple bought provisions.", "ja": "賄い方が
+食料を買った。"}, "grades": ["pre1"], "note": "古語で絵にしにくい"},
+{"word": "handicraft", "meaning": "手工芸", "parts": [{"t": "handi-", "g": "手"}, {"t": "craft", "g": "
+技"}], "how": "「手の技」→「手工芸」", "example": {"en": "She sells traditional
+handicrafts.", "ja": "彼女は伝統的な手工芸品を売っている。"}, "grades": ["pre1"], "note":
+"manu- ではなく英語固有語根"},
+{"word": "emancipation", "meaning": "解放", "parts": [{"t": "e-", "g": "外へ"}, {"t": "mancip", "g":
+"手"}], "how": null, "example": {"en": "Emancipation changed society.", "ja": "解放は社会を
+変えた。"}, "grades": ["pre1"], "note": "抽象的で絵にしにくい"},
+{"word": "manipulation", "meaning": "操作", "parts": [{"t": "mani-", "g": "手"}, {"t": "pul", "g": "
+握る"}], "how": null, "example": {"en": "Data manipulation is illegal.", "ja": "データの操作は
+違法だ。"}, "grades": ["pre1"], "note": "抽象的で絵にしにくい"},
+{"word": "countermand", "meaning": "取り消す", "parts": [{"t": "counter-", "g": "反対"}, {"t":
+"mand", "g": "命じる"}], "how": "「逆の命令を出す」→「取り消す」", "example": {"en": "The
+general countermanded the order.", "ja": "将軍はその命令を取り消した。"}, "grades":
+["pre1"], "note": "抽象的で絵にしにくい"},
+{"word": "mandarin", "meaning": "マンダリンオレンジ", "parts": [{"t": "mand", "g": "命じる"}],
+
+"how": null, "example": {"en": "I peeled a mandarin.", "ja": "私はマンダリンオレンジの皮を
+むいた。"}, "grades": ["pre1"], "note": "分解が不確か"},
+{"word": "mansion", "meaning": "大邸宅", "parts": [{"t": "man-", "g": "留まる"}], "how": null,
+"example": {"en": "They live in a mansion.", "ja": "彼らは大邸宅に住んでいる。"}, "grades":
+["pre1"], "note": "manu-（手）とは別語源の可能性"}
+]
+}
+{
+"prefix": "struct",
+"video": [
+{
+"word": "instruct",
+"meaning": "指示する",
+"parts": [{"t": "in-", "g": "中に"}, {"t": "struct", "g": "建てる"}],
+"how": "「内側に積み上げる」→「指示する」",
+"example": {"en": "The coach instructed the players.", "ja": "コーチは選手たちに指示を
+出した。"},
+"grades": ["pre1"],
+"videoGrades": ["pre1"],
+"note": ""
+},
+{
+"word": "structure",
+"meaning": "構造",
+"parts": [{"t": "struct", "g": "建てる"}, {"t": "-ure", "g": "こと・もの"}],
+"how": "「建てられたもの」→「構造」",
+"example": {"en": "The bridge has a steel structure.", "ja": "その橋は鉄骨構造だ。"},
+"grades": ["pre1"],
+"videoGrades": ["pre1"],
+"note": "条件付き：A2 相当のため準1級動画としては要確認"
+},
+{
+"word": "destruction",
+"meaning": "破壊",
+"parts": [{"t": "de-", "g": "崩す"}, {"t": "struct", "g": "建てる"}],
+"how": "「建てたものを崩す」→「破壊」",
+"example": {"en": "The storm caused widespread destruction.", "ja": "嵐は広範囲の破壊を
+"how": null, "example": {"en": "I peeled a mandarin.", "ja": "私はマンダリンオレンジの皮を
+むいた。"}, "grades": ["pre1"], "note": "分解が不確か"},
+{"word": "mansion", "meaning": "大邸宅", "parts": [{"t": "man-", "g": "留まる"}], "how": null,
+"example": {"en": "They live in a mansion.", "ja": "彼らは大邸宅に住んでいる。"}, "grades":
+["pre1"], "note": "manu-（手）とは別語源の可能性"}
+]
+}
+{
+"prefix": "struct",
+"video": [
+{
+"word": "instruct",
+"meaning": "指示する",
+"parts": [{"t": "in-", "g": "中に"}, {"t": "struct", "g": "建てる"}],
+"how": "「内側に積み上げる」→「指示する」",
+"example": {"en": "The coach instructed the players.", "ja": "コーチは選手たちに指示を
+出した。"},
+"grades": ["pre1"],
+"videoGrades": ["pre1"],
+"note": ""
+},
+{
+"word": "structure",
+"meaning": "構造",
+"parts": [{"t": "struct", "g": "建てる"}, {"t": "-ure", "g": "こと・もの"}],
+"how": "「建てられたもの」→「構造」",
+"example": {"en": "The bridge has a steel structure.", "ja": "その橋は鉄骨構造だ。"},
+"grades": ["pre1"],
+"videoGrades": ["pre1"],
+"note": "条件付き：A2 相当のため準1級動画としては要確認"
+},
+{
+"word": "destruction",
+"meaning": "破壊",
+"parts": [{"t": "de-", "g": "崩す"}, {"t": "struct", "g": "建てる"}],
+"how": "「建てたものを崩す」→「破壊」",
+"example": {"en": "The storm caused widespread destruction.", "ja": "嵐は広範囲の破壊を
+
+もたらした。"},
+"grades": ["pre1"],
+"videoGrades": ["pre1"],
+"note": "条件付き：construct は重複注意のため代替候補の destruction を採用"
+}
+],
+"added": [
+{"word": "construct", "meaning": "建設する", "parts": [{"t": "con-", "g": "共に"}, {"t": "struct",
+"g": "建てる"}], "how": "「組み立てる」→「建設する」", "example": {"en": "They
+constructed a new school.", "ja": "彼らは新しい学校を建設した。"}, "grades": ["pre1"],
+"note": "重複注意（co- パックと重複）"},
+{"word": "obstruct", "meaning": "妨げる", "parts": [{"t": "ob-", "g": "前に"}, {"t": "struct", "g": "
+建てる"}], "how": "「前に壁を建てる」→「妨げる」", "example": {"en": "Parked cars
+obstructed the lane.", "ja": "駐車中の車が車線を塞いだ。"}, "grades": ["pre1"], "note": "
+重複注意（ob- パックと重複）"},
+{"word": "infrastructure", "meaning": "インフラ", "parts": [{"t": "infra-", "g": "下の"}, {"t":
+"struct", "g": "建てる"}], "how": "「土台となる構造」→「インフラ」", "example": {"en":
+"Rural infrastructure needs repair.", "ja": "地方のインフラは修繕が必要だ。"}, "grades":
+["pre1"], "note": ""},
+{"word": "superstructure", "meaning": "上部構造", "parts": [{"t": "super-", "g": "上の"}, {"t":
+"struct", "g": "建てる"}], "how": "「上の構造」→「上部構造」", "example": {"en": "The ship's
+superstructure was repainted.", "ja": "船の上部構造が塗り直された。"}, "grades": ["pre1"],
+"note": ""},
+{"word": "substructure", "meaning": "下部構造", "parts": [{"t": "sub-", "g": "下の"}, {"t":
+"struct", "g": "建てる"}], "how": "「下の構造」→「下部構造」", "example": {"en": "Inspect
+the substructure first.", "ja": "まず下部構造を点検せよ。"}, "grades": ["pre1"], "note": ""},
+{"word": "reconstruct", "meaning": "再建する", "parts": [{"t": "re-", "g": "再び"}, {"t": "struct",
+"g": "建てる"}], "how": "「再び建てる」→「再建する」", "example": {"en": "Engineers
+reconstructed the hall.", "ja": "技術者たちはホールを再建した。"}, "grades": ["pre1"], "note":
+""},
+{"word": "deconstruct", "meaning": "解体して分析する", "parts": [{"t": "de-", "g": "分解"}, {"t":
+"struct", "g": "建てる"}], "how": "「構造を解く」→「解体して分析する」", "example": {"en":
+"Critics deconstructed the film.", "ja": "批評家たちはその映画を分析した。"}, "grades":
+["pre1"], "note": "抽象的で絵にしにくい"},
+{"word": "instruction", "meaning": "指示", "parts": [{"t": "in-", "g": "中に"}, {"t": "struct", "g": "
+建てる"}], "how": "「教え込むこと」→「指示」", "example": {"en": "Read the instructions
+carefully.", "ja": "説明書をよく読みなさい。"}, "grades": ["pre1"], "note": ""},
+もたらした。"},
+"grades": ["pre1"],
+"videoGrades": ["pre1"],
+"note": "条件付き：construct は重複注意のため代替候補の destruction を採用"
+}
+],
+"added": [
+{"word": "construct", "meaning": "建設する", "parts": [{"t": "con-", "g": "共に"}, {"t": "struct",
+"g": "建てる"}], "how": "「組み立てる」→「建設する」", "example": {"en": "They
+constructed a new school.", "ja": "彼らは新しい学校を建設した。"}, "grades": ["pre1"],
+"note": "重複注意（co- パックと重複）"},
+{"word": "obstruct", "meaning": "妨げる", "parts": [{"t": "ob-", "g": "前に"}, {"t": "struct", "g": "
+建てる"}], "how": "「前に壁を建てる」→「妨げる」", "example": {"en": "Parked cars
+obstructed the lane.", "ja": "駐車中の車が車線を塞いだ。"}, "grades": ["pre1"], "note": "
+重複注意（ob- パックと重複）"},
+{"word": "infrastructure", "meaning": "インフラ", "parts": [{"t": "infra-", "g": "下の"}, {"t":
+"struct", "g": "建てる"}], "how": "「土台となる構造」→「インフラ」", "example": {"en":
+"Rural infrastructure needs repair.", "ja": "地方のインフラは修繕が必要だ。"}, "grades":
+["pre1"], "note": ""},
+{"word": "superstructure", "meaning": "上部構造", "parts": [{"t": "super-", "g": "上の"}, {"t":
+"struct", "g": "建てる"}], "how": "「上の構造」→「上部構造」", "example": {"en": "The ship's
+superstructure was repainted.", "ja": "船の上部構造が塗り直された。"}, "grades": ["pre1"],
+"note": ""},
+{"word": "substructure", "meaning": "下部構造", "parts": [{"t": "sub-", "g": "下の"}, {"t":
+"struct", "g": "建てる"}], "how": "「下の構造」→「下部構造」", "example": {"en": "Inspect
+the substructure first.", "ja": "まず下部構造を点検せよ。"}, "grades": ["pre1"], "note": ""},
+{"word": "reconstruct", "meaning": "再建する", "parts": [{"t": "re-", "g": "再び"}, {"t": "struct",
+"g": "建てる"}], "how": "「再び建てる」→「再建する」", "example": {"en": "Engineers
+reconstructed the hall.", "ja": "技術者たちはホールを再建した。"}, "grades": ["pre1"], "note":
+""},
+{"word": "deconstruct", "meaning": "解体して分析する", "parts": [{"t": "de-", "g": "分解"}, {"t":
+"struct", "g": "建てる"}], "how": "「構造を解く」→「解体して分析する」", "example": {"en":
+"Critics deconstructed the film.", "ja": "批評家たちはその映画を分析した。"}, "grades":
+["pre1"], "note": "抽象的で絵にしにくい"},
+{"word": "instruction", "meaning": "指示", "parts": [{"t": "in-", "g": "中に"}, {"t": "struct", "g": "
+建てる"}], "how": "「教え込むこと」→「指示」", "example": {"en": "Read the instructions
+carefully.", "ja": "説明書をよく読みなさい。"}, "grades": ["pre1"], "note": ""},
+
+{"word": "instructor", "meaning": "講師", "parts": [{"t": "in-", "g": "中に"}, {"t": "struct", "g": "
+建てる"}], "how": "「教える人」→「講師」", "example": {"en": "A ski instructor helped us.",
+"ja": "スキーの講師が助けてくれた。"}, "grades": ["pre1"], "note": ""},
+{"word": "constructive", "meaning": "建設的な", "parts": [{"t": "con-", "g": "共に"}, {"t":
+"struct", "g": "建てる"}], "how": "「築き上げる」→「建設的な」", "example": {"en": "We
+need constructive feedback.", "ja": "建設的な意見が必要だ。"}, "grades": ["pre1"], "note": "
+抽象的で絵にしにくい"},
+{"word": "destructive", "meaning": "破壊的な", "parts": [{"t": "de-", "g": "崩す"}, {"t": "struct",
+"g": "建てる"}], "how": "「壊す性質の」→「破壊的な」", "example": {"en": "Anger can be
+destructive.", "ja": "怒りは破壊的になり得る。"}, "grades": ["pre1"], "note": ""},
+{"word": "obstruction", "meaning": "障害物", "parts": [{"t": "ob-", "g": "前に"}, {"t": "struct", "g":
+"建てる"}], "how": "「塞ぐもの」→「障害物」", "example": {"en": "Remove any obstruction
+from the path.", "ja": "通路から障害物を取り除け。"}, "grades": ["pre1"], "note": ""},
+{"word": "misconstrue", "meaning": "曲解する", "parts": [{"t": "mis-", "g": "誤って"}, {"t":
+"constru", "g": "建てる"}], "how": "「誤って組み立てる」→「曲解する」", "example": {"en":
+"Do not misconstrue my silence.", "ja": "私の沈黙を曲解しないで。"}, "grades": ["pre1"],
+"note": "抽象的で絵にしにくい"},
+{"word": "instrument", "meaning": "器具", "parts": [{"t": "in-", "g": "中に"}, {"t": "stru", "g": "
+建てる"}], "how": "「備える道具」→「器具」", "example": {"en": "Surgical instruments were
+sterilized.", "ja": "手術器具は滅菌された。"}, "grades": ["pre1"], "note": ""},
+{"word": "industry", "meaning": "産業", "parts": [{"t": "indu-", "g": "中に"}, {"t": "stru", "g": "
+建てる"}], "how": "「作り出す活動」→「産業」", "example": {"en": "Tourism supports the
+local industry.", "ja": "観光は地元産業を支えている。"}, "grades": ["pre1"], "note": ""},
+{"word": "industrial", "meaning": "工業の", "parts": [{"t": "indu-", "g": "中に"}, {"t": "stru", "g": "
+建てる"}], "how": "「産業の」→「工業の」", "example": {"en": "The city has an industrial
+zone.", "ja": "その市には工業地帯がある。"}, "grades": ["pre1"], "note": ""},
+{"word": "structural", "meaning": "構造上の", "parts": [{"t": "struct", "g": "建てる"}, {"t": "-ural",
+"g": "〜の"}], "how": "「構造に関する」→「構造上の」", "example": {"en": "There is no
+structural damage.", "ja": "構造上の損傷はない。"}, "grades": ["pre1"], "note": ""},
+{"word": "restructure", "meaning": "再編する", "parts": [{"t": "re-", "g": "再び"}, {"t": "struct",
+"g": "建てる"}], "how": "「組み直す」→「再編する」", "example": {"en": "The firm
+restructured its debt.", "ja": "その会社は負債を再編した。"}, "grades": ["pre1"], "note": ""},
+{"word": "unstructured", "meaning": "構造化されていない", "parts": [{"t": "un-", "g": "ない"},
+{"t": "struct", "g": "建てる"}], "how": "「枠組みのない」→「構造化されていない」",
+"example": {"en": "They had an unstructured discussion.", "ja": "彼らは自由な議論をした。"},
+"grades": ["pre1"], "note": "抽象的で絵にしにくい"},
+{"word": "indestructible", "meaning": "破壊不能な", "parts": [{"t": "in-", "g": "ない"}, {"t":
+{"word": "instructor", "meaning": "講師", "parts": [{"t": "in-", "g": "中に"}, {"t": "struct", "g": "
+建てる"}], "how": "「教える人」→「講師」", "example": {"en": "A ski instructor helped us.",
+"ja": "スキーの講師が助けてくれた。"}, "grades": ["pre1"], "note": ""},
+{"word": "constructive", "meaning": "建設的な", "parts": [{"t": "con-", "g": "共に"}, {"t":
+"struct", "g": "建てる"}], "how": "「築き上げる」→「建設的な」", "example": {"en": "We
+need constructive feedback.", "ja": "建設的な意見が必要だ。"}, "grades": ["pre1"], "note": "
+抽象的で絵にしにくい"},
+{"word": "destructive", "meaning": "破壊的な", "parts": [{"t": "de-", "g": "崩す"}, {"t": "struct",
+"g": "建てる"}], "how": "「壊す性質の」→「破壊的な」", "example": {"en": "Anger can be
+destructive.", "ja": "怒りは破壊的になり得る。"}, "grades": ["pre1"], "note": ""},
+{"word": "obstruction", "meaning": "障害物", "parts": [{"t": "ob-", "g": "前に"}, {"t": "struct", "g":
+"建てる"}], "how": "「塞ぐもの」→「障害物」", "example": {"en": "Remove any obstruction
+from the path.", "ja": "通路から障害物を取り除け。"}, "grades": ["pre1"], "note": ""},
+{"word": "misconstrue", "meaning": "曲解する", "parts": [{"t": "mis-", "g": "誤って"}, {"t":
+"constru", "g": "建てる"}], "how": "「誤って組み立てる」→「曲解する」", "example": {"en":
+"Do not misconstrue my silence.", "ja": "私の沈黙を曲解しないで。"}, "grades": ["pre1"],
+"note": "抽象的で絵にしにくい"},
+{"word": "instrument", "meaning": "器具", "parts": [{"t": "in-", "g": "中に"}, {"t": "stru", "g": "
+建てる"}], "how": "「備える道具」→「器具」", "example": {"en": "Surgical instruments were
+sterilized.", "ja": "手術器具は滅菌された。"}, "grades": ["pre1"], "note": ""},
+{"word": "industry", "meaning": "産業", "parts": [{"t": "indu-", "g": "中に"}, {"t": "stru", "g": "
+建てる"}], "how": "「作り出す活動」→「産業」", "example": {"en": "Tourism supports the
+local industry.", "ja": "観光は地元産業を支えている。"}, "grades": ["pre1"], "note": ""},
+{"word": "industrial", "meaning": "工業の", "parts": [{"t": "indu-", "g": "中に"}, {"t": "stru", "g": "
+建てる"}], "how": "「産業の」→「工業の」", "example": {"en": "The city has an industrial
+zone.", "ja": "その市には工業地帯がある。"}, "grades": ["pre1"], "note": ""},
+{"word": "structural", "meaning": "構造上の", "parts": [{"t": "struct", "g": "建てる"}, {"t": "-ural",
+"g": "〜の"}], "how": "「構造に関する」→「構造上の」", "example": {"en": "There is no
+structural damage.", "ja": "構造上の損傷はない。"}, "grades": ["pre1"], "note": ""},
+{"word": "restructure", "meaning": "再編する", "parts": [{"t": "re-", "g": "再び"}, {"t": "struct",
+"g": "建てる"}], "how": "「組み直す」→「再編する」", "example": {"en": "The firm
+restructured its debt.", "ja": "その会社は負債を再編した。"}, "grades": ["pre1"], "note": ""},
+{"word": "unstructured", "meaning": "構造化されていない", "parts": [{"t": "un-", "g": "ない"},
+{"t": "struct", "g": "建てる"}], "how": "「枠組みのない」→「構造化されていない」",
+"example": {"en": "They had an unstructured discussion.", "ja": "彼らは自由な議論をした。"},
+"grades": ["pre1"], "note": "抽象的で絵にしにくい"},
+{"word": "indestructible", "meaning": "破壊不能な", "parts": [{"t": "in-", "g": "ない"}, {"t":
+
+"destruct", "g": "壊す"}], "how": "「壊せない」→「破壊不能な」", "example": {"en": "No
+material is truly indestructible.", "ja": "完全に破壊不能な物質はない。"}, "grades": ["pre1"],
+"note": ""}
+]
+}
+確認表（今回出力分：manu / struct）
+語根
+video の3語
+候補からの置き換
+えと理由
+追
+加
+語
+数
+絵にしにくい語
+分解が不
+確かな語
+manu
+manufacture,
+manipulate,
+manuscript
+manual（重複注
+意）→
+manipulate、
+manuscript は条件
+付き
+20
+emancipate, mandate,
+remand, amanuensis,
+emancipation,
+manipulation,
+countermand
+mandarin,
+mansion
+struct
+instruct,
+structure,
+destruction
+construct（重複注
+意）→
+destruction
+20
+deconstruct,
+constructive,
+misconstrue
+—
+Pictorary 準1級語根リストの続きとして、rupt- と sens- の
+JSON と確認表を出力してください。
+{
+"prefix": "rupt",
+"video": [
+{
+"word": "erupt",
+"destruct", "g": "壊す"}], "how": "「壊せない」→「破壊不能な」", "example": {"en": "No
+material is truly indestructible.", "ja": "完全に破壊不能な物質はない。"}, "grades": ["pre1"],
+"note": ""}
+]
+}
+確認表（今回出力分：manu / struct）
+語根
+video の3語
+候補からの置き換
+えと理由
+追
+加
+語
+数
+絵にしにくい語
+分解が不
+確かな語
+manu
+manufacture,
+manipulate,
+manuscript
+manual（重複注
+意）→
+manipulate、
+manuscript は条件
+付き
+20
+emancipate, mandate,
+remand, amanuensis,
+emancipation,
+manipulation,
+countermand
+mandarin,
+mansion
+struct
+instruct,
+structure,
+destruction
+construct（重複注
+意）→
+destruction
+20
+deconstruct,
+constructive,
+misconstrue
+—
+Pictorary 準1級語根リストの続きとして、rupt- と sens- の
+JSON と確認表を出力してください。
+{
+"prefix": "rupt",
+"video": [
+{
+"word": "erupt",
+
+"meaning": "噴火する",
+"parts": [{"t": "e-", "g": "外へ"}, {"t": "rupt", "g": "壊す・破裂する"}],
+"how": "「外へ破裂する」→「噴火する」",
+"example": {"en": "The volcano erupted last night.", "ja": "その火山は昨夜噴火した。"},
+"grades": ["pre1"],
+"videoGrades": ["pre1"],
+"note": ""
+},
+{
+"word": "corrupt",
+"meaning": "腐敗した",
+"parts": [{"t": "cor-", "g": "完全に"}, {"t": "rupt", "g": "壊す"}],
+"how": "「完全に壊れた」→「腐敗した」",
+"example": {"en": "They exposed a corrupt official.", "ja": "彼らは腐敗した役人を暴いた。"},
+"grades": ["pre1"],
+"videoGrades": ["pre1"],
+"note": ""
+},
+{
+"word": "disrupt",
+"meaning": "混乱させる",
+"parts": [{"t": "dis-", "g": "バラバラに"}, {"t": "rupt", "g": "壊す"}],
+"how": "「引き裂いて壊す」→「混乱させる」",
+"example": {"en": "The storm disrupted train services.", "ja": "嵐が列車の運行を
+混乱させた。"},
+"grades": ["pre1"],
+"videoGrades": ["pre1"],
+"note": "interrupt は重複・使用不可のため、代替候補の disrupt を採用"
+}
+],
+"added": [
+{"word": "abrupt", "meaning": "突然の", "parts": [{"t": "ab-", "g": "離れて"}, {"t": "rupt", "g": "
+壊す"}], "how": "「急に折れた」→「突然の」", "example": {"en": "The meeting came to an
+abrupt end.", "ja": "会議は突然終わった。"}, "grades": ["pre1"], "note": "抽象的で
+絵にしにくい"},
+{"word": "bankrupt", "meaning": "破産した", "parts": [{"t": "bank", "g": "銀行・台"}, {"t": "rupt",
+"g": "壊す"}], "how": "「両替台を壊された」→「破産した」", "example": {"en": "The
+"meaning": "噴火する",
+"parts": [{"t": "e-", "g": "外へ"}, {"t": "rupt", "g": "壊す・破裂する"}],
+"how": "「外へ破裂する」→「噴火する」",
+"example": {"en": "The volcano erupted last night.", "ja": "その火山は昨夜噴火した。"},
+"grades": ["pre1"],
+"videoGrades": ["pre1"],
+"note": ""
+},
+{
+"word": "corrupt",
+"meaning": "腐敗した",
+"parts": [{"t": "cor-", "g": "完全に"}, {"t": "rupt", "g": "壊す"}],
+"how": "「完全に壊れた」→「腐敗した」",
+"example": {"en": "They exposed a corrupt official.", "ja": "彼らは腐敗した役人を暴いた。"},
+"grades": ["pre1"],
+"videoGrades": ["pre1"],
+"note": ""
+},
+{
+"word": "disrupt",
+"meaning": "混乱させる",
+"parts": [{"t": "dis-", "g": "バラバラに"}, {"t": "rupt", "g": "壊す"}],
+"how": "「引き裂いて壊す」→「混乱させる」",
+"example": {"en": "The storm disrupted train services.", "ja": "嵐が列車の運行を
+混乱させた。"},
+"grades": ["pre1"],
+"videoGrades": ["pre1"],
+"note": "interrupt は重複・使用不可のため、代替候補の disrupt を採用"
+}
+],
+"added": [
+{"word": "abrupt", "meaning": "突然の", "parts": [{"t": "ab-", "g": "離れて"}, {"t": "rupt", "g": "
+壊す"}], "how": "「急に折れた」→「突然の」", "example": {"en": "The meeting came to an
+abrupt end.", "ja": "会議は突然終わった。"}, "grades": ["pre1"], "note": "抽象的で
+絵にしにくい"},
+{"word": "bankrupt", "meaning": "破産した", "parts": [{"t": "bank", "g": "銀行・台"}, {"t": "rupt",
+"g": "壊す"}], "how": "「両替台を壊された」→「破産した」", "example": {"en": "The
+
+company went bankrupt.", "ja": "その会社は破産した。"}, "grades": ["pre1"], "note": ""},
+{"word": "rupture", "meaning": "破裂", "parts": [{"t": "rupt", "g": "壊す"}, {"t": "-ure", "g": "
+こと・もの"}], "how": "「壊れること」→「破裂」", "example": {"en": "A pipe ruptured in the
+basement.", "ja": "地下室でパイプが破裂した。"}, "grades": ["pre1"], "note": ""},
+{"word": "eruption", "meaning": "噴火", "parts": [{"t": "e-", "g": "外へ"}, {"t": "rupt", "g": "
+壊す"}], "how": "「外へ噴き出すこと」→「噴火」", "example": {"en": "Ash fell after the
+eruption.", "ja": "噴火の後で灰が降った。"}, "grades": ["pre1"], "note": ""},
+{"word": "disruption", "meaning": "混乱", "parts": [{"t": "dis-", "g": "バラバラに"}, {"t": "rupt",
+"g": "壊す"}], "how": "「壊して乱すこと」→「混乱」", "example": {"en": "Expect traffic
+disruptions today.", "ja": "今日は交通の混乱が予想される。"}, "grades": ["pre1"], "note": "
+抽象的で絵にしにくい"},
+{"word": "corruption", "meaning": "汚職", "parts": [{"t": "cor-", "g": "完全に"}, {"t": "rupt", "g": "
+壊す"}], "how": "「腐敗すること」→「汚職」", "example": {"en": "They fought against
+corruption.", "ja": "彼らは汚職と戦った。"}, "grades": ["pre1"], "note": "抽象的で
+絵にしにくい"},
+{"word": "bankruptcy", "meaning": "破産", "parts": [{"t": "bank", "g": "台"}, {"t": "rupt", "g": "
+壊す"}], "how": "「破産状態」→「破産」", "example": {"en": "She filed for bankruptcy.", "ja":
+"彼女は破産を申請した。"}, "grades": ["pre1"], "note": "抽象的で絵にしにくい"},
+{"word": "incorruptible", "meaning": "買収されない", "parts": [{"t": "in-", "g": "ない"}, {"t":
+"corrupt", "g": "腐敗した"}], "how": "「腐敗しない」→「買収されない」", "example": {"en":
+"The judge had an incorruptible reputation.", "ja": "その裁判官は清廉な評判だった。"},
+"grades": ["pre1"], "note": "抽象的で絵にしにくい"},
+{"word": "disruptive", "meaning": "妨害的な", "parts": [{"t": "dis-", "g": "バラバラに"}, {"t":
+"rupt", "g": "壊す"}], "how": "「混乱させる性質の」→「妨害的な」", "example": {"en":
+"Disruptive behavior is not allowed.", "ja": "迷惑行為は許されない。"}, "grades": ["pre1"],
+"note": "抽象的で絵にしにくい"},
+{"word": "irrupt", "meaning": "突入する", "parts": [{"t": "ir-", "g": "中に"}, {"t": "rupt", "g": "
+壊す"}], "how": "「押し入って壊す」→「突入する」", "example": {"en": "Water irrupted
+through the wall.", "ja": "水が壁を突き破って流れ込んだ。"}, "grades": ["pre1"], "note": "やや
+まれな語"},
+{"word": "irruption", "meaning": "乱入", "parts": [{"t": "ir-", "g": "中に"}, {"t": "rupt", "g": "
+壊す"}], "how": "「突入すること」→「乱入」", "example": {"en": "The sudden irruption
+surprised everyone.", "ja": "突然の乱入に皆が驚いた。"}, "grades": ["pre1"], "note": "やや
+まれな語"},
+{"word": "interrupt", "meaning": "遮る", "parts": [{"t": "inter-", "g": "間に"}, {"t": "rupt", "g": "
+壊す"}], "how": "「間に入って壊す」→「遮る」", "example": {"en": "Sorry to interrupt you.",
+"ja": "邪魔してすみません。"}, "grades": ["pre1"], "note": "重複注意（3級・準2級の inter-
+company went bankrupt.", "ja": "その会社は破産した。"}, "grades": ["pre1"], "note": ""},
+{"word": "rupture", "meaning": "破裂", "parts": [{"t": "rupt", "g": "壊す"}, {"t": "-ure", "g": "
+こと・もの"}], "how": "「壊れること」→「破裂」", "example": {"en": "A pipe ruptured in the
+basement.", "ja": "地下室でパイプが破裂した。"}, "grades": ["pre1"], "note": ""},
+{"word": "eruption", "meaning": "噴火", "parts": [{"t": "e-", "g": "外へ"}, {"t": "rupt", "g": "
+壊す"}], "how": "「外へ噴き出すこと」→「噴火」", "example": {"en": "Ash fell after the
+eruption.", "ja": "噴火の後で灰が降った。"}, "grades": ["pre1"], "note": ""},
+{"word": "disruption", "meaning": "混乱", "parts": [{"t": "dis-", "g": "バラバラに"}, {"t": "rupt",
+"g": "壊す"}], "how": "「壊して乱すこと」→「混乱」", "example": {"en": "Expect traffic
+disruptions today.", "ja": "今日は交通の混乱が予想される。"}, "grades": ["pre1"], "note": "
+抽象的で絵にしにくい"},
+{"word": "corruption", "meaning": "汚職", "parts": [{"t": "cor-", "g": "完全に"}, {"t": "rupt", "g": "
+壊す"}], "how": "「腐敗すること」→「汚職」", "example": {"en": "They fought against
+corruption.", "ja": "彼らは汚職と戦った。"}, "grades": ["pre1"], "note": "抽象的で
+絵にしにくい"},
+{"word": "bankruptcy", "meaning": "破産", "parts": [{"t": "bank", "g": "台"}, {"t": "rupt", "g": "
+壊す"}], "how": "「破産状態」→「破産」", "example": {"en": "She filed for bankruptcy.", "ja":
+"彼女は破産を申請した。"}, "grades": ["pre1"], "note": "抽象的で絵にしにくい"},
+{"word": "incorruptible", "meaning": "買収されない", "parts": [{"t": "in-", "g": "ない"}, {"t":
+"corrupt", "g": "腐敗した"}], "how": "「腐敗しない」→「買収されない」", "example": {"en":
+"The judge had an incorruptible reputation.", "ja": "その裁判官は清廉な評判だった。"},
+"grades": ["pre1"], "note": "抽象的で絵にしにくい"},
+{"word": "disruptive", "meaning": "妨害的な", "parts": [{"t": "dis-", "g": "バラバラに"}, {"t":
+"rupt", "g": "壊す"}], "how": "「混乱させる性質の」→「妨害的な」", "example": {"en":
+"Disruptive behavior is not allowed.", "ja": "迷惑行為は許されない。"}, "grades": ["pre1"],
+"note": "抽象的で絵にしにくい"},
+{"word": "irrupt", "meaning": "突入する", "parts": [{"t": "ir-", "g": "中に"}, {"t": "rupt", "g": "
+壊す"}], "how": "「押し入って壊す」→「突入する」", "example": {"en": "Water irrupted
+through the wall.", "ja": "水が壁を突き破って流れ込んだ。"}, "grades": ["pre1"], "note": "やや
+まれな語"},
+{"word": "irruption", "meaning": "乱入", "parts": [{"t": "ir-", "g": "中に"}, {"t": "rupt", "g": "
+壊す"}], "how": "「突入すること」→「乱入」", "example": {"en": "The sudden irruption
+surprised everyone.", "ja": "突然の乱入に皆が驚いた。"}, "grades": ["pre1"], "note": "やや
+まれな語"},
+{"word": "interrupt", "meaning": "遮る", "parts": [{"t": "inter-", "g": "間に"}, {"t": "rupt", "g": "
+壊す"}], "how": "「間に入って壊す」→「遮る」", "example": {"en": "Sorry to interrupt you.",
+"ja": "邪魔してすみません。"}, "grades": ["pre1"], "note": "重複注意（3級・準2級の inter-
+
+パックと重複）"},
+{"word": "interruption", "meaning": "中断", "parts": [{"t": "inter-", "g": "間に"}, {"t": "rupt", "g": "
+壊す"}], "how": "「途切れること」→「中断」", "example": {"en": "We worked without
+interruption.", "ja": "私たちは中断せずに働いた。"}, "grades": ["pre1"], "note": "抽象的で
+絵にしにくい"},
+{"word": "uninterrupted", "meaning": "途切れない", "parts": [{"t": "un-", "g": "ない"}, {"t":
+"inter-", "g": "間に"}, {"t": "rupt", "g": "壊す"}], "how": "「遮られない」→「途切れない」",
+"example": {"en": "Enjoy uninterrupted sleep.", "ja": "途切れない睡眠を楽しもう。"},
+"grades": ["pre1"], "note": "抽象的で絵にしにくい"},
+{"word": "abruptly", "meaning": "突然に", "parts": [{"t": "ab-", "g": "離れて"}, {"t": "rupt", "g": "
+壊す"}], "how": "「急に」→「突然に」", "example": {"en": "The train stopped abruptly.", "ja":
+"電車は急に止まった。"}, "grades": ["pre1"], "note": "副詞で絵にしにくい"},
+{"word": "corruptible", "meaning": "堕落しやすい", "parts": [{"t": "cor-", "g": "完全に"}, {"t":
+"rupt", "g": "壊す"}], "how": "「腐敗しやすい」→「堕落しやすい」", "example": {"en":
+"Power can make people corruptible.", "ja": "権力は人を堕落させやすい。"}, "grades":
+["pre1"], "note": "抽象的で絵にしにくい"},
+{"word": "disrupter", "meaning": "かく乱者", "parts": [{"t": "dis-", "g": "バラバラに"}, {"t":
+"rupt", "g": "壊す"}], "how": "「混乱させる人」→「かく乱者」", "example": {"en": "Security
+removed the disrupter.", "ja": "警備員がかき乱す人を退去させた。"}, "grades": ["pre1"],
+"note": "ややまれな語"},
+{"word": "ruptured", "meaning": "破裂した", "parts": [{"t": "rupt", "g": "壊す"}], "how":
+"「壊れた」→「破裂した」", "example": {"en": "She had a ruptured appendix.", "ja": "彼女は
+虫垂が破裂した。"}, "grades": ["pre1"], "note": "医療文脈で絵にしにくい"},
+{"word": "nonbankrupt", "meaning": "破産していない", "parts": [{"t": "non-", "g": "ない"}, {"t":
+"bank", "g": "台"}, {"t": "rupt", "g": "壊す"}], "how": null, "example": {"en": "The firm remained
+nonbankrupt.", "ja": "その会社は破産を免れた。"}, "grades": ["pre1"], "note": "まれな語"},
+{"word": "eruptive", "meaning": "噴火性の", "parts": [{"t": "e-", "g": "外へ"}, {"t": "rupt", "g": "
+壊す"}], "how": "「噴き出す性質の」→「噴火性の」", "example": {"en": "Eruptive activity
+increased.", "ja": "噴火活動が高まった。"}, "grades": ["pre1"], "note": "専門的で
+絵にしにくい"}
+]
+}
+{
+"prefix": "sens",
+"video": [
+{
+"word": "sense",
+パックと重複）"},
+{"word": "interruption", "meaning": "中断", "parts": [{"t": "inter-", "g": "間に"}, {"t": "rupt", "g": "
+壊す"}], "how": "「途切れること」→「中断」", "example": {"en": "We worked without
+interruption.", "ja": "私たちは中断せずに働いた。"}, "grades": ["pre1"], "note": "抽象的で
+絵にしにくい"},
+{"word": "uninterrupted", "meaning": "途切れない", "parts": [{"t": "un-", "g": "ない"}, {"t":
+"inter-", "g": "間に"}, {"t": "rupt", "g": "壊す"}], "how": "「遮られない」→「途切れない」",
+"example": {"en": "Enjoy uninterrupted sleep.", "ja": "途切れない睡眠を楽しもう。"},
+"grades": ["pre1"], "note": "抽象的で絵にしにくい"},
+{"word": "abruptly", "meaning": "突然に", "parts": [{"t": "ab-", "g": "離れて"}, {"t": "rupt", "g": "
+壊す"}], "how": "「急に」→「突然に」", "example": {"en": "The train stopped abruptly.", "ja":
+"電車は急に止まった。"}, "grades": ["pre1"], "note": "副詞で絵にしにくい"},
+{"word": "corruptible", "meaning": "堕落しやすい", "parts": [{"t": "cor-", "g": "完全に"}, {"t":
+"rupt", "g": "壊す"}], "how": "「腐敗しやすい」→「堕落しやすい」", "example": {"en":
+"Power can make people corruptible.", "ja": "権力は人を堕落させやすい。"}, "grades":
+["pre1"], "note": "抽象的で絵にしにくい"},
+{"word": "disrupter", "meaning": "かく乱者", "parts": [{"t": "dis-", "g": "バラバラに"}, {"t":
+"rupt", "g": "壊す"}], "how": "「混乱させる人」→「かく乱者」", "example": {"en": "Security
+removed the disrupter.", "ja": "警備員がかき乱す人を退去させた。"}, "grades": ["pre1"],
+"note": "ややまれな語"},
+{"word": "ruptured", "meaning": "破裂した", "parts": [{"t": "rupt", "g": "壊す"}], "how":
+"「壊れた」→「破裂した」", "example": {"en": "She had a ruptured appendix.", "ja": "彼女は
+虫垂が破裂した。"}, "grades": ["pre1"], "note": "医療文脈で絵にしにくい"},
+{"word": "nonbankrupt", "meaning": "破産していない", "parts": [{"t": "non-", "g": "ない"}, {"t":
+"bank", "g": "台"}, {"t": "rupt", "g": "壊す"}], "how": null, "example": {"en": "The firm remained
+nonbankrupt.", "ja": "その会社は破産を免れた。"}, "grades": ["pre1"], "note": "まれな語"},
+{"word": "eruptive", "meaning": "噴火性の", "parts": [{"t": "e-", "g": "外へ"}, {"t": "rupt", "g": "
+壊す"}], "how": "「噴き出す性質の」→「噴火性の」", "example": {"en": "Eruptive activity
+increased.", "ja": "噴火活動が高まった。"}, "grades": ["pre1"], "note": "専門的で
+絵にしにくい"}
+]
+}
+{
+"prefix": "sens",
+"video": [
+{
+"word": "sense",
+
+"meaning": "感覚",
+"parts": [{"t": "sens", "g": "感じる"}],
+"how": "「感じること」→「感覚」",
+"example": {"en": "Dogs have a keen sense of smell.", "ja": "犬は鋭い嗅覚を持っている。"},
+"grades": ["pre1"],
+"videoGrades": ["pre1"],
+"note": "条件付き：名詞は A2 相当、動詞は B2 相当のため品詞指定が必要"
+},
+{
+"word": "sensible",
+"meaning": "分別のある",
+"parts": [{"t": "sens", "g": "感じる"}, {"t": "-ible", "g": "〜できる"}],
+"how": "「感覚が働く」→「分別のある」",
+"example": {"en": "Wear sensible shoes for hiking.", "ja": "ハイキングには歩きやすい靴を
+履こう。"},
+"grades": ["pre1"],
+"videoGrades": ["pre1"],
+"note": "sensitive は重複注意のため、代替候補の sensible を採用"
+},
+{
+"word": "consensus",
+"meaning": "合意",
+"parts": [{"t": "con-", "g": "共に"}, {"t": "sens", "g": "感じる"}],
+"how": "「同じように感じる」→「合意」",
+"example": {"en": "The committee reached a consensus.", "ja": "委員会は合意に達した。"},
+"grades": ["pre1"],
+"videoGrades": ["pre1"],
+"note": "sentiment は CEFR-J・NGSL 未収載のため、代替候補の consensus を採用"
+}
+],
+"added": [
+{"word": "sensitive", "meaning": "敏感な", "parts": [{"t": "sens", "g": "感じる"}, {"t": "-ive", "g": "
+性質"}], "how": "「感じやすい」→「敏感な」", "example": {"en": "She has sensitive skin.",
+"ja": "彼女は敏感肌だ。"}, "grades": ["pre1"], "note": "重複注意（-ive パックと重複）"},
+{"word": "sentiment", "meaning": "感情", "parts": [{"t": "senti", "g": "感じる"}, {"t": "-ment", "g":
+"こと"}], "how": "「感じること」→「感情」", "example": {"en": "Public sentiment shifted
+quickly.", "ja": "世論は急速に変化した。"}, "grades": ["pre1"], "note": "抽象的で
+"meaning": "感覚",
+"parts": [{"t": "sens", "g": "感じる"}],
+"how": "「感じること」→「感覚」",
+"example": {"en": "Dogs have a keen sense of smell.", "ja": "犬は鋭い嗅覚を持っている。"},
+"grades": ["pre1"],
+"videoGrades": ["pre1"],
+"note": "条件付き：名詞は A2 相当、動詞は B2 相当のため品詞指定が必要"
+},
+{
+"word": "sensible",
+"meaning": "分別のある",
+"parts": [{"t": "sens", "g": "感じる"}, {"t": "-ible", "g": "〜できる"}],
+"how": "「感覚が働く」→「分別のある」",
+"example": {"en": "Wear sensible shoes for hiking.", "ja": "ハイキングには歩きやすい靴を
+履こう。"},
+"grades": ["pre1"],
+"videoGrades": ["pre1"],
+"note": "sensitive は重複注意のため、代替候補の sensible を採用"
+},
+{
+"word": "consensus",
+"meaning": "合意",
+"parts": [{"t": "con-", "g": "共に"}, {"t": "sens", "g": "感じる"}],
+"how": "「同じように感じる」→「合意」",
+"example": {"en": "The committee reached a consensus.", "ja": "委員会は合意に達した。"},
+"grades": ["pre1"],
+"videoGrades": ["pre1"],
+"note": "sentiment は CEFR-J・NGSL 未収載のため、代替候補の consensus を採用"
+}
+],
+"added": [
+{"word": "sensitive", "meaning": "敏感な", "parts": [{"t": "sens", "g": "感じる"}, {"t": "-ive", "g": "
+性質"}], "how": "「感じやすい」→「敏感な」", "example": {"en": "She has sensitive skin.",
+"ja": "彼女は敏感肌だ。"}, "grades": ["pre1"], "note": "重複注意（-ive パックと重複）"},
+{"word": "sentiment", "meaning": "感情", "parts": [{"t": "senti", "g": "感じる"}, {"t": "-ment", "g":
+"こと"}], "how": "「感じること」→「感情」", "example": {"en": "Public sentiment shifted
+quickly.", "ja": "世論は急速に変化した。"}, "grades": ["pre1"], "note": "抽象的で
+
+絵にしにくい"},
+{"word": "sensory", "meaning": "感覚の", "parts": [{"t": "sens", "g": "感じる"}, {"t": "-ory", "g":
+"〜の"}], "how": "「知覚に関する」→「感覚の」", "example": {"en": "Babies explore
+through sensory play.", "ja": "赤ちゃんは感覚遊びで探索する。"}, "grades": ["pre1"], "note":
+""},
+{"word": "sensation", "meaning": "感覚・センセーション", "parts": [{"t": "sens", "g": "
+感じる"}, {"t": "-ation", "g": "こと"}], "how": "「感じられること」→「感覚」", "example":
+{"en": "I felt a tingling sensation.", "ja": "チクチクする感覚があった。"}, "grades": ["pre1"],
+"note": "抽象的で絵にしにくい"},
+{"word": "sensational", "meaning": "センセーショナルな", "parts": [{"t": "sens", "g": "感じる"},
+{"t": "-ational", "g": "性質"}], "how": "「衝撃を与える」→「センセーショナルな」",
+"example": {"en": "The news caused a sensational stir.", "ja": "そのニュースは大きな騒動を
+起こした。"}, "grades": ["pre1"], "note": "抽象的で絵にしにくい"},
+{"word": "nonsense", "meaning": "ナンセンス・ばかげたこと", "parts": [{"t": "non-", "g": "
+ない"}, {"t": "sense", "g": "意味・感覚"}], "how": "「意味をなさないこと」→「ばかげた
+こと」", "example": {"en": "That excuse is total nonsense.", "ja": "その言い訳はまったくの
+ナンセンスだ。"}, "grades": ["pre1"], "note": ""},
+{"word": "insensitive", "meaning": "無神経な", "parts": [{"t": "in-", "g": "ない"}, {"t": "sensitive",
+"g": "敏感な"}], "how": "「感じない」→「無神経な」", "example": {"en": "His remark was
+insensitive.", "ja": "彼の発言は無神経だった。"}, "grades": ["pre1"], "note": "抽象的で
+絵にしにくい"},
+{"word": "oversensitive", "meaning": "過敏な", "parts": [{"t": "over-", "g": "過剰に"}, {"t":
+"sensitive", "g": "敏感な"}], "how": "「感じすぎる」→「過敏な」", "example": {"en": "Don't
+be oversensitive to criticism.", "ja": "批判に過敏になりすぎないで。"}, "grades": ["pre1"],
+"note": "抽象的で絵にしにくい"},
+{"word": "hypersensitive", "meaning": "超敏感な", "parts": [{"t": "hyper-", "g": "過度"}, {"t":
+"sensitive", "g": "敏感な"}], "how": "「極端に敏感な」→「超敏感な」", "example": {"en": "He
+is hypersensitive to dust.", "ja": "彼はほこりに超敏感だ。"}, "grades": ["pre1"], "note": ""},
+{"word": "insensible", "meaning": "意識不明の", "parts": [{"t": "in-", "g": "ない"}, {"t":
+"sensible", "g": "感じる"}], "how": "「感覚がない」→「意識不明の」", "example": {"en": "He
+was knocked insensible.", "ja": "彼は気絶させられた。"}, "grades": ["pre1"], "note": ""},
+{"word": "sensitivity", "meaning": "感受性", "parts": [{"t": "sens", "g": "感じる"}, {"t": "-ivity",
+"g": "性質"}], "how": "「感じ取る力」→「感受性」", "example": {"en": "Cultural sensitivity
+matters.", "ja": "文化的な配慮が重要だ。"}, "grades": ["pre1"], "note": "抽象的で
+絵にしにくい"},
+{"word": "sensitize", "meaning": "過敏にする", "parts": [{"t": "sens", "g": "感じる"}, {"t": "-ize",
+"g": "〜にする"}], "how": "「感じやすくする」→「過敏にする」", "example": {"en":
+絵にしにくい"},
+{"word": "sensory", "meaning": "感覚の", "parts": [{"t": "sens", "g": "感じる"}, {"t": "-ory", "g":
+"〜の"}], "how": "「知覚に関する」→「感覚の」", "example": {"en": "Babies explore
+through sensory play.", "ja": "赤ちゃんは感覚遊びで探索する。"}, "grades": ["pre1"], "note":
+""},
+{"word": "sensation", "meaning": "感覚・センセーション", "parts": [{"t": "sens", "g": "
+感じる"}, {"t": "-ation", "g": "こと"}], "how": "「感じられること」→「感覚」", "example":
+{"en": "I felt a tingling sensation.", "ja": "チクチクする感覚があった。"}, "grades": ["pre1"],
+"note": "抽象的で絵にしにくい"},
+{"word": "sensational", "meaning": "センセーショナルな", "parts": [{"t": "sens", "g": "感じる"},
+{"t": "-ational", "g": "性質"}], "how": "「衝撃を与える」→「センセーショナルな」",
+"example": {"en": "The news caused a sensational stir.", "ja": "そのニュースは大きな騒動を
+起こした。"}, "grades": ["pre1"], "note": "抽象的で絵にしにくい"},
+{"word": "nonsense", "meaning": "ナンセンス・ばかげたこと", "parts": [{"t": "non-", "g": "
+ない"}, {"t": "sense", "g": "意味・感覚"}], "how": "「意味をなさないこと」→「ばかげた
+こと」", "example": {"en": "That excuse is total nonsense.", "ja": "その言い訳はまったくの
+ナンセンスだ。"}, "grades": ["pre1"], "note": ""},
+{"word": "insensitive", "meaning": "無神経な", "parts": [{"t": "in-", "g": "ない"}, {"t": "sensitive",
+"g": "敏感な"}], "how": "「感じない」→「無神経な」", "example": {"en": "His remark was
+insensitive.", "ja": "彼の発言は無神経だった。"}, "grades": ["pre1"], "note": "抽象的で
+絵にしにくい"},
+{"word": "oversensitive", "meaning": "過敏な", "parts": [{"t": "over-", "g": "過剰に"}, {"t":
+"sensitive", "g": "敏感な"}], "how": "「感じすぎる」→「過敏な」", "example": {"en": "Don't
+be oversensitive to criticism.", "ja": "批判に過敏になりすぎないで。"}, "grades": ["pre1"],
+"note": "抽象的で絵にしにくい"},
+{"word": "hypersensitive", "meaning": "超敏感な", "parts": [{"t": "hyper-", "g": "過度"}, {"t":
+"sensitive", "g": "敏感な"}], "how": "「極端に敏感な」→「超敏感な」", "example": {"en": "He
+is hypersensitive to dust.", "ja": "彼はほこりに超敏感だ。"}, "grades": ["pre1"], "note": ""},
+{"word": "insensible", "meaning": "意識不明の", "parts": [{"t": "in-", "g": "ない"}, {"t":
+"sensible", "g": "感じる"}], "how": "「感覚がない」→「意識不明の」", "example": {"en": "He
+was knocked insensible.", "ja": "彼は気絶させられた。"}, "grades": ["pre1"], "note": ""},
+{"word": "sensitivity", "meaning": "感受性", "parts": [{"t": "sens", "g": "感じる"}, {"t": "-ivity",
+"g": "性質"}], "how": "「感じ取る力」→「感受性」", "example": {"en": "Cultural sensitivity
+matters.", "ja": "文化的な配慮が重要だ。"}, "grades": ["pre1"], "note": "抽象的で
+絵にしにくい"},
+{"word": "sensitize", "meaning": "過敏にする", "parts": [{"t": "sens", "g": "感じる"}, {"t": "-ize",
+"g": "〜にする"}], "how": "「感じやすくする」→「過敏にする」", "example": {"en":
+
+"Repeated exposure can sensitize skin.", "ja": "繰り返しの接触は肌を過敏にする。"},
+"grades": ["pre1"], "note": "抽象的で絵にしにくい"},
+{"word": "desensitize", "meaning": "鈍感にする", "parts": [{"t": "de-", "g": "取り除く"}, {"t":
+"sens", "g": "感じる"}], "how": "「感覚を鈍らせる」→「鈍感にする」", "example": {"en":
+"Violent games can desensitize viewers.", "ja": "暴力的なゲームは視聴者を鈍感にする。"},
+"grades": ["pre1"], "note": "抽象的で絵にしにくい"},
+{"word": "extrasensory", "meaning": "超感覚の", "parts": [{"t": "extra-", "g": "超えた"}, {"t":
+"sensory", "g": "感覚の"}], "how": "「五感を超えた」→「超感覚の」", "example": {"en": "She
+claims extrasensory perception.", "ja": "彼女は超感覚的知覚を主張している。"}, "grades":
+["pre1"], "note": ""},
+{"word": "consent", "meaning": "同意", "parts": [{"t": "con-", "g": "共に"}, {"t": "sent", "g": "
+感じる"}], "how": "「一緒に感じる」→「同意」", "example": {"en": "They gave written
+consent.", "ja": "彼らは書面で同意した。"}, "grades": ["pre1"], "note": "抽象的で
+絵にしにくい"},
+{"word": "dissent", "meaning": "異議", "parts": [{"t": "dis-", "g": "異なる"}, {"t": "sent", "g": "
+感じる"}], "how": "「異なる感覚を持つ」→「異議」", "example": {"en": "There was little
+dissent in the room.", "ja": "部屋に異議はほとんどなかった。"}, "grades": ["pre1"], "note": "
+抽象的で絵にしにくい"},
+{"word": "resent", "meaning": "憤慨する", "parts": [{"t": "re-", "g": "再び"}, {"t": "sent", "g": "
+感じる"}], "how": "「何度も感じる」→「憤慨する」", "example": {"en": "He resented being
+ignored.", "ja": "彼は無視されたことに憤慨した。"}, "grades": ["pre1"], "note": "抽象的で
+絵にしにくい"},
+{"word": "resentment", "meaning": "憤り", "parts": [{"t": "re-", "g": "再び"}, {"t": "sent", "g": "
+感じる"}], "how": "「恨みの感情」→「憤り」", "example": {"en": "Resentment grew over
+time.", "ja": "時間とともに憤りが募った。"}, "grades": ["pre1"], "note": "抽象的で
+絵にしにくい"},
+{"word": "presentiment", "meaning": "予感", "parts": [{"t": "pre-", "g": "前に"}, {"t": "senti", "g":
+"感じる"}], "how": "「前もって感じる」→「予感」", "example": {"en": "I had a presentiment
+of rain.", "ja": "雨が降る予感がした。"}, "grades": ["pre1"], "note": "抽象的で絵にしにくい"},
+{"word": "sentient", "meaning": "感覚のある", "parts": [{"t": "senti", "g": "感じる"}], "how":
+"「知覚を持つ」→「感覚のある」", "example": {"en": "Animals are sentient beings.", "ja": "
+動物は感覚を持つ存在だ。"}, "grades": ["pre1"], "note": "抽象的で絵にしにくい"}
+]
+}
+確認表（今回出力分：rupt / sens）
+"Repeated exposure can sensitize skin.", "ja": "繰り返しの接触は肌を過敏にする。"},
+"grades": ["pre1"], "note": "抽象的で絵にしにくい"},
+{"word": "desensitize", "meaning": "鈍感にする", "parts": [{"t": "de-", "g": "取り除く"}, {"t":
+"sens", "g": "感じる"}], "how": "「感覚を鈍らせる」→「鈍感にする」", "example": {"en":
+"Violent games can desensitize viewers.", "ja": "暴力的なゲームは視聴者を鈍感にする。"},
+"grades": ["pre1"], "note": "抽象的で絵にしにくい"},
+{"word": "extrasensory", "meaning": "超感覚の", "parts": [{"t": "extra-", "g": "超えた"}, {"t":
+"sensory", "g": "感覚の"}], "how": "「五感を超えた」→「超感覚の」", "example": {"en": "She
+claims extrasensory perception.", "ja": "彼女は超感覚的知覚を主張している。"}, "grades":
+["pre1"], "note": ""},
+{"word": "consent", "meaning": "同意", "parts": [{"t": "con-", "g": "共に"}, {"t": "sent", "g": "
+感じる"}], "how": "「一緒に感じる」→「同意」", "example": {"en": "They gave written
+consent.", "ja": "彼らは書面で同意した。"}, "grades": ["pre1"], "note": "抽象的で
+絵にしにくい"},
+{"word": "dissent", "meaning": "異議", "parts": [{"t": "dis-", "g": "異なる"}, {"t": "sent", "g": "
+感じる"}], "how": "「異なる感覚を持つ」→「異議」", "example": {"en": "There was little
+dissent in the room.", "ja": "部屋に異議はほとんどなかった。"}, "grades": ["pre1"], "note": "
+抽象的で絵にしにくい"},
+{"word": "resent", "meaning": "憤慨する", "parts": [{"t": "re-", "g": "再び"}, {"t": "sent", "g": "
+感じる"}], "how": "「何度も感じる」→「憤慨する」", "example": {"en": "He resented being
+ignored.", "ja": "彼は無視されたことに憤慨した。"}, "grades": ["pre1"], "note": "抽象的で
+絵にしにくい"},
+{"word": "resentment", "meaning": "憤り", "parts": [{"t": "re-", "g": "再び"}, {"t": "sent", "g": "
+感じる"}], "how": "「恨みの感情」→「憤り」", "example": {"en": "Resentment grew over
+time.", "ja": "時間とともに憤りが募った。"}, "grades": ["pre1"], "note": "抽象的で
+絵にしにくい"},
+{"word": "presentiment", "meaning": "予感", "parts": [{"t": "pre-", "g": "前に"}, {"t": "senti", "g":
+"感じる"}], "how": "「前もって感じる」→「予感」", "example": {"en": "I had a presentiment
+of rain.", "ja": "雨が降る予感がした。"}, "grades": ["pre1"], "note": "抽象的で絵にしにくい"},
+{"word": "sentient", "meaning": "感覚のある", "parts": [{"t": "senti", "g": "感じる"}], "how":
+"「知覚を持つ」→「感覚のある」", "example": {"en": "Animals are sentient beings.", "ja": "
+動物は感覚を持つ存在だ。"}, "grades": ["pre1"], "note": "抽象的で絵にしにくい"}
+]
+}
+確認表（今回出力分：rupt / sens）
+
+語根
+video の3語
+候補からの置き
+換えと理由
+追
+加
+語
+数
+絵にしにくい語
+分解が不確かな
+語
+rupt
+erupt,
+corrupt,
+disrupt
+interrupt（重複・
+使用不可）→
+disrupt
+20
+abrupt, disruption,
+corruption, bankruptcy,
+incorruptible,
+disruptive, interruption,
+uninterrupted, abruptly,
+corruptible, ruptured,
+eruptive
+nonbankrupt
+（複合語として
+の扱いは要確
+認）
+sens
+sense,
+sensible,
+consensus
+sensitive（重複注
+意）→
+sensible、
+sentiment（条件
+付き）→
+20
+sentiment, sensation,
+sensational, insensitive,
+oversensitive,
+sensitivity, sensitize,
+desensitize, consent,
+—
+Pictorary 準1級語根リストの続きとして、nov- と vol- の
+JSON と確認表を出力してください。
+{
+"prefix": "nov",
+"video": [
+{
+"word": "innovation",
+"meaning": "革新",
+"parts": [{"t": "in-", "g": "中に"}, {"t": "nov", "g": "新しい"}, {"t": "-ation", "g": "こと"}],
+"how": "「新しくすること」→「革新」",
+"example": {"en": "Technological innovation drives growth.", "ja": "技術革新が成長を
+語根
+video の3語
+候補からの置き
+換えと理由
+追
+加
+語
+数
+絵にしにくい語
+分解が不確かな
+語
+rupt
+erupt,
+corrupt,
+disrupt
+interrupt（重複・
+使用不可）→
+disrupt
+20
+abrupt, disruption,
+corruption, bankruptcy,
+incorruptible,
+disruptive, interruption,
+uninterrupted, abruptly,
+corruptible, ruptured,
+eruptive
+nonbankrupt
+（複合語として
+の扱いは要確
+認）
+sens
+sense,
+sensible,
+consensus
+sensitive（重複注
+意）→
+sensible、
+sentiment（条件
+付き）→
+20
+sentiment, sensation,
+sensational, insensitive,
+oversensitive,
+sensitivity, sensitize,
+desensitize, consent,
+—
+Pictorary 準1級語根リストの続きとして、nov- と vol- の
+JSON と確認表を出力してください。
+{
+"prefix": "nov",
+"video": [
+{
+"word": "innovation",
+"meaning": "革新",
+"parts": [{"t": "in-", "g": "中に"}, {"t": "nov", "g": "新しい"}, {"t": "-ation", "g": "こと"}],
+"how": "「新しくすること」→「革新」",
+"example": {"en": "Technological innovation drives growth.", "ja": "技術革新が成長を
+
+促す。"},
+"grades": ["pre1"],
+"videoGrades": ["pre1"],
+"note": "代替候補の innovation を採用（novel は A2 相当のため条件付き回避）"
+},
+{
+"word": "novel",
+"meaning": "小説・新しい",
+"parts": [{"t": "nov", "g": "新しい"}, {"t": "-el", "g": "もの・〜の"}],
+"how": "「新しいもの」→「小説・新しい」",
+"example": {"en": "She wrote a bestselling novel.", "ja": "彼女はベストセラー小説を
+書いた。"},
+"grades": ["pre1"],
+"videoGrades": ["pre1"],
+"note": "条件付き：A2 相当のため準1級動画としては要確認"
+},
+{
+"word": "renovate",
+"meaning": "改修する",
+"parts": [{"t": "re-", "g": "再び"}, {"t": "nov", "g": "新しい"}, {"t": "-ate", "g": "〜にする"}],
+"how": "「再び新しくする」→「改修する」",
+"example": {"en": "They renovated the old station.", "ja": "彼らは古い駅を改修した。"},
+"grades": ["pre1"],
+"videoGrades": ["pre1"],
+"note": "条件付き：CEFR-J・NGSL 未収載の標準辞書語（代替検討枠から採用）"
+}
+],
+"added": [
+{"word": "innovate", "meaning": "革新する", "parts": [{"t": "in-", "g": "中に"}, {"t": "nov", "g": "
+新しい"}], "how": "「新しく取り入れる」→「革新する」", "example": {"en": "Companies
+must innovate to survive.", "ja": "生き残るには革新が必要だ。"}, "grades": ["pre1"], "note": "
+抽象的で絵にしにくい"},
+{"word": "novice", "meaning": "初心者", "parts": [{"t": "nov", "g": "新しい"}, {"t": "-ice", "g": "
+人・状態"}], "how": "「新入り」→「初心者」", "example": {"en": "He is a novice at chess.",
+"ja": "彼はチェスの初心者だ。"}, "grades": ["pre1"], "note": ""},
+{"word": "novelty", "meaning": "目新しさ・珍品", "parts": [{"t": "nov", "g": "新しい"}, {"t": "-ty",
+"g": "性質"}], "how": "「新しいこと」→「目新しさ」", "example": {"en": "The novelty of the
+促す。"},
+"grades": ["pre1"],
+"videoGrades": ["pre1"],
+"note": "代替候補の innovation を採用（novel は A2 相当のため条件付き回避）"
+},
+{
+"word": "novel",
+"meaning": "小説・新しい",
+"parts": [{"t": "nov", "g": "新しい"}, {"t": "-el", "g": "もの・〜の"}],
+"how": "「新しいもの」→「小説・新しい」",
+"example": {"en": "She wrote a bestselling novel.", "ja": "彼女はベストセラー小説を
+書いた。"},
+"grades": ["pre1"],
+"videoGrades": ["pre1"],
+"note": "条件付き：A2 相当のため準1級動画としては要確認"
+},
+{
+"word": "renovate",
+"meaning": "改修する",
+"parts": [{"t": "re-", "g": "再び"}, {"t": "nov", "g": "新しい"}, {"t": "-ate", "g": "〜にする"}],
+"how": "「再び新しくする」→「改修する」",
+"example": {"en": "They renovated the old station.", "ja": "彼らは古い駅を改修した。"},
+"grades": ["pre1"],
+"videoGrades": ["pre1"],
+"note": "条件付き：CEFR-J・NGSL 未収載の標準辞書語（代替検討枠から採用）"
+}
+],
+"added": [
+{"word": "innovate", "meaning": "革新する", "parts": [{"t": "in-", "g": "中に"}, {"t": "nov", "g": "
+新しい"}], "how": "「新しく取り入れる」→「革新する」", "example": {"en": "Companies
+must innovate to survive.", "ja": "生き残るには革新が必要だ。"}, "grades": ["pre1"], "note": "
+抽象的で絵にしにくい"},
+{"word": "novice", "meaning": "初心者", "parts": [{"t": "nov", "g": "新しい"}, {"t": "-ice", "g": "
+人・状態"}], "how": "「新入り」→「初心者」", "example": {"en": "He is a novice at chess.",
+"ja": "彼はチェスの初心者だ。"}, "grades": ["pre1"], "note": ""},
+{"word": "novelty", "meaning": "目新しさ・珍品", "parts": [{"t": "nov", "g": "新しい"}, {"t": "-ty",
+"g": "性質"}], "how": "「新しいこと」→「目新しさ」", "example": {"en": "The novelty of the
+
+gadget wore off.", "ja": "その機器の目新しさは薄れた。"}, "grades": ["pre1"], "note": ""},
+{"word": "renovation", "meaning": "改修", "parts": [{"t": "re-", "g": "再び"}, {"t": "nov", "g": "
+新しい"}, {"t": "-ation", "g": "こと"}], "how": "「新しくすること」→「改修」", "example":
+{"en": "The museum is closed for renovation.", "ja": "博物館は改修のため休館中だ。"},
+"grades": ["pre1"], "note": ""},
+{"word": "novelist", "meaning": "小説家", "parts": [{"t": "novel", "g": "小説"}, {"t": "-ist", "g": "
+人"}], "how": "「小説を書く人」→「小説家」", "example": {"en": "She is a famous novelist.",
+"ja": "彼女は有名な小説家だ。"}, "grades": ["pre1"], "note": ""},
+{"word": "innovative", "meaning": "革新的な", "parts": [{"t": "in-", "g": "中に"}, {"t": "nov", "g": "
+新しい"}, {"t": "-ative", "g": "性質"}], "how": "「新しくする性質の」→「革新的な」",
+"example": {"en": "They proposed an innovative plan.", "ja": "彼らは革新的な案を出した。"},
+"grades": ["pre1"], "note": "抽象的で絵にしにくい"},
+{"word": "innovator", "meaning": "革新者", "parts": [{"t": "in-", "g": "中に"}, {"t": "nov", "g": "
+新しい"}, {"t": "-or", "g": "人"}], "how": "「革新をもたらす人」→「革新者」", "example":
+{"en": "He was a pioneer and innovator.", "ja": "彼は先駆者であり革新者だった。"},
+"grades": ["pre1"], "note": ""},
+{"word": "nova", "meaning": "新星", "parts": [{"t": "nov", "g": "新しい"}], "how": "「新しく輝く
+星」→「新星」", "example": {"en": "Astronomers observed a nova.", "ja": "天文学者たちは
+新星を観測した。"}, "grades": ["pre1"], "note": ""},
+{"word": "supernova", "meaning": "超新星", "parts": [{"t": "super-", "g": "超えた"}, {"t": "nova",
+"g": "新星"}], "how": "「巨大な新星」→「超新星」", "example": {"en": "A supernova lit up
+the sky.", "ja": "超新星が空を照らした。"}, "grades": ["pre1"], "note": ""},
+{"word": "novena", "meaning": "9日間の祈り", "parts": [{"t": "nov", "g": "9"}, {"t": "-ena", "g": "
+名詞語尾"}], "how": null, "example": {"en": "They prayed a novena.", "ja": "彼らは9日間の
+祈りをささげた。"}, "grades": ["pre1"], "note": "nov-（新しい）ではなく数詞由来・まれな
+語"},
+{"word": "novitiate", "meaning": "修練期間・修道士見習い", "parts": [{"t": "nov", "g": "
+新しい"}, {"t": "-iate", "g": "期間・地位"}], "how": "「新人の期間」→「修練期間」",
+"example": {"en": "She entered her novitiate.", "ja": "彼女は修練期間に入った。"}, "grades":
+["pre1"], "note": "まれな語"},
+{"word": "nouveau", "meaning": "新興の", "parts": [{"t": "nouv", "g": "新しい"}], "how":
+"「新しい」→「新興の」", "example": {"en": "They are part of the nouveau riche.", "ja": "
+彼らは成金層の一部だ。"}, "grades": ["pre1"], "note": "フランス語由来"},
+{"word": "regenerate", "meaning": "再生する", "parts": [{"t": "re-", "g": "再び"}, {"t": "gen", "g":
+"生む"}], "how": null, "example": {"en": "Cells can regenerate.", "ja": "細胞は再生できる。"},
+"grades": ["pre1"], "note": "nov- ではなく gen 系のため運用上除外推奨"},
+{"word": "renew", "meaning": "更新する", "parts": [{"t": "re-", "g": "再び"}, {"t": "new", "g": "
+gadget wore off.", "ja": "その機器の目新しさは薄れた。"}, "grades": ["pre1"], "note": ""},
+{"word": "renovation", "meaning": "改修", "parts": [{"t": "re-", "g": "再び"}, {"t": "nov", "g": "
+新しい"}, {"t": "-ation", "g": "こと"}], "how": "「新しくすること」→「改修」", "example":
+{"en": "The museum is closed for renovation.", "ja": "博物館は改修のため休館中だ。"},
+"grades": ["pre1"], "note": ""},
+{"word": "novelist", "meaning": "小説家", "parts": [{"t": "novel", "g": "小説"}, {"t": "-ist", "g": "
+人"}], "how": "「小説を書く人」→「小説家」", "example": {"en": "She is a famous novelist.",
+"ja": "彼女は有名な小説家だ。"}, "grades": ["pre1"], "note": ""},
+{"word": "innovative", "meaning": "革新的な", "parts": [{"t": "in-", "g": "中に"}, {"t": "nov", "g": "
+新しい"}, {"t": "-ative", "g": "性質"}], "how": "「新しくする性質の」→「革新的な」",
+"example": {"en": "They proposed an innovative plan.", "ja": "彼らは革新的な案を出した。"},
+"grades": ["pre1"], "note": "抽象的で絵にしにくい"},
+{"word": "innovator", "meaning": "革新者", "parts": [{"t": "in-", "g": "中に"}, {"t": "nov", "g": "
+新しい"}, {"t": "-or", "g": "人"}], "how": "「革新をもたらす人」→「革新者」", "example":
+{"en": "He was a pioneer and innovator.", "ja": "彼は先駆者であり革新者だった。"},
+"grades": ["pre1"], "note": ""},
+{"word": "nova", "meaning": "新星", "parts": [{"t": "nov", "g": "新しい"}], "how": "「新しく輝く
+星」→「新星」", "example": {"en": "Astronomers observed a nova.", "ja": "天文学者たちは
+新星を観測した。"}, "grades": ["pre1"], "note": ""},
+{"word": "supernova", "meaning": "超新星", "parts": [{"t": "super-", "g": "超えた"}, {"t": "nova",
+"g": "新星"}], "how": "「巨大な新星」→「超新星」", "example": {"en": "A supernova lit up
+the sky.", "ja": "超新星が空を照らした。"}, "grades": ["pre1"], "note": ""},
+{"word": "novena", "meaning": "9日間の祈り", "parts": [{"t": "nov", "g": "9"}, {"t": "-ena", "g": "
+名詞語尾"}], "how": null, "example": {"en": "They prayed a novena.", "ja": "彼らは9日間の
+祈りをささげた。"}, "grades": ["pre1"], "note": "nov-（新しい）ではなく数詞由来・まれな
+語"},
+{"word": "novitiate", "meaning": "修練期間・修道士見習い", "parts": [{"t": "nov", "g": "
+新しい"}, {"t": "-iate", "g": "期間・地位"}], "how": "「新人の期間」→「修練期間」",
+"example": {"en": "She entered her novitiate.", "ja": "彼女は修練期間に入った。"}, "grades":
+["pre1"], "note": "まれな語"},
+{"word": "nouveau", "meaning": "新興の", "parts": [{"t": "nouv", "g": "新しい"}], "how":
+"「新しい」→「新興の」", "example": {"en": "They are part of the nouveau riche.", "ja": "
+彼らは成金層の一部だ。"}, "grades": ["pre1"], "note": "フランス語由来"},
+{"word": "regenerate", "meaning": "再生する", "parts": [{"t": "re-", "g": "再び"}, {"t": "gen", "g":
+"生む"}], "how": null, "example": {"en": "Cells can regenerate.", "ja": "細胞は再生できる。"},
+"grades": ["pre1"], "note": "nov- ではなく gen 系のため運用上除外推奨"},
+{"word": "renew", "meaning": "更新する", "parts": [{"t": "re-", "g": "再び"}, {"t": "new", "g": "
+
+新しい"}], "how": "「再び新しくする」→「更新する」", "example": {"en": "Please renew
+your membership.", "ja": "会員資格を更新してください。"}, "grades": ["pre1"], "note": "
+英語固有語根 new"},
+{"word": "renewal", "meaning": "更新", "parts": [{"t": "re-", "g": "再び"}, {"t": "new", "g": "
+新しい"}], "how": "「新しくすること」→「更新」", "example": {"en": "Urban renewal took
+years.", "ja": "都市再生には何年もかかった。"}, "grades": ["pre1"], "note": "英語固有語根
+new"},
+{"word": "novelle", "meaning": "中編小説", "parts": [{"t": "nov", "g": "新しい"}], "how": "「短い
+新しい物語」→「中編小説」", "example": {"en": "He published a novelle.", "ja": "彼は
+中編小説を出版した。"}, "grades": ["pre1"], "note": "ややまれな語"},
+{"word": "nonnovel", "meaning": "小説ではない", "parts": [{"t": "non-", "g": "ない"}, {"t":
+"novel", "g": "小説"}], "how": null, "example": {"en": "It is a nonnovel work.", "ja": "それは
+小説ではない作品だ。"}, "grades": ["pre1"], "note": "まれな語"},
+{"word": "renovator", "meaning": "改修業者", "parts": [{"t": "re-", "g": "再び"}, {"t": "nov", "g": "
+新しい"}, {"t": "-ator", "g": "人・もの"}], "how": "「改修する人」→「改修業者」", "example":
+{"en": "Hire a licensed renovator.", "ja": "免許を持つ改修業者を雇おう。"}, "grades": ["pre1"],
+"note": ""},
+{"word": "innovatively", "meaning": "革新的に", "parts": [{"t": "in-", "g": "中に"}, {"t": "nov", "g":
+"新しい"}], "how": "「新しくするやり方で」→「革新的に」", "example": {"en": "They
+solved the issue innovatively.", "ja": "彼らは問題を革新的に解決した。"}, "grades": ["pre1"],
+"note": "副詞で絵にしにくい"},
+{"word": "unrenovated", "meaning": "未改修の", "parts": [{"t": "un-", "g": "ない"}, {"t":
+"renovate", "g": "改修する"}], "how": "「改修されていない」→「未改修の」", "example":
+{"en": "The apartment remains unrenovated.", "ja": "そのアパートは未改修のままだ。"},
+"grades": ["pre1"], "note": ""}
+]
+}
+{
+"prefix": "vol",
+"video": [
+{
+"word": "voluntary",
+"meaning": "自発的な",
+"parts": [{"t": "vol", "g": "望む"}, {"t": "-untary", "g": "〜の性質"}],
+"how": "「望んで行う」→「自発的な」",
+"example": {"en": "Participation is strictly voluntary.", "ja": "参加は完全に任意だ。"},
+"grades": ["pre1"],
+新しい"}], "how": "「再び新しくする」→「更新する」", "example": {"en": "Please renew
+your membership.", "ja": "会員資格を更新してください。"}, "grades": ["pre1"], "note": "
+英語固有語根 new"},
+{"word": "renewal", "meaning": "更新", "parts": [{"t": "re-", "g": "再び"}, {"t": "new", "g": "
+新しい"}], "how": "「新しくすること」→「更新」", "example": {"en": "Urban renewal took
+years.", "ja": "都市再生には何年もかかった。"}, "grades": ["pre1"], "note": "英語固有語根
+new"},
+{"word": "novelle", "meaning": "中編小説", "parts": [{"t": "nov", "g": "新しい"}], "how": "「短い
+新しい物語」→「中編小説」", "example": {"en": "He published a novelle.", "ja": "彼は
+中編小説を出版した。"}, "grades": ["pre1"], "note": "ややまれな語"},
+{"word": "nonnovel", "meaning": "小説ではない", "parts": [{"t": "non-", "g": "ない"}, {"t":
+"novel", "g": "小説"}], "how": null, "example": {"en": "It is a nonnovel work.", "ja": "それは
+小説ではない作品だ。"}, "grades": ["pre1"], "note": "まれな語"},
+{"word": "renovator", "meaning": "改修業者", "parts": [{"t": "re-", "g": "再び"}, {"t": "nov", "g": "
+新しい"}, {"t": "-ator", "g": "人・もの"}], "how": "「改修する人」→「改修業者」", "example":
+{"en": "Hire a licensed renovator.", "ja": "免許を持つ改修業者を雇おう。"}, "grades": ["pre1"],
+"note": ""},
+{"word": "innovatively", "meaning": "革新的に", "parts": [{"t": "in-", "g": "中に"}, {"t": "nov", "g":
+"新しい"}], "how": "「新しくするやり方で」→「革新的に」", "example": {"en": "They
+solved the issue innovatively.", "ja": "彼らは問題を革新的に解決した。"}, "grades": ["pre1"],
+"note": "副詞で絵にしにくい"},
+{"word": "unrenovated", "meaning": "未改修の", "parts": [{"t": "un-", "g": "ない"}, {"t":
+"renovate", "g": "改修する"}], "how": "「改修されていない」→「未改修の」", "example":
+{"en": "The apartment remains unrenovated.", "ja": "そのアパートは未改修のままだ。"},
+"grades": ["pre1"], "note": ""}
+]
+}
+{
+"prefix": "vol",
+"video": [
+{
+"word": "voluntary",
+"meaning": "自発的な",
+"parts": [{"t": "vol", "g": "望む"}, {"t": "-untary", "g": "〜の性質"}],
+"how": "「望んで行う」→「自発的な」",
+"example": {"en": "Participation is strictly voluntary.", "ja": "参加は完全に任意だ。"},
+"grades": ["pre1"],
+
+"videoGrades": ["pre1"],
+"note": ""
+},
+{
+"word": "benevolence",
+"meaning": "慈善・仁慈",
+"parts": [{"t": "bene-", "g": "良い"}, {"t": "vol", "g": "望む"}, {"t": "-ence", "g": "こと"}],
+"how": "「良いことを望む心」→「慈善」",
+"example": {"en": "She is known for her benevolence.", "ja": "彼女は慈善心で
+知られている。"},
+"grades": ["pre1"],
+"videoGrades": ["pre1"],
+"note": "重複注意（bene- パックの追加語と重複）；volunteer は使用不可の
+ため代替候補を採用"
+},
+{
+"word": "malevolent",
+"meaning": "悪意のある",
+"parts": [{"t": "male-", "g": "悪い"}, {"t": "vol", "g": "望む"}, {"t": "-ent", "g": "〜の"}],
+"how": "「悪いことを望む」→「悪意のある」",
+"example": {"en": "He cast a malevolent glance.", "ja": "彼は悪意のある視線を向けた。"},
+"grades": ["pre1"],
+"videoGrades": ["pre1"],
+"note": "benevolent は重複注意のため代替語として malevolent を採用（要辞書確認）"
+}
+],
+"added": [
+{"word": "benevolent", "meaning": "慈善の・慈悲深い", "parts": [{"t": "bene-", "g": "良い"},
+{"t": "vol", "g": "望む"}], "how": "「善意ある」→「慈悲深い」", "example": {"en": "A
+benevolent donor funded the clinic.", "ja": "慈悲深い寄付者が診療所に資金を出した。"},
+"grades": ["pre1"], "note": "重複注意（bene- パックと重複）"},
+{"word": "volunteer", "meaning": "ボランティア", "parts": [{"t": "vol", "g": "望む"}, {"t": "-eer",
+"g": "人"}], "how": "「進んで働く人」→「ボランティア」", "example": {"en": "Volunteers
+cleaned the beach.", "ja": "ボランティアが海岸を掃除した。"}, "grades": ["pre1"], "note": "
+重複注意（-eer パックと重複）"},
+{"word": "volition", "meaning": "意志・自由意志", "parts": [{"t": "vol", "g": "望む"}, {"t": "-ition",
+"g": "こと"}], "how": "「望むこと」→「意志」", "example": {"en": "She left of her own
+"videoGrades": ["pre1"],
+"note": ""
+},
+{
+"word": "benevolence",
+"meaning": "慈善・仁慈",
+"parts": [{"t": "bene-", "g": "良い"}, {"t": "vol", "g": "望む"}, {"t": "-ence", "g": "こと"}],
+"how": "「良いことを望む心」→「慈善」",
+"example": {"en": "She is known for her benevolence.", "ja": "彼女は慈善心で
+知られている。"},
+"grades": ["pre1"],
+"videoGrades": ["pre1"],
+"note": "重複注意（bene- パックの追加語と重複）；volunteer は使用不可の
+ため代替候補を採用"
+},
+{
+"word": "malevolent",
+"meaning": "悪意のある",
+"parts": [{"t": "male-", "g": "悪い"}, {"t": "vol", "g": "望む"}, {"t": "-ent", "g": "〜の"}],
+"how": "「悪いことを望む」→「悪意のある」",
+"example": {"en": "He cast a malevolent glance.", "ja": "彼は悪意のある視線を向けた。"},
+"grades": ["pre1"],
+"videoGrades": ["pre1"],
+"note": "benevolent は重複注意のため代替語として malevolent を採用（要辞書確認）"
+}
+],
+"added": [
+{"word": "benevolent", "meaning": "慈善の・慈悲深い", "parts": [{"t": "bene-", "g": "良い"},
+{"t": "vol", "g": "望む"}], "how": "「善意ある」→「慈悲深い」", "example": {"en": "A
+benevolent donor funded the clinic.", "ja": "慈悲深い寄付者が診療所に資金を出した。"},
+"grades": ["pre1"], "note": "重複注意（bene- パックと重複）"},
+{"word": "volunteer", "meaning": "ボランティア", "parts": [{"t": "vol", "g": "望む"}, {"t": "-eer",
+"g": "人"}], "how": "「進んで働く人」→「ボランティア」", "example": {"en": "Volunteers
+cleaned the beach.", "ja": "ボランティアが海岸を掃除した。"}, "grades": ["pre1"], "note": "
+重複注意（-eer パックと重複）"},
+{"word": "volition", "meaning": "意志・自由意志", "parts": [{"t": "vol", "g": "望む"}, {"t": "-ition",
+"g": "こと"}], "how": "「望むこと」→「意志」", "example": {"en": "She left of her own
+
+volition.", "ja": "彼女は自分の意志で去った。"}, "grades": ["pre1"], "note": "抽象的で
+絵にしにくい"},
+{"word": "malevolence", "meaning": "悪意", "parts": [{"t": "male-", "g": "悪い"}, {"t": "vol", "g": "
+望む"}], "how": "「悪いことを望む心」→「悪意」", "example": {"en": "There was no
+malevolence in his tone.", "ja": "彼の口調に悪意はなかった。"}, "grades": ["pre1"], "note": "
+抽象的で絵にしにくい"},
+{"word": "voluntarily", "meaning": "自発的に", "parts": [{"t": "vol", "g": "望む"}, {"t": "-arily", "g":
+"〜に"}], "how": "「進んで」→「自発的に」", "example": {"en": "He resigned voluntarily.",
+"ja": "彼は自発的に辞任した。"}, "grades": ["pre1"], "note": "副詞で絵にしにくい"},
+{"word": "involuntary", "meaning": "無意識の・不随意の", "parts": [{"t": "in-", "g": "ない"}, {"t":
+"vol", "g": "望む"}], "how": "「望まない」→「無意識の」", "example": {"en": "Blinking is an
+involuntary reflex.", "ja": "まばたきは無意識の反射だ。"}, "grades": ["pre1"], "note": ""},
+{"word": "voluntarism", "meaning": "自発主義", "parts": [{"t": "vol", "g": "望む"}, {"t": "-ism",
+"g": "主義"}], "how": "「自発性を重んじる考え」→「自発主義」", "example": {"en":
+"Voluntarism shapes civic life.", "ja": "自発主義が市民生活を形作る。"}, "grades": ["pre1"],
+"note": "抽象的で絵にしにくい"},
+{"word": "voluntarist", "meaning": "自発主義者", "parts": [{"t": "vol", "g": "望む"}, {"t": "-ist",
+"g": "人"}], "how": "「自発主義の支持者」→「自発主義者」", "example": {"en": "He argued
+as a voluntarist.", "ja": "彼は自発主義者として論じた。"}, "grades": ["pre1"], "note": "まれな
+語"},
+{"word": "nonvoluntary", "meaning": "非自発的な", "parts": [{"t": "non-", "g": "ない"}, {"t": "vol",
+"g": "望む"}], "how": "「自発的でない」→「非自発的な」", "example": {"en": "The transfer
+was nonvoluntary.", "ja": "その異動は非自発的だった。"}, "grades": ["pre1"], "note": "
+抽象的で絵にしにくい"},
+{"word": "volitive", "meaning": "意志の", "parts": [{"t": "vol", "g": "望む"}, {"t": "-ive", "g": "
+性質"}], "how": "「意志に関わる」→「意志の」", "example": {"en": "Volitive acts require
+focus.", "ja": "意志的行為には集中が要る。"}, "grades": ["pre1"], "note": "専門的で
+絵にしにくい"},
+{"word": "volitional", "meaning": "意志的な", "parts": [{"t": "vol", "g": "望む"}, {"t": "-ional", "g":
+"〜の"}], "how": "「意志に基づく」→「意志的な」", "example": {"en": "Movement can be
+volitional.", "ja": "動きは意志的であり得る。"}, "grades": ["pre1"], "note": "抽象的で
+絵にしにくい"},
+{"word": "benevolently", "meaning": "慈悲深く", "parts": [{"t": "bene-", "g": "良い"}, {"t": "vol",
+"g": "望む"}], "how": "「善意をもって」→「慈悲深く」", "example": {"en": "She smiled
+benevolently.", "ja": "彼女は慈悲深くほほ笑んだ。"}, "grades": ["pre1"], "note": "副詞で
+絵にしにくい"},
+{"word": "malevolently", "meaning": "悪意を持って", "parts": [{"t": "male-", "g": "悪い"}, {"t":
+volition.", "ja": "彼女は自分の意志で去った。"}, "grades": ["pre1"], "note": "抽象的で
+絵にしにくい"},
+{"word": "malevolence", "meaning": "悪意", "parts": [{"t": "male-", "g": "悪い"}, {"t": "vol", "g": "
+望む"}], "how": "「悪いことを望む心」→「悪意」", "example": {"en": "There was no
+malevolence in his tone.", "ja": "彼の口調に悪意はなかった。"}, "grades": ["pre1"], "note": "
+抽象的で絵にしにくい"},
+{"word": "voluntarily", "meaning": "自発的に", "parts": [{"t": "vol", "g": "望む"}, {"t": "-arily", "g":
+"〜に"}], "how": "「進んで」→「自発的に」", "example": {"en": "He resigned voluntarily.",
+"ja": "彼は自発的に辞任した。"}, "grades": ["pre1"], "note": "副詞で絵にしにくい"},
+{"word": "involuntary", "meaning": "無意識の・不随意の", "parts": [{"t": "in-", "g": "ない"}, {"t":
+"vol", "g": "望む"}], "how": "「望まない」→「無意識の」", "example": {"en": "Blinking is an
+involuntary reflex.", "ja": "まばたきは無意識の反射だ。"}, "grades": ["pre1"], "note": ""},
+{"word": "voluntarism", "meaning": "自発主義", "parts": [{"t": "vol", "g": "望む"}, {"t": "-ism",
+"g": "主義"}], "how": "「自発性を重んじる考え」→「自発主義」", "example": {"en":
+"Voluntarism shapes civic life.", "ja": "自発主義が市民生活を形作る。"}, "grades": ["pre1"],
+"note": "抽象的で絵にしにくい"},
+{"word": "voluntarist", "meaning": "自発主義者", "parts": [{"t": "vol", "g": "望む"}, {"t": "-ist",
+"g": "人"}], "how": "「自発主義の支持者」→「自発主義者」", "example": {"en": "He argued
+as a voluntarist.", "ja": "彼は自発主義者として論じた。"}, "grades": ["pre1"], "note": "まれな
+語"},
+{"word": "nonvoluntary", "meaning": "非自発的な", "parts": [{"t": "non-", "g": "ない"}, {"t": "vol",
+"g": "望む"}], "how": "「自発的でない」→「非自発的な」", "example": {"en": "The transfer
+was nonvoluntary.", "ja": "その異動は非自発的だった。"}, "grades": ["pre1"], "note": "
+抽象的で絵にしにくい"},
+{"word": "volitive", "meaning": "意志の", "parts": [{"t": "vol", "g": "望む"}, {"t": "-ive", "g": "
+性質"}], "how": "「意志に関わる」→「意志の」", "example": {"en": "Volitive acts require
+focus.", "ja": "意志的行為には集中が要る。"}, "grades": ["pre1"], "note": "専門的で
+絵にしにくい"},
+{"word": "volitional", "meaning": "意志的な", "parts": [{"t": "vol", "g": "望む"}, {"t": "-ional", "g":
+"〜の"}], "how": "「意志に基づく」→「意志的な」", "example": {"en": "Movement can be
+volitional.", "ja": "動きは意志的であり得る。"}, "grades": ["pre1"], "note": "抽象的で
+絵にしにくい"},
+{"word": "benevolently", "meaning": "慈悲深く", "parts": [{"t": "bene-", "g": "良い"}, {"t": "vol",
+"g": "望む"}], "how": "「善意をもって」→「慈悲深く」", "example": {"en": "She smiled
+benevolently.", "ja": "彼女は慈悲深くほほ笑んだ。"}, "grades": ["pre1"], "note": "副詞で
+絵にしにくい"},
+{"word": "malevolently", "meaning": "悪意を持って", "parts": [{"t": "male-", "g": "悪い"}, {"t":
+
+"vol", "g": "望む"}], "how": "「悪意を込めて」→「悪意を持って」", "example": {"en": "He
+stared malevolently.", "ja": "彼は悪意を持って見つめた。"}, "grades": ["pre1"], "note": "
+副詞で絵にしにくい"},
+{"word": "voluntaryism", "meaning": "任意主義", "parts": [{"t": "vol", "g": "望む"}, {"t": "-ism",
+"g": "主義"}], "how": "「任意制を重視する立場」→「任意主義」", "example": {"en": "They
+debated voluntaryism.", "ja": "彼らは任意主義を議論した。"}, "grades": ["pre1"], "note": "
+まれな語"},
+{"word": "voluntarily-funded", "meaning": "任意資金による", "parts": [{"t": "vol", "g": "望む"}],
+"how": null, "example": {"en": "The project is voluntarily-funded.", "ja": "その計画は
+任意資金で賄われている。"}, "grades": ["pre1"], "note": "複合語・まれな語"},
+{"word": "volution", "meaning": "回転・渦巻き", "parts": [{"t": "vol", "g": "巻く・回る"}],
+"how": null, "example": {"en": "A volution carved in stone.", "ja": "石に彫られた渦巻き。"},
+"grades": ["pre1"], "note": "vol-（望む）ではなく volvere（巻く）由来"},
+{"word": "revolt", "meaning": "反乱を起こす", "parts": [{"t": "re-", "g": "戻る"}, {"t": "volt", "g": "
+回る"}], "how": null, "example": {"en": "Citizens revolted against taxes.", "ja": "市民は税金に
+対して反乱を起こした。"}, "grades": ["pre1"], "note": "語源系統が異なる可能性あり"},
+{"word": "volume", "meaning": "音量・容積", "parts": [{"t": "vol", "g": "巻く"}], "how": null,
+"example": {"en": "Turn up the volume.", "ja": "音量を上げてください。"}, "grades": ["pre1"],
+"note": "vol-（望む）ではなく「巻物」由来"},
+{"word": "voluminous", "meaning": "膨大な", "parts": [{"t": "vol", "g": "巻く"}], "how": null,
+"example": {"en": "She wrote voluminous notes.", "ja": "彼女は膨大なノートを書いた。"},
+"grades": ["pre1"], "note": "「巻物」由来の語根"},
+{"word": "voluble", "meaning": "よどみなく話す", "parts": [{"t": "vol", "g": "巻く・転がる"}],
+"how": null, "example": {"en": "He is a voluble speaker.", "ja": "彼はよどみなく話す弁士だ。"},
+"grades": ["pre1"], "note": "「転がる・回る」由来"}
+]
+}
+確認表（今回出力分：nov / vol）
+"vol", "g": "望む"}], "how": "「悪意を込めて」→「悪意を持って」", "example": {"en": "He
+stared malevolently.", "ja": "彼は悪意を持って見つめた。"}, "grades": ["pre1"], "note": "
+副詞で絵にしにくい"},
+{"word": "voluntaryism", "meaning": "任意主義", "parts": [{"t": "vol", "g": "望む"}, {"t": "-ism",
+"g": "主義"}], "how": "「任意制を重視する立場」→「任意主義」", "example": {"en": "They
+debated voluntaryism.", "ja": "彼らは任意主義を議論した。"}, "grades": ["pre1"], "note": "
+まれな語"},
+{"word": "voluntarily-funded", "meaning": "任意資金による", "parts": [{"t": "vol", "g": "望む"}],
+"how": null, "example": {"en": "The project is voluntarily-funded.", "ja": "その計画は
+任意資金で賄われている。"}, "grades": ["pre1"], "note": "複合語・まれな語"},
+{"word": "volution", "meaning": "回転・渦巻き", "parts": [{"t": "vol", "g": "巻く・回る"}],
+"how": null, "example": {"en": "A volution carved in stone.", "ja": "石に彫られた渦巻き。"},
+"grades": ["pre1"], "note": "vol-（望む）ではなく volvere（巻く）由来"},
+{"word": "revolt", "meaning": "反乱を起こす", "parts": [{"t": "re-", "g": "戻る"}, {"t": "volt", "g": "
+回る"}], "how": null, "example": {"en": "Citizens revolted against taxes.", "ja": "市民は税金に
+対して反乱を起こした。"}, "grades": ["pre1"], "note": "語源系統が異なる可能性あり"},
+{"word": "volume", "meaning": "音量・容積", "parts": [{"t": "vol", "g": "巻く"}], "how": null,
+"example": {"en": "Turn up the volume.", "ja": "音量を上げてください。"}, "grades": ["pre1"],
+"note": "vol-（望む）ではなく「巻物」由来"},
+{"word": "voluminous", "meaning": "膨大な", "parts": [{"t": "vol", "g": "巻く"}], "how": null,
+"example": {"en": "She wrote voluminous notes.", "ja": "彼女は膨大なノートを書いた。"},
+"grades": ["pre1"], "note": "「巻物」由来の語根"},
+{"word": "voluble", "meaning": "よどみなく話す", "parts": [{"t": "vol", "g": "巻く・転がる"}],
+"how": null, "example": {"en": "He is a voluble speaker.", "ja": "彼はよどみなく話す弁士だ。"},
+"grades": ["pre1"], "note": "「転がる・回る」由来"}
+]
+}
+確認表（今回出力分：nov / vol）
+
+語
+根
+video の3語
+候補からの置き換え
+と理由
+追
+加
+語
+数
+絵にしにくい語
+分解が不確か
+な語
+nov
+innovation,
+novel,
+renovate
+innovate/novice（未
+確認）→
+innovation・
+renovate を採用、
+novel は条件付き
+20
+innovate,
+innovative,
+innovatively
+novena（数詞
+由来）、
+regenerate
+（gen系）
+Pictorary 準1級語根リスト（manu, struct, rupt, sens, nov,
+vol）の全体確認表と重複チェックをまとめてください。
+全体確認表（準1級 6語根：manu, struct, rupt, sens, nov, vol）
+語根
+video の3語
+候補からの置き換
+えと理由
+追
+加
+語
+数
+絵にしにくい語
+分解が不確か
+な語
+manu
+manufacture,
+manipulate,
+manuscript
+manual（重複注意）
+→ manipulate、
+manuscript は条件
+付き
+20
+emancipate,
+mandate, remand,
+amanuensis,
+emancipation,
+manipulation,
+countermand
+mandarin,
+mansion
+struct
+instruct,
+structure,
+destruction
+construct（重複注
+意）→
+destruction、
+20
+deconstruct,
+constructive,
+—
+語
+根
+video の3語
+候補からの置き換え
+と理由
+追
+加
+語
+数
+絵にしにくい語
+分解が不確か
+な語
+nov
+innovation,
+novel,
+renovate
+innovate/novice（未
+確認）→
+innovation・
+renovate を採用、
+novel は条件付き
+20
+innovate,
+innovative,
+innovatively
+novena（数詞
+由来）、
+regenerate
+（gen系）
+Pictorary 準1級語根リスト（manu, struct, rupt, sens, nov,
+vol）の全体確認表と重複チェックをまとめてください。
+全体確認表（準1級 6語根：manu, struct, rupt, sens, nov, vol）
+語根
+video の3語
+候補からの置き換
+えと理由
+追
+加
+語
+数
+絵にしにくい語
+分解が不確か
+な語
+manu
+manufacture,
+manipulate,
+manuscript
+manual（重複注意）
+→ manipulate、
+manuscript は条件
+付き
+20
+emancipate,
+mandate, remand,
+amanuensis,
+emancipation,
+manipulation,
+countermand
+mandarin,
+mansion
+struct
+instruct,
+structure,
+destruction
+construct（重複注
+意）→
+destruction、
+20
+deconstruct,
+constructive,
+—
+
+語根
+video の3語
+候補からの置き換
+えと理由
+追
+加
+語
+数
+絵にしにくい語
+分解が不確か
+な語
+structure は条件付
+き
+misconstrue,
+unstructured
+rupt
+erupt, corrupt,
+disrupt
+interrupt（重複・
+使用不可）→
+disrupt
+20
+abrupt, disruption,
+corruption,
+bankruptcy,
+incorruptible,
+disruptive,
+interruption,
+uninterrupted,
+abruptly,
+corruptible,
+ruptured, eruptive
+nonbankrupt
+（複合語として
+の扱いは要確
+認）
+sens
+sense,
+sensible,
+consensus
+sensitive（重複注
+意）→ sensible、
+sentiment（条件付
+き）→ consensus
+20
+sentiment,
+sensation,
+sensational,
+insensitive,
+oversensitive,
+sensitivity,
+sensitize,
+desensitize,
+consent, dissent,
+resent,
+resentment,
+presentiment,
+sentient
+—
+語根
+video の3語
+候補からの置き換
+えと理由
+追
+加
+語
+数
+絵にしにくい語
+分解が不確か
+な語
+structure は条件付
+き
+misconstrue,
+unstructured
+rupt
+erupt, corrupt,
+disrupt
+interrupt（重複・
+使用不可）→
+disrupt
+20
+abrupt, disruption,
+corruption,
+bankruptcy,
+incorruptible,
+disruptive,
+interruption,
+uninterrupted,
+abruptly,
+corruptible,
+ruptured, eruptive
+nonbankrupt
+（複合語として
+の扱いは要確
+認）
+sens
+sense,
+sensible,
+consensus
+sensitive（重複注
+意）→ sensible、
+sentiment（条件付
+き）→ consensus
+20
+sentiment,
+sensation,
+sensational,
+insensitive,
+oversensitive,
+sensitivity,
+sensitize,
+desensitize,
+consent, dissent,
+resent,
+resentment,
+presentiment,
+sentient
+—
+
+重複チェック
+1. 6語根内での重複（video ↔ added / 語根間）
+2. 既存パック・ブリーフ指定の重複注意語（要統合・要検証）
+語根
+video の3語
+候補からの置き換
+えと理由
+追
+加
+語
+数
+絵にしにくい語
+分解が不確か
+な語
+nov
+innovation,
+novel,
+renovate
+innovate/novice
+（未確認）→
+innovation・
+renovate を採用、
+novel は条件付き
+20
+innovate,
+innovative,
+innovatively
+novena（数詞
+由来）、
+regenerate
+（gen系）
+vol
+voluntary,
+benevolence,
+malevolent
+volunteer（使用不
+可）・benevolent
+（重複注意）→
+benevolence・
+malevolent を採用
+20
+volition,
+malevolence,
+voluntarily,
+voluntarism,
+nonvoluntary,
+volitive, volitional,
+benevolently,
+malevolently
+volution, revolt,
+volume,
+voluminous,
+voluble（巻
+く・回る系）
+manu：manufacture が video と added の両方に存在（video は動詞
+「製造する」、added は名詞「製造業」）。統合・ビルド時に video 側へ
+集約し、added 側の重複エントリは除外してください。
+語根間（manu / struct / rupt / sens / nov / vol）：上記 manufacture 以外に
+同一綴りの重複はありません。
+重複チェック
+1. 6語根内での重複（video ↔ added / 語根間）
+2. 既存パック・ブリーフ指定の重複注意語（要統合・要検証）
+語根
+video の3語
+候補からの置き換
+えと理由
+追
+加
+語
+数
+絵にしにくい語
+分解が不確か
+な語
+nov
+innovation,
+novel,
+renovate
+innovate/novice
+（未確認）→
+innovation・
+renovate を採用、
+novel は条件付き
+20
+innovate,
+innovative,
+innovatively
+novena（数詞
+由来）、
+regenerate
+（gen系）
+vol
+voluntary,
+benevolence,
+malevolent
+volunteer（使用不
+可）・benevolent
+（重複注意）→
+benevolence・
+malevolent を採用
+20
+volition,
+malevolence,
+voluntarily,
+voluntarism,
+nonvoluntary,
+volitive, volitional,
+benevolently,
+malevolently
+volution, revolt,
+volume,
+voluminous,
+voluble（巻
+く・回る系）
+manu：manufacture が video と added の両方に存在（video は動詞
+「製造する」、added は名詞「製造業」）。統合・ビルド時に video 側へ
+集約し、added 側の重複エントリは除外してください。
+語根間（manu / struct / rupt / sens / nov / vol）：上記 manufacture 以外に
+同一綴りの重複はありません。
+
+3. ビルド前チェック項目（v1.16.0）
+語
+出現箇所
+扱い・備考
+manual
+manu
+added
+-al パック追加語と重複注意。v1.16.0 統合時は grades
+をマージ
+construct
+struct
+added
+co- パック（準2級）追加語と重複注意。video 回避済
+み
+obstruct
+struct
+added
+ob- パック追加語と重複注意
+interrupt
+rupt added
+inter- パック（3級・準2級）と重複注意。video 回避
+済み
+sensitive
+sens added
+-ive パック追加語と重複注意。video 回避済み
+benevolen
+ce
+vol video
+bene- パック追加語と重複注意。統合時にタグ確認が必
+要
+benevolen
+t
+vol added
+bene- パック（準2級プラス）追加語と重複注意
+volunteer
+vol added
+-eer パック（Batch 6A）と重複注意。video 回避済み
+video / added 重複解消：manu の added から名詞版 manufacture を削除し、
+videoGrades: ["pre1"] を維持。
+3. ビルド前チェック項目（v1.16.0）
+語
+出現箇所
+扱い・備考
+manual
+manu
+added
+-al パック追加語と重複注意。v1.16.0 統合時は grades
+をマージ
+construct
+struct
+added
+co- パック（準2級）追加語と重複注意。video 回避済
+み
+obstruct
+struct
+added
+ob- パック追加語と重複注意
+interrupt
+rupt added
+inter- パック（3級・準2級）と重複注意。video 回避
+済み
+sensitive
+sens added
+-ive パック追加語と重複注意。video 回避済み
+benevolen
+ce
+vol video
+bene- パック追加語と重複注意。統合時にタグ確認が必
+要
+benevolen
+t
+vol added
+bene- パック（準2級プラス）追加語と重複注意
+volunteer
+vol added
+-eer パック（Batch 6A）と重複注意。video 回避済み
+video / added 重複解消：manu の added から名詞版 manufacture を削除し、
+videoGrades: ["pre1"] を維持。

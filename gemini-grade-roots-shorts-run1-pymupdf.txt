@@ -1,0 +1,1226 @@
+あなたは英単語リストを作るアシスタントです。
+ピクトグラム単語帳アプリ「Pictorary」のために、英検準
+2級の語根4つについて、各語根の単語リストを作ります。
+{
+"prefix": "spect",
+"added": [
+{
+"word": "aspect",
+"meaning": "側面",
+"parts": [{"t": "a-", "g": "〜へ"}, {"t": "spect-", "g": "見る"}],
+"how": "「ある方向から見るもの」→「側面」",
+"example": {"en": "Consider every aspect of the problem.", "ja": "その問題のあらゆる側面を
+考えよう。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "perspective",
+"meaning": "観点",
+"parts": [{"t": "per-", "g": "通して"}, {"t": "spect-", "g": "見る"}, {"t": "-ive", "g": "〜の"}],
+"how": "「通して見る方法」→「観点」",
+"example": {"en": "Try to see it from my perspective.", "ja": "私の観点からそれを
+見てみよう。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "suspect",
+"meaning": "疑う",
+"parts": [{"t": "sus-", "g": "下から"}, {"t": "spect-", "g": "見る"}],
+"how": "「下からこっそり見る」→「疑う」",
+"example": {"en": "I suspect he knows the truth.", "ja": "彼が真実を知っていると私は
+expand_more
+あなたは英単語リストを作るアシスタントです。
+ピクトグラム単語帳アプリ「Pictorary」のために、英検準
+2級の語根4つについて、各語根の単語リストを作ります。
+{
+"prefix": "spect",
+"added": [
+{
+"word": "aspect",
+"meaning": "側面",
+"parts": [{"t": "a-", "g": "〜へ"}, {"t": "spect-", "g": "見る"}],
+"how": "「ある方向から見るもの」→「側面」",
+"example": {"en": "Consider every aspect of the problem.", "ja": "その問題のあらゆる側面を
+考えよう。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "perspective",
+"meaning": "観点",
+"parts": [{"t": "per-", "g": "通して"}, {"t": "spect-", "g": "見る"}, {"t": "-ive", "g": "〜の"}],
+"how": "「通して見る方法」→「観点」",
+"example": {"en": "Try to see it from my perspective.", "ja": "私の観点からそれを
+見てみよう。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "suspect",
+"meaning": "疑う",
+"parts": [{"t": "sus-", "g": "下から"}, {"t": "spect-", "g": "見る"}],
+"how": "「下からこっそり見る」→「疑う」",
+"example": {"en": "I suspect he knows the truth.", "ja": "彼が真実を知っていると私は
+expand_more
+
+疑う。"},
+"note": ""
+},
+{
+"word": "prospect",
+"meaning": "見通し",
+"parts": [{"t": "pro-", "g": "前へ"}, {"t": "spect-", "g": "見る"}],
+"how": "「前方を眺めること」→「見通し」",
+"example": {"en": "The job offers good prospects.", "ja": "その仕事には良い見通しが
+ある。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "spectator",
+"meaning": "観客",
+"parts": [{"t": "spect-", "g": "見る"}, {"t": "-ator", "g": "〜する人"}],
+"how": "「見る人」→「観客」",
+"example": {"en": "Thousands of spectators watched the game.", "ja": "何千人もの観客が
+試合を見た。"},
+"note": ""
+},
+{
+"word": "spectacle",
+"meaning": "光景",
+"parts": [{"t": "spect-", "g": "見る"}, {"t": "-acle", "g": "もの"}],
+"how": "「見るもの」→「光景」",
+"example": {"en": "The fireworks were a wonderful spectacle.", "ja": "花火は素晴らしい
+光景だった。"},
+"note": ""
+},
+{
+"word": "spectrum",
+"meaning": "スペクトル",
+"parts": [{"t": "spect-", "g": "見る"}, {"t": "-rum", "g": "名詞語尾"}],
+"how": "「見える帯」→「スペクトル」",
+"example": {"en": "A prism splits light into a spectrum.", "ja": "プリズムは光をスペクトルに
+分ける。"},
+疑う。"},
+"note": ""
+},
+{
+"word": "prospect",
+"meaning": "見通し",
+"parts": [{"t": "pro-", "g": "前へ"}, {"t": "spect-", "g": "見る"}],
+"how": "「前方を眺めること」→「見通し」",
+"example": {"en": "The job offers good prospects.", "ja": "その仕事には良い見通しが
+ある。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "spectator",
+"meaning": "観客",
+"parts": [{"t": "spect-", "g": "見る"}, {"t": "-ator", "g": "〜する人"}],
+"how": "「見る人」→「観客」",
+"example": {"en": "Thousands of spectators watched the game.", "ja": "何千人もの観客が
+試合を見た。"},
+"note": ""
+},
+{
+"word": "spectacle",
+"meaning": "光景",
+"parts": [{"t": "spect-", "g": "見る"}, {"t": "-acle", "g": "もの"}],
+"how": "「見るもの」→「光景」",
+"example": {"en": "The fireworks were a wonderful spectacle.", "ja": "花火は素晴らしい
+光景だった。"},
+"note": ""
+},
+{
+"word": "spectrum",
+"meaning": "スペクトル",
+"parts": [{"t": "spect-", "g": "見る"}, {"t": "-rum", "g": "名詞語尾"}],
+"how": "「見える帯」→「スペクトル」",
+"example": {"en": "A prism splits light into a spectrum.", "ja": "プリズムは光をスペクトルに
+分ける。"},
+
+"note": ""
+},
+{
+"word": "retrospect",
+"meaning": "回顧",
+"parts": [{"t": "retro-", "g": "後ろへ"}, {"t": "spect-", "g": "見る"}],
+"how": "「後ろを振り返って見ること」→「回顧」",
+"example": {"en": "In retrospect, it was a mistake.", "ja": "振り返ってみると、それは
+間違いだった。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "introspect",
+"meaning": "内省する",
+"parts": [{"t": "intro-", "g": "内側へ"}, {"t": "spect-", "g": "見る"}],
+"how": "「内側を見る」→「内省する」",
+"example": {"en": "She took time to introspect.", "ja": "彼女は内省する時間を取った。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "circumspect",
+"meaning": "用心深い",
+"parts": [{"t": "circum-", "g": "周りに"}, {"t": "spect-", "g": "見る"}],
+"how": "「周りを見回す」→「用心深い」",
+"example": {"en": "Be circumspect when sharing personal data.", "ja": "個人情報を共有する
+ときは用心深くしなさい。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "speculate",
+"meaning": "推測する",
+"parts": [{"t": "specul-", "g": "見る"}, {"t": "-ate", "g": "〜する"}],
+"how": "「見定めて考える」→「推測する」",
+"example": {"en": "People speculate about the cause.", "ja": "人々は原因について
+推測する。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+"note": ""
+},
+{
+"word": "retrospect",
+"meaning": "回顧",
+"parts": [{"t": "retro-", "g": "後ろへ"}, {"t": "spect-", "g": "見る"}],
+"how": "「後ろを振り返って見ること」→「回顧」",
+"example": {"en": "In retrospect, it was a mistake.", "ja": "振り返ってみると、それは
+間違いだった。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "introspect",
+"meaning": "内省する",
+"parts": [{"t": "intro-", "g": "内側へ"}, {"t": "spect-", "g": "見る"}],
+"how": "「内側を見る」→「内省する」",
+"example": {"en": "She took time to introspect.", "ja": "彼女は内省する時間を取った。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "circumspect",
+"meaning": "用心深い",
+"parts": [{"t": "circum-", "g": "周りに"}, {"t": "spect-", "g": "見る"}],
+"how": "「周りを見回す」→「用心深い」",
+"example": {"en": "Be circumspect when sharing personal data.", "ja": "個人情報を共有する
+ときは用心深くしなさい。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "speculate",
+"meaning": "推測する",
+"parts": [{"t": "specul-", "g": "見る"}, {"t": "-ate", "g": "〜する"}],
+"how": "「見定めて考える」→「推測する」",
+"example": {"en": "People speculate about the cause.", "ja": "人々は原因について
+推測する。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+
+{
+"word": "specimen",
+"meaning": "標本",
+"parts": [{"t": "speci-", "g": "見る"}, {"t": "-men", "g": "もの"}],
+"how": "「観察用の見本」→「標本」",
+"example": {"en": "The museum keeps rare plant specimens.", "ja": "その博物館は珍しい
+植物の標本を保管している。"},
+"note": ""
+},
+{
+"word": "spectacular",
+"meaning": "壮観な",
+"parts": [{"t": "spectacul-", "g": "光景"}, {"t": "-ar", "g": "〜の"}],
+"how": "「見応えのある」→「壮観な」",
+"example": {"en": "We saw a spectacular sunset.", "ja": "私たちは壮観な夕日を見た。"},
+"note": ""
+},
+{
+"word": "retrospective",
+"meaning": "回顧展",
+"parts": [{"t": "retro-", "g": "後ろへ"}, {"t": "spect-", "g": "見る"}, {"t": "-ive", "g": "〜のもの"}],
+"how": "「過去を振り返る展示」→「回顧展」",
+"example": {"en": "The gallery held a retrospective.", "ja": "その画廊は回顧展を開いた。"},
+"note": ""
+},
+{
+"word": "conspicuous",
+"meaning": "目立つ",
+"parts": [{"t": "con-", "g": "完全に"}, {"t": "spic-", "g": "見る"}, {"t": "-uous", "g": "〜の"}],
+"how": "「はっきり見える」→「目立つ」",
+"example": {"en": "The red sign was conspicuous.", "ja": "その赤い標識は目立っていた。"},
+"note": ""
+},
+{
+"word": "perspicacious",
+"meaning": "洞察力のある",
+"parts": [{"t": "per-", "g": "通して"}, {"t": "spic-", "g": "見る"}, {"t": "-acious", "g": "〜の"}],
+{
+"word": "specimen",
+"meaning": "標本",
+"parts": [{"t": "speci-", "g": "見る"}, {"t": "-men", "g": "もの"}],
+"how": "「観察用の見本」→「標本」",
+"example": {"en": "The museum keeps rare plant specimens.", "ja": "その博物館は珍しい
+植物の標本を保管している。"},
+"note": ""
+},
+{
+"word": "spectacular",
+"meaning": "壮観な",
+"parts": [{"t": "spectacul-", "g": "光景"}, {"t": "-ar", "g": "〜の"}],
+"how": "「見応えのある」→「壮観な」",
+"example": {"en": "We saw a spectacular sunset.", "ja": "私たちは壮観な夕日を見た。"},
+"note": ""
+},
+{
+"word": "retrospective",
+"meaning": "回顧展",
+"parts": [{"t": "retro-", "g": "後ろへ"}, {"t": "spect-", "g": "見る"}, {"t": "-ive", "g": "〜のもの"}],
+"how": "「過去を振り返る展示」→「回顧展」",
+"example": {"en": "The gallery held a retrospective.", "ja": "その画廊は回顧展を開いた。"},
+"note": ""
+},
+{
+"word": "conspicuous",
+"meaning": "目立つ",
+"parts": [{"t": "con-", "g": "完全に"}, {"t": "spic-", "g": "見る"}, {"t": "-uous", "g": "〜の"}],
+"how": "「はっきり見える」→「目立つ」",
+"example": {"en": "The red sign was conspicuous.", "ja": "その赤い標識は目立っていた。"},
+"note": ""
+},
+{
+"word": "perspicacious",
+"meaning": "洞察力のある",
+"parts": [{"t": "per-", "g": "通して"}, {"t": "spic-", "g": "見る"}, {"t": "-acious", "g": "〜の"}],
+
+"how": "「奥まで見通す」→「洞察力のある」",
+"example": {"en": "She made a perspicacious remark.", "ja": "彼女は洞察力のある発言を
+した。"},
+"note": "やや専門的・抽象的で絵にしにくい"
+},
+{
+"word": "expectation",
+"meaning": "期待",
+"parts": [{"t": "ex-", "g": "外へ"}, {"t": "spect-", "g": "見る"}, {"t": "-ation", "g": "こと"}],
+"how": "「外を見て待つこと」→「期待」",
+"example": {"en": "Results exceeded our expectations.", "ja": "結果は私たちの期待を
+上回った。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "inspection",
+"meaning": "検査",
+"parts": [{"t": "in-", "g": "中に"}, {"t": "spect-", "g": "見る"}, {"t": "-ion", "g": "こと"}],
+"how": "「中を見ること」→「検査」",
+"example": {"en": "The car passed safety inspection.", "ja": "その車は安全検査に
+合格した。"},
+"note": ""
+},
+{
+"word": "respectful",
+"meaning": "敬意を表す",
+"parts": [{"t": "re-", "g": "後ろへ"}, {"t": "spect-", "g": "見る"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「振り返って敬う」→「敬意を表す」",
+"example": {"en": "Be respectful to your elders.", "ja": "年長者には敬意を表しなさい。"},
+"note": ""
+},
+{
+"word": "suspicious",
+"meaning": "疑わしい",
+"parts": [{"t": "sus-", "g": "下から"}, {"t": "pic-", "g": "見る"}, {"t": "-ious", "g": "〜の"}],
+"how": "「下目で見るような」→「疑わしい」",
+"example": {"en": "The police checked a suspicious bag.", "ja": "警察は疑わしいかばんを
+"how": "「奥まで見通す」→「洞察力のある」",
+"example": {"en": "She made a perspicacious remark.", "ja": "彼女は洞察力のある発言を
+した。"},
+"note": "やや専門的・抽象的で絵にしにくい"
+},
+{
+"word": "expectation",
+"meaning": "期待",
+"parts": [{"t": "ex-", "g": "外へ"}, {"t": "spect-", "g": "見る"}, {"t": "-ation", "g": "こと"}],
+"how": "「外を見て待つこと」→「期待」",
+"example": {"en": "Results exceeded our expectations.", "ja": "結果は私たちの期待を
+上回った。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "inspection",
+"meaning": "検査",
+"parts": [{"t": "in-", "g": "中に"}, {"t": "spect-", "g": "見る"}, {"t": "-ion", "g": "こと"}],
+"how": "「中を見ること」→「検査」",
+"example": {"en": "The car passed safety inspection.", "ja": "その車は安全検査に
+合格した。"},
+"note": ""
+},
+{
+"word": "respectful",
+"meaning": "敬意を表す",
+"parts": [{"t": "re-", "g": "後ろへ"}, {"t": "spect-", "g": "見る"}, {"t": "-ful", "g": "〜に満ちた"}],
+"how": "「振り返って敬う」→「敬意を表す」",
+"example": {"en": "Be respectful to your elders.", "ja": "年長者には敬意を表しなさい。"},
+"note": ""
+},
+{
+"word": "suspicious",
+"meaning": "疑わしい",
+"parts": [{"t": "sus-", "g": "下から"}, {"t": "pic-", "g": "見る"}, {"t": "-ious", "g": "〜の"}],
+"how": "「下目で見るような」→「疑わしい」",
+"example": {"en": "The police checked a suspicious bag.", "ja": "警察は疑わしいかばんを
+
+調べた。"},
+"note": ""
+}
+]
+}
+{
+"prefix": "dict",
+"added": [
+{
+"word": "predictable",
+"meaning": "予測可能な",
+"parts": [{"t": "pre-", "g": "前に"}, {"t": "dict-", "g": "言う"}, {"t": "-able", "g": "〜できる"}],
+"how": "「前もって言える」→「予測可能な」",
+"example": {"en": "The ending was predictable.", "ja": "その結末は予測可能だった。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "prediction",
+"meaning": "予測",
+"parts": [{"t": "pre-", "g": "前に"}, {"t": "dict-", "g": "言う"}, {"t": "-ion", "g": "こと"}],
+"how": "「前もって言うこと」→「予測」",
+"example": {"en": "Her weather prediction came true.", "ja": "彼女の天気予測は的中した。"},
+"note": ""
+},
+{
+"word": "contradict",
+"meaning": "矛盾する",
+"parts": [{"t": "contra-", "g": "反対に"}, {"t": "dict-", "g": "言う"}],
+"how": "「反対のことを言う」→「矛盾する」",
+"example": {"en": "His story contradicts the facts.", "ja": "彼の話は事実と矛盾する。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "addict",
+"meaning": "中毒者",
+"parts": [{"t": "ad-", "g": "〜へ"}, {"t": "dict-", "g": "言う"}],
+"how": "「言い渡された状態に陥る」→「中毒者」",
+調べた。"},
+"note": ""
+}
+]
+}
+{
+"prefix": "dict",
+"added": [
+{
+"word": "predictable",
+"meaning": "予測可能な",
+"parts": [{"t": "pre-", "g": "前に"}, {"t": "dict-", "g": "言う"}, {"t": "-able", "g": "〜できる"}],
+"how": "「前もって言える」→「予測可能な」",
+"example": {"en": "The ending was predictable.", "ja": "その結末は予測可能だった。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "prediction",
+"meaning": "予測",
+"parts": [{"t": "pre-", "g": "前に"}, {"t": "dict-", "g": "言う"}, {"t": "-ion", "g": "こと"}],
+"how": "「前もって言うこと」→「予測」",
+"example": {"en": "Her weather prediction came true.", "ja": "彼女の天気予測は的中した。"},
+"note": ""
+},
+{
+"word": "contradict",
+"meaning": "矛盾する",
+"parts": [{"t": "contra-", "g": "反対に"}, {"t": "dict-", "g": "言う"}],
+"how": "「反対のことを言う」→「矛盾する」",
+"example": {"en": "His story contradicts the facts.", "ja": "彼の話は事実と矛盾する。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "addict",
+"meaning": "中毒者",
+"parts": [{"t": "ad-", "g": "〜へ"}, {"t": "dict-", "g": "言う"}],
+"how": "「言い渡された状態に陥る」→「中毒者」",
+
+"example": {"en": "He is a coffee addict.", "ja": "彼はコーヒー中毒だ。"},
+"note": "「言う」の意味が見えにくく、絵にしにくい"
+},
+{
+"word": "addicted",
+"meaning": "中毒になった",
+"parts": [{"t": "ad-", "g": "〜へ"}, {"t": "dict-", "g": "言う"}, {"t": "-ed", "g": "〜された"}],
+"how": "「のめり込んだ」→「中毒になった」",
+"example": {"en": "Many teens are addicted to games.", "ja": "多くの若者がゲームに中毒に
+なっている。"},
+"note": "「言う」の意味が見えにくい"
+},
+{
+"word": "verdict",
+"meaning": "評決",
+"parts": [{"t": "ver-", "g": "真実"}, {"t": "dict-", "g": "言う"}],
+"how": "「真実を言うこと」→「評決」",
+"example": {"en": "The jury reached a verdict.", "ja": "陪審員団は評決に達した。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "dictator",
+"meaning": "独裁者",
+"parts": [{"t": "dict-", "g": "言う／命じる"}, {"t": "-ator", "g": "〜する人"}],
+"how": "「命じる人」→「独裁者」",
+"example": {"en": "The country lived under a dictator.", "ja": "その国は独裁者の下に
+あった。"},
+"note": "dicere の派生（「命じる」）由来で「言う」とはやや異なる"
+},
+{
+"word": "dictatorship",
+"meaning": "独裁政治",
+"parts": [{"t": "dict-", "g": "言う／命じる"}, {"t": "-atorship", "g": "地位・体制"}],
+"how": "「独裁者の支配」→「独裁政治」",
+"example": {"en": "They fought against dictatorship.", "ja": "彼らは独裁政治と戦った。"},
+"note": "dicere の派生（「命じる」）由来で抽象的"
+},
+"example": {"en": "He is a coffee addict.", "ja": "彼はコーヒー中毒だ。"},
+"note": "「言う」の意味が見えにくく、絵にしにくい"
+},
+{
+"word": "addicted",
+"meaning": "中毒になった",
+"parts": [{"t": "ad-", "g": "〜へ"}, {"t": "dict-", "g": "言う"}, {"t": "-ed", "g": "〜された"}],
+"how": "「のめり込んだ」→「中毒になった」",
+"example": {"en": "Many teens are addicted to games.", "ja": "多くの若者がゲームに中毒に
+なっている。"},
+"note": "「言う」の意味が見えにくい"
+},
+{
+"word": "verdict",
+"meaning": "評決",
+"parts": [{"t": "ver-", "g": "真実"}, {"t": "dict-", "g": "言う"}],
+"how": "「真実を言うこと」→「評決」",
+"example": {"en": "The jury reached a verdict.", "ja": "陪審員団は評決に達した。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "dictator",
+"meaning": "独裁者",
+"parts": [{"t": "dict-", "g": "言う／命じる"}, {"t": "-ator", "g": "〜する人"}],
+"how": "「命じる人」→「独裁者」",
+"example": {"en": "The country lived under a dictator.", "ja": "その国は独裁者の下に
+あった。"},
+"note": "dicere の派生（「命じる」）由来で「言う」とはやや異なる"
+},
+{
+"word": "dictatorship",
+"meaning": "独裁政治",
+"parts": [{"t": "dict-", "g": "言う／命じる"}, {"t": "-atorship", "g": "地位・体制"}],
+"how": "「独裁者の支配」→「独裁政治」",
+"example": {"en": "They fought against dictatorship.", "ja": "彼らは独裁政治と戦った。"},
+"note": "dicere の派生（「命じる」）由来で抽象的"
+},
+
+{
+"word": "diction",
+"meaning": "言葉遣い",
+"parts": [{"t": "dict-", "g": "言う"}, {"t": "-ion", "g": "こと"}],
+"how": "「言い方」→「言葉遣い」",
+"example": {"en": "Her diction is very clear.", "ja": "彼女の言葉遣いはとても明瞭だ。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "indict",
+"meaning": "起訴する",
+"parts": [{"t": "in-", "g": "中に"}, {"t": "dict-", "g": "言う"}],
+"how": "「公に申し立てる」→「起訴する」",
+"example": {"en": "The grand jury voted to indict.", "ja": "大陪審は起訴に賛成票を投じた。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "edict",
+"meaning": "布告",
+"parts": [{"t": "e-", "g": "外へ"}, {"t": "dict-", "g": "言う"}],
+"how": "「外に出された言葉」→「布告」",
+"example": {"en": "The king issued an edict.", "ja": "王は布告を出した。"},
+"note": "やや歴史的・専門的で絵にしにくい"
+},
+{
+"word": "benediction",
+"meaning": "祝福",
+"parts": [{"t": "bene-", "g": "良く"}, {"t": "dict-", "g": "言う"}, {"t": "-ion", "g": "こと"}],
+"how": "「良い言葉を言うこと」→「祝福」",
+"example": {"en": "The ceremony ended with a benediction.", "ja": "式典は祝福で
+終わった。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "malediction",
+"meaning": "呪い",
+"parts": [{"t": "male-", "g": "悪く"}, {"t": "dict-", "g": "言う"}, {"t": "-ion", "g": "こと"}],
+{
+"word": "diction",
+"meaning": "言葉遣い",
+"parts": [{"t": "dict-", "g": "言う"}, {"t": "-ion", "g": "こと"}],
+"how": "「言い方」→「言葉遣い」",
+"example": {"en": "Her diction is very clear.", "ja": "彼女の言葉遣いはとても明瞭だ。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "indict",
+"meaning": "起訴する",
+"parts": [{"t": "in-", "g": "中に"}, {"t": "dict-", "g": "言う"}],
+"how": "「公に申し立てる」→「起訴する」",
+"example": {"en": "The grand jury voted to indict.", "ja": "大陪審は起訴に賛成票を投じた。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "edict",
+"meaning": "布告",
+"parts": [{"t": "e-", "g": "外へ"}, {"t": "dict-", "g": "言う"}],
+"how": "「外に出された言葉」→「布告」",
+"example": {"en": "The king issued an edict.", "ja": "王は布告を出した。"},
+"note": "やや歴史的・専門的で絵にしにくい"
+},
+{
+"word": "benediction",
+"meaning": "祝福",
+"parts": [{"t": "bene-", "g": "良く"}, {"t": "dict-", "g": "言う"}, {"t": "-ion", "g": "こと"}],
+"how": "「良い言葉を言うこと」→「祝福」",
+"example": {"en": "The ceremony ended with a benediction.", "ja": "式典は祝福で
+終わった。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "malediction",
+"meaning": "呪い",
+"parts": [{"t": "male-", "g": "悪く"}, {"t": "dict-", "g": "言う"}, {"t": "-ion", "g": "こと"}],
+
+"how": "「悪い言葉を言うこと」→「呪い」",
+"example": {"en": "He muttered a malediction.", "ja": "彼は呪いをつぶやいた。"},
+"note": "まれな語・抽象的で絵にしにくい"
+},
+{
+"word": "dictation",
+"meaning": "書き取り",
+"parts": [{"t": "dict-", "g": "言う"}, {"t": "-ation", "g": "こと"}],
+"how": "「言われたことを書くこと」→「書き取り」",
+"example": {"en": "We had an English dictation test.", "ja": "私たちは英語の書き取りテストを
+受けた。"},
+"note": ""
+}
+]
+}
+{
+"prefix": "ject",
+"added": [
+{
+"word": "eject",
+"meaning": "排出する",
+"parts": [{"t": "e-", "g": "外へ"}, {"t": "ject-", "g": "投げる"}],
+"how": "「外へ投げる」→「排出する」",
+"example": {"en": "Press the button to eject the disc.", "ja": "ディスクを出すにはボタンを
+押してください。"},
+"note": ""
+},
+{
+"word": "object",
+"meaning": "物体",
+"parts": [{"t": "ob-", "g": "向かって"}, {"t": "ject-", "g": "投げる"}],
+"how": "「目の前に投げ出されたもの」→「物体」",
+"example": {"en": "A bright object moved in the sky.", "ja": "明るい物体が空を動いた。"},
+"note": "「投げる」の意味が見えにくい"
+},
+{
+"word": "subject",
+"how": "「悪い言葉を言うこと」→「呪い」",
+"example": {"en": "He muttered a malediction.", "ja": "彼は呪いをつぶやいた。"},
+"note": "まれな語・抽象的で絵にしにくい"
+},
+{
+"word": "dictation",
+"meaning": "書き取り",
+"parts": [{"t": "dict-", "g": "言う"}, {"t": "-ation", "g": "こと"}],
+"how": "「言われたことを書くこと」→「書き取り」",
+"example": {"en": "We had an English dictation test.", "ja": "私たちは英語の書き取りテストを
+受けた。"},
+"note": ""
+}
+]
+}
+{
+"prefix": "ject",
+"added": [
+{
+"word": "eject",
+"meaning": "排出する",
+"parts": [{"t": "e-", "g": "外へ"}, {"t": "ject-", "g": "投げる"}],
+"how": "「外へ投げる」→「排出する」",
+"example": {"en": "Press the button to eject the disc.", "ja": "ディスクを出すにはボタンを
+押してください。"},
+"note": ""
+},
+{
+"word": "object",
+"meaning": "物体",
+"parts": [{"t": "ob-", "g": "向かって"}, {"t": "ject-", "g": "投げる"}],
+"how": "「目の前に投げ出されたもの」→「物体」",
+"example": {"en": "A bright object moved in the sky.", "ja": "明るい物体が空を動いた。"},
+"note": "「投げる」の意味が見えにくい"
+},
+{
+"word": "subject",
+
+"meaning": "科目",
+"parts": [{"t": "sub-", "g": "下に"}, {"t": "ject-", "g": "投げる"}],
+"how": "「下に投げ置かれたもの」→「科目」",
+"example": {"en": "Math is my favorite subject.", "ja": "数学は私の好きな科目だ。"},
+"note": "「投げる」の意味が見えにくく、抽象的"
+},
+{
+"word": "trajectory",
+"meaning": "弾道",
+"parts": [{"t": "tra-", "g": "越えて"}, {"t": "ject-", "g": "投げる"}, {"t": "-ory", "g": "道筋"}],
+"how": "「投げられたものの道筋」→「弾道」",
+"example": {"en": "Scientists calculated the rocket's trajectory.", "ja": "科学者たちは
+ロケットの弾道を計算した。"},
+"note": ""
+},
+{
+"word": "interject",
+"meaning": "差し挟む",
+"parts": [{"t": "inter-", "g": "間に"}, {"t": "ject-", "g": "投げる"}],
+"how": "「間に言葉を投げる」→「差し挟む」",
+"example": {"en": ""Wait," she interjected politely.", "ja": "「待って」と彼女は丁寧に言葉を
+挟んだ。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "deject",
+"meaning": "落胆させる",
+"parts": [{"t": "de-", "g": "下へ"}, {"t": "ject-", "g": "投げる"}],
+"how": "「下へ投げ落とす」→「落胆させる」",
+"example": {"en": "The news seemed to deject him.", "ja": "その知らせは彼を
+落胆させたようだった。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "conjecture",
+"meaning": "推測",
+"parts": [{"t": "con-", "g": "一緒に"}, {"t": "ject-", "g": "投げる"}, {"t": "-ure", "g": "こと"}],
+"meaning": "科目",
+"parts": [{"t": "sub-", "g": "下に"}, {"t": "ject-", "g": "投げる"}],
+"how": "「下に投げ置かれたもの」→「科目」",
+"example": {"en": "Math is my favorite subject.", "ja": "数学は私の好きな科目だ。"},
+"note": "「投げる」の意味が見えにくく、抽象的"
+},
+{
+"word": "trajectory",
+"meaning": "弾道",
+"parts": [{"t": "tra-", "g": "越えて"}, {"t": "ject-", "g": "投げる"}, {"t": "-ory", "g": "道筋"}],
+"how": "「投げられたものの道筋」→「弾道」",
+"example": {"en": "Scientists calculated the rocket's trajectory.", "ja": "科学者たちは
+ロケットの弾道を計算した。"},
+"note": ""
+},
+{
+"word": "interject",
+"meaning": "差し挟む",
+"parts": [{"t": "inter-", "g": "間に"}, {"t": "ject-", "g": "投げる"}],
+"how": "「間に言葉を投げる」→「差し挟む」",
+"example": {"en": ""Wait," she interjected politely.", "ja": "「待って」と彼女は丁寧に言葉を
+挟んだ。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "deject",
+"meaning": "落胆させる",
+"parts": [{"t": "de-", "g": "下へ"}, {"t": "ject-", "g": "投げる"}],
+"how": "「下へ投げ落とす」→「落胆させる」",
+"example": {"en": "The news seemed to deject him.", "ja": "その知らせは彼を
+落胆させたようだった。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "conjecture",
+"meaning": "推測",
+"parts": [{"t": "con-", "g": "一緒に"}, {"t": "ject-", "g": "投げる"}, {"t": "-ure", "g": "こと"}],
+
+"how": "「考えを投げ合わせる」→「推測」",
+"example": {"en": "That claim is pure conjecture.", "ja": "その主張は単なる推測だ。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "adjective",
+"meaning": "形容詞",
+"parts": [{"t": "ad-", "g": "そばへ"}, {"t": "ject-", "g": "投げる"}, {"t": "-ive", "g": "もの"}],
+"how": "「名詞に添えられる語」→「形容詞」",
+"example": {"en": ""Happy" is an adjective.", "ja": "「happy」は形容詞だ。"},
+"note": "文法用語で絵にしにくい"
+},
+{
+"word": "subjugate",
+"meaning": "征服する",
+"parts": [{"t": "sub-", "g": "下に"}, {"t": "jug-", "g": "くびき"}, {"t": "-ate", "g": "〜する"}],
+"how": null,
+"example": {"en": "The empire tried to subjugate neighbors.", "ja": "その帝国は隣国を
+征服しようとした。"},
+"note": "ject- ではなく jug-（くびき）由来のため参考除外相当・分解注意"
+},
+{
+"word": "rejection",
+"meaning": "拒否",
+"parts": [{"t": "re-", "g": "後ろへ"}, {"t": "ject-", "g": "投げる"}, {"t": "-ion", "g": "こと"}],
+"how": "「後ろへ投げ返すこと」→「拒否」",
+"example": {"en": "He handled rejection calmly.", "ja": "彼は拒否を冷静に受け止めた。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "projection",
+"meaning": "投影",
+"parts": [{"t": "pro-", "g": "前へ"}, {"t": "ject-", "g": "投げる"}, {"t": "-ion", "g": "こと"}],
+"how": "「前へ投げ出すこと」→「投影」",
+"example": {"en": "The map is a projection of Earth.", "ja": "その地図は地球の投影だ。"},
+"note": ""
+},
+"how": "「考えを投げ合わせる」→「推測」",
+"example": {"en": "That claim is pure conjecture.", "ja": "その主張は単なる推測だ。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "adjective",
+"meaning": "形容詞",
+"parts": [{"t": "ad-", "g": "そばへ"}, {"t": "ject-", "g": "投げる"}, {"t": "-ive", "g": "もの"}],
+"how": "「名詞に添えられる語」→「形容詞」",
+"example": {"en": ""Happy" is an adjective.", "ja": "「happy」は形容詞だ。"},
+"note": "文法用語で絵にしにくい"
+},
+{
+"word": "subjugate",
+"meaning": "征服する",
+"parts": [{"t": "sub-", "g": "下に"}, {"t": "jug-", "g": "くびき"}, {"t": "-ate", "g": "〜する"}],
+"how": null,
+"example": {"en": "The empire tried to subjugate neighbors.", "ja": "その帝国は隣国を
+征服しようとした。"},
+"note": "ject- ではなく jug-（くびき）由来のため参考除外相当・分解注意"
+},
+{
+"word": "rejection",
+"meaning": "拒否",
+"parts": [{"t": "re-", "g": "後ろへ"}, {"t": "ject-", "g": "投げる"}, {"t": "-ion", "g": "こと"}],
+"how": "「後ろへ投げ返すこと」→「拒否」",
+"example": {"en": "He handled rejection calmly.", "ja": "彼は拒否を冷静に受け止めた。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "projection",
+"meaning": "投影",
+"parts": [{"t": "pro-", "g": "前へ"}, {"t": "ject-", "g": "投げる"}, {"t": "-ion", "g": "こと"}],
+"how": "「前へ投げ出すこと」→「投影」",
+"example": {"en": "The map is a projection of Earth.", "ja": "その地図は地球の投影だ。"},
+"note": ""
+},
+
+{
+"word": "injection",
+"meaning": "注射",
+"parts": [{"t": "in-", "g": "中に"}, {"t": "ject-", "g": "投げる"}, {"t": "-ion", "g": "こと"}],
+"how": "「中に送り込むこと」→「注射」",
+"example": {"en": "The nurse gave a flu injection.", "ja": "看護師はインフルエンザの注射を
+した。"},
+"note": ""
+},
+{
+"word": "ejection",
+"meaning": "放出",
+"parts": [{"t": "e-", "g": "外へ"}, {"t": "ject-", "g": "投げる"}, {"t": "-ion", "g": "こと"}],
+"how": "「外へ投げ出すこと」→「放出」",
+"example": {"en": "Solar ejection can affect satellites.", "ja": "太陽の放出は衛星に影響を
+与えることがある。"},
+"note": ""
+}
+]
+}
+{
+"prefix": "port",
+"added": [
+{
+"word": "airport",
+"meaning": "空港",
+"parts": [{"t": "air-", "g": "空気・空"}, {"t": "port-", "g": "港／運ぶ"}],
+"how": "「空の港」→「空港」",
+"example": {"en": "We arrived at the airport early.", "ja": "私たちは早く空港に着いた。"},
+"note": ""
+},
+{
+"word": "passport",
+"meaning": "パスポート",
+"parts": [{"t": "pass-", "g": "通る"}, {"t": "port-", "g": "港／門"}],
+"how": "「港や門を通る許可証」→「パスポート」",
+"example": {"en": "Don't forget your passport.", "ja": "パスポートを忘れないで。"},
+{
+"word": "injection",
+"meaning": "注射",
+"parts": [{"t": "in-", "g": "中に"}, {"t": "ject-", "g": "投げる"}, {"t": "-ion", "g": "こと"}],
+"how": "「中に送り込むこと」→「注射」",
+"example": {"en": "The nurse gave a flu injection.", "ja": "看護師はインフルエンザの注射を
+した。"},
+"note": ""
+},
+{
+"word": "ejection",
+"meaning": "放出",
+"parts": [{"t": "e-", "g": "外へ"}, {"t": "ject-", "g": "投げる"}, {"t": "-ion", "g": "こと"}],
+"how": "「外へ投げ出すこと」→「放出」",
+"example": {"en": "Solar ejection can affect satellites.", "ja": "太陽の放出は衛星に影響を
+与えることがある。"},
+"note": ""
+}
+]
+}
+{
+"prefix": "port",
+"added": [
+{
+"word": "airport",
+"meaning": "空港",
+"parts": [{"t": "air-", "g": "空気・空"}, {"t": "port-", "g": "港／運ぶ"}],
+"how": "「空の港」→「空港」",
+"example": {"en": "We arrived at the airport early.", "ja": "私たちは早く空港に着いた。"},
+"note": ""
+},
+{
+"word": "passport",
+"meaning": "パスポート",
+"parts": [{"t": "pass-", "g": "通る"}, {"t": "port-", "g": "港／門"}],
+"how": "「港や門を通る許可証」→「パスポート」",
+"example": {"en": "Don't forget your passport.", "ja": "パスポートを忘れないで。"},
+
+"note": ""
+},
+{
+"word": "portable",
+"meaning": "持ち運びできる",
+"parts": [{"t": "port-", "g": "運ぶ"}, {"t": "-able", "g": "〜できる"}],
+"how": "「運べる」→「持ち運びできる」",
+"example": {"en": "I bought a portable speaker.", "ja": "私は持ち運びできるスピーカーを
+買った。"},
+"note": ""
+},
+{
+"word": "portfolio",
+"meaning": "作品集",
+"parts": [{"t": "port-", "g": "運ぶ"}, {"t": "folio", "g": "紙・葉"}],
+"how": "「書類や絵を入れて運ぶケース」→「作品集」",
+"example": {"en": "Show your design portfolio.", "ja": "デザインの作品集を見せて。"},
+"note": ""
+},
+{
+"word": "porter",
+"meaning": "ポーター",
+"parts": [{"t": "port-", "g": "運ぶ"}, {"t": "-er", "g": "人"}],
+"how": "「荷物を運ぶ人」→「ポーター」",
+"example": {"en": "A porter carried our bags.", "ja": "ポーターが私たちの荷物を運んだ。"},
+"note": ""
+},
+{
+"word": "deport",
+"meaning": "国外追放する",
+"parts": [{"t": "de-", "g": "外へ・離れて"}, {"t": "port-", "g": "運ぶ"}],
+"how": "「外へ運び出す」→「国外追放する」",
+"example": {"en": "Authorities decided to deport him.", "ja": "当局は彼を国外追放することを
+決めた。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"note": ""
+},
+{
+"word": "portable",
+"meaning": "持ち運びできる",
+"parts": [{"t": "port-", "g": "運ぶ"}, {"t": "-able", "g": "〜できる"}],
+"how": "「運べる」→「持ち運びできる」",
+"example": {"en": "I bought a portable speaker.", "ja": "私は持ち運びできるスピーカーを
+買った。"},
+"note": ""
+},
+{
+"word": "portfolio",
+"meaning": "作品集",
+"parts": [{"t": "port-", "g": "運ぶ"}, {"t": "folio", "g": "紙・葉"}],
+"how": "「書類や絵を入れて運ぶケース」→「作品集」",
+"example": {"en": "Show your design portfolio.", "ja": "デザインの作品集を見せて。"},
+"note": ""
+},
+{
+"word": "porter",
+"meaning": "ポーター",
+"parts": [{"t": "port-", "g": "運ぶ"}, {"t": "-er", "g": "人"}],
+"how": "「荷物を運ぶ人」→「ポーター」",
+"example": {"en": "A porter carried our bags.", "ja": "ポーターが私たちの荷物を運んだ。"},
+"note": ""
+},
+{
+"word": "deport",
+"meaning": "国外追放する",
+"parts": [{"t": "de-", "g": "外へ・離れて"}, {"t": "port-", "g": "運ぶ"}],
+"how": "「外へ運び出す」→「国外追放する」",
+"example": {"en": "Authorities decided to deport him.", "ja": "当局は彼を国外追放することを
+決めた。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+
+"word": "report",
+"meaning": "報告する",
+"parts": [{"t": "re-", "g": "後ろへ・戻って"}, {"t": "port-", "g": "運ぶ"}],
+"how": "「持ち帰って伝える」→「報告する」",
+"example": {"en": "Please report the issue.", "ja": "その問題を報告してください。"},
+"note": "分解は re-＋port- で確認済みだが、抽象的"
+},
+{
+"word": "support",
+"meaning": "支える",
+"parts": [{"t": "sup-", "g": "下から"}, {"t": "port-", "g": "運ぶ"}],
+"how": "「下から支えて運ぶ」→「支える」",
+"example": {"en": "Pillars support the roof.", "ja": "柱が屋根を支えている。"},
+"note": "分解は sup-＋port- で確認済み"
+},
+{
+"word": "important",
+"meaning": "重要な",
+"parts": [{"t": "im-", "g": "中に"}, {"t": "port-", "g": "運ぶ"}, {"t": "-ant", "g": "〜する"}],
+"how": null,
+"example": {"en": "Water is important for life.", "ja": "水は生命にとって重要だ。"},
+"note": "「運ぶ」の意味が見えにくく、抽象的"
+},
+{
+"word": "port",
+"meaning": "港",
+"parts": [{"t": "port-", "g": "港／運ぶ"}],
+"how": "「船が着く場所」→「港」",
+"example": {"en": "The ship entered the port.", "ja": "船は港に入った。"},
+"note": "「運ぶ」より場所（港）としての意味が中心"
+},
+{
+"word": "teleport",
+"meaning": "瞬間移動する",
+"parts": [{"t": "tele-", "g": "遠くへ"}, {"t": "port-", "g": "運ぶ"}],
+"how": "「遠くへ運ぶ」→「瞬間移動する」",
+"example": {"en": "Sci-fi heroes teleport across galaxies.", "ja": "SFのヒーローは銀河を
+"word": "report",
+"meaning": "報告する",
+"parts": [{"t": "re-", "g": "後ろへ・戻って"}, {"t": "port-", "g": "運ぶ"}],
+"how": "「持ち帰って伝える」→「報告する」",
+"example": {"en": "Please report the issue.", "ja": "その問題を報告してください。"},
+"note": "分解は re-＋port- で確認済みだが、抽象的"
+},
+{
+"word": "support",
+"meaning": "支える",
+"parts": [{"t": "sup-", "g": "下から"}, {"t": "port-", "g": "運ぶ"}],
+"how": "「下から支えて運ぶ」→「支える」",
+"example": {"en": "Pillars support the roof.", "ja": "柱が屋根を支えている。"},
+"note": "分解は sup-＋port- で確認済み"
+},
+{
+"word": "important",
+"meaning": "重要な",
+"parts": [{"t": "im-", "g": "中に"}, {"t": "port-", "g": "運ぶ"}, {"t": "-ant", "g": "〜する"}],
+"how": null,
+"example": {"en": "Water is important for life.", "ja": "水は生命にとって重要だ。"},
+"note": "「運ぶ」の意味が見えにくく、抽象的"
+},
+{
+"word": "port",
+"meaning": "港",
+"parts": [{"t": "port-", "g": "港／運ぶ"}],
+"how": "「船が着く場所」→「港」",
+"example": {"en": "The ship entered the port.", "ja": "船は港に入った。"},
+"note": "「運ぶ」より場所（港）としての意味が中心"
+},
+{
+"word": "teleport",
+"meaning": "瞬間移動する",
+"parts": [{"t": "tele-", "g": "遠くへ"}, {"t": "port-", "g": "運ぶ"}],
+"how": "「遠くへ運ぶ」→「瞬間移動する」",
+"example": {"en": "Sci-fi heroes teleport across galaxies.", "ja": "SFのヒーローは銀河を
+
+越えて瞬間移動する。"},
+"note": ""
+},
+{
+"word": "comport",
+"meaning": "振る舞う",
+"parts": [{"t": "com-", "g": "共に"}, {"t": "port-", "g": "運ぶ"}],
+"how": "「身を処す」→「振る舞う」",
+"example": {"en": "She comports herself with dignity.", "ja": "彼女は威厳を持って振る
+舞う。"},
+"note": "やや硬い語・抽象的で絵にしにくい"
+},
+{
+"word": "purport",
+"meaning": "趣旨",
+"parts": [{"t": "pur-", "g": "前へ"}, {"t": "port-", "g": "運ぶ"}],
+"how": "「前に差し出す意味」→「趣旨」",
+"example": {"en": "What is the purport of the letter?", "ja": "その手紙の趣旨は何ですか。"},
+"note": "やや専門的・抽象的で絵にしにくい"
+},
+{
+"word": "importation",
+"meaning": "輸入",
+"parts": [{"t": "im-", "g": "中に"}, {"t": "port-", "g": "運ぶ"}, {"t": "-ation", "g": "こと"}],
+"how": "「中に運び込むこと」→「輸入」",
+"example": {"en": "The importation of goods is taxed.", "ja": "物品の輸入には課税される。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "exportation",
+"meaning": "輸出",
+"parts": [{"t": "ex-", "g": "外へ"}, {"t": "port-", "g": "運ぶ"}, {"t": "-ation", "g": "こと"}],
+"how": "「外へ運び出すこと」→「輸出」",
+"example": {"en": "Exportation rose this year.", "ja": "今年は輸出が増えた。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+越えて瞬間移動する。"},
+"note": ""
+},
+{
+"word": "comport",
+"meaning": "振る舞う",
+"parts": [{"t": "com-", "g": "共に"}, {"t": "port-", "g": "運ぶ"}],
+"how": "「身を処す」→「振る舞う」",
+"example": {"en": "She comports herself with dignity.", "ja": "彼女は威厳を持って振る
+舞う。"},
+"note": "やや硬い語・抽象的で絵にしにくい"
+},
+{
+"word": "purport",
+"meaning": "趣旨",
+"parts": [{"t": "pur-", "g": "前へ"}, {"t": "port-", "g": "運ぶ"}],
+"how": "「前に差し出す意味」→「趣旨」",
+"example": {"en": "What is the purport of the letter?", "ja": "その手紙の趣旨は何ですか。"},
+"note": "やや専門的・抽象的で絵にしにくい"
+},
+{
+"word": "importation",
+"meaning": "輸入",
+"parts": [{"t": "im-", "g": "中に"}, {"t": "port-", "g": "運ぶ"}, {"t": "-ation", "g": "こと"}],
+"how": "「中に運び込むこと」→「輸入」",
+"example": {"en": "The importation of goods is taxed.", "ja": "物品の輸入には課税される。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+"word": "exportation",
+"meaning": "輸出",
+"parts": [{"t": "ex-", "g": "外へ"}, {"t": "port-", "g": "運ぶ"}, {"t": "-ation", "g": "こと"}],
+"how": "「外へ運び出すこと」→「輸出」",
+"example": {"en": "Exportation rose this year.", "ja": "今年は輸出が増えた。"},
+"note": "抽象的でピクトグラムにしにくい"
+},
+{
+
+"word": "transportation",
+"meaning": "交通機関",
+"parts": [{"t": "trans-", "g": "横切って"}, {"t": "port-", "g": "運ぶ"}, {"t": "-ation", "g": "こと"}],
+"how": "「横切って運ぶ仕組み」→「交通機関」",
+"example": {"en": "Public transportation is convenient.", "ja": "公共交通機関は便利だ。"},
+"note": ""
+},
+{
+"word": "portage",
+"meaning": "運搬",
+"parts": [{"t": "port-", "g": "運ぶ"}, {"t": "-age", "g": "行為"}],
+"how": "「船や荷物を担いで運ぶこと」→「運搬」",
+"example": {"en": "They made a short portage around the falls.", "ja": "彼らは滝の周りで短い
+運搬をした。"},
+"note": "やや専門的・限定的な文脈の語"
+}
+]
+}
+確認表
+語根
+追加
+語数
+絵にしにくい単語と理由
+分解が不確かな単語と理由
+spect
+20
+aspect, perspective, prospect,
+retrospect, introspect, circumspect,
+speculate, perspicacious, expectation
+（いずれも抽象概念・内面状態）
+なし（主要部品は確認済み）
+dict
+14
+predictable, contradict, addict, addicted,
+verdict, dictator, dictatorship, diction,
+indict, edict, benediction, malediction
+（抽象・制度・古語/まれな語）
+dictator, dictatorship（dicere の
+「命じる」由来で「言う」とや
+や異なる）
+"word": "transportation",
+"meaning": "交通機関",
+"parts": [{"t": "trans-", "g": "横切って"}, {"t": "port-", "g": "運ぶ"}, {"t": "-ation", "g": "こと"}],
+"how": "「横切って運ぶ仕組み」→「交通機関」",
+"example": {"en": "Public transportation is convenient.", "ja": "公共交通機関は便利だ。"},
+"note": ""
+},
+{
+"word": "portage",
+"meaning": "運搬",
+"parts": [{"t": "port-", "g": "運ぶ"}, {"t": "-age", "g": "行為"}],
+"how": "「船や荷物を担いで運ぶこと」→「運搬」",
+"example": {"en": "They made a short portage around the falls.", "ja": "彼らは滝の周りで短い
+運搬をした。"},
+"note": "やや専門的・限定的な文脈の語"
+}
+]
+}
+確認表
+語根
+追加
+語数
+絵にしにくい単語と理由
+分解が不確かな単語と理由
+spect
+20
+aspect, perspective, prospect,
+retrospect, introspect, circumspect,
+speculate, perspicacious, expectation
+（いずれも抽象概念・内面状態）
+なし（主要部品は確認済み）
+dict
+14
+predictable, contradict, addict, addicted,
+verdict, dictator, dictatorship, diction,
+indict, edict, benediction, malediction
+（抽象・制度・古語/まれな語）
+dictator, dictatorship（dicere の
+「命じる」由来で「言う」とや
+や異なる）
+
+語根
+追加
+語数
+絵にしにくい単語と理由
+分解が不確かな単語と理由
+ject
+13
+object, subject, interject, deject,
+conjecture, adjective, rejection（抽象・
+文法用語・語源が見えにくい）
+subjugate（ject- ではなく jug-
+由来のため除外推奨）
+port
+17
+deport, report, important, comport,
+important（語源上の橋渡しが弱
+語根
+追加
+語数
+絵にしにくい単語と理由
+分解が不確かな単語と理由
+ject
+13
+object, subject, interject, deject,
+conjecture, adjective, rejection（抽象・
+文法用語・語源が見えにくい）
+subjugate（ject- ではなく jug-
+由来のため除外推奨）
+port
+17
+deport, report, important, comport,
+important（語源上の橋渡しが弱

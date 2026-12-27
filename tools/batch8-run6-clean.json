@@ -1,0 +1,2797 @@
+[
+ {
+  "prefix": "pre",
+  "video": [
+   {
+    "word": "preview",
+    "meaning": "予告編",
+    "parts": [
+     {
+      "t": "pre-",
+      "g": "前に"
+     },
+     {
+      "t": "view",
+      "g": "見る"
+     }
+    ],
+    "how": "「前に見る」→「予告編」",
+    "example": {
+     "en": "Watch the preview before the movie.",
+     "ja": "映画の前に予告編を見よう。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ],
+    "videoGrades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "prepare",
+    "meaning": "準備する",
+    "parts": [
+     {
+      "t": "pre-",
+      "g": "前に"
+     },
+     {
+      "t": "parare",
+      "g": "用意する"
+     }
+    ],
+    "how": "「前に用意する」→「準備する」",
+    "example": {
+     "en": "I will prepare dinner tonight.",
+     "ja": "今夜は夕食の準備をします。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ],
+    "videoGrades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "previous",
+    "meaning": "前の",
+    "parts": [
+     {
+      "t": "pre-",
+      "g": "前に"
+     },
+     {
+      "t": "-vious",
+      "g": "行く"
+     }
+    ],
+    "how": "「前に行く」→「前の」",
+    "example": {
+     "en": "The previous lesson was fun.",
+     "ja": "前の授業は楽しかった。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ],
+    "videoGrades": [
+     "g3",
+     "pre2"
+    ]
+   }
+  ],
+  "added": [
+   {
+    "word": "prevent",
+    "meaning": "防ぐ",
+    "parts": [
+     {
+      "t": "pre-",
+      "g": "前に"
+     },
+     {
+      "t": "vent",
+      "g": "来る"
+     }
+    ],
+    "how": "「前に来る（先手を打つ）」→「防ぐ」",
+    "example": {
+     "en": "Seat belts prevent injuries.",
+     "ja": "シートベルトはけがを防ぐ。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "prefer",
+    "meaning": "好む",
+    "parts": [
+     {
+      "t": "pre-",
+      "g": "前に"
+     },
+     {
+      "t": "fer",
+      "g": "運ぶ"
+     }
+    ],
+    "how": "「前に運ぶ（より重く見る）」→「好む」",
+    "example": {
+     "en": "I prefer tea to coffee.",
+     "ja": "コーヒーより紅茶が好きだ。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "present",
+    "meaning": "現在の、出席している",
+    "parts": [
+     {
+      "t": "pre-",
+      "g": "前に"
+     },
+     {
+      "t": "sent",
+      "g": "ある"
+     }
+    ],
+    "how": "「前にある」→「現在の」",
+    "example": {
+     "en": "Everyone is present today.",
+     "ja": "今日は全員が出席している。"
+    },
+    "note": "語源はラテン語 praesens（prae-＋esse「ある」）",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "preserve",
+    "meaning": "保存する",
+    "parts": [
+     {
+      "t": "pre-",
+      "g": "前に"
+     },
+     {
+      "t": "serve",
+      "g": "守る"
+     }
+    ],
+    "how": "「前もって守る」→「保存する」",
+    "example": {
+     "en": "We must preserve old buildings.",
+     "ja": "古い建物を保存しなければならない。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "pretend",
+    "meaning": "〜のふりをする",
+    "parts": [
+     {
+      "t": "pre-",
+      "g": "前に"
+     },
+     {
+      "t": "tend",
+      "g": "伸ばす"
+     }
+    ],
+    "how": "「前に伸ばす」→「〜のふりをする」",
+    "example": {
+     "en": "She pretended to be asleep.",
+     "ja": "彼女は眠っているふりをした。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "preventive",
+    "meaning": "予防の",
+    "parts": [
+     {
+      "t": "pre-",
+      "g": "前に"
+     },
+     {
+      "t": "vent",
+      "g": "来る"
+     },
+     {
+      "t": "-ive",
+      "g": "〜の"
+     }
+    ],
+    "how": "「前に防ぐ」→「予防の」",
+    "example": {
+     "en": "Exercise is preventive care.",
+     "ja": "運動は予防ケアだ。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "preface",
+    "meaning": "序文",
+    "parts": [
+     {
+      "t": "pre-",
+      "g": "前に"
+     },
+     {
+      "t": "face",
+      "g": "顔・面"
+     }
+    ],
+    "how": "「前の面」→「序文」",
+    "example": {
+     "en": "Read the preface first.",
+     "ja": "まず序文を読んでください。"
+    },
+    "note": "語源はラテン語 praefatio（prae-＋fari「話す」）；face は綴り上の分解",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "prehistoric",
+    "meaning": "先史時代の",
+    "parts": [
+     {
+      "t": "pre-",
+      "g": "前に"
+     },
+     {
+      "t": "historic",
+      "g": "歴史の"
+     }
+    ],
+    "how": "「歴史の前の」→「先史時代の」",
+    "example": {
+     "en": "Dinosaurs lived in prehistoric times.",
+     "ja": "恐竜は先史時代に生きた。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "prejudge",
+    "meaning": "予断する",
+    "parts": [
+     {
+      "t": "pre-",
+      "g": "前に"
+     },
+     {
+      "t": "judge",
+      "g": "判断する"
+     }
+    ],
+    "how": "「先に判断する」→「予断する」",
+    "example": {
+     "en": "Don't prejudge people.",
+     "ja": "人を予断してはいけない。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "prepaid",
+    "meaning": "前払いの",
+    "parts": [
+     {
+      "t": "pre-",
+      "g": "前に"
+     },
+     {
+      "t": "paid",
+      "g": "支払われた"
+     }
+    ],
+    "how": "「先に支払われた」→「前払いの」",
+    "example": {
+     "en": "I bought a prepaid card.",
+     "ja": "前払いカードを買った。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "preschool",
+    "meaning": "就学前の、幼稚園",
+    "parts": [
+     {
+      "t": "pre-",
+      "g": "前に"
+     },
+     {
+      "t": "school",
+      "g": "学校"
+     }
+    ],
+    "how": "「学校より前の」→「就学前の」",
+    "example": {
+     "en": "Her son goes to preschool.",
+     "ja": "彼女の息子は幼稚園に通っている。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "pretest",
+    "meaning": "事前テスト",
+    "parts": [
+     {
+      "t": "pre-",
+      "g": "前に"
+     },
+     {
+      "t": "test",
+      "g": "試験"
+     }
+    ],
+    "how": "「前のテスト」→「事前テスト」",
+    "example": {
+     "en": "We took a pretest.",
+     "ja": "事前テストを受けた。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "prewar",
+    "meaning": "戦前の",
+    "parts": [
+     {
+      "t": "pre-",
+      "g": "前に"
+     },
+     {
+      "t": "war",
+      "g": "戦争"
+     }
+    ],
+    "how": "「戦争の前の」→「戦前の」",
+    "example": {
+     "en": "That is a prewar house.",
+     "ja": "それは戦前の家だ。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "preheat",
+    "meaning": "予熱する",
+    "parts": [
+     {
+      "t": "pre-",
+      "g": "前に"
+     },
+     {
+      "t": "heat",
+      "g": "熱する"
+     }
+    ],
+    "how": "「先に熱する」→「予熱する」",
+    "example": {
+     "en": "Preheat the oven to 180C.",
+     "ja": "オーブンを180℃に予熱する。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "pregame",
+    "meaning": "試合前の",
+    "parts": [
+     {
+      "t": "pre-",
+      "g": "前に"
+     },
+     {
+      "t": "game",
+      "g": "試合"
+     }
+    ],
+    "how": "「試合の前の」→「試合前の」",
+    "example": {
+     "en": "We watched the pregame show.",
+     "ja": "試合前の番組を見た。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "preplan",
+    "meaning": "あらかじめ計画する",
+    "parts": [
+     {
+      "t": "pre-",
+      "g": "前に"
+     },
+     {
+      "t": "plan",
+      "g": "計画"
+     }
+    ],
+    "how": "「先に計画する」→「あらかじめ計画する」",
+    "example": {
+     "en": "It helps to preplan meals.",
+     "ja": "食事を事前に計画すると役立つ。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "precook",
+    "meaning": "下ごしらえで加熱する",
+    "parts": [
+     {
+      "t": "pre-",
+      "g": "前に"
+     },
+     {
+      "t": "cook",
+      "g": "調理する"
+     }
+    ],
+    "how": "「先に調理する」→「下ごしらえで加熱する」",
+    "example": {
+     "en": "Precook the pasta slightly.",
+     "ja": "パスタを少し下ゆでする。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "preselect",
+    "meaning": "事前選考する",
+    "parts": [
+     {
+      "t": "pre-",
+      "g": "前に"
+     },
+     {
+      "t": "select",
+      "g": "選ぶ"
+     }
+    ],
+    "how": "「先に選ぶ」→「事前選考する」",
+    "example": {
+     "en": "Photos were preselected.",
+     "ja": "写真は事前選考された。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   }
+  ]
+ },
+ {
+  "prefix": "un",
+  "video": [
+   {
+    "word": "unhappy",
+    "meaning": "不幸な",
+    "parts": [
+     {
+      "t": "un-",
+      "g": "〜でない"
+     },
+     {
+      "t": "happy",
+      "g": "幸せな"
+     }
+    ],
+    "how": "「幸せでない」→「不幸な」",
+    "example": {
+     "en": "She felt unhappy about the news.",
+     "ja": "彼女はその知らせを聞いて不幸に感じた。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ],
+    "videoGrades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "unlucky",
+    "meaning": "不運な",
+    "parts": [
+     {
+      "t": "un-",
+      "g": "〜でない"
+     },
+     {
+      "t": "luck",
+      "g": "運"
+     },
+     {
+      "t": "-y",
+      "g": "〜な"
+     }
+    ],
+    "how": "「運がない」→「不運な」",
+    "example": {
+     "en": "He was unlucky in the game.",
+     "ja": "彼はその試合で運が悪かった。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ],
+    "videoGrades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "uncommon",
+    "meaning": "珍しい",
+    "parts": [
+     {
+      "t": "un-",
+      "g": "〜でない"
+     },
+     {
+      "t": "common",
+      "g": "共通の"
+     }
+    ],
+    "how": "「共通でない」→「珍しい」",
+    "example": {
+     "en": "It is uncommon to see snow here.",
+     "ja": "ここで雪を見るのは珍しい。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ],
+    "videoGrades": [
+     "g3",
+     "pre2"
+    ]
+   }
+  ],
+  "added": [
+   {
+    "word": "unable",
+    "meaning": "できない",
+    "parts": [
+     {
+      "t": "un-",
+      "g": "〜でない"
+     },
+     {
+      "t": "able",
+      "g": "できる"
+     }
+    ],
+    "how": "「できるではない」→「できない」",
+    "example": {
+     "en": "I am unable to attend.",
+     "ja": "私は出席できない。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "uncertain",
+    "meaning": "不確かな",
+    "parts": [
+     {
+      "t": "un-",
+      "g": "〜でない"
+     },
+     {
+      "t": "certain",
+      "g": "確かな"
+     }
+    ],
+    "how": "「確かでない」→「不確かな」",
+    "example": {
+     "en": "The result is uncertain.",
+     "ja": "結果は不確かだ。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "unclear",
+    "meaning": "不明確な",
+    "parts": [
+     {
+      "t": "un-",
+      "g": "〜でない"
+     },
+     {
+      "t": "clear",
+      "g": "はっきりした"
+     }
+    ],
+    "how": "「はっきりしていない」→「不明確な」",
+    "example": {
+     "en": "His answer was unclear.",
+     "ja": "彼の答えは不明確だった。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "unfair",
+    "meaning": "不公平な",
+    "parts": [
+     {
+      "t": "un-",
+      "g": "〜でない"
+     },
+     {
+      "t": "fair",
+      "g": "公平な"
+     }
+    ],
+    "how": "「公平でない」→「不公平な」",
+    "example": {
+     "en": "That rule is unfair.",
+     "ja": "そのルールは不公平だ。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "unfriendly",
+    "meaning": "愛想のない、不親切な",
+    "parts": [
+     {
+      "t": "un-",
+      "g": "〜でない"
+     },
+     {
+      "t": "friendly",
+      "g": "親しみやすい"
+     }
+    ],
+    "how": "「親しみやすくない」→「不親切な」",
+    "example": {
+     "en": "The clerk was unfriendly.",
+     "ja": "店員は不親切だった。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "unhealthy",
+    "meaning": "不健康な",
+    "parts": [
+     {
+      "t": "un-",
+      "g": "〜でない"
+     },
+     {
+      "t": "healthy",
+      "g": "健康な"
+     }
+    ],
+    "how": "「健康でない」→「不健康な」",
+    "example": {
+     "en": "Fast food can be unhealthy.",
+     "ja": "ファストフードは不健康になり得る。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "unkind",
+    "meaning": "意地悪な",
+    "parts": [
+     {
+      "t": "un-",
+      "g": "〜でない"
+     },
+     {
+      "t": "kind",
+      "g": "親切な"
+     }
+    ],
+    "how": "「親切でない」→「意地悪な」",
+    "example": {
+     "en": "It was unkind to laugh.",
+     "ja": "笑うのは意地悪だった。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "unknown",
+    "meaning": "未知の",
+    "parts": [
+     {
+      "t": "un-",
+      "g": "〜でない"
+     },
+     {
+      "t": "known",
+      "g": "知られた"
+     }
+    ],
+    "how": "「知られていない」→「未知の」",
+    "example": {
+     "en": "The author is unknown.",
+     "ja": "著者は不明だ。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "unnecessary",
+    "meaning": "不必要な",
+    "parts": [
+     {
+      "t": "un-",
+      "g": "〜でない"
+     },
+     {
+      "t": "necessary",
+      "g": "必要な"
+     }
+    ],
+    "how": "「必要でない」→「不必要な」",
+    "example": {
+     "en": "Avoid unnecessary delays.",
+     "ja": "不必要な遅れを避けよう。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "unpleasant",
+    "meaning": "不快な",
+    "parts": [
+     {
+      "t": "un-",
+      "g": "〜でない"
+     },
+     {
+      "t": "pleasant",
+      "g": "心地よい"
+     }
+    ],
+    "how": "「心地よくない」→「不快な」",
+    "example": {
+     "en": "We had unpleasant weather.",
+     "ja": "天気が不快だった。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "unsafe",
+    "meaning": "危険な",
+    "parts": [
+     {
+      "t": "un-",
+      "g": "〜でない"
+     },
+     {
+      "t": "safe",
+      "g": "安全な"
+     }
+    ],
+    "how": "「安全でない」→「危険な」",
+    "example": {
+     "en": "Swimming here is unsafe.",
+     "ja": "ここで泳ぐのは危険だ。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "unusual",
+    "meaning": "めったにない",
+    "parts": [
+     {
+      "t": "un-",
+      "g": "〜でない"
+     },
+     {
+      "t": "usual",
+      "g": "いつもの"
+     }
+    ],
+    "how": "「いつものと違う」→「めったにない」",
+    "example": {
+     "en": "It is an unusual bird.",
+     "ja": "それはめったにいない鳥だ。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "unwelcome",
+    "meaning": "歓迎されない",
+    "parts": [
+     {
+      "t": "un-",
+      "g": "〜でない"
+     },
+     {
+      "t": "welcome",
+      "g": "歓迎された"
+     }
+    ],
+    "how": "「歓迎されない」→「歓迎されない」",
+    "example": {
+     "en": "The news was unwelcome.",
+     "ja": "その知らせは歓迎されなかった。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "unwise",
+    "meaning": "賢明でない",
+    "parts": [
+     {
+      "t": "un-",
+      "g": "〜でない"
+     },
+     {
+      "t": "wise",
+      "g": "賢い"
+     }
+    ],
+    "how": "「賢くない」→「賢明でない」",
+    "example": {
+     "en": "It is unwise to hurry.",
+     "ja": "急ぐのは賢明ではない。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "unaware",
+    "meaning": "気づいていない",
+    "parts": [
+     {
+      "t": "un-",
+      "g": "〜でない"
+     },
+     {
+      "t": "aware",
+      "g": "気づいている"
+     }
+    ],
+    "how": "「気づいていない」→「気づいていない」",
+    "example": {
+     "en": "He was unaware of the risk.",
+     "ja": "彼はその危険に気づいていなかった。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "unbelievable",
+    "meaning": "信じられない",
+    "parts": [
+     {
+      "t": "un-",
+      "g": "〜でない"
+     },
+     {
+      "t": "believable",
+      "g": "信じられる"
+     }
+    ],
+    "how": "「信じられない」→「信じられない」",
+    "example": {
+     "en": "That view is unbelievable.",
+     "ja": "その景色は信じられない。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "uncertainly",
+    "meaning": "不確かに",
+    "parts": [
+     {
+      "t": "un-",
+      "g": "〜でない"
+     },
+     {
+      "t": "certainly",
+      "g": "確かに"
+     }
+    ],
+    "how": "「確かではなく」→「不確かに」",
+    "example": {
+     "en": "She nodded uncertainly.",
+     "ja": "彼女は不確かにうなずいた。"
+    },
+    "note": "副詞で絵にしにくい",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "unequal",
+    "meaning": "不平等な",
+    "parts": [
+     {
+      "t": "un-",
+      "g": "〜でない"
+     },
+     {
+      "t": "equal",
+      "g": "等しい"
+     }
+    ],
+    "how": "「等しくない」→「不平等な」",
+    "example": {
+     "en": "The shares were unequal.",
+     "ja": "分け前が不平等だった。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "unfit",
+    "meaning": "不適当な",
+    "parts": [
+     {
+      "t": "un-",
+      "g": "〜でない"
+     },
+     {
+      "t": "fit",
+      "g": "適した"
+     }
+    ],
+    "how": "「適していない」→「不適当な」",
+    "example": {
+     "en": "The water is unfit to drink.",
+     "ja": "その水は飲用に適さない。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "untrue",
+    "meaning": "事実でない",
+    "parts": [
+     {
+      "t": "un-",
+      "g": "〜でない"
+     },
+     {
+      "t": "true",
+      "g": "本当の"
+     }
+    ],
+    "how": "「本当でない」→「事実でない」",
+    "example": {
+     "en": "That rumor is untrue.",
+     "ja": "そのうわさは事実ではない。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   }
+  ]
+ },
+ {
+  "prefix": "re",
+  "video": [
+   {
+    "word": "return",
+    "meaning": "戻る、返す",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "後ろへ"
+     },
+     {
+      "t": "turn",
+      "g": "回る"
+     }
+    ],
+    "how": "「後ろへ回る」→「戻る、返す」",
+    "example": {
+     "en": "Please return the book tomorrow.",
+     "ja": "その本を明日返してください。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ],
+    "videoGrades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "repeat",
+    "meaning": "繰り返す",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "もう一度"
+     },
+     {
+      "t": "petere",
+      "g": "求める"
+     }
+    ],
+    "how": "「もう一度求める」→「繰り返す」",
+    "example": {
+     "en": "Repeat the word after me.",
+     "ja": "私の後についてその単語を繰り返してください。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ],
+    "videoGrades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "review",
+    "meaning": "復習する、見直す",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "もう一度"
+     },
+     {
+      "t": "view",
+      "g": "見る"
+     }
+    ],
+    "how": "「もう一度見る」→「復習する、見直す」",
+    "example": {
+     "en": "Review your notes tonight.",
+     "ja": "今夜ノートを復習しなさい。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ],
+    "videoGrades": [
+     "g3",
+     "pre2"
+    ]
+   }
+  ],
+  "added": [
+   {
+    "word": "rebuild",
+    "meaning": "再建する",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "再び"
+     },
+     {
+      "t": "build",
+      "g": "建てる"
+     }
+    ],
+    "how": "「再び建てる」→「再建する」",
+    "example": {
+     "en": "They plan to rebuild the town.",
+     "ja": "彼らは町を再建する予定だ。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "recall",
+    "meaning": "思い出す",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "後ろへ"
+     },
+     {
+      "t": "call",
+      "g": "呼ぶ"
+     }
+    ],
+    "how": "「後ろへ呼ぶ」→「思い出す」",
+    "example": {
+     "en": "I cannot recall her name.",
+     "ja": "彼女の名前を思い出せない。"
+    },
+    "note": "やや抽象的で絵にしにくい",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "recharge",
+    "meaning": "再充電する",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "再び"
+     },
+     {
+      "t": "charge",
+      "g": "充電する"
+     }
+    ],
+    "how": "「再び充電する」→「再充電する」",
+    "example": {
+     "en": "Recharge the battery overnight.",
+     "ja": "一晩かけてバッテリーを再充電する。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "recheck",
+    "meaning": "再確認する",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "再び"
+     },
+     {
+      "t": "check",
+      "g": "確認する"
+     }
+    ],
+    "how": "「再び確認する」→「再確認する」",
+    "example": {
+     "en": "Recheck your answers.",
+     "ja": "答えを再確認してください。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "recite",
+    "meaning": "暗唱する",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "再び"
+     },
+     {
+      "t": "cite",
+      "g": "唱える"
+     }
+    ],
+    "how": "「再び唱える」→「暗唱する」",
+    "example": {
+     "en": "She recited the poem.",
+     "ja": "彼女は詩を暗唱した。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "reconsider",
+    "meaning": "再考する",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "再び"
+     },
+     {
+      "t": "consider",
+      "g": "考える"
+     }
+    ],
+    "how": "「再び考える」→「再考する」",
+    "example": {
+     "en": "Please reconsider my offer.",
+     "ja": "私の提案を再考してください。"
+    },
+    "note": "やや抽象的で絵にしにくい",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "record",
+    "meaning": "記録する",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "再び"
+     },
+     {
+      "t": "cord",
+      "g": "心・記録"
+     }
+    ],
+    "how": "「心に留める」→「記録する」",
+    "example": {
+     "en": "Record the meeting notes.",
+     "ja": "会議のメモを記録する。"
+    },
+    "note": "語源はラテン語 recordari（re-＋cor「心」）",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "recover",
+    "meaning": "回復する",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "再び"
+     },
+     {
+      "t": "cover",
+      "g": "覆う"
+     }
+    ],
+    "how": "「再び覆いを得る」→「回復する」",
+    "example": {
+     "en": "He recovered from the flu.",
+     "ja": "彼はインフルエンザから回復した。"
+    },
+    "note": "語源はラテン語 recuperare；re-＋cover は綴り上の分解",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "recycle",
+    "meaning": "リサイクルする",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "再び"
+     },
+     {
+      "t": "cycle",
+      "g": "循環する"
+     }
+    ],
+    "how": "「再び循環させる」→「リサイクルする」",
+    "example": {
+     "en": "We recycle glass bottles.",
+     "ja": "ガラス瓶をリサイクルする。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "redo",
+    "meaning": "やり直す",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "再び"
+     },
+     {
+      "t": "do",
+      "g": "する"
+     }
+    ],
+    "how": "「再びする」→「やり直す」",
+    "example": {
+     "en": "You have to redo the test.",
+     "ja": "テストをやり直す必要がある。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "reenter",
+    "meaning": "再入国する",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "再び"
+     },
+     {
+      "t": "enter",
+      "g": "入る"
+     }
+    ],
+    "how": "「再び入る」→「再入国する」",
+    "example": {
+     "en": "They reentered the building.",
+     "ja": "彼らは建物に再び入った。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "refill",
+    "meaning": "詰め替える",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "再び"
+     },
+     {
+      "t": "fill",
+      "g": "満たす"
+     }
+    ],
+    "how": "「再び満たす」→「詰め替える」",
+    "example": {
+     "en": "Refill your water bottle.",
+     "ja": "水筒を詰め替えてください。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "reflect",
+    "meaning": "反射する",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "後ろへ"
+     },
+     {
+      "t": "flect",
+      "g": "曲げる"
+     }
+    ],
+    "how": "「後ろへ曲げる」→「反射する」",
+    "example": {
+     "en": "The mirror reflects light.",
+     "ja": "鏡は光を反射する。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "refuse",
+    "meaning": "断る",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "後ろへ"
+     },
+     {
+      "t": "fuse",
+      "g": "注ぐ"
+     }
+    ],
+    "how": "「後ろへ押し返す」→「断る」",
+    "example": {
+     "en": "He refused the invitation.",
+     "ja": "彼は招待を断った。"
+    },
+    "note": "語源はラテン語 refusare（re-＋fundere「注ぐ」）",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "reopen",
+    "meaning": "再開する",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "再び"
+     },
+     {
+      "t": "open",
+      "g": "開く"
+     }
+    ],
+    "how": "「再び開く」→「再開する」",
+    "example": {
+     "en": "The shop will reopen soon.",
+     "ja": "その店はまもなく再開する。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "repair",
+    "meaning": "修理する",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "再び"
+     },
+     {
+      "t": "pair",
+      "g": "整える"
+     }
+    ],
+    "how": "「再び整える」→「修理する」",
+    "example": {
+     "en": "Can you repair my bike?",
+     "ja": "自転車を修理できますか？"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "replay",
+    "meaning": "再生する",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "再び"
+     },
+     {
+      "t": "play",
+      "g": "再生する"
+     }
+    ],
+    "how": "「再び再生する」→「再生する」",
+    "example": {
+     "en": "Let's replay the goal.",
+     "ja": "ゴールをリプレイしよう。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "restart",
+    "meaning": "再起動する",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "再び"
+     },
+     {
+      "t": "start",
+      "g": "始める"
+     }
+    ],
+    "how": "「再び始める」→「再起動する」",
+    "example": {
+     "en": "Restart your computer.",
+     "ja": "パソコンを再起動してください。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "retreat",
+    "meaning": "撤退する",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "後ろへ"
+     },
+     {
+      "t": "treat",
+      "g": "引く"
+     }
+    ],
+    "how": "「後ろへ引く」→「撤退する」",
+    "example": {
+     "en": "The army had to retreat.",
+     "ja": "軍は撤退せざるを得なかった。"
+    },
+    "note": "語源はラテン語 retrahere（re-＋trahere「引く」）",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   }
+  ]
+ },
+ {
+  "prefix": "dis",
+  "video": [
+   {
+    "word": "disagree",
+    "meaning": "反対する",
+    "parts": [
+     {
+      "t": "dis-",
+      "g": "反対"
+     },
+     {
+      "t": "agree",
+      "g": "同意する"
+     }
+    ],
+    "how": "「同意に反対する」→「反対する」",
+    "example": {
+     "en": "I disagree with you.",
+     "ja": "あなたに反対です。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ],
+    "videoGrades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "disappear",
+    "meaning": "消える",
+    "parts": [
+     {
+      "t": "dis-",
+      "g": "否定"
+     },
+     {
+      "t": "appear",
+      "g": "現れる"
+     }
+    ],
+    "how": "「現れない」→「消える」",
+    "example": {
+     "en": "The sun disappeared behind the clouds.",
+     "ja": "太陽が雲の後ろに消えた。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ],
+    "videoGrades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "dishonest",
+    "meaning": "不正直な",
+    "parts": [
+     {
+      "t": "dis-",
+      "g": "否定"
+     },
+     {
+      "t": "honest",
+      "g": "正直な"
+     }
+    ],
+    "how": "「正直でない」→「不正直な」",
+    "example": {
+     "en": "Don't be dishonest with your friends.",
+     "ja": "友達に不正直になってはいけない。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ],
+    "videoGrades": [
+     "g3",
+     "pre2"
+    ]
+   }
+  ],
+  "added": [
+   {
+    "word": "disable",
+    "meaning": "無効にする",
+    "parts": [
+     {
+      "t": "dis-",
+      "g": "否定"
+     },
+     {
+      "t": "able",
+      "g": "できる"
+     }
+    ],
+    "how": "「できる状態をなくす」→「無効にする」",
+    "example": {
+     "en": "Disable the alarm first.",
+     "ja": "まずアラームを無効にして。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "disadvantage",
+    "meaning": "不利な点",
+    "parts": [
+     {
+      "t": "dis-",
+      "g": "否定"
+     },
+     {
+      "t": "advantage",
+      "g": "利点"
+     }
+    ],
+    "how": "「利点がないこと」→「不利な点」",
+    "example": {
+     "en": "Living far is a disadvantage.",
+     "ja": "遠くに住むのは不利だ。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "disapprove",
+    "meaning": "不賛成である",
+    "parts": [
+     {
+      "t": "dis-",
+      "g": "反対"
+     },
+     {
+      "t": "approve",
+      "g": "賛成する"
+     }
+    ],
+    "how": "「賛成に反対する」→「不賛成である」",
+    "example": {
+     "en": "They disapprove of smoking.",
+     "ja": "彼らは喫煙に反対だ。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "disconnect",
+    "meaning": "切断する",
+    "parts": [
+     {
+      "t": "dis-",
+      "g": "否定"
+     },
+     {
+      "t": "connect",
+      "g": "つなぐ"
+     }
+    ],
+    "how": "「つなぎを解く」→「切断する」",
+    "example": {
+     "en": "Disconnect the cable.",
+     "ja": "ケーブルを抜いてください。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "discourage",
+    "meaning": "落胆させる",
+    "parts": [
+     {
+      "t": "dis-",
+      "g": "否定"
+     },
+     {
+      "t": "courage",
+      "g": "勇気"
+     }
+    ],
+    "how": "「勇気を奪う」→「落胆させる」",
+    "example": {
+     "en": "Don't be discouraged.",
+     "ja": "落胆しないで。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "dishonesty",
+    "meaning": "不正直",
+    "parts": [
+     {
+      "t": "dis-",
+      "g": "否定"
+     },
+     {
+      "t": "honesty",
+      "g": "正直"
+     }
+    ],
+    "how": "「正直でないこと」→「不正直」",
+    "example": {
+     "en": "Dishonesty ruins trust.",
+     "ja": "不正直は信頼を壊す。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "dislike",
+    "meaning": "嫌う",
+    "parts": [
+     {
+      "t": "dis-",
+      "g": "反対"
+     },
+     {
+      "t": "like",
+      "g": "好む"
+     }
+    ],
+    "how": "「好むに反対する」→「嫌う」",
+    "example": {
+     "en": "I dislike cold rain.",
+     "ja": "冷たい雨は嫌いだ。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "dismiss",
+    "meaning": "解散させる",
+    "parts": [
+     {
+      "t": "dis-",
+      "g": "否定"
+     },
+     {
+      "t": "miss",
+      "g": "送る"
+     }
+    ],
+    "how": "「送り出す」→「解散させる」",
+    "example": {
+     "en": "The teacher dismissed the class.",
+     "ja": "先生は授業を終わらせた。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "disobey",
+    "meaning": "従わない",
+    "parts": [
+     {
+      "t": "dis-",
+      "g": "反対"
+     },
+     {
+      "t": "obey",
+      "g": "従う"
+     }
+    ],
+    "how": "「従うに反対する」→「従わない」",
+    "example": {
+     "en": "Never disobey traffic signs.",
+     "ja": "交通標識に背いてはいけない。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "disorder",
+    "meaning": "混乱",
+    "parts": [
+     {
+      "t": "dis-",
+      "g": "否定"
+     },
+     {
+      "t": "order",
+      "g": "秩序"
+     }
+    ],
+    "how": "「秩序がないこと」→「混乱」",
+    "example": {
+     "en": "Her desk is in disorder.",
+     "ja": "彼女の机は散らかっている。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "display",
+    "meaning": "展示する",
+    "parts": [
+     {
+      "t": "dis-",
+      "g": "否定"
+     },
+     {
+      "t": "play",
+      "g": "広げる"
+     }
+    ],
+    "how": "「広げて見せる」→「展示する」",
+    "example": {
+     "en": "Photos are on display.",
+     "ja": "写真が展示されている。"
+    },
+    "note": "語源はラテン語 displicare（dis-＋plicare「折りたたむ」）；play は綴り上の分解",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "displease",
+    "meaning": "怒らせる",
+    "parts": [
+     {
+      "t": "dis-",
+      "g": "否定"
+     },
+     {
+      "t": "please",
+      "g": "喜ばせる"
+     }
+    ],
+    "how": "「喜ばせない」→「怒らせる」",
+    "example": {
+     "en": "The noise displeased him.",
+     "ja": "その騒音は彼を怒らせた。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "disqualify",
+    "meaning": "失格にする",
+    "parts": [
+     {
+      "t": "dis-",
+      "g": "否定"
+     },
+     {
+      "t": "qualify",
+      "g": "資格を与える"
+     }
+    ],
+    "how": "「資格を奪う」→「失格にする」",
+    "example": {
+     "en": "Cheating can disqualify a player.",
+     "ja": "不正をすれば選手は失格になる。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "disrespect",
+    "meaning": "無礼",
+    "parts": [
+     {
+      "t": "dis-",
+      "g": "否定"
+     },
+     {
+      "t": "respect",
+      "g": "敬意"
+     }
+    ],
+    "how": "「敬意がないこと」→「無礼」",
+    "example": {
+     "en": "Show no disrespect.",
+     "ja": "無礼な態度をとるな。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "dissatisfied",
+    "meaning": "不満な",
+    "parts": [
+     {
+      "t": "dis-",
+      "g": "否定"
+     },
+     {
+      "t": "satisfied",
+      "g": "満足した"
+     }
+    ],
+    "how": "「満足していない」→「不満な」",
+    "example": {
+     "en": "Customers were dissatisfied.",
+     "ja": "客は不満だった。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "distrust",
+    "meaning": "不信",
+    "parts": [
+     {
+      "t": "dis-",
+      "g": "否定"
+     },
+     {
+      "t": "trust",
+      "g": "信頼"
+     }
+    ],
+    "how": "「信頼しないこと」→「不信」",
+    "example": {
+     "en": "There is distrust between them.",
+     "ja": "二人の間には不信がある。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "disturb",
+    "meaning": "邪魔する",
+    "parts": [
+     {
+      "t": "dis-",
+      "g": "否定"
+     },
+     {
+      "t": "turb",
+      "g": "かき混ぜる"
+     }
+    ],
+    "how": "「かき乱す」→「邪魔する」",
+    "example": {
+     "en": "Do not disturb me.",
+     "ja": "邪魔しないで。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "divide",
+    "meaning": "分ける",
+    "parts": [
+     {
+      "t": "di-",
+      "g": "離れて"
+     },
+     {
+      "t": "vide",
+      "g": "分ける"
+     }
+    ],
+    "how": "「切り離して分ける」→「分ける」",
+    "example": {
+     "en": "Divide the cake into four.",
+     "ja": "ケーキを4つに分ける。"
+    },
+    "note": "di- は dis- の同化形（ラテン語 dividere：dis-＋-videre「分ける」）",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "divorce",
+    "meaning": "離婚する",
+    "parts": [
+     {
+      "t": "di-",
+      "g": "離れて"
+     },
+     {
+      "t": "vorce",
+      "g": "向ける"
+     }
+    ],
+    "how": "「別方向へ向かう」→「離婚する」",
+    "example": {
+     "en": "They decided to divorce.",
+     "ja": "彼らは離婚を決めた。"
+    },
+    "note": "di- は dis- の同化形（ラテン語 divortium：divertere「向きを変える」由来）",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "disagreeable",
+    "meaning": "不愉快な",
+    "parts": [
+     {
+      "t": "dis-",
+      "g": "否定"
+     },
+     {
+      "t": "agreeable",
+      "g": "心地よい"
+     }
+    ],
+    "how": "「心地よくない」→「不愉快な」",
+    "example": {
+     "en": "We had a disagreeable trip.",
+     "ja": "不愉快な旅だった。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   }
+  ]
+ },
+ {
+  "prefix": "over",
+  "video": [
+   {
+    "word": "overcome",
+    "meaning": "克服する",
+    "parts": [
+     {
+      "t": "over-",
+      "g": "越えて"
+     },
+     {
+      "t": "ofer",
+      "g": "越えて"
+     },
+     {
+      "t": "cuman",
+      "g": "来る"
+     }
+    ],
+    "how": "「越えて来る」→「克服する」",
+    "example": {
+     "en": "We can overcome any problem.",
+     "ja": "どんな問題でも克服できる。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ],
+    "videoGrades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "overlook",
+    "meaning": "見落とす",
+    "parts": [
+     {
+      "t": "over-",
+      "g": "越えて"
+     },
+     {
+      "t": "look",
+      "g": "見る"
+     }
+    ],
+    "how": "「越えて見る」→「見落とす」",
+    "example": {
+     "en": "Don't overlook the small mistakes.",
+     "ja": "小さな間違いを見落とすな。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ],
+    "videoGrades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "overnight",
+    "meaning": "一晩の",
+    "parts": [
+     {
+      "t": "over-",
+      "g": "越えて"
+     },
+     {
+      "t": "night",
+      "g": "夜"
+     }
+    ],
+    "how": "「夜を越えて」→「一晩の」",
+    "example": {
+     "en": "We stayed overnight at a hotel.",
+     "ja": "ホテルに一晩泊まった。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ],
+    "videoGrades": [
+     "g3",
+     "pre2"
+    ]
+   }
+  ],
+  "added": [
+   {
+    "word": "overall",
+    "meaning": "全体的な",
+    "parts": [
+     {
+      "t": "over-",
+      "g": "越えて"
+     },
+     {
+      "t": "all",
+      "g": "すべて"
+     }
+    ],
+    "how": "「すべてを覆い越えて」→「全体的な」",
+    "example": {
+     "en": "The overall score is high.",
+     "ja": "総合点は高い。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "overseas",
+    "meaning": "海外の",
+    "parts": [
+     {
+      "t": "over-",
+      "g": "越えて"
+     },
+     {
+      "t": "seas",
+      "g": "海"
+     }
+    ],
+    "how": "「海を越えて」→「海外の」",
+    "example": {
+     "en": "She studied overseas.",
+     "ja": "彼女は海外で学んだ。"
+    },
+    "note": "oversea＋-s の形（-s は副詞化）",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "overtake",
+    "meaning": "追い越す",
+    "parts": [
+     {
+      "t": "over-",
+      "g": "越えて"
+     },
+     {
+      "t": "take",
+      "g": "取る"
+     }
+    ],
+    "how": "「越えて取る」→「追い越す」",
+    "example": {
+     "en": "Cars cannot overtake here.",
+     "ja": "ここでは追い越し禁止だ。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "overflow",
+    "meaning": "あふれ出る",
+    "parts": [
+     {
+      "t": "over-",
+      "g": "越えて"
+     },
+     {
+      "t": "flow",
+      "g": "流れる"
+     }
+    ],
+    "how": "「縁を越えて流れる」→「あふれ出る」",
+    "example": {
+     "en": "The river overflowed.",
+     "ja": "川があふれ出た。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "overlap",
+    "meaning": "重なる",
+    "parts": [
+     {
+      "t": "over-",
+      "g": "越えて"
+     },
+     {
+      "t": "lap",
+      "g": "折り返す"
+     }
+    ],
+    "how": "「端を越えて重なる」→「重なる」",
+    "example": {
+     "en": "Our schedules overlap.",
+     "ja": "予定が重なっている。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "overpass",
+    "meaning": "跨線橋",
+    "parts": [
+     {
+      "t": "over-",
+      "g": "越えて"
+     },
+     {
+      "t": "pass",
+      "g": "通る"
+     }
+    ],
+    "how": "「上を越えて通る」→「跨線橋」",
+    "example": {
+     "en": "Walk across the overpass.",
+     "ja": "跨線橋を渡る。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "oversea",
+    "meaning": "海を越えた",
+    "parts": [
+     {
+      "t": "over-",
+      "g": "越えて"
+     },
+     {
+      "t": "sea",
+      "g": "海"
+     }
+    ],
+    "how": "「海を越えた」→「海を越えた」",
+    "example": {
+     "en": "Oversea trade grew.",
+     "ja": "海外貿易が伸びた。"
+    },
+    "note": "英ではまれな形（通常は overseas）；Cambridge では UK old-fashioned also oversea",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "overhang",
+    "meaning": "張り出す",
+    "parts": [
+     {
+      "t": "over-",
+      "g": "越えて"
+     },
+     {
+      "t": "hang",
+      "g": "垂れる"
+     }
+    ],
+    "how": "「上へ張り出して垂れる」→「張り出す」",
+    "example": {
+     "en": "Branches overhang the path.",
+     "ja": "枝が小道に張り出している。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "overland",
+    "meaning": "陸路の",
+    "parts": [
+     {
+      "t": "over-",
+      "g": "越えて"
+     },
+     {
+      "t": "land",
+      "g": "陸"
+     }
+    ],
+    "how": "「陸を越えて」→「陸路の」",
+    "example": {
+     "en": "We traveled overland.",
+     "ja": "私たちは陸路で旅した。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "overbridge",
+    "meaning": "歩道橋",
+    "parts": [
+     {
+      "t": "over-",
+      "g": "越えて"
+     },
+     {
+      "t": "bridge",
+      "g": "橋"
+     }
+    ],
+    "how": "「上を越える橋」→「歩道橋」",
+    "example": {
+     "en": "Use the overbridge.",
+     "ja": "歩道橋を使ってください。"
+    },
+    "note": "英・豪の語（米では overpass が一般的）；Oxford Learner's C2",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "overarch",
+    "meaning": "アーチ状に覆う",
+    "parts": [
+     {
+      "t": "over-",
+      "g": "越えて"
+     },
+     {
+      "t": "arch",
+      "g": "アーチ"
+     }
+    ],
+    "how": "「アーチで越えて覆う」→「アーチ状に覆う」",
+    "example": {
+     "en": "Trees overarch the lane.",
+     "ja": "木々が小径を覆っている。"
+    },
+    "note": "ややまれな語",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "overfly",
+    "meaning": "上空を飛ぶ",
+    "parts": [
+     {
+      "t": "over-",
+      "g": "越えて"
+     },
+     {
+      "t": "fly",
+      "g": "飛ぶ"
+     }
+    ],
+    "how": "「上を越えて飛ぶ」→「上空を飛ぶ」",
+    "example": {
+     "en": "Jets overfly the city.",
+     "ja": "ジェット機が都市の上空を飛ぶ。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "overleap",
+    "meaning": "飛び越える",
+    "parts": [
+     {
+      "t": "over-",
+      "g": "越えて"
+     },
+     {
+      "t": "leap",
+      "g": "跳ぶ"
+     }
+    ],
+    "how": "「跳んで越える」→「飛び越える」",
+    "example": {
+     "en": "The deer overleapt the fence.",
+     "ja": "鹿はフェンスを飛び越えた。"
+    },
+    "note": "ややまれな語",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "overreach",
+    "meaning": "手を伸ばしすぎる",
+    "parts": [
+     {
+      "t": "over-",
+      "g": "越えて"
+     },
+     {
+      "t": "reach",
+      "g": "届く"
+     }
+    ],
+    "how": "「限度を超えて届く」→「手を伸ばしすぎる」",
+    "example": {
+     "en": "Don't overreach your budget.",
+     "ja": "予算を超えて手を伸ばすな。"
+    },
+    "note": "やや抽象的で絵にしにくい。「限度を越えて届く」の意で「越えて」の用法として採用",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "overrun",
+    "meaning": "限度を超える",
+    "parts": [
+     {
+      "t": "over-",
+      "g": "越えて"
+     },
+     {
+      "t": "run",
+      "g": "走る"
+     }
+    ],
+    "how": "「枠を越えて走る」→「限度を超える」",
+    "example": {
+     "en": "Costs overrun the budget every year.",
+     "ja": "費用は毎年予算を超える。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "overstep",
+    "meaning": "踏み越える",
+    "parts": [
+     {
+      "t": "over-",
+      "g": "越えて"
+     },
+     {
+      "t": "step",
+      "g": "歩む"
+     }
+    ],
+    "how": "「一線を越えて歩む」→「踏み越える」",
+    "example": {
+     "en": "He overstepped the boundary.",
+     "ja": "彼は境界を踏み越えた。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "overthrow",
+    "meaning": "打倒する",
+    "parts": [
+     {
+      "t": "over-",
+      "g": "越えて"
+     },
+     {
+      "t": "throw",
+      "g": "投げる"
+     }
+    ],
+    "how": "「ひっくり返す」→「打倒する」",
+    "example": {
+     "en": "They tried to overthrow the regime.",
+     "ja": "彼らは体制を打倒しようとした。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "overturn",
+    "meaning": "転覆させる",
+    "parts": [
+     {
+      "t": "over-",
+      "g": "越えて"
+     },
+     {
+      "t": "turn",
+      "g": "回す"
+     }
+    ],
+    "how": "「ひっくり返す」→「転覆させる」",
+    "example": {
+     "en": "The boat overturned.",
+     "ja": "ボートが転覆した。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "overcast",
+    "meaning": "曇り空の",
+    "parts": [
+     {
+      "t": "over-",
+      "g": "越えて"
+     },
+     {
+      "t": "cast",
+      "g": "投げる"
+     }
+    ],
+    "how": "「空を覆い隠す」→「曇り空の」",
+    "example": {
+     "en": "The sky is overcast.",
+     "ja": "空は曇りだ。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   },
+   {
+    "word": "overgrow",
+    "meaning": "生い茂る、覆うほど育つ",
+    "parts": [
+     {
+      "t": "over-",
+      "g": "越えて"
+     },
+     {
+      "t": "grow",
+      "g": "育つ"
+     }
+    ],
+    "how": "「枠を越えて上に育つ」→「生い茂る」",
+    "example": {
+     "en": "Vines began to overgrow the wall.",
+     "ja": "つるが壁を覆うほど生い茂り始めた。"
+    },
+    "note": "",
+    "grades": [
+     "g3",
+     "pre2"
+    ]
+   }
+  ]
+ }
+]

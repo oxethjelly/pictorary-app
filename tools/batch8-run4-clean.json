@@ -1,0 +1,2723 @@
+[
+ {
+  "prefix": "manu",
+  "video": [
+   {
+    "word": "manipulate",
+    "meaning": "操作する",
+    "parts": [
+     {
+      "t": "mani-",
+      "g": "手"
+     },
+     {
+      "t": "pul",
+      "g": "満たす・握る"
+     },
+     {
+      "t": "-ate",
+      "g": "〜にする"
+     }
+    ],
+    "how": "「手で扱う」→「操作する」",
+    "example": {
+     "en": "He tried to manipulate public opinion.",
+     "ja": "彼は世論を操作しようとした。"
+    },
+    "note": "候補の manual は重複注意のため回避し、代替候補の manipulate を採用",
+    "grades": [
+     "pre1"
+    ],
+    "videoGrades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "manufacture",
+    "meaning": "製造する",
+    "parts": [
+     {
+      "t": "manu-",
+      "g": "手"
+     },
+     {
+      "t": "fact",
+      "g": "作る"
+     },
+     {
+      "t": "-ure",
+      "g": "こと・もの"
+     }
+    ],
+    "how": "「手で作る」→「製造する」",
+    "example": {
+     "en": "The company manufactures solar panels.",
+     "ja": "その会社はソーラーパネルを製造している。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ],
+    "videoGrades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "manuscript",
+    "meaning": "原稿",
+    "parts": [
+     {
+      "t": "manu-",
+      "g": "手"
+     },
+     {
+      "t": "script",
+      "g": "書く"
+     }
+    ],
+    "how": "「手で書いたもの」→「原稿」",
+    "example": {
+     "en": "She submitted the manuscript to the publisher.",
+     "ja": "彼女は出版社に原稿を提出した。"
+    },
+    "note": "条件付き：CEFR-J・NGSL 未収載の標準辞書語",
+    "grades": [
+     "pre1"
+    ],
+    "videoGrades": [
+     "pre1"
+    ]
+   }
+  ],
+  "added": [
+   {
+    "word": "amanuensis",
+    "meaning": "代筆者",
+    "parts": [
+     {
+      "t": "a-",
+      "g": "〜の"
+     },
+     {
+      "t": "manu-",
+      "g": "手"
+     },
+     {
+      "t": "-ensis",
+      "g": "〜の者"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "He hired an amanuensis for his memoirs.",
+     "ja": "彼は回顧録のために代筆者を雇った。"
+    },
+    "note": "まれな語で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "command",
+    "meaning": "命じる",
+    "parts": [
+     {
+      "t": "com-",
+      "g": "完全に"
+     },
+     {
+      "t": "mand",
+      "g": "委ねる"
+     }
+    ],
+    "how": "「委ねる」→「命じる」",
+    "example": {
+     "en": "The captain commanded the crew.",
+     "ja": "船長は乗組員に命じた。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "countermand",
+    "meaning": "取り消す",
+    "parts": [
+     {
+      "t": "counter-",
+      "g": "反対"
+     },
+     {
+      "t": "mand",
+      "g": "命じる"
+     }
+    ],
+    "how": "「逆の命令を出す」→「取り消す」",
+    "example": {
+     "en": "The general countermanded the order.",
+     "ja": "将軍はその命令を取り消した。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "demand",
+    "meaning": "要求する",
+    "parts": [
+     {
+      "t": "de-",
+      "g": "強く"
+     },
+     {
+      "t": "mand",
+      "g": "委ねる"
+     }
+    ],
+    "how": "「強く求める」→「要求する」",
+    "example": {
+     "en": "Workers demanded higher wages.",
+     "ja": "労働者は賃上げを要求した。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "emancipate",
+    "meaning": "解放する",
+    "parts": [
+     {
+      "t": "e-",
+      "g": "外へ"
+     },
+     {
+      "t": "mancip",
+      "g": "手・所有権"
+     },
+     {
+      "t": "-ate",
+      "g": "〜にする"
+     }
+    ],
+    "how": "「手から解き放つ」→「解放する」",
+    "example": {
+     "en": "The law emancipated enslaved workers.",
+     "ja": "その法は奴隷化された労働者を解放した。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "emancipation",
+    "meaning": "解放",
+    "parts": [
+     {
+      "t": "e-",
+      "g": "外へ"
+     },
+     {
+      "t": "mancip",
+      "g": "手"
+     },
+     {
+      "t": "-ation",
+      "g": "こと"
+     }
+    ],
+    "how": "「手から解き放たれたこと」→「解放」",
+    "example": {
+     "en": "Emancipation changed society.",
+     "ja": "解放は社会を変えた。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "handicraft",
+    "meaning": "手工芸",
+    "parts": [
+     {
+      "t": "handi-",
+      "g": "手"
+     },
+     {
+      "t": "craft",
+      "g": "技"
+     }
+    ],
+    "how": "「手の技」→「手工芸」",
+    "example": {
+     "en": "She sells traditional handicrafts.",
+     "ja": "彼女は伝統的な手工芸品を売っている。"
+    },
+    "note": "manu- ではなく英語固有語根",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "manacle",
+    "meaning": "手錠",
+    "parts": [
+     {
+      "t": "man-",
+      "g": "手"
+     },
+     {
+      "t": "-acle",
+      "g": "道具"
+     }
+    ],
+    "how": "「手にかける道具」→「手錠」",
+    "example": {
+     "en": "The guard fastened the manacles.",
+     "ja": "看守は手錠をかけた。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "manciple",
+    "meaning": "賄い方",
+    "parts": [
+     {
+      "t": "mancip-",
+      "g": "買う・まかなう"
+     },
+     {
+      "t": "-le",
+      "g": "人"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "The manciple bought provisions.",
+     "ja": "賄い方が食料を買った。"
+    },
+    "note": "古語で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "mandate",
+    "meaning": "命令",
+    "parts": [
+     {
+      "t": "mand-",
+      "g": "委ねる"
+     },
+     {
+      "t": "-ate",
+      "g": "〜にする"
+     }
+    ],
+    "how": "「手に委ねる」→「命令」",
+    "example": {
+     "en": "The government issued a new mandate.",
+     "ja": "政府は新しい命令を出した。"
+    },
+    "note": "抽象的で絵にしにくい；manu-＋dare →mandare（委ねる）",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "maneuver",
+    "meaning": "操縦する",
+    "parts": [
+     {
+      "t": "manu-",
+      "g": "手"
+     },
+     {
+      "t": "opera",
+      "g": "仕事"
+     }
+    ],
+    "how": "「手仕事」→「操縦する」",
+    "example": {
+     "en": "The pilot maneuvered the plane safely.",
+     "ja": "操縦士は飛行機を安全に操縦した。"
+    },
+    "note": "古仏語 manuopera からの綴り変化（manu-＋opera）",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "manicure",
+    "meaning": "マニキュア",
+    "parts": [
+     {
+      "t": "mani-",
+      "g": "手"
+     },
+     {
+      "t": "cure",
+      "g": "手入れ"
+     }
+    ],
+    "how": "「手の手入れ」→「マニキュア」",
+    "example": {
+     "en": "She got a manicure before the wedding.",
+     "ja": "彼女は結婚式の前にマニキュアをした。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "manipulation",
+    "meaning": "操作",
+    "parts": [
+     {
+      "t": "mani-",
+      "g": "手"
+     },
+     {
+      "t": "pul",
+      "g": "握る"
+     },
+     {
+      "t": "-ation",
+      "g": "こと"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "Data manipulation is illegal.",
+     "ja": "データの操作は違法だ。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "manumit",
+    "meaning": "奴隷を解放する",
+    "parts": [
+     {
+      "t": "manu-",
+      "g": "手"
+     },
+     {
+      "t": "mit",
+      "g": "放つ"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "The estate manumitted its servants.",
+     "ja": "その屋敷は使用人を解放した。"
+    },
+    "note": "まれな語",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "recommend",
+    "meaning": "勧める",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "再び"
+     },
+     {
+      "t": "commend",
+      "g": "委ねる"
+     }
+    ],
+    "how": "「良いものとして託す」→「勧める」",
+    "example": {
+     "en": "I recommend this book.",
+     "ja": "この本を勧める。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "remand",
+    "meaning": "勾留する",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "戻す"
+     },
+     {
+      "t": "mand",
+      "g": "委ねる"
+     }
+    ],
+    "how": "「送り返す」→「勾留する」",
+    "example": {
+     "en": "The suspect was remanded in custody.",
+     "ja": "容疑者は勾留された。"
+    },
+    "note": "法律用語で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   }
+  ]
+ },
+ {
+  "prefix": "struct",
+  "video": [
+   {
+    "word": "destruction",
+    "meaning": "破壊",
+    "parts": [
+     {
+      "t": "de-",
+      "g": "崩す"
+     },
+     {
+      "t": "struct",
+      "g": "建てる"
+     },
+     {
+      "t": "-ion",
+      "g": "こと"
+     }
+    ],
+    "how": "「建てたものを崩すこと」→「破壊」",
+    "example": {
+     "en": "The storm caused widespread destruction.",
+     "ja": "嵐は広範囲の破壊をもたらした。"
+    },
+    "note": "条件付き：CEFR-J B1相当のため準1級動画としては要確認（construct は重複のため代替候補として採用）",
+    "grades": [
+     "pre1"
+    ],
+    "videoGrades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "instruct",
+    "meaning": "指示する",
+    "parts": [
+     {
+      "t": "in-",
+      "g": "中に"
+     },
+     {
+      "t": "struct",
+      "g": "建てる"
+     }
+    ],
+    "how": "「内側に積み上げる」→「指示する」",
+    "example": {
+     "en": "The coach instructed the players.",
+     "ja": "コーチは選手たちに指示を出した。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ],
+    "videoGrades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "structure",
+    "meaning": "構造",
+    "parts": [
+     {
+      "t": "struct",
+      "g": "建てる"
+     },
+     {
+      "t": "-ure",
+      "g": "こと・もの"
+     }
+    ],
+    "how": "「建てられたもの」→「構造」",
+    "example": {
+     "en": "The bridge has a steel structure.",
+     "ja": "その橋は鉄骨構造だ。"
+    },
+    "note": "条件付き：A2 相当のため準1級動画としては要確認",
+    "grades": [
+     "pre1"
+    ],
+    "videoGrades": [
+     "pre1"
+    ]
+   }
+  ],
+  "added": [
+   {
+    "word": "constructive",
+    "meaning": "建設的な",
+    "parts": [
+     {
+      "t": "construct",
+      "g": "建設する"
+     },
+     {
+      "t": "-ive",
+      "g": "性質"
+     }
+    ],
+    "how": "「築き上げる」→「建設的な」",
+    "example": {
+     "en": "We need constructive feedback.",
+     "ja": "建設的な意見が必要だ。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "deconstruct",
+    "meaning": "解体して分析する",
+    "parts": [
+     {
+      "t": "de-",
+      "g": "分解"
+     },
+     {
+      "t": "construct",
+      "g": "建設する"
+     }
+    ],
+    "how": "「構造を解く」→「解体して分析する」",
+    "example": {
+     "en": "Critics deconstructed the film.",
+     "ja": "批評家たちはその映画を分析した。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "indestructible",
+    "meaning": "破壊不能な",
+    "parts": [
+     {
+      "t": "in-",
+      "g": "ない"
+     },
+     {
+      "t": "destruct",
+      "g": "壊す"
+     },
+     {
+      "t": "-ible",
+      "g": "〜できる"
+     }
+    ],
+    "how": "「壊せない」→「破壊不能な」",
+    "example": {
+     "en": "No material is truly indestructible.",
+     "ja": "完全に破壊不能な物質はない。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "industrial",
+    "meaning": "工業の",
+    "parts": [
+     {
+      "t": "industri-",
+      "g": "産業"
+     },
+     {
+      "t": "-al",
+      "g": "〜の"
+     }
+    ],
+    "how": "「産業の」→「工業の」",
+    "example": {
+     "en": "The city has an industrial zone.",
+     "ja": "その市には工業地帯がある。"
+    },
+    "note": "羅 industrius（indu「中に」＋struere「建てる」）",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "industry",
+    "meaning": "産業",
+    "parts": [
+     {
+      "t": "indu-",
+      "g": "中に"
+     },
+     {
+      "t": "stry",
+      "g": "建てる"
+     }
+    ],
+    "how": "「作り出す活動」→「産業」",
+    "example": {
+     "en": "Tourism supports the local industry.",
+     "ja": "観光は地元産業を支えている。"
+    },
+    "note": "羅 industria（indu「中に」＋struere「建てる」）",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "instruction",
+    "meaning": "指示",
+    "parts": [
+     {
+      "t": "in-",
+      "g": "中に"
+     },
+     {
+      "t": "struct",
+      "g": "建てる"
+     },
+     {
+      "t": "-ion",
+      "g": "こと"
+     }
+    ],
+    "how": "「教え込むこと」→「指示」",
+    "example": {
+     "en": "Read the instructions carefully.",
+     "ja": "説明書をよく読みなさい。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "instructor",
+    "meaning": "講師",
+    "parts": [
+     {
+      "t": "in-",
+      "g": "中に"
+     },
+     {
+      "t": "struct",
+      "g": "建てる"
+     },
+     {
+      "t": "-or",
+      "g": "人"
+     }
+    ],
+    "how": "「教える人」→「講師」",
+    "example": {
+     "en": "A ski instructor helped us.",
+     "ja": "スキーの講師が助けてくれた。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "instrument",
+    "meaning": "器具",
+    "parts": [
+     {
+      "t": "in-",
+      "g": "中に"
+     },
+     {
+      "t": "stru-",
+      "g": "建てる"
+     },
+     {
+      "t": "-ment",
+      "g": "こと"
+     }
+    ],
+    "how": "「備える道具」→「器具」",
+    "example": {
+     "en": "Surgical instruments were sterilized.",
+     "ja": "手術器具は滅菌された。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "misconstrue",
+    "meaning": "曲解する",
+    "parts": [
+     {
+      "t": "mis-",
+      "g": "誤って"
+     },
+     {
+      "t": "construe",
+      "g": "組み立てる"
+     }
+    ],
+    "how": "「誤って組み立てる」→「曲解する」",
+    "example": {
+     "en": "Do not misconstrue my silence.",
+     "ja": "私の沈黙を曲解しないで。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "obstruction",
+    "meaning": "障害物",
+    "parts": [
+     {
+      "t": "obstruct",
+      "g": "塞ぐ"
+     },
+     {
+      "t": "-ion",
+      "g": "こと"
+     }
+    ],
+    "how": "「塞ぐもの」→「障害物」",
+    "example": {
+     "en": "Remove any obstruction from the path.",
+     "ja": "通路から障害物を取り除け。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "reconstruct",
+    "meaning": "再建する",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "再び"
+     },
+     {
+      "t": "construct",
+      "g": "建設する"
+     }
+    ],
+    "how": "「再び建てる」→「再建する」",
+    "example": {
+     "en": "Engineers reconstructed the hall.",
+     "ja": "技術者たちはホールを再建した。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "restructure",
+    "meaning": "再編する",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "再び"
+     },
+     {
+      "t": "struct",
+      "g": "建てる"
+     },
+     {
+      "t": "-ure",
+      "g": "こと・もの"
+     }
+    ],
+    "how": "「組み直す」→「再編する」",
+    "example": {
+     "en": "The firm restructured its debt.",
+     "ja": "その会社は負債を再編した。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "structural",
+    "meaning": "構造上の",
+    "parts": [
+     {
+      "t": "struct",
+      "g": "建てる"
+     },
+     {
+      "t": "-ural",
+      "g": "〜の"
+     }
+    ],
+    "how": "「構造に関する」→「構造上の」",
+    "example": {
+     "en": "There is no structural damage.",
+     "ja": "構造上の損傷はない。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "substructure",
+    "meaning": "下部構造",
+    "parts": [
+     {
+      "t": "sub-",
+      "g": "下の"
+     },
+     {
+      "t": "struct",
+      "g": "建てる"
+     },
+     {
+      "t": "-ure",
+      "g": "こと・もの"
+     }
+    ],
+    "how": "「下の構造」→「下部構造」",
+    "example": {
+     "en": "Inspect the substructure first.",
+     "ja": "まず下部構造を点検せよ。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "superstructure",
+    "meaning": "上部構造",
+    "parts": [
+     {
+      "t": "super-",
+      "g": "上の"
+     },
+     {
+      "t": "struct",
+      "g": "建てる"
+     },
+     {
+      "t": "-ure",
+      "g": "こと・もの"
+     }
+    ],
+    "how": "「上の構造」→「上部構造」",
+    "example": {
+     "en": "The ship's superstructure was repainted.",
+     "ja": "船の上部構造が塗り直された。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "unstructured",
+    "meaning": "構造化されていない",
+    "parts": [
+     {
+      "t": "un-",
+      "g": "ない"
+     },
+     {
+      "t": "structured",
+      "g": "構造化された"
+     }
+    ],
+    "how": "「枠組みのない」→「構造化されていない」",
+    "example": {
+     "en": "They had an unstructured discussion.",
+     "ja": "彼らは自由な議論をした。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   }
+  ]
+ },
+ {
+  "prefix": "rupt",
+  "video": [
+   {
+    "word": "corrupt",
+    "meaning": "腐敗した",
+    "parts": [
+     {
+      "t": "cor-",
+      "g": "完全に"
+     },
+     {
+      "t": "rupt",
+      "g": "壊す"
+     }
+    ],
+    "how": "「完全に壊れた」→「腐敗した」",
+    "example": {
+     "en": "They exposed a corrupt official.",
+     "ja": "彼らは腐敗した役人を暴いた。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ],
+    "videoGrades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "disrupt",
+    "meaning": "混乱させる",
+    "parts": [
+     {
+      "t": "dis-",
+      "g": "バラバラに"
+     },
+     {
+      "t": "rupt",
+      "g": "壊す"
+     }
+    ],
+    "how": "「引き裂いて壊す」→「混乱させる」",
+    "example": {
+     "en": "The storm disrupted train services.",
+     "ja": "嵐が列車の運行を混乱させた。"
+    },
+    "note": "interrupt は重複・使用不可のため、代替候補の disrupt を採用",
+    "grades": [
+     "pre1"
+    ],
+    "videoGrades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "erupt",
+    "meaning": "噴火する",
+    "parts": [
+     {
+      "t": "e-",
+      "g": "外へ"
+     },
+     {
+      "t": "rupt",
+      "g": "壊す・破裂する"
+     }
+    ],
+    "how": "「外へ破裂する」→「噴火する」",
+    "example": {
+     "en": "The volcano erupted last night.",
+     "ja": "その火山は昨夜噴火した。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ],
+    "videoGrades": [
+     "pre1"
+    ]
+   }
+  ],
+  "added": [
+   {
+    "word": "abruptly",
+    "meaning": "突然に",
+    "parts": [
+     {
+      "t": "abrupt",
+      "g": "突然の"
+     },
+     {
+      "t": "-ly",
+      "g": "〜に"
+     }
+    ],
+    "how": "「急に」→「突然に」",
+    "example": {
+     "en": "The train stopped abruptly.",
+     "ja": "電車は急に止まった。"
+    },
+    "note": "副詞で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "bankrupt",
+    "meaning": "破産した",
+    "parts": [
+     {
+      "t": "bank",
+      "g": "銀行・台"
+     },
+     {
+      "t": "rupt",
+      "g": "壊す"
+     }
+    ],
+    "how": "「両替台を壊された」→「破産した」",
+    "example": {
+     "en": "The company went bankrupt.",
+     "ja": "その会社は破産した。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "bankruptcy",
+    "meaning": "破産",
+    "parts": [
+     {
+      "t": "bank",
+      "g": "台"
+     },
+     {
+      "t": "rupt",
+      "g": "壊す"
+     },
+     {
+      "t": "-cy",
+      "g": "状態"
+     }
+    ],
+    "how": "「破産状態」→「破産」",
+    "example": {
+     "en": "She filed for bankruptcy.",
+     "ja": "彼女は破産を申請した。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "corruptible",
+    "meaning": "堕落しやすい",
+    "parts": [
+     {
+      "t": "corrupt",
+      "g": "腐敗した"
+     },
+     {
+      "t": "-ible",
+      "g": "〜できる"
+     }
+    ],
+    "how": "「腐敗しやすい」→「堕落しやすい」",
+    "example": {
+     "en": "Power can make people corruptible.",
+     "ja": "権力は人を堕落させやすい。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "corruption",
+    "meaning": "汚職",
+    "parts": [
+     {
+      "t": "cor-",
+      "g": "完全に"
+     },
+     {
+      "t": "rupt",
+      "g": "壊す"
+     },
+     {
+      "t": "-ion",
+      "g": "こと"
+     }
+    ],
+    "how": "「腐敗すること」→「汚職」",
+    "example": {
+     "en": "They fought against corruption.",
+     "ja": "彼らは汚職と戦った。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "disrupter",
+    "meaning": "かく乱者",
+    "parts": [
+     {
+      "t": "disrupt",
+      "g": "混乱させる"
+     },
+     {
+      "t": "-er",
+      "g": "人・もの"
+     }
+    ],
+    "how": "「混乱させる人」→「かく乱者」",
+    "example": {
+     "en": "Security removed the disrupter.",
+     "ja": "警備員がかき乱す人を退去させた。"
+    },
+    "note": "ややまれな語",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "disruption",
+    "meaning": "混乱",
+    "parts": [
+     {
+      "t": "dis-",
+      "g": "バラバラに"
+     },
+     {
+      "t": "rupt",
+      "g": "壊す"
+     },
+     {
+      "t": "-ion",
+      "g": "こと"
+     }
+    ],
+    "how": "「壊して乱すこと」→「混乱」",
+    "example": {
+     "en": "Expect traffic disruptions today.",
+     "ja": "今日は交通の混乱が予想される。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "disruptive",
+    "meaning": "妨害的な",
+    "parts": [
+     {
+      "t": "dis-",
+      "g": "バラバラに"
+     },
+     {
+      "t": "rupt",
+      "g": "壊す"
+     },
+     {
+      "t": "-ive",
+      "g": "性質"
+     }
+    ],
+    "how": "「混乱させる性質の」→「妨害的な」",
+    "example": {
+     "en": "Disruptive behavior is not allowed.",
+     "ja": "迷惑行為は許されない。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "eruption",
+    "meaning": "噴火",
+    "parts": [
+     {
+      "t": "e-",
+      "g": "外へ"
+     },
+     {
+      "t": "rupt",
+      "g": "壊す"
+     },
+     {
+      "t": "-ion",
+      "g": "こと"
+     }
+    ],
+    "how": "「外へ噴き出すこと」→「噴火」",
+    "example": {
+     "en": "Ash fell after the eruption.",
+     "ja": "噴火の後で灰が降った。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "eruptive",
+    "meaning": "噴火性の",
+    "parts": [
+     {
+      "t": "e-",
+      "g": "外へ"
+     },
+     {
+      "t": "rupt",
+      "g": "壊す"
+     },
+     {
+      "t": "-ive",
+      "g": "性質"
+     }
+    ],
+    "how": "「噴き出す性質の」→「噴火性の」",
+    "example": {
+     "en": "Eruptive activity increased.",
+     "ja": "噴火活動が高まった。"
+    },
+    "note": "専門的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "incorruptible",
+    "meaning": "買収されない",
+    "parts": [
+     {
+      "t": "in-",
+      "g": "ない"
+     },
+     {
+      "t": "corruptible",
+      "g": "腐敗しやすい"
+     }
+    ],
+    "how": "「腐敗しない」→「買収されない」",
+    "example": {
+     "en": "The judge had an incorruptible reputation.",
+     "ja": "その裁判官は清廉な評判だった。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "interruption",
+    "meaning": "中断",
+    "parts": [
+     {
+      "t": "interrupt",
+      "g": "遮る"
+     },
+     {
+      "t": "-ion",
+      "g": "こと"
+     }
+    ],
+    "how": "「途切れること」→「中断」",
+    "example": {
+     "en": "We worked without interruption.",
+     "ja": "私たちは中断せずに働いた。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "irrupt",
+    "meaning": "突入する",
+    "parts": [
+     {
+      "t": "ir-",
+      "g": "中に"
+     },
+     {
+      "t": "rupt",
+      "g": "壊す"
+     }
+    ],
+    "how": "「押し入って壊す」→「突入する」",
+    "example": {
+     "en": "Water irrupted through the wall.",
+     "ja": "水が壁を突き破って流れ込んだ。"
+    },
+    "note": "ややまれな語",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "irruption",
+    "meaning": "乱入",
+    "parts": [
+     {
+      "t": "ir-",
+      "g": "中に"
+     },
+     {
+      "t": "rupt",
+      "g": "壊す"
+     },
+     {
+      "t": "-ion",
+      "g": "こと"
+     }
+    ],
+    "how": "「突入すること」→「乱入」",
+    "example": {
+     "en": "The sudden irruption surprised everyone.",
+     "ja": "突然の乱入に皆が驚いた。"
+    },
+    "note": "ややまれな語",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "rupture",
+    "meaning": "破裂",
+    "parts": [
+     {
+      "t": "rupt",
+      "g": "壊す"
+     },
+     {
+      "t": "-ure",
+      "g": "こと・もの"
+     }
+    ],
+    "how": "「壊れること」→「破裂」",
+    "example": {
+     "en": "A sudden rupture in the pipe caused a leak.",
+     "ja": "パイプの突然の破裂が水漏れを引き起こした。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "ruptured",
+    "meaning": "破裂した",
+    "parts": [
+     {
+      "t": "rupture",
+      "g": "破裂"
+     },
+     {
+      "t": "-d",
+      "g": "〜した"
+     }
+    ],
+    "how": "「壊れた」→「破裂した」",
+    "example": {
+     "en": "She had a ruptured appendix.",
+     "ja": "彼女は虫垂が破裂した。"
+    },
+    "note": "医療文脈で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "uninterrupted",
+    "meaning": "途切れない",
+    "parts": [
+     {
+      "t": "un-",
+      "g": "ない"
+     },
+     {
+      "t": "interrupted",
+      "g": "中断された"
+     }
+    ],
+    "how": "「遮られない」→「途切れない」",
+    "example": {
+     "en": "Enjoy uninterrupted sleep.",
+     "ja": "途切れない睡眠を楽しもう。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   }
+  ]
+ },
+ {
+  "prefix": "sens",
+  "video": [
+   {
+    "word": "consensus",
+    "meaning": "合意",
+    "parts": [
+     {
+      "t": "con-",
+      "g": "共に"
+     },
+     {
+      "t": "sens-",
+      "g": "感じる"
+     },
+     {
+      "t": "-us",
+      "g": "こと"
+     }
+    ],
+    "how": "「同じように感じる」→「合意」",
+    "example": {
+     "en": "The committee reached a consensus.",
+     "ja": "委員会は合意に達した。"
+    },
+    "note": "sentiment は CEFR-J・NGSL 未収載のため、代替候補の consensus を採用",
+    "grades": [
+     "pre1"
+    ],
+    "videoGrades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "sense",
+    "meaning": "感覚",
+    "parts": [
+     {
+      "t": "sens-",
+      "g": "感じる"
+     },
+     {
+      "t": "-e",
+      "g": "もの"
+     }
+    ],
+    "how": "「感じること」→「感覚」",
+    "example": {
+     "en": "Dogs have a keen sense of smell.",
+     "ja": "犬は鋭い嗅覚を持っている。"
+    },
+    "note": "条件付き：名詞は A2 相当、動詞は B2 相当のため品詞指定が必要",
+    "grades": [
+     "pre1"
+    ],
+    "videoGrades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "sensible",
+    "meaning": "分別のある",
+    "parts": [
+     {
+      "t": "sens",
+      "g": "感じる"
+     },
+     {
+      "t": "-ible",
+      "g": "〜できる"
+     }
+    ],
+    "how": "「感覚が働く」→「分別のある」",
+    "example": {
+     "en": "Wear sensible shoes for hiking.",
+     "ja": "ハイキングには歩きやすい靴を履こう。"
+    },
+    "note": "sensitive は重複注意のため、代替候補の sensible を採用",
+    "grades": [
+     "pre1"
+    ],
+    "videoGrades": [
+     "pre1"
+    ]
+   }
+  ],
+  "added": [
+   {
+    "word": "consent",
+    "meaning": "同意",
+    "parts": [
+     {
+      "t": "con-",
+      "g": "共に"
+     },
+     {
+      "t": "sent",
+      "g": "感じる"
+     }
+    ],
+    "how": "「一緒に感じる」→「同意」",
+    "example": {
+     "en": "They gave written consent.",
+     "ja": "彼らは書面で同意した。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "desensitize",
+    "meaning": "鈍感にする",
+    "parts": [
+     {
+      "t": "de-",
+      "g": "取り除く"
+     },
+     {
+      "t": "sensitize",
+      "g": "感じやすくする"
+     }
+    ],
+    "how": "「感覚を鈍らせる」→「鈍感にする」",
+    "example": {
+     "en": "Violent games can desensitize viewers.",
+     "ja": "暴力的なゲームは視聴者を鈍感にする。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "dissent",
+    "meaning": "異議",
+    "parts": [
+     {
+      "t": "dis-",
+      "g": "異なる"
+     },
+     {
+      "t": "sent",
+      "g": "感じる"
+     }
+    ],
+    "how": "「異なる感覚を持つ」→「異議」",
+    "example": {
+     "en": "There was little dissent in the room.",
+     "ja": "部屋に異議はほとんどなかった。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "insensible",
+    "meaning": "意識不明の",
+    "parts": [
+     {
+      "t": "in-",
+      "g": "ない"
+     },
+     {
+      "t": "sensible",
+      "g": "感じる"
+     }
+    ],
+    "how": "「感覚がない」→「意識不明の」",
+    "example": {
+     "en": "He was knocked insensible.",
+     "ja": "彼は気絶させられた。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "insensitive",
+    "meaning": "無神経な",
+    "parts": [
+     {
+      "t": "in-",
+      "g": "ない"
+     },
+     {
+      "t": "sensitive",
+      "g": "敏感な"
+     }
+    ],
+    "how": "「感じない」→「無神経な」",
+    "example": {
+     "en": "His remark was insensitive.",
+     "ja": "彼の発言は無神経だった。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "oversensitive",
+    "meaning": "過敏な",
+    "parts": [
+     {
+      "t": "over-",
+      "g": "過剰に"
+     },
+     {
+      "t": "sensitive",
+      "g": "敏感な"
+     }
+    ],
+    "how": "「感じすぎる」→「過敏な」",
+    "example": {
+     "en": "Don't be oversensitive to criticism.",
+     "ja": "批判に過敏になりすぎないで。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "presentiment",
+    "meaning": "予感",
+    "parts": [
+     {
+      "t": "pre-",
+      "g": "前に"
+     },
+     {
+      "t": "senti-",
+      "g": "感じる"
+     },
+     {
+      "t": "-ment",
+      "g": "こと"
+     }
+    ],
+    "how": "「前もって感じる」→「予感」",
+    "example": {
+     "en": "I had a presentiment of rain.",
+     "ja": "雨が降る予感がした。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "resent",
+    "meaning": "憤慨する",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "再び"
+     },
+     {
+      "t": "sent",
+      "g": "感じる"
+     }
+    ],
+    "how": "「何度も感じる」→「憤慨する」",
+    "example": {
+     "en": "He resented being ignored.",
+     "ja": "彼は無視されたことに憤慨した。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "resentment",
+    "meaning": "憤り",
+    "parts": [
+     {
+      "t": "resent",
+      "g": "憤慨する"
+     },
+     {
+      "t": "-ment",
+      "g": "こと"
+     }
+    ],
+    "how": "「恨みの感情」→「憤り」",
+    "example": {
+     "en": "Resentment grew over time.",
+     "ja": "時間とともに憤りが募った。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "sensation",
+    "meaning": "感覚・センセーション",
+    "parts": [
+     {
+      "t": "sens",
+      "g": "感じる"
+     },
+     {
+      "t": "-ation",
+      "g": "こと"
+     }
+    ],
+    "how": "「感じられること」→「感覚」",
+    "example": {
+     "en": "I felt a tingling sensation.",
+     "ja": "チクチクする感覚があった。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "sensational",
+    "meaning": "センセーショナルな",
+    "parts": [
+     {
+      "t": "sens",
+      "g": "感じる"
+     },
+     {
+      "t": "-ational",
+      "g": "性質"
+     }
+    ],
+    "how": "「衝撃を与える」→「センセーショナルな」",
+    "example": {
+     "en": "The news caused a sensational stir.",
+     "ja": "そのニュースは大きな騒動を起こした。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "sensitivity",
+    "meaning": "感受性",
+    "parts": [
+     {
+      "t": "sensitiv-",
+      "g": "感じ取る"
+     },
+     {
+      "t": "-ity",
+      "g": "性質"
+     }
+    ],
+    "how": "「感じ取る力」→「感受性」",
+    "example": {
+     "en": "Cultural sensitivity matters.",
+     "ja": "文化的な配慮が重要だ。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "sensitize",
+    "meaning": "過敏にする",
+    "parts": [
+     {
+      "t": "sensit-",
+      "g": "感じる"
+     },
+     {
+      "t": "-ize",
+      "g": "〜にする"
+     }
+    ],
+    "how": "「感じやすくする」→「過敏にする」",
+    "example": {
+     "en": "Repeated exposure can sensitize skin.",
+     "ja": "繰り返しの接触は肌を過敏にする。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "sentient",
+    "meaning": "感覚のある",
+    "parts": [
+     {
+      "t": "senti-",
+      "g": "感じる"
+     },
+     {
+      "t": "-ent",
+      "g": "〜の"
+     }
+    ],
+    "how": "「知覚を持つ」→「感覚のある」",
+    "example": {
+     "en": "Animals are sentient beings.",
+     "ja": "動物は感覚を持つ存在だ。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "sentiment",
+    "meaning": "感情",
+    "parts": [
+     {
+      "t": "senti",
+      "g": "感じる"
+     },
+     {
+      "t": "-ment",
+      "g": "こと"
+     }
+    ],
+    "how": "「感じること」→「感情」",
+    "example": {
+     "en": "Public sentiment shifted quickly.",
+     "ja": "世論は急速に変化した。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   }
+  ]
+ },
+ {
+  "prefix": "nov",
+  "video": [
+   {
+    "word": "innovation",
+    "meaning": "革新",
+    "parts": [
+     {
+      "t": "in-",
+      "g": "中に"
+     },
+     {
+      "t": "nov",
+      "g": "新しい"
+     },
+     {
+      "t": "-ation",
+      "g": "こと"
+     }
+    ],
+    "how": "「新しくすること」→「革新」",
+    "example": {
+     "en": "Technological innovation drives growth.",
+     "ja": "技術革新が成長を促す。"
+    },
+    "note": "代替候補の innovation を採用（novel は A2 相当のため条件付き回避）",
+    "grades": [
+     "pre1"
+    ],
+    "videoGrades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "novel",
+    "meaning": "小説・新しい",
+    "parts": [
+     {
+      "t": "nov",
+      "g": "新しい"
+     },
+     {
+      "t": "-el",
+      "g": "もの・〜の"
+     }
+    ],
+    "how": "「新しいもの」→「小説・新しい」",
+    "example": {
+     "en": "She wrote a bestselling novel.",
+     "ja": "彼女はベストセラー小説を書いた。"
+    },
+    "note": "条件付き：A2 相当のため準1級動画としては要確認",
+    "grades": [
+     "pre1"
+    ],
+    "videoGrades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "renovate",
+    "meaning": "改修する",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "再び"
+     },
+     {
+      "t": "nov",
+      "g": "新しい"
+     },
+     {
+      "t": "-ate",
+      "g": "〜にする"
+     }
+    ],
+    "how": "「再び新しくする」→「改修する」",
+    "example": {
+     "en": "They renovated the old station.",
+     "ja": "彼らは古い駅を改修した。"
+    },
+    "note": "条件付き：CEFR-J・NGSL 未収載の標準辞書語（代替検討枠から採用）",
+    "grades": [
+     "pre1"
+    ],
+    "videoGrades": [
+     "pre1"
+    ]
+   }
+  ],
+  "added": [
+   {
+    "word": "innovate",
+    "meaning": "革新する",
+    "parts": [
+     {
+      "t": "in-",
+      "g": "中に"
+     },
+     {
+      "t": "nov",
+      "g": "新しい"
+     },
+     {
+      "t": "-ate",
+      "g": "〜にする"
+     }
+    ],
+    "how": "「新しく取り入れる」→「革新する」",
+    "example": {
+     "en": "Companies must innovate to survive.",
+     "ja": "生き残るには革新が必要だ。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "innovative",
+    "meaning": "革新的な",
+    "parts": [
+     {
+      "t": "in-",
+      "g": "中に"
+     },
+     {
+      "t": "nov",
+      "g": "新しい"
+     },
+     {
+      "t": "-ative",
+      "g": "性質"
+     }
+    ],
+    "how": "「新しくする性質の」→「革新的な」",
+    "example": {
+     "en": "They proposed an innovative plan.",
+     "ja": "彼らは革新的な案を出した。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "innovatively",
+    "meaning": "革新的に",
+    "parts": [
+     {
+      "t": "innovative",
+      "g": "革新的な"
+     },
+     {
+      "t": "-ly",
+      "g": "〜に"
+     }
+    ],
+    "how": "「新しくするやり方で」→「革新的に」",
+    "example": {
+     "en": "They solved the issue innovatively.",
+     "ja": "彼らは問題を革新的に解決した。"
+    },
+    "note": "副詞で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "innovator",
+    "meaning": "革新者",
+    "parts": [
+     {
+      "t": "in-",
+      "g": "中に"
+     },
+     {
+      "t": "nov",
+      "g": "新しい"
+     },
+     {
+      "t": "-ator",
+      "g": "人"
+     }
+    ],
+    "how": "「革新をもたらす人」→「革新者」",
+    "example": {
+     "en": "He was a pioneer and innovator.",
+     "ja": "彼は先駆者であり革新者だった。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "nonnovel",
+    "meaning": "小説でない作品",
+    "parts": [
+     {
+      "t": "non-",
+      "g": "ない"
+     },
+     {
+      "t": "novel",
+      "g": "小説"
+     }
+    ],
+    "how": null,
+    "example": {
+     "en": "It is a nonnovel work.",
+     "ja": "それは小説ではない作品だ。"
+    },
+    "note": "まれな語（Collins に見出しあり）",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "nouveau",
+    "meaning": "新興の",
+    "parts": [
+     {
+      "t": "nouveau",
+      "g": "新しい（フランス語）"
+     }
+    ],
+    "how": "「新しい」→「新興の」",
+    "example": {
+     "en": "They are part of the nouveau riche.",
+     "ja": "彼らは成金層の一部だ。"
+    },
+    "note": "フランス語由来（羅 novus「新しい」）",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "nova",
+    "meaning": "新星",
+    "parts": [
+     {
+      "t": "nov-",
+      "g": "新しい"
+     },
+     {
+      "t": "-a",
+      "g": "もの"
+     }
+    ],
+    "how": "「新しく輝く星」→「新星」",
+    "example": {
+     "en": "Astronomers observed a nova.",
+     "ja": "天文学者たちは新星を観測した。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "novelle",
+    "meaning": "中編小説",
+    "parts": [
+     {
+      "t": "novelle",
+      "g": "中編小説"
+     }
+    ],
+    "how": "「短い新しい物語」→「中編小説」",
+    "example": {
+     "en": "He published a novelle.",
+     "ja": "彼は中編小説を出版した。"
+    },
+    "note": "ややまれな語（伊 novella ← 羅 novellus「新しい」）",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "novelty",
+    "meaning": "目新しさ・珍品",
+    "parts": [
+     {
+      "t": "novel",
+      "g": "新しい"
+     },
+     {
+      "t": "-ty",
+      "g": "性質"
+     }
+    ],
+    "how": "「新しいこと」→「目新しさ」",
+    "example": {
+     "en": "The novelty of the gadget wore off.",
+     "ja": "その機器の目新しさは薄れた。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "novice",
+    "meaning": "初心者",
+    "parts": [
+     {
+      "t": "nov",
+      "g": "新しい"
+     },
+     {
+      "t": "-ice",
+      "g": "人・状態"
+     }
+    ],
+    "how": "「新入り」→「初心者」",
+    "example": {
+     "en": "He is a novice at chess.",
+     "ja": "彼はチェスの初心者だ。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "novitiate",
+    "meaning": "修練期間・修道士見習い",
+    "parts": [
+     {
+      "t": "noviti-",
+      "g": "新人"
+     },
+     {
+      "t": "-ate",
+      "g": "期間"
+     }
+    ],
+    "how": "「新人の期間」→「修練期間」",
+    "example": {
+     "en": "She entered her novitiate.",
+     "ja": "彼女は修練期間に入った。"
+    },
+    "note": "まれな語",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "renew",
+    "meaning": "更新する",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "再び"
+     },
+     {
+      "t": "new",
+      "g": "新しい"
+     }
+    ],
+    "how": "「再び新しくする」→「更新する」",
+    "example": {
+     "en": "Please renew your membership.",
+     "ja": "会員資格を更新してください。"
+    },
+    "note": "英語固有語根 new",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "renewal",
+    "meaning": "更新",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "再び"
+     },
+     {
+      "t": "new",
+      "g": "新しい"
+     },
+     {
+      "t": "-al",
+      "g": "こと"
+     }
+    ],
+    "how": "「新しくすること」→「更新」",
+    "example": {
+     "en": "Urban renewal took years.",
+     "ja": "都市再生には何年もかかった。"
+    },
+    "note": "英語固有語根 new",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "renovation",
+    "meaning": "改修",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "再び"
+     },
+     {
+      "t": "nov",
+      "g": "新しい"
+     },
+     {
+      "t": "-ation",
+      "g": "こと"
+     }
+    ],
+    "how": "「新しくすること」→「改修」",
+    "example": {
+     "en": "The museum is closed for renovation.",
+     "ja": "博物館は改修のため休館中だ。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "renovator",
+    "meaning": "改修業者",
+    "parts": [
+     {
+      "t": "re-",
+      "g": "再び"
+     },
+     {
+      "t": "nov",
+      "g": "新しい"
+     },
+     {
+      "t": "-ator",
+      "g": "人・もの"
+     }
+    ],
+    "how": "「改修する人」→「改修業者」",
+    "example": {
+     "en": "Hire a licensed renovator.",
+     "ja": "免許を持つ改修業者を雇おう。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "supernova",
+    "meaning": "超新星",
+    "parts": [
+     {
+      "t": "super-",
+      "g": "超えた"
+     },
+     {
+      "t": "nova",
+      "g": "新星"
+     }
+    ],
+    "how": "「巨大な新星」→「超新星」",
+    "example": {
+     "en": "A supernova lit up the sky.",
+     "ja": "超新星が空を照らした。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "unrenovated",
+    "meaning": "未改修の",
+    "parts": [
+     {
+      "t": "un-",
+      "g": "ない"
+     },
+     {
+      "t": "renovated",
+      "g": "改修された"
+     }
+    ],
+    "how": "「改修されていない」→「未改修の」",
+    "example": {
+     "en": "The apartment remains unrenovated.",
+     "ja": "そのアパートは未改修のままだ。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   }
+  ]
+ },
+ {
+  "prefix": "vol",
+  "video": [
+   {
+    "word": "benevolence",
+    "meaning": "慈善・仁慈",
+    "parts": [
+     {
+      "t": "bene-",
+      "g": "良い"
+     },
+     {
+      "t": "vol",
+      "g": "望む"
+     },
+     {
+      "t": "-ence",
+      "g": "こと"
+     }
+    ],
+    "how": "「良いことを望む心」→「慈善」",
+    "example": {
+     "en": "She is known for her benevolence.",
+     "ja": "彼女は慈善心で知られている。"
+    },
+    "note": "条件付き：pre2plus-bene パックの追加語と重複あり。B2確認済み。video 語として残す方向で検証済みだが最終判断はコーディネーターへ",
+    "grades": [
+     "pre1"
+    ],
+    "videoGrades": [
+     "pre1"
+    ]
+   }
+  ],
+  "added": [
+   {
+    "word": "benevolently",
+    "meaning": "慈悲深く",
+    "parts": [
+     {
+      "t": "benevolent",
+      "g": "慈悲深い"
+     },
+     {
+      "t": "-ly",
+      "g": "〜に"
+     }
+    ],
+    "how": "「善意をもって」→「慈悲深く」",
+    "example": {
+     "en": "She smiled benevolently.",
+     "ja": "彼女は慈悲深くほほ笑んだ。"
+    },
+    "note": "副詞で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "involuntary",
+    "meaning": "無意識の・不随意の",
+    "parts": [
+     {
+      "t": "in-",
+      "g": "ない"
+     },
+     {
+      "t": "voluntary",
+      "g": "自発的な"
+     }
+    ],
+    "how": "「望まない」→「無意識の」",
+    "example": {
+     "en": "Blinking is an involuntary reflex.",
+     "ja": "まばたきは無意識の反射だ。"
+    },
+    "note": "",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "malevolence",
+    "meaning": "悪意",
+    "parts": [
+     {
+      "t": "male-",
+      "g": "悪い"
+     },
+     {
+      "t": "vol",
+      "g": "望む"
+     },
+     {
+      "t": "-ence",
+      "g": "こと"
+     }
+    ],
+    "how": "「悪いことを望む心」→「悪意」",
+    "example": {
+     "en": "There was no malevolence in his tone.",
+     "ja": "彼の口調に悪意はなかった。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "malevolently",
+    "meaning": "悪意を持って",
+    "parts": [
+     {
+      "t": "malevolent",
+      "g": "悪意のある"
+     },
+     {
+      "t": "-ly",
+      "g": "〜に"
+     }
+    ],
+    "how": "「悪意を込めて」→「悪意を持って」",
+    "example": {
+     "en": "He stared malevolently.",
+     "ja": "彼は悪意を持って見つめた。"
+    },
+    "note": "副詞で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "nonvoluntary",
+    "meaning": "非自発的な",
+    "parts": [
+     {
+      "t": "non-",
+      "g": "ない"
+     },
+     {
+      "t": "voluntary",
+      "g": "自発的な"
+     }
+    ],
+    "how": "「自発的でない」→「非自発的な」",
+    "example": {
+     "en": "The transfer was nonvoluntary.",
+     "ja": "その異動は非自発的だった。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "volition",
+    "meaning": "意志・自由意志",
+    "parts": [
+     {
+      "t": "vol",
+      "g": "望む"
+     },
+     {
+      "t": "-ition",
+      "g": "こと"
+     }
+    ],
+    "how": "「望むこと」→「意志」",
+    "example": {
+     "en": "She left of her own volition.",
+     "ja": "彼女は自分の意志で去った。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "volitional",
+    "meaning": "意志的な",
+    "parts": [
+     {
+      "t": "volition",
+      "g": "意志"
+     },
+     {
+      "t": "-al",
+      "g": "〜の"
+     }
+    ],
+    "how": "「意志に基づく」→「意志的な」",
+    "example": {
+     "en": "Movement can be volitional.",
+     "ja": "動きは意志的であり得る。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "volitive",
+    "meaning": "意志の",
+    "parts": [
+     {
+      "t": "volit-",
+      "g": "意志"
+     },
+     {
+      "t": "-ive",
+      "g": "性質"
+     }
+    ],
+    "how": "「意志に関わる」→「意志の」",
+    "example": {
+     "en": "Volitive acts require focus.",
+     "ja": "意志的行為には集中が要る。"
+    },
+    "note": "専門的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "voluntarily",
+    "meaning": "自発的に",
+    "parts": [
+     {
+      "t": "voluntary",
+      "g": "自発的な"
+     },
+     {
+      "t": "-ly",
+      "g": "〜に"
+     }
+    ],
+    "how": "「進んで」→「自発的に」",
+    "example": {
+     "en": "He resigned voluntarily.",
+     "ja": "彼は自発的に辞任した。"
+    },
+    "note": "y→i（voluntary＋-ly）",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "voluntarism",
+    "meaning": "自発主義",
+    "parts": [
+     {
+      "t": "voluntar-",
+      "g": "自発"
+     },
+     {
+      "t": "-ism",
+      "g": "主義"
+     }
+    ],
+    "how": "「自発性を重んじる考え」→「自発主義」",
+    "example": {
+     "en": "Voluntarism shapes civic life.",
+     "ja": "自発主義が市民生活を形作る。"
+    },
+    "note": "抽象的で絵にしにくい",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "voluntarist",
+    "meaning": "自発主義者",
+    "parts": [
+     {
+      "t": "voluntar-",
+      "g": "自発"
+     },
+     {
+      "t": "-ist",
+      "g": "人"
+     }
+    ],
+    "how": "「自発主義の支持者」→「自発主義者」",
+    "example": {
+     "en": "He argued as a voluntarist.",
+     "ja": "彼は自発主義者として論じた。"
+    },
+    "note": "まれな語",
+    "grades": [
+     "pre1"
+    ]
+   },
+   {
+    "word": "voluntaryism",
+    "meaning": "任意主義",
+    "parts": [
+     {
+      "t": "voluntary",
+      "g": "自発的な"
+     },
+     {
+      "t": "-ism",
+      "g": "主義"
+     }
+    ],
+    "how": "「任意制を重視する立場」→「任意主義」",
+    "example": {
+     "en": "They debated voluntaryism.",
+     "ja": "彼らは任意主義を議論した。"
+    },
+    "note": "まれな語",
+    "grades": [
+     "pre1"
+    ]
+   }
+  ]
+ }
+]
