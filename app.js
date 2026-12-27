@@ -17,14 +17,20 @@
  * 英検タブの絞り込みをパック単位から単語レベルのタグに変えた。
  * 動画語には `videoGrades`（その学年の動画で紹介した級）も付く。
  * 旧パックID（pre2-inter/pre2-pro/grade2-cent）は新IDへ読み替える。
+ * v1.19.0: 単語ページに YouTube 動画の埋め込み（word-videos.json が
+ * 単語→公開済み動画の対応表。data.json は触らない。動画がない単語は
+ * 何も表示しない。Shorts と縦長編（まとめ長編 4本は 1080×1920）は
+ * 9:16、横長の prefix 長編は 16:9 の枠で埋め込む）。
  */
 
 const DATA_URL = 'data.json';
+const WORD_VIDEOS_URL = 'word-videos.json';
 const LS_LEARNED = 'pictorary.learned.v1';
 const LS_QUIZ = 'pictorary.quiz.v1';
 const HAS_SPEECH = 'speechSynthesis' in window;
 
 let DATA = null;
+let WORD_VIDEOS = {}; // 単語 → 公開済み YouTube 動画（word-videos.json）。読めなくてもアプリは動く。
 let learned = loadJSON(LS_LEARNED, {});
 let quizBest = loadJSON(LS_QUIZ, {});
 let route = { name: 'home' };
@@ -324,6 +330,17 @@ function pictoImg(word, cls, alt) {
   return `<img src="assets/pictos/${esc(word.picto)}.png" alt="${esc(altText)}"${cls ? ` class="${cls}"` : ''}>`;
 }
 
+/* 単語の YouTube 動画（word-videos.json）。対応表にない単語は []。
+ * videoId は YouTube の 11文字 ID のみ受け付ける（不正な値は埋め込まない）。
+ * type は 'short'（縦動画 9:16）か 'long'（横長 16:9）。
+ * まとめ長編 4本は長尺だが縦 1080×1920 のため vertical:true を持ち、
+ * Shorts と同じ 9:16 の枠で表示する。 */
+function wordVideos(word) {
+  const list = (WORD_VIDEOS && WORD_VIDEOS[word]) || [];
+  if (!Array.isArray(list)) return [];
+  return list.filter(v => v && /^[A-Za-z0-9_-]{11}$/.test(v.id || ''));
+}
+
 /* ---------- routing ---------- */
 /* 戻ったときに元の位置を復元するためのスクロール記憶。
  * キーは画面ごと（ホーム／接頭辞ID／単語／クイズ／設定）。
@@ -600,6 +617,22 @@ function renderWord() {
     </div>`).join('');
   const isLearned = !!learned[w.word];
   const mark = corpusMark(w);
+  // この単語が出てくる公開済み YouTube 動画（word-videos.json）。
+  // 対応表にない単語はこのカード自体を出さない（空の枠を出さない）。
+  // 動画タイトルは表示しない：タイトルには「英検3級」などの級表示が
+  // 入っており、アプリの UI に級表示を出さない決まり（2026-12-23）に
+  // 反するため。タイトルは YouTube のプレイヤー側で見える。
+  // 埋め込みは youtube-nocookie.com（再生前のトラッキング Cookie を出さない）。
+  const vids = wordVideos(w.word);
+  const videoHtml = vids.length ? `
+    <div class="card">
+      <h3>動画で見る</h3>
+      ${vids.map(v => `
+      <div class="video-embed${(v.type === 'short' || v.vertical) ? ' video-embed-short' : ''}">
+        <iframe src="https://www.youtube-nocookie.com/embed/${esc(v.id)}" title="${esc(w.word)}の動画" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      </div>
+      <p class="muted"><a href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener">YouTubeで開く</a></p>`).join('')}
+    </div>` : '';
   screen.innerHTML = `
     ${backBtn(`${p.label}へ戻る`, 'prefix', p.id)}
     <div class="card word-hero">
@@ -619,6 +652,7 @@ function renderWord() {
       ${exHtml}
       <p class="muted">音声はブラウザの読み上げです（任意機能）。</p>
     </div>
+    ${videoHtml}
     <button type="button" class="btn ${isLearned ? 'btn-secondary' : ''}" data-act="toggle-learned" data-arg="${p.id}:${w.word}">${isLearned ? '覚えた ✓（タップで取り消し）' : '覚えたにする'}</button>
     <p class="muted">クイズで正解した単語も、自動で「覚えた」になります。</p>`;
 }
@@ -859,14 +893,21 @@ screen.addEventListener('input', (ev) => {
 });
 
 /* ---------- boot ---------- */
+/* 動画対応表は data.json と並行で読む。読めなくてもアプリは動く
+ *（単語ページに動画カードが出ないだけ）ので、失敗はここで吸収する。 */
+const videosReady = fetch(WORD_VIDEOS_URL)
+  .then(r => { if (!r.ok) throw new Error('word-videos.json を読めませんでした'); return r.json(); })
+  .then(json => { WORD_VIDEOS = (json && json.words) || {}; })
+  .catch(() => { WORD_VIDEOS = {}; });
 fetch(DATA_URL)
   .then(r => { if (!r.ok) throw new Error('data.json を読めませんでした'); return r.json(); })
   .then(json => {
     DATA = json;
     const f = document.getElementById('footer-count');
     if (f) f.textContent = `接頭辞${DATA.prefixes.length}つ・接尾辞${(DATA.suffixes || []).length}つ／${totalWords()}語。絵と接頭辞・接尾辞の意味で、まとめて覚えます。`;
-    render();
+    return videosReady;
   })
+  .then(() => render())
   .catch(() => {
     screen.innerHTML = `<div class="card"><h2>データを読み込めませんでした</h2>
       <p>ローカルで開くときは、ターミナルでこのフォルダで次のコマンドを実行してから、ブラウザで開いてください。</p>

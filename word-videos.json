@@ -1,0 +1,1763 @@
+{
+  "version": "1.0.0",
+  "generated": "2026-12-27",
+  "note": "word -> public YouTube videos. data.json is untouched; this file is the only mapping source. Compilation longs (4) are vertical 1080x1920 videos, flagged vertical:true; prefix master longs are 1920x1080.",
+  "words": {
+    "abnormal": [
+      {
+        "id": "dSTNXe-EnJs",
+        "type": "short",
+        "title": "ab-＝離れて｜英検準2級プラス単語3語まとめて"
+      },
+      {
+        "id": "EdM46J_TtU8",
+        "type": "long",
+        "title": "英検準2級プラス 接頭辞まとめ｜5つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "absorb": [
+      {
+        "id": "dSTNXe-EnJs",
+        "type": "short",
+        "title": "ab-＝離れて｜英検準2級プラス単語3語まとめて"
+      },
+      {
+        "id": "EdM46J_TtU8",
+        "type": "long",
+        "title": "英検準2級プラス 接頭辞まとめ｜5つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "abstract": [
+      {
+        "id": "dSTNXe-EnJs",
+        "type": "short",
+        "title": "ab-＝離れて｜英検準2級プラス単語3語まとめて"
+      },
+      {
+        "id": "EdM46J_TtU8",
+        "type": "long",
+        "title": "英検準2級プラス 接頭辞まとめ｜5つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "adapt": [
+      {
+        "id": "_lRhsTEcefA",
+        "type": "short",
+        "title": "adopt／adapt｜英検2級単語3語まとめて"
+      },
+      {
+        "id": "EdM46J_TtU8",
+        "type": "long",
+        "title": "英検準2級プラス 接頭辞まとめ｜5つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "adjust": [
+      {
+        "id": "EdM46J_TtU8",
+        "type": "long",
+        "title": "英検準2級プラス 接頭辞まとめ｜5つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "adopt": [
+      {
+        "id": "_lRhsTEcefA",
+        "type": "short",
+        "title": "adopt／adapt｜英検2級単語3語まとめて"
+      },
+      {
+        "id": "EdM46J_TtU8",
+        "type": "long",
+        "title": "英検準2級プラス 接頭辞まとめ｜5つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "alive": [
+      {
+        "id": "1OzZaUSh09A",
+        "type": "long",
+        "title": "英検3級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "ambiguity": [
+      {
+        "id": "zwAUjPpZ1Ac",
+        "type": "short",
+        "title": "ambi-＝両方｜英検準1級単語3語まとめて"
+      },
+      {
+        "id": "QfMUEtvngtw",
+        "type": "long",
+        "title": "英検準1級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "ambiguous": [
+      {
+        "id": "zwAUjPpZ1Ac",
+        "type": "short",
+        "title": "ambi-＝両方｜英検準1級単語3語まとめて"
+      },
+      {
+        "id": "QfMUEtvngtw",
+        "type": "long",
+        "title": "英検準1級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "ambivalent": [
+      {
+        "id": "zwAUjPpZ1Ac",
+        "type": "short",
+        "title": "ambi-＝両方｜英検準1級単語3語まとめて"
+      },
+      {
+        "id": "QfMUEtvngtw",
+        "type": "long",
+        "title": "英検準1級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "archipelago": [
+      {
+        "id": "QfMUEtvngtw",
+        "type": "long",
+        "title": "英検準1級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "architectural": [
+      {
+        "id": "QfMUEtvngtw",
+        "type": "long",
+        "title": "英検準1級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "asleep": [
+      {
+        "id": "1OzZaUSh09A",
+        "type": "long",
+        "title": "英検3級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "aspect": [
+      {
+        "id": "9dPQjCBb9aA",
+        "type": "long",
+        "title": "接頭辞マスター｜spect 24語聞き流し（再投稿）"
+      }
+    ],
+    "awake": [
+      {
+        "id": "1OzZaUSh09A",
+        "type": "long",
+        "title": "英検3級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "beautiful": [
+      {
+        "id": "ALC3K-EuHMI",
+        "type": "short",
+        "title": "-ful＝〜に満ちた｜英検3級単語3語まとめて"
+      }
+    ],
+    "befriend": [
+      {
+        "id": "COr_Gi8NyUI",
+        "type": "short",
+        "title": "接頭辞 be-｜分解して覚える準1級の単語"
+      }
+    ],
+    "belittle": [
+      {
+        "id": "COr_Gi8NyUI",
+        "type": "short",
+        "title": "接頭辞 be-｜分解して覚える準1級の単語"
+      },
+      {
+        "id": "QfMUEtvngtw",
+        "type": "long",
+        "title": "英検準1級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "beneficial": [
+      {
+        "id": "rKI3b4YBMng",
+        "type": "short",
+        "title": "接頭辞 bene-｜分解して覚える準2級プラスの単語"
+      },
+      {
+        "id": "EdM46J_TtU8",
+        "type": "long",
+        "title": "英検準2級プラス 接頭辞まとめ｜5つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "benefit": [
+      {
+        "id": "rKI3b4YBMng",
+        "type": "short",
+        "title": "接頭辞 bene-｜分解して覚える準2級プラスの単語"
+      },
+      {
+        "id": "EdM46J_TtU8",
+        "type": "long",
+        "title": "英検準2級プラス 接頭辞まとめ｜5つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "benevolent": [
+      {
+        "id": "rKI3b4YBMng",
+        "type": "short",
+        "title": "接頭辞 bene-｜分解して覚える準2級プラスの単語"
+      }
+    ],
+    "bewilder": [
+      {
+        "id": "COr_Gi8NyUI",
+        "type": "short",
+        "title": "接頭辞 be-｜分解して覚える準1級の単語"
+      },
+      {
+        "id": "QfMUEtvngtw",
+        "type": "long",
+        "title": "英検準1級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "bicentennial": [
+      {
+        "id": "jXcqtYZIr68",
+        "type": "long",
+        "title": "100年も100分の1もcent-｜20語聞き流し（再投稿）"
+      }
+    ],
+    "biodegradable": [
+      {
+        "id": "2ZNYsq17cBI",
+        "type": "short",
+        "title": "接頭辞 bio-｜分解して覚える準1級の単語"
+      },
+      {
+        "id": "QfMUEtvngtw",
+        "type": "long",
+        "title": "英検準1級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "biodiversity": [
+      {
+        "id": "2ZNYsq17cBI",
+        "type": "short",
+        "title": "接頭辞 bio-｜分解して覚える準1級の単語"
+      },
+      {
+        "id": "QfMUEtvngtw",
+        "type": "long",
+        "title": "英検準1級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "biomimicry": [
+      {
+        "id": "2ZNYsq17cBI",
+        "type": "short",
+        "title": "接頭辞 bio-｜分解して覚える準1級の単語"
+      }
+    ],
+    "careful": [
+      {
+        "id": "ALC3K-EuHMI",
+        "type": "short",
+        "title": "-ful＝〜に満ちた｜英検3級単語3語まとめて"
+      }
+    ],
+    "careless": [
+      {
+        "id": "DfxuB-NRhBM",
+        "type": "short",
+        "title": "接尾辞 -less｜分解して覚える3級の単語"
+      }
+    ],
+    "catalogue": [
+      {
+        "id": "QfMUEtvngtw",
+        "type": "long",
+        "title": "英検準1級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "catalyst": [
+      {
+        "id": "QfMUEtvngtw",
+        "type": "long",
+        "title": "英検準1級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "catastrophe": [
+      {
+        "id": "QfMUEtvngtw",
+        "type": "long",
+        "title": "英検準1級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "cent": [
+      {
+        "id": "jXcqtYZIr68",
+        "type": "long",
+        "title": "100年も100分の1もcent-｜20語聞き流し（再投稿）"
+      }
+    ],
+    "cental": [
+      {
+        "id": "jXcqtYZIr68",
+        "type": "long",
+        "title": "100年も100分の1もcent-｜20語聞き流し（再投稿）"
+      }
+    ],
+    "centenary": [
+      {
+        "id": "jXcqtYZIr68",
+        "type": "long",
+        "title": "100年も100分の1もcent-｜20語聞き流し（再投稿）"
+      }
+    ],
+    "centennial": [
+      {
+        "id": "jXcqtYZIr68",
+        "type": "long",
+        "title": "100年も100分の1もcent-｜20語聞き流し（再投稿）"
+      }
+    ],
+    "centigrade": [
+      {
+        "id": "jXcqtYZIr68",
+        "type": "long",
+        "title": "100年も100分の1もcent-｜20語聞き流し（再投稿）"
+      }
+    ],
+    "centigram": [
+      {
+        "id": "jXcqtYZIr68",
+        "type": "long",
+        "title": "100年も100分の1もcent-｜20語聞き流し（再投稿）"
+      }
+    ],
+    "centiliter": [
+      {
+        "id": "jXcqtYZIr68",
+        "type": "long",
+        "title": "100年も100分の1もcent-｜20語聞き流し（再投稿）"
+      }
+    ],
+    "centimeter": [
+      {
+        "id": "jXcqtYZIr68",
+        "type": "long",
+        "title": "100年も100分の1もcent-｜20語聞き流し（再投稿）"
+      },
+      {
+        "id": "1OzZaUSh09A",
+        "type": "long",
+        "title": "英検3級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "centipedal": [
+      {
+        "id": "jXcqtYZIr68",
+        "type": "long",
+        "title": "100年も100分の1もcent-｜20語聞き流し（再投稿）"
+      }
+    ],
+    "centipede": [
+      {
+        "id": "jXcqtYZIr68",
+        "type": "long",
+        "title": "100年も100分の1もcent-｜20語聞き流し（再投稿）"
+      }
+    ],
+    "centisecond": [
+      {
+        "id": "jXcqtYZIr68",
+        "type": "long",
+        "title": "100年も100分の1もcent-｜20語聞き流し（再投稿）"
+      }
+    ],
+    "centuple": [
+      {
+        "id": "jXcqtYZIr68",
+        "type": "long",
+        "title": "100年も100分の1もcent-｜20語聞き流し（再投稿）"
+      }
+    ],
+    "centurion": [
+      {
+        "id": "jXcqtYZIr68",
+        "type": "long",
+        "title": "100年も100分の1もcent-｜20語聞き流し（再投稿）"
+      }
+    ],
+    "century": [
+      {
+        "id": "jXcqtYZIr68",
+        "type": "long",
+        "title": "100年も100分の1もcent-｜20語聞き流し（再投稿）"
+      },
+      {
+        "id": "1OzZaUSh09A",
+        "type": "long",
+        "title": "英検3級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "circumspect": [
+      {
+        "id": "9dPQjCBb9aA",
+        "type": "long",
+        "title": "接頭辞マスター｜spect 24語聞き流し（再投稿）"
+      }
+    ],
+    "compare": [
+      {
+        "id": "-yDu9_84U9M",
+        "type": "long",
+        "title": "英検準2級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "confidence": [
+      {
+        "id": "gKvyagQgyTM",
+        "type": "short",
+        "title": "緊張は心を絞めるもの｜共通テスト前夜の3語"
+      }
+    ],
+    "confirm": [
+      {
+        "id": "-yDu9_84U9M",
+        "type": "long",
+        "title": "英検準2級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "contraband": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      }
+    ],
+    "contrabass": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      }
+    ],
+    "contraception": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      }
+    ],
+    "contraceptive": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      }
+    ],
+    "contradict": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      }
+    ],
+    "contradiction": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      }
+    ],
+    "contradictory": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      }
+    ],
+    "contraindicate": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      }
+    ],
+    "contralto": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      }
+    ],
+    "contrary": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      },
+      {
+        "id": "EdM46J_TtU8",
+        "type": "long",
+        "title": "英検準2級プラス 接頭辞まとめ｜5つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "contrast": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      },
+      {
+        "id": "EdM46J_TtU8",
+        "type": "long",
+        "title": "英検準2級プラス 接頭辞まとめ｜5つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "contravene": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      }
+    ],
+    "contravention": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      }
+    ],
+    "controversial": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      },
+      {
+        "id": "EdM46J_TtU8",
+        "type": "long",
+        "title": "英検準2級プラス 接頭辞まとめ｜5つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "counterattack": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      }
+    ],
+    "counterbalance": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      }
+    ],
+    "counterclaim": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      }
+    ],
+    "counterclockwise": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      }
+    ],
+    "counterculture": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      }
+    ],
+    "counterfeit": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      }
+    ],
+    "countermeasure": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      }
+    ],
+    "counteroffer": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      }
+    ],
+    "counterpart": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      }
+    ],
+    "counterproductive": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      }
+    ],
+    "counterweight": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      }
+    ],
+    "coworker": [
+      {
+        "id": "-yDu9_84U9M",
+        "type": "long",
+        "title": "英検準2級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "decrease": [
+      {
+        "id": "-yDu9_84U9M",
+        "type": "long",
+        "title": "英検準2級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "depart": [
+      {
+        "id": "-yDu9_84U9M",
+        "type": "long",
+        "title": "英検準2級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "destroy": [
+      {
+        "id": "-yDu9_84U9M",
+        "type": "long",
+        "title": "英検準2級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "dichotomy": [
+      {
+        "id": "QfMUEtvngtw",
+        "type": "long",
+        "title": "英検準1級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "dictate": [
+      {
+        "id": "-jAuHCHXams",
+        "type": "short",
+        "title": "dict＝言う｜英検2級・準1級単語3語まとめて"
+      }
+    ],
+    "dictionary": [
+      {
+        "id": "-jAuHCHXams",
+        "type": "short",
+        "title": "dict＝言う｜英検2級・準1級単語3語まとめて"
+      }
+    ],
+    "dilemma": [
+      {
+        "id": "QfMUEtvngtw",
+        "type": "long",
+        "title": "英検準1級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "disrespect": [
+      {
+        "id": "9dPQjCBb9aA",
+        "type": "long",
+        "title": "接頭辞マスター｜spect 24語聞き流し（再投稿）"
+      }
+    ],
+    "download": [
+      {
+        "id": "1OzZaUSh09A",
+        "type": "long",
+        "title": "英検3級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "downstairs": [
+      {
+        "id": "1OzZaUSh09A",
+        "type": "long",
+        "title": "英検3級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "downtown": [
+      {
+        "id": "1OzZaUSh09A",
+        "type": "long",
+        "title": "英検3級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "encourage": [
+      {
+        "id": "gKvyagQgyTM",
+        "type": "short",
+        "title": "緊張は心を絞めるもの｜共通テスト前夜の3語"
+      },
+      {
+        "id": "-yDu9_84U9M",
+        "type": "long",
+        "title": "英検準2級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "endless": [
+      {
+        "id": "DfxuB-NRhBM",
+        "type": "short",
+        "title": "接尾辞 -less｜分解して覚える3級の単語"
+      }
+    ],
+    "envelope": [
+      {
+        "id": "-yDu9_84U9M",
+        "type": "long",
+        "title": "英検準2級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "epicenter": [
+      {
+        "id": "pRl2B_L5lRU",
+        "type": "short",
+        "title": "epi-＝上に｜英検2級単語3語まとめて"
+      }
+    ],
+    "epidemic": [
+      {
+        "id": "pRl2B_L5lRU",
+        "type": "short",
+        "title": "epi-＝上に｜英検2級単語3語まとめて"
+      }
+    ],
+    "episode": [
+      {
+        "id": "pRl2B_L5lRU",
+        "type": "short",
+        "title": "epi-＝上に｜英検2級単語3語まとめて"
+      }
+    ],
+    "exchange": [
+      {
+        "id": "-yDu9_84U9M",
+        "type": "long",
+        "title": "英検準2級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "expect": [
+      {
+        "id": "3mdaTN7BVoM",
+        "type": "short",
+        "title": "spect＝見る｜英検2級単語3語まとめて"
+      },
+      {
+        "id": "9dPQjCBb9aA",
+        "type": "long",
+        "title": "接頭辞マスター｜spect 24語聞き流し（再投稿）"
+      }
+    ],
+    "expectation": [
+      {
+        "id": "9dPQjCBb9aA",
+        "type": "long",
+        "title": "接頭辞マスター｜spect 24語聞き流し（再投稿）"
+      }
+    ],
+    "export": [
+      {
+        "id": "wsOtYadZ_jA",
+        "type": "short",
+        "title": "port＝運ぶ｜英検2級単語3語まとめて"
+      },
+      {
+        "id": "-yDu9_84U9M",
+        "type": "long",
+        "title": "英検準2級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "express": [
+      {
+        "id": "-yDu9_84U9M",
+        "type": "long",
+        "title": "英検準2級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "extra": [
+      {
+        "id": "-yDu9_84U9M",
+        "type": "long",
+        "title": "英検準2級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "extra-large": [
+      {
+        "id": "-yDu9_84U9M",
+        "type": "long",
+        "title": "英検準2級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "forecast": [
+      {
+        "id": "xzKhn1JaItA",
+        "type": "short",
+        "title": "接頭辞 fore-｜分解して覚える準1級の単語"
+      }
+    ],
+    "foresee": [
+      {
+        "id": "xzKhn1JaItA",
+        "type": "short",
+        "title": "接頭辞 fore-｜分解して覚える準1級の単語"
+      },
+      {
+        "id": "QfMUEtvngtw",
+        "type": "long",
+        "title": "英検準1級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "foreshadow": [
+      {
+        "id": "xzKhn1JaItA",
+        "type": "short",
+        "title": "接頭辞 fore-｜分解して覚える準1級の単語"
+      },
+      {
+        "id": "QfMUEtvngtw",
+        "type": "long",
+        "title": "英検準1級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "helpful": [
+      {
+        "id": "ALC3K-EuHMI",
+        "type": "short",
+        "title": "-ful＝〜に満ちた｜英検3級単語3語まとめて"
+      }
+    ],
+    "hypoactive": [
+      {
+        "id": "--vCIYaXnkM",
+        "type": "long",
+        "title": "低血圧も偽善もhypo-｜22語聞き流し（再投稿）"
+      }
+    ],
+    "hypoallergenic": [
+      {
+        "id": "--vCIYaXnkM",
+        "type": "long",
+        "title": "低血圧も偽善もhypo-｜22語聞き流し（再投稿）"
+      }
+    ],
+    "hypocenter": [
+      {
+        "id": "--vCIYaXnkM",
+        "type": "long",
+        "title": "低血圧も偽善もhypo-｜22語聞き流し（再投稿）"
+      }
+    ],
+    "hypochondria": [
+      {
+        "id": "--vCIYaXnkM",
+        "type": "long",
+        "title": "低血圧も偽善もhypo-｜22語聞き流し（再投稿）"
+      }
+    ],
+    "hypochondriac": [
+      {
+        "id": "--vCIYaXnkM",
+        "type": "long",
+        "title": "低血圧も偽善もhypo-｜22語聞き流し（再投稿）"
+      }
+    ],
+    "hypocrisy": [
+      {
+        "id": "--vCIYaXnkM",
+        "type": "long",
+        "title": "低血圧も偽善もhypo-｜22語聞き流し（再投稿）"
+      }
+    ],
+    "hypocrite": [
+      {
+        "id": "--vCIYaXnkM",
+        "type": "long",
+        "title": "低血圧も偽善もhypo-｜22語聞き流し（再投稿）"
+      }
+    ],
+    "hypodermic": [
+      {
+        "id": "--vCIYaXnkM",
+        "type": "long",
+        "title": "低血圧も偽善もhypo-｜22語聞き流し（再投稿）"
+      }
+    ],
+    "hypoglycemia": [
+      {
+        "id": "--vCIYaXnkM",
+        "type": "long",
+        "title": "低血圧も偽善もhypo-｜22語聞き流し（再投稿）"
+      }
+    ],
+    "hypoglycemic": [
+      {
+        "id": "--vCIYaXnkM",
+        "type": "long",
+        "title": "低血圧も偽善もhypo-｜22語聞き流し（再投稿）"
+      }
+    ],
+    "hypomania": [
+      {
+        "id": "--vCIYaXnkM",
+        "type": "long",
+        "title": "低血圧も偽善もhypo-｜22語聞き流し（再投稿）"
+      }
+    ],
+    "hypotension": [
+      {
+        "id": "--vCIYaXnkM",
+        "type": "long",
+        "title": "低血圧も偽善もhypo-｜22語聞き流し（再投稿）"
+      }
+    ],
+    "hypotensive": [
+      {
+        "id": "--vCIYaXnkM",
+        "type": "long",
+        "title": "低血圧も偽善もhypo-｜22語聞き流し（再投稿）"
+      }
+    ],
+    "hypotenuse": [
+      {
+        "id": "--vCIYaXnkM",
+        "type": "long",
+        "title": "低血圧も偽善もhypo-｜22語聞き流し（再投稿）"
+      }
+    ],
+    "hypothalamus": [
+      {
+        "id": "--vCIYaXnkM",
+        "type": "long",
+        "title": "低血圧も偽善もhypo-｜22語聞き流し（再投稿）"
+      }
+    ],
+    "hypothermia": [
+      {
+        "id": "--vCIYaXnkM",
+        "type": "long",
+        "title": "低血圧も偽善もhypo-｜22語聞き流し（再投稿）"
+      }
+    ],
+    "hypothermic": [
+      {
+        "id": "--vCIYaXnkM",
+        "type": "long",
+        "title": "低血圧も偽善もhypo-｜22語聞き流し（再投稿）"
+      }
+    ],
+    "hypothesis": [
+      {
+        "id": "--vCIYaXnkM",
+        "type": "long",
+        "title": "低血圧も偽善もhypo-｜22語聞き流し（再投稿）"
+      }
+    ],
+    "hypothetical": [
+      {
+        "id": "--vCIYaXnkM",
+        "type": "long",
+        "title": "低血圧も偽善もhypo-｜22語聞き流し（再投稿）"
+      }
+    ],
+    "hypothyroid": [
+      {
+        "id": "--vCIYaXnkM",
+        "type": "long",
+        "title": "低血圧も偽善もhypo-｜22語聞き流し（再投稿）"
+      }
+    ],
+    "hypothyroidism": [
+      {
+        "id": "--vCIYaXnkM",
+        "type": "long",
+        "title": "低血圧も偽善もhypo-｜22語聞き流し（再投稿）"
+      }
+    ],
+    "hypoxia": [
+      {
+        "id": "--vCIYaXnkM",
+        "type": "long",
+        "title": "低血圧も偽善もhypo-｜22語聞き流し（再投稿）"
+      }
+    ],
+    "import": [
+      {
+        "id": "wsOtYadZ_jA",
+        "type": "short",
+        "title": "port＝運ぶ｜英検2級単語3語まとめて"
+      }
+    ],
+    "inject": [
+      {
+        "id": "XY_FGOaFJkY",
+        "type": "short",
+        "title": "ject＝投げる｜英検2級単語3語まとめて"
+      }
+    ],
+    "inspect": [
+      {
+        "id": "3mdaTN7BVoM",
+        "type": "short",
+        "title": "spect＝見る｜英検2級単語3語まとめて"
+      },
+      {
+        "id": "9dPQjCBb9aA",
+        "type": "long",
+        "title": "接頭辞マスター｜spect 24語聞き流し（再投稿）"
+      }
+    ],
+    "inspection": [
+      {
+        "id": "9dPQjCBb9aA",
+        "type": "long",
+        "title": "接頭辞マスター｜spect 24語聞き流し（再投稿）"
+      }
+    ],
+    "international": [
+      {
+        "id": "1OzZaUSh09A",
+        "type": "long",
+        "title": "英検3級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "internet": [
+      {
+        "id": "1OzZaUSh09A",
+        "type": "long",
+        "title": "英検3級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "interview": [
+      {
+        "id": "1OzZaUSh09A",
+        "type": "long",
+        "title": "英検3級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "introspection": [
+      {
+        "id": "9dPQjCBb9aA",
+        "type": "long",
+        "title": "接頭辞マスター｜spect 24語聞き流し（再投稿）"
+      }
+    ],
+    "mislead": [
+      {
+        "id": "iYzmZDJGgso",
+        "type": "short",
+        "title": "mis-＝誤って・間違って｜英検2級単語3語まとめて"
+      },
+      {
+        "id": "-yDu9_84U9M",
+        "type": "long",
+        "title": "英検準2級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "mistake": [
+      {
+        "id": "iYzmZDJGgso",
+        "type": "short",
+        "title": "mis-＝誤って・間違って｜英検2級単語3語まとめて"
+      },
+      {
+        "id": "-yDu9_84U9M",
+        "type": "long",
+        "title": "英検準2級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "misunderstand": [
+      {
+        "id": "iYzmZDJGgso",
+        "type": "short",
+        "title": "mis-＝誤って・間違って｜英検2級単語3語まとめて"
+      },
+      {
+        "id": "-yDu9_84U9M",
+        "type": "long",
+        "title": "英検準2級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "nonprofit": [
+      {
+        "id": "VJd2XioqtL0",
+        "type": "short",
+        "title": "non-＝〜でない｜英検準2級単語3語まとめて"
+      }
+    ],
+    "nonsense": [
+      {
+        "id": "VJd2XioqtL0",
+        "type": "short",
+        "title": "non-＝〜でない｜英検準2級単語3語まとめて"
+      }
+    ],
+    "nonstop": [
+      {
+        "id": "VJd2XioqtL0",
+        "type": "short",
+        "title": "non-＝〜でない｜英検準2級単語3語まとめて"
+      }
+    ],
+    "parachute": [
+      {
+        "id": "lzPYPufbqcg",
+        "type": "short",
+        "title": "para-＝そばに／防ぐ｜英検2級単語3語まとめて"
+      }
+    ],
+    "paragraph": [
+      {
+        "id": "lzPYPufbqcg",
+        "type": "short",
+        "title": "para-＝そばに／防ぐ｜英検2級単語3語まとめて"
+      }
+    ],
+    "parallel": [
+      {
+        "id": "lzPYPufbqcg",
+        "type": "short",
+        "title": "para-＝そばに／防ぐ｜英検2級単語3語まとめて"
+      }
+    ],
+    "percent": [
+      {
+        "id": "jXcqtYZIr68",
+        "type": "long",
+        "title": "100年も100分の1もcent-｜20語聞き流し（再投稿）"
+      },
+      {
+        "id": "1OzZaUSh09A",
+        "type": "long",
+        "title": "英検3級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "percentage": [
+      {
+        "id": "jXcqtYZIr68",
+        "type": "long",
+        "title": "100年も100分の1もcent-｜20語聞き流し（再投稿）"
+      }
+    ],
+    "percentile": [
+      {
+        "id": "jXcqtYZIr68",
+        "type": "long",
+        "title": "100年も100分の1もcent-｜20語聞き流し（再投稿）"
+      }
+    ],
+    "perspective": [
+      {
+        "id": "9dPQjCBb9aA",
+        "type": "long",
+        "title": "接頭辞マスター｜spect 24語聞き流し（再投稿）"
+      }
+    ],
+    "photocathode": [
+      {
+        "id": "V_90QcQqza0",
+        "type": "long",
+        "title": "写真も光合成もphoto-｜21語聞き流し"
+      }
+    ],
+    "photochemical": [
+      {
+        "id": "V_90QcQqza0",
+        "type": "long",
+        "title": "写真も光合成もphoto-｜21語聞き流し"
+      }
+    ],
+    "photocopy": [
+      {
+        "id": "upnjoor1GPA",
+        "type": "short",
+        "title": "接頭辞 photo-｜分解して覚える準2級プラスの単語"
+      },
+      {
+        "id": "V_90QcQqza0",
+        "type": "long",
+        "title": "写真も光合成もphoto-｜21語聞き流し"
+      },
+      {
+        "id": "EdM46J_TtU8",
+        "type": "long",
+        "title": "英検準2級プラス 接頭辞まとめ｜5つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "photodiode": [
+      {
+        "id": "V_90QcQqza0",
+        "type": "long",
+        "title": "写真も光合成もphoto-｜21語聞き流し"
+      }
+    ],
+    "photoelectric": [
+      {
+        "id": "V_90QcQqza0",
+        "type": "long",
+        "title": "写真も光合成もphoto-｜21語聞き流し"
+      }
+    ],
+    "photogenic": [
+      {
+        "id": "V_90QcQqza0",
+        "type": "long",
+        "title": "写真も光合成もphoto-｜21語聞き流し"
+      }
+    ],
+    "photograph": [
+      {
+        "id": "V_90QcQqza0",
+        "type": "long",
+        "title": "写真も光合成もphoto-｜21語聞き流し"
+      }
+    ],
+    "photographer": [
+      {
+        "id": "upnjoor1GPA",
+        "type": "short",
+        "title": "接頭辞 photo-｜分解して覚える準2級プラスの単語"
+      },
+      {
+        "id": "V_90QcQqza0",
+        "type": "long",
+        "title": "写真も光合成もphoto-｜21語聞き流し"
+      }
+    ],
+    "photographic": [
+      {
+        "id": "V_90QcQqza0",
+        "type": "long",
+        "title": "写真も光合成もphoto-｜21語聞き流し"
+      }
+    ],
+    "photography": [
+      {
+        "id": "upnjoor1GPA",
+        "type": "short",
+        "title": "接頭辞 photo-｜分解して覚える準2級プラスの単語"
+      },
+      {
+        "id": "V_90QcQqza0",
+        "type": "long",
+        "title": "写真も光合成もphoto-｜21語聞き流し"
+      },
+      {
+        "id": "EdM46J_TtU8",
+        "type": "long",
+        "title": "英検準2級プラス 接頭辞まとめ｜5つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "photolithography": [
+      {
+        "id": "V_90QcQqza0",
+        "type": "long",
+        "title": "写真も光合成もphoto-｜21語聞き流し"
+      }
+    ],
+    "photoluminescence": [
+      {
+        "id": "V_90QcQqza0",
+        "type": "long",
+        "title": "写真も光合成もphoto-｜21語聞き流し"
+      }
+    ],
+    "photometer": [
+      {
+        "id": "V_90QcQqza0",
+        "type": "long",
+        "title": "写真も光合成もphoto-｜21語聞き流し"
+      }
+    ],
+    "photomicrograph": [
+      {
+        "id": "V_90QcQqza0",
+        "type": "long",
+        "title": "写真も光合成もphoto-｜21語聞き流し"
+      }
+    ],
+    "photomontage": [
+      {
+        "id": "V_90QcQqza0",
+        "type": "long",
+        "title": "写真も光合成もphoto-｜21語聞き流し"
+      }
+    ],
+    "photoperiod": [
+      {
+        "id": "V_90QcQqza0",
+        "type": "long",
+        "title": "写真も光合成もphoto-｜21語聞き流し"
+      }
+    ],
+    "photoreceptor": [
+      {
+        "id": "V_90QcQqza0",
+        "type": "long",
+        "title": "写真も光合成もphoto-｜21語聞き流し"
+      }
+    ],
+    "photosphere": [
+      {
+        "id": "V_90QcQqza0",
+        "type": "long",
+        "title": "写真も光合成もphoto-｜21語聞き流し"
+      }
+    ],
+    "photosynthesis": [
+      {
+        "id": "V_90QcQqza0",
+        "type": "long",
+        "title": "写真も光合成もphoto-｜21語聞き流し"
+      }
+    ],
+    "phototropism": [
+      {
+        "id": "V_90QcQqza0",
+        "type": "long",
+        "title": "写真も光合成もphoto-｜21語聞き流し"
+      }
+    ],
+    "photovoltaic": [
+      {
+        "id": "V_90QcQqza0",
+        "type": "long",
+        "title": "写真も光合成もphoto-｜21語聞き流し"
+      }
+    ],
+    "predict": [
+      {
+        "id": "-jAuHCHXams",
+        "type": "short",
+        "title": "dict＝言う｜英検2級・準1級単語3語まとめて"
+      }
+    ],
+    "prepare": [
+      {
+        "id": "X2kW120Qq98",
+        "type": "short",
+        "title": "pre-＝前に｜英検2級単語3語まとめて"
+      }
+    ],
+    "preview": [
+      {
+        "id": "X2kW120Qq98",
+        "type": "short",
+        "title": "pre-＝前に｜英検2級単語3語まとめて"
+      }
+    ],
+    "previous": [
+      {
+        "id": "X2kW120Qq98",
+        "type": "short",
+        "title": "pre-＝前に｜英検2級単語3語まとめて"
+      }
+    ],
+    "produce": [
+      {
+        "id": "1OzZaUSh09A",
+        "type": "long",
+        "title": "英検3級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "program": [
+      {
+        "id": "1OzZaUSh09A",
+        "type": "long",
+        "title": "英検3級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "project": [
+      {
+        "id": "XY_FGOaFJkY",
+        "type": "short",
+        "title": "ject＝投げる｜英検2級単語3語まとめて"
+      },
+      {
+        "id": "1OzZaUSh09A",
+        "type": "long",
+        "title": "英検3級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "prospect": [
+      {
+        "id": "9dPQjCBb9aA",
+        "type": "long",
+        "title": "接頭辞マスター｜spect 24語聞き流し（再投稿）"
+      }
+    ],
+    "reject": [
+      {
+        "id": "XY_FGOaFJkY",
+        "type": "short",
+        "title": "ject＝投げる｜英検2級単語3語まとめて"
+      }
+    ],
+    "repeat": [
+      {
+        "id": "DfV8ozdwHdg",
+        "type": "short",
+        "title": "re-＝もう一度｜英検2級単語3語まとめて"
+      }
+    ],
+    "respect": [
+      {
+        "id": "3mdaTN7BVoM",
+        "type": "short",
+        "title": "spect＝見る｜英検2級単語3語まとめて"
+      },
+      {
+        "id": "9dPQjCBb9aA",
+        "type": "long",
+        "title": "接頭辞マスター｜spect 24語聞き流し（再投稿）"
+      }
+    ],
+    "respectful": [
+      {
+        "id": "9dPQjCBb9aA",
+        "type": "long",
+        "title": "接頭辞マスター｜spect 24語聞き流し（再投稿）"
+      }
+    ],
+    "retrospective": [
+      {
+        "id": "9dPQjCBb9aA",
+        "type": "long",
+        "title": "接頭辞マスター｜spect 24語聞き流し（再投稿）"
+      }
+    ],
+    "return": [
+      {
+        "id": "DfV8ozdwHdg",
+        "type": "short",
+        "title": "re-＝もう一度｜英検2級単語3語まとめて"
+      }
+    ],
+    "review": [
+      {
+        "id": "DfV8ozdwHdg",
+        "type": "short",
+        "title": "re-＝もう一度｜英検2級単語3語まとめて"
+      }
+    ],
+    "sesquicentennial": [
+      {
+        "id": "jXcqtYZIr68",
+        "type": "long",
+        "title": "100年も100分の1もcent-｜20語聞き流し（再投稿）"
+      }
+    ],
+    "spectacle": [
+      {
+        "id": "9dPQjCBb9aA",
+        "type": "long",
+        "title": "接頭辞マスター｜spect 24語聞き流し（再投稿）"
+      }
+    ],
+    "spectacular": [
+      {
+        "id": "9dPQjCBb9aA",
+        "type": "long",
+        "title": "接頭辞マスター｜spect 24語聞き流し（再投稿）"
+      }
+    ],
+    "spectator": [
+      {
+        "id": "9dPQjCBb9aA",
+        "type": "long",
+        "title": "接頭辞マスター｜spect 24語聞き流し（再投稿）"
+      }
+    ],
+    "spectrum": [
+      {
+        "id": "9dPQjCBb9aA",
+        "type": "long",
+        "title": "接頭辞マスター｜spect 24語聞き流し（再投稿）"
+      }
+    ],
+    "speculate": [
+      {
+        "id": "9dPQjCBb9aA",
+        "type": "long",
+        "title": "接頭辞マスター｜spect 24語聞き流し（再投稿）"
+      }
+    ],
+    "suspect": [
+      {
+        "id": "9dPQjCBb9aA",
+        "type": "long",
+        "title": "接頭辞マスター｜spect 24語聞き流し（再投稿）"
+      }
+    ],
+    "suspicious": [
+      {
+        "id": "9dPQjCBb9aA",
+        "type": "long",
+        "title": "接頭辞マスター｜spect 24語聞き流し（再投稿）"
+      }
+    ],
+    "transport": [
+      {
+        "id": "wsOtYadZ_jA",
+        "type": "short",
+        "title": "port＝運ぶ｜英検2級単語3語まとめて"
+      }
+    ],
+    "tricentennial": [
+      {
+        "id": "jXcqtYZIr68",
+        "type": "long",
+        "title": "100年も100分の1もcent-｜20語聞き流し（再投稿）"
+      }
+    ],
+    "uncommon": [
+      {
+        "id": "txbTAXZZJy4",
+        "type": "short",
+        "title": "un-＝〜でない｜英検2級単語3語まとめて"
+      }
+    ],
+    "underground": [
+      {
+        "id": "1OzZaUSh09A",
+        "type": "long",
+        "title": "英検3級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "underline": [
+      {
+        "id": "1OzZaUSh09A",
+        "type": "long",
+        "title": "英検3級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "understand": [
+      {
+        "id": "1OzZaUSh09A",
+        "type": "long",
+        "title": "英検3級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "unhappy": [
+      {
+        "id": "txbTAXZZJy4",
+        "type": "short",
+        "title": "un-＝〜でない｜英検2級単語3語まとめて"
+      }
+    ],
+    "unlucky": [
+      {
+        "id": "txbTAXZZJy4",
+        "type": "short",
+        "title": "un-＝〜でない｜英検2級単語3語まとめて"
+      }
+    ],
+    "upload": [
+      {
+        "id": "1OzZaUSh09A",
+        "type": "long",
+        "title": "英検3級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "upset": [
+      {
+        "id": "1OzZaUSh09A",
+        "type": "long",
+        "title": "英検3級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "upstairs": [
+      {
+        "id": "1OzZaUSh09A",
+        "type": "long",
+        "title": "英検3級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "useless": [
+      {
+        "id": "DfxuB-NRhBM",
+        "type": "short",
+        "title": "接尾辞 -less｜分解して覚える3級の単語"
+      }
+    ],
+    "withdraw": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      }
+    ],
+    "withdrawable": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      }
+    ],
+    "withdrawal": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      }
+    ],
+    "withdrawer": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      }
+    ],
+    "withdrawn": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      }
+    ],
+    "withhold": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      },
+      {
+        "id": "-yDu9_84U9M",
+        "type": "long",
+        "title": "英検準2級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "withholder": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      }
+    ],
+    "withholding": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      }
+    ],
+    "within": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      },
+      {
+        "id": "-yDu9_84U9M",
+        "type": "long",
+        "title": "英検準2級 接頭辞まとめ｜7つの接頭辞を1本で覚える",
+        "vertical": true
+      }
+    ],
+    "without": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      }
+    ],
+    "withstand": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      }
+    ],
+    "withstander": [
+      {
+        "id": "4S-SXjTcLfA",
+        "type": "long",
+        "title": "with-・contra-・counter-｜37語聞き流し（再投稿）"
+      }
+    ]
+  }
+}

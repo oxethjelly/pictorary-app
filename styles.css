@@ -129,6 +129,15 @@ button {
   vertical-align: middle;
 }
 
+/* ---- word page: YouTube embeds (v1.19.0) ----
+ * 横長の prefix 長編は 16:9 で横幅いっぱい。Shorts と縦長編
+ * （まとめ長編 4本は 1080×1920）は 9:16 の枠にし、幅を 300px までに
+ * 絞って中央に置く（520px カラムで見やすい大きさ）。
+ * 埋め込みが開けない端末のために「YouTubeで開く」リンクも併記する。 */
+.video-embed { position: relative; width: 100%; aspect-ratio: 16 / 9; margin: 8px 0 4px; }
+.video-embed-short { aspect-ratio: 9 / 16; max-width: 300px; margin-left: auto; margin-right: auto; }
+.video-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 1px solid var(--line); border-radius: var(--radius); }
+
 /* ---- prefix page: tree card (no prefix picto card) ---- */
 .tree-chip {
   display: inline-block;

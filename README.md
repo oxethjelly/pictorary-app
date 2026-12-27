@@ -37,6 +37,7 @@ python3 -m http.server 8000
 - `styles.css` — 紺＋金／青／オレンジ、モバイル優先
 - `app.js` — 画面遷移・描画・クイズ・進捗（1ファイル）
 - `data.json` — 教材データ（版管理対象）。3級 v3 台本から取り、新しい単語・意味は作っていない
+- `word-videos.json` — 単語→公開済み YouTube 動画の対応表（v1.19.0〜）。単語ページに動画を埋め込むための唯一の対応表。data.json は触らない。再生成は `tools/build_word_videos.py`（V1.0.0 の VIDEOS リストに公開済み動画を追加して実行）。Shorts と縦長編（まとめ長編）は 9:16、横長の prefix 長編は 16:9 で表示する。動画タイトルはアプリ内に表示しない（級表示が入るため）。
 - `assets/pictos/` — ピクトグラム PNG 21個（動画の picto モジュールから書き出し）
 - `tools/export_pictos.py` — ピクトグラムの再生成（動画の picto モジュールから）
 - `tools/verify_data.py` — data.json の照合スクリプト（v3 台本＋描画済み動画の ASR 表示文と照合）
