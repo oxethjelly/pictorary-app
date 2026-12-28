@@ -1,6 +1,27 @@
 #!/usr/bin/env python3
 """Verify pictogram-vocab-app data.json.
 
+v1.21.0 (2026-12-28): P3 vocabulary audit — 3,071 non-video words
+audited (Gemini, oxethjelly Plus, parent-verified against data.json).
+26 words corrected (see audit-20261228-p3/fixes-p3.json): fake-morpheme
+cuts fixed (spirituality/spiritless -it- "魂", hyperbolic bolic,
+malicious icious, abolish olish, benign gn, sync c "時間", elucidate
+-idate, intraspecific -fic, uninfluenced -enced, withdrawal drawal);
+undecomposable words set to parts [] with an etymology note
+(balance/pantry/livelihood/automate/sync/exile, following the P2
+episode precedent); wrong glosses fixed (pharmacy -acy "〜の場所",
+fluoride/fluorescent fluor- "流れる", cental al "ポンド"); example-JA
+errors fixed (redundancy "欠如" added, thicken "とろみづく",
+homophone 同音異義語); meaning mistranslation fixed (psychotic
+"精神病質の" → "精神病の"); how inconsistency fixed
+(predestinarian). The packs holding those words that are covered by
+a byte-identity check are exempt exactly on the corrected fields
+(P3_AUDIT_20261228 + p3_adjusted, the same pattern as the P2 audit);
+the corrected values themselves are asserted in main(). The Batch 8
+packs (flu/luc/psych/spir) have no byte-identity check covering
+them, so they need no exemption. meta.version is now 1.21.0; a
+tools/data-v1.20.0.json snapshot is kept for future verifiers.
+
 v1.20.0 (2026-12-27): P2 vocabulary audit — 521 video words audited
 (Gemini, oxethjelly Plus, parent-verified against data.json). 20 words
 corrected (see audit-20261227-p2/fixes-p2.json): the mismatched-quote
@@ -752,6 +773,147 @@ def p2_adjusted(cur, op):
                 w[field] = copy.deepcopy(old_by_word[w['word']][field])
     return cur
 
+
+# 2026-12-28 P3 audit (audit-20261228-p3/fixes-p3.json,
+# parent-verified): 26 words corrected in data.json. Value is the
+# CORRECTED fields of the word entry; p3_adjusted restores exactly
+# those fields to the reference snapshot's values for byte-identity
+# comparison, and main() asserts the corrected values below. Only
+# the packs covered by a byte-identity check need the exemption
+# (pre2plus-acy/ancy/arian/ee, suf-ance/en/ery/hood, cent,
+# grade2-auto/syn, pre1-homo/intra, pre2-ex/with, pre2plus-ab/bene/
+# hyper/mal); the Batch 8 packs (flu/luc/psych/spir) have no such
+# check.
+P3_AUDIT_20261228 = {
+    ('pre2plus-acy', 'pharmacy'): {
+        'parts': [{'t': 'pharmac-', 'g': '薬'}, {'t': '-y', 'g': '〜の状態'}],
+        'how': '「薬の取り扱い」→「薬局」'},
+    ('pre2plus-ancy', 'redundancy'): {
+        'examples': [{'en': 'Backup servers prevent redundancy failure.',
+                      'ja': 'バックアップサーバーは冗長構成の障害を防ぐ。'}]},
+    ('pre2plus-arian', 'predestinarian'): {
+        'how': '「あらかじめ運命が定まっていると信じる人」→「予定説信者」'},
+    ('pre2plus-ee', 'mentee'): {
+        'parts': [{'t': 'mentor', 'g': '助言者'}, {'t': '-ee', 'g': '〜される人'}]},
+    ('suf-ance', 'balance'): {
+        'parts': [],
+        'note': 'ラテン語 bilanx（両皿天秤）由来。-ance による分解ではない'},
+    ('suf-en', 'thicken'): {
+        'examples': [{'en': 'Stir until the sauce thickens.',
+                      'ja': 'ソースがとろみがつくまで混ぜて。'}]},
+    ('suf-ery', 'pantry'): {
+        'parts': [],
+        'note': '古仏語 paneterie（パン室、ラテン語 panis「パン」由来）の借用語。-try による分解ではない'},
+    ('suf-hood', 'livelihood'): {
+        'parts': [],
+        'note': '抽象的で絵にしにくい。古英語 līflād（命・人生の道程）由来。-hood は後世の類推による同化で、lively＋-hood の分解ではない'},
+    ('cent', 'cental'): {
+        'parts': [{'t': 'cent-', 'g': '100'}, {'t': '-al', 'g': '〜の'}],
+        'how': '「100に関する単位」→「100ポンド（重量単位）」'},
+    ('flu', 'uninfluenced'): {
+        'parts': [{'t': 'un-', 'g': '否定'}, {'t': 'influence', 'g': '影響を与える'},
+                  {'t': '-d', 'g': '〜された'}],
+        'how': '「影響を与えられていない」→「影響を受けていない」'},
+    ('flu', 'fluoride'): {
+        'parts': [{'t': 'fluor-', 'g': 'フッ素・蛍石'}, {'t': '-ide', 'g': '化合物'}],
+        'how': '「フッ素の化合物」→「フッ化物」'},
+    ('flu', 'fluorescent'): {
+        'parts': [{'t': 'fluor-', 'g': 'フッ素・蛍石'}, {'t': '-escent', 'g': '〜し始める'}]},
+    ('grade2-auto', 'automate'): {
+        'parts': [], 'how': None,
+        'note': 'automated（自動化された）からの逆成（back-formation）。mate による分解ではない'},
+    ('grade2-syn', 'sync'): {
+        'parts': [], 'how': None,
+        'note': 'synchronize の短縮形（clipping）。syn-＋chron- の派生だが、c を形態素として切り出す分解ではない'},
+    ('luc', 'elucidate'): {
+        'parts': [{'t': 'e-', 'g': '外へ'}, {'t': 'lucid', 'g': '明快な'},
+                  {'t': '-ate', 'g': '〜する'}],
+        'how': '「明快にする」→「解明する」'},
+    ('pre1-homo', 'homophone'): {
+        'examples': [{'en': 'Sea and see are homophones.',
+                      'ja': 'seaとseeは同音異字語だ。'}]},
+    ('pre1-intra', 'intraspecific'): {
+        'parts': [{'t': 'intra-', 'g': '内に'}, {'t': 'specific', 'g': '種の'}],
+        'how': '「種の内」→「種内の」'},
+    ('pre2-ex', 'exile'): {
+        'parts': [],
+        'note': '語源はラテン語 exilium（追放）。ex-＋ile の分解ではない（ile は「追放」を意味する形態素ではない）。'},
+    ('pre2-with', 'withdrawal'): {
+        'parts': [{'t': 'with-', 'g': '離れて・後ろへ'}, {'t': 'draw', 'g': '引く'},
+                  {'t': '-al', 'g': '〜すること'}]},
+    ('pre2plus-ab', 'abolish'): {
+        'parts': [{'t': 'abol-', 'g': '滅ぼす・なくす'}, {'t': '-ish', 'g': '動詞化'}],
+        'how': '「滅ぼす」→「廃止する」',
+        'note': '語源はラテン語 abolere（滅ぼす・廃止する）。'},
+    ('pre2plus-bene', 'benign'): {
+        'parts': [{'t': 'bene-', 'g': 'よい'}, {'t': '-ign', 'g': '生まれ・性質の語尾'}],
+        'note': '語源はラテン語 benignus（bene-＋genus「生まれ・種類」）。'},
+    ('pre2plus-hyper', 'hyperbolic'): {
+        'parts': [{'t': 'hyper-', 'g': '超えて'}, {'t': 'bol', 'g': '投げる'},
+                  {'t': '-ic', 'g': '〜の性質の'}],
+        'how': '「超えて投げる」→「誇張的な」'},
+    ('pre2plus-mal', 'malicious'): {
+        'parts': [{'t': 'malice', 'g': '悪意'}, {'t': '-ous', 'g': '〜の性質の'}]},
+    ('psych', 'psychotic'): {
+        'meaning': '精神病の',
+        'how': '「精神病に関わる」→「精神病の」',
+        'examples': [{'en': 'The character showed psychotic tendencies.',
+                      'ja': 'その登場人物は精神病の傾向を示した。'}]},
+    ('spir', 'spirituality'): {
+        'parts': [{'t': 'spiritual', 'g': '精神的な'}, {'t': '-ity', 'g': '〜性・状態'}],
+        'how': '「精神的な性質」→「霊性」'},
+    ('spir', 'spiritless'): {
+        'parts': [{'t': 'spirit', 'g': '気力・精神'}, {'t': '-less', 'g': '〜のない'}]},
+}
+
+
+def p3_adjusted(cur, op):
+    """Snapshot comparison helper: for a 2026-12-28 P3 audit word,
+    restore exactly the corrected fields to the reference snapshot's
+    values so the byte-identity check compares everything else. The
+    corrected values themselves are asserted in main() (see
+    P3_AUDIT_20261228). Deep-copies: call sites may pass the live
+    DATA pack."""
+    if cur is None:
+        return cur
+    import copy
+    cur = copy.deepcopy(cur)
+    old_by_word = {w['word']: w for w in op.get('words', [])}
+    for w in cur.get('words', []):
+        key = (cur.get('id'), w['word'])
+        if key in P3_AUDIT_20261228 and w['word'] in old_by_word:
+            for field in P3_AUDIT_20261228[key]:
+                if field in old_by_word[w['word']]:
+                    w[field] = copy.deepcopy(old_by_word[w['word']][field])
+                else:
+                    # The P3 fix ADDED this field (pantry/automate
+                    # gained a note); the old entry has no such key,
+                    # so drop it to restore byte-identity.
+                    w.pop(field, None)
+    return cur
+
+
+def p3_adjusted_word(pid, w, olds):
+    """Word-level variant of p3_adjusted: restore exactly the
+    P3-corrected fields of one word to the old entry's values, for
+    snapshot comparisons that check word by word (the v1.12.0
+    merged-pack check for cent/cental). `olds` is the list of old
+    entries for the same word (one per source pack)."""
+    import copy
+    w = copy.deepcopy(w)
+    key = (pid, w['word'])
+    if key not in P3_AUDIT_20261228:
+        return w
+    for old in olds:
+        if old is not None and old.get('word') == w['word']:
+            for field in P3_AUDIT_20261228[key]:
+                if field in old:
+                    w[field] = copy.deepcopy(old.get(field))
+                else:
+                    w.pop(field, None)
+            break
+    return w
+
 failures = []
 notes = []
 
@@ -989,8 +1151,8 @@ def main():
     check(len(suffixes) == 52, f'suffix count == 52 (got {len(suffixes)})')
     check(len(set(by_id)) == len(prefixes) + len(suffixes),
           'pack ids unique across prefixes + suffixes')
-    check(DATA.get('meta', {}).get('version') == '1.20.0',
-          f"meta.version == 1.20.0 (got {DATA.get('meta', {}).get('version')!r})")
+    check(DATA.get('meta', {}).get('version') == '1.21.0',
+          f"meta.version == 1.21.0 (got {DATA.get('meta', {}).get('version')!r})")
     check(not any('stars' in p for p in prefixes + suffixes),
           'no pack carries a stars field (v1.6.0 star removal)')
     check(DATA.get('meta', {}).get('gradeLabel') == '英検3級・準2級・準2級プラス・2級・準1級・1級',
@@ -1013,6 +1175,15 @@ def main():
             for field, expected in fields.items():
                 check(w.get(field) == expected,
                       f'{pid}/{word}: {field} == audited 2026-12-27 P2 value {expected!r} (got {w.get(field)!r})')
+
+    # --- 2026-12-28 P3 audit values (parent-verified) ---
+    for (pid, word), fields in P3_AUDIT_20261228.items():
+        w = next((x for x in by_id[pid]['words'] if x['word'] == word), None)
+        check(w is not None, f'{pid}/{word}: P3-audited word present')
+        if w is not None:
+            for field, expected in fields.items():
+                check(w.get(field) == expected,
+                      f'{pid}/{word}: {field} == audited 2026-12-28 P3 value {expected!r} (got {w.get(field)!r})')
 
     # --- next chains ---
     def walk(start):
@@ -1467,7 +1638,7 @@ def main():
                 check(cur.get('next') == 'pre2-semi',
                       f'{pid}: next == pre2-semi')
                 continue
-            check(audit_adjusted(strip_corpus(by_id.get(pid)), op) == op,
+            check(p3_adjusted(audit_adjusted(strip_corpus(by_id.get(pid)), op), op) == op,
                   f'{pid}: byte-identical to v1.2.0 (ignoring corpus fields)')
     # v1.16.0: every pack except the 3 merged packs (inter/pro/cent)
     # is the v1.12.0 pack with only `grades` (+ `videoGrades` on video
@@ -1502,6 +1673,7 @@ def main():
             cur = strip_tags(by_id.get(pid))
             cur = audit_adjusted(cur, op)
             cur = p2_adjusted(cur, op)
+            cur = p3_adjusted(cur, op)
             if pid in relinked_next:
                 check({k: v for k, v in cur.items() if k != 'next'} ==
                       {k: v for k, v in op.items() if k != 'next'},
@@ -1520,6 +1692,7 @@ def main():
             for w in merged['words']:
                 k = w['word'].lower()
                 olds = [x for x in (a.get(k), b.get(k)) if x is not None]
+                w = p3_adjusted_word(merged_id, w, olds)
                 core = ('meaning', 'parts', 'examples', 'level',
                         'freqRank', 'freqBand', 'picto')
                 check(any(all(w.get(f) == o.get(f) for f in core) for o in olds),
@@ -1540,6 +1713,9 @@ def main():
     # v1.20.0: the 5 packs holding P2-audit corrections are exempt
     # exactly on the corrected fields (p2_adjusted); the corrected
     # values are asserted at the top of main().
+    # v1.21.0: the 18 packs holding P3-audit corrections are exempt
+    # exactly on the corrected fields (p3_adjusted); the corrected
+    # values are asserted at the top of main().
     ref117 = APP / 'tools' / 'data-v1.17.0-p1.json'
     if not ref117.exists():
         check(False, 'v1.17.0-p1 reference tools/data-v1.17.0-p1.json missing')
@@ -1550,12 +1726,16 @@ def main():
         old117_by_id = {p['id']: p for p in
                         old117['prefixes'] + old117['suffixes']}
         for pid, op in old117_by_id.items():
-            check(p2_adjusted(by_id.get(pid), op) == op,
+            check(p3_adjusted(p2_adjusted(by_id.get(pid), op), op) == op,
                   f'{pid}: byte-identical to v1.17.0-p1')
-    # meta: version 1.20.0; source/verifyNote/corpusNote are the new
-    # v1.20.0 texts (corpusNote coverage numbers checked above).
-    check(DATA.get('meta', {}).get('version') == '1.20.0',
-          'meta.version == 1.20.0')
+    # meta: version 1.21.0; source/verifyNote/corpusNote are the new
+    # v1.21.0 texts (corpusNote coverage numbers checked above).
+    check(DATA.get('meta', {}).get('version') == '1.21.0',
+          'meta.version == 1.21.0')
+    check('P3語彙監査' in DATA.get('meta', {}).get('source', ''),
+          'meta.source mentions the P3 vocabulary audit')
+    check('P3語彙監査' in DATA.get('meta', {}).get('verifyNote', ''),
+          'meta.verifyNote mentions the P3 vocabulary audit')
     check('P2語彙監査' in DATA.get('meta', {}).get('source', ''),
           'meta.source mentions the P2 vocabulary audit')
     check('P2語彙監査' in DATA.get('meta', {}).get('verifyNote', ''),
