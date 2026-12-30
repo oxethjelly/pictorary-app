@@ -270,3 +270,44 @@ button.part-tag-root::after { content: " 🔍"; color: var(--blue); }
 /* ---- settings ---- */
 .settings input[type="file"] { display: block; margin: 10px 0; font: inherit; color: var(--ink); }
 textarea { width: 100%; min-height: 120px; font: inherit; color: var(--ink); background: var(--navy-3); border: 1px solid var(--line); border-radius: 12px; padding: 10px; }
+
+/* ---- flashcard (v1.22.0) ---- */
+/* めくる式カード。表裏は同じグリッドセルに重ね、穏やかな反転
+ * （rotateY 0.35s）のみ。派手な演出なし。表裏のメイン文字
+ * （英単語／日本語の意味）は同じ大きさ（26px）にする。
+ * 表裏で高さが違うため、カードの高さは裏面（高い方）に揃う。 */
+.flash-flip {
+  display: grid;
+  width: 100%;
+  padding: 0;
+  background: var(--navy-3);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  text-align: center;
+  perspective: 800px;
+}
+.flash-face {
+  grid-area: 1 / 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 24px 16px;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  transition: transform .35s ease;
+}
+.flash-front { transform: rotateY(0deg); }
+.flash-back { transform: rotateY(180deg); }
+.flash-flip.is-flipped .flash-front { transform: rotateY(180deg); }
+.flash-flip.is-flipped .flash-back { transform: rotateY(0deg); }
+.flash-front img { width: 160px; height: 160px; object-fit: contain; flex: none; }
+.flash-word { font-size: 26px; font-weight: 700; }
+.flash-meaning { font-size: 26px; font-weight: 700; color: var(--gold); }
+.flash-parts { font-size: 17px; line-height: 2; text-align: left; }
+.flash-parts b { color: var(--gold); }
+.flash-example { font-size: 17px; text-align: left; border-top: 1px solid var(--line); padding-top: 10px; }
+.flash-ex-ja { color: var(--muted); }
+.flash-hint { text-align: center; }
+.flash-hidden { display: none; }

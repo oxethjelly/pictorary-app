@@ -24,6 +24,10 @@
  * v1.20.0: P2語彙監査の修正20語を反映（data.json のみ。引用符の不整合
  * 12語、how の文字列 "null"→null 4語、episode の parts→[]、
  * overcome・homonym・hydrogen の修正）。word-videos.json は変更なし。
+ * v1.22.0: フラッシュカードモード（めくる式）。ホーム（まだの単語から
+ * 30語）とパックページ（全単語／まだの単語だけ）から入る。表面は
+ * ピクトグラム＋英単語、裏面は意味＋分解＋例文1つ。「覚えた」は既存の
+ * learned 記録をそのまま使い、「まだ」はもう一度の山に入れる。星なし。
  */
 
 const DATA_URL = 'data.json';
@@ -38,6 +42,7 @@ let learned = loadJSON(LS_LEARNED, {});
 let quizBest = loadJSON(LS_QUIZ, {});
 let route = { name: 'home' };
 let quiz = null; // { prefixId, questions, index, score, answered }
+let flash = null; // フラッシュカード（v1.22.0）: { deck, index, flipped, learned, again, origin, round }
 
 const screen = document.getElementById('screen');
 
@@ -439,6 +444,7 @@ function renderHome() {
       <p class="progress-line">覚えた単語 ${total}/${totalWords()}</p>
       <p>絵を見れば意味が分かり、接頭辞・語根・接尾辞の意味が分かればまとめて覚えられます。</p>
       <button type="button" class="btn btn-blue" data-act="quiz" data-arg="${rec.id}">今日の3分をはじめる：${esc(rec.label)}</button>
+      <button type="button" class="btn" data-act="flash-home" style="margin-top:10px">フラッシュカード：まだの単語から30語</button>
     </div>
     <div class="card search-card">
       <label for="home-search">単語を調べる</label>
@@ -568,6 +574,10 @@ function renderPrefix() {
     <div class="btn-row">
       <button type="button" class="btn" data-act="quiz" data-arg="${p.id}">クイズに挑戦</button>
       ${next ? `<button type="button" class="btn btn-secondary" data-act="prefix" data-arg="${next.id}">つぎ：${esc(next.label)}</button>` : ''}
+    </div>
+    <div class="btn-row">
+      <button type="button" class="btn" data-act="flash-pack" data-arg="${p.id}">フラッシュカード</button>
+      <button type="button" class="btn btn-secondary" data-act="flash-pack-unlearned" data-arg="${p.id}">まだの単語だけ</button>
     </div>
     <div class="card">
       <h3>動画で見る</h3>
@@ -739,6 +749,103 @@ function renderQuizResult(p) {
     <button type="button" class="btn btn-secondary" data-act="home">ホームへ戻る</button>`;
 }
 
+/* ---------- flashcard (v1.22.0) ----------
+ * めくる式の単語カード。入口は2か所：ホーム（まだの単語から30語）と
+ * パックページ（そのパックの全単語／まだの単語だけ）。
+ * 表面はピクトグラム＋英単語、裏面は意味＋分解＋例文1つ（教材データに
+ * あるものだけ。新しい単語・意味・例文は作らない。動画タイトルは出さない）。
+ * 裏面を見たあとだけ「覚えた」「まだ」が出る。「覚えた」は既存の
+ * learned 記録（localStorage 'pictorary.learned.v1'）をそのまま使い、
+ * 「まだ」は記録から外して「もう一度」の山に入れる。星なし。
+ * めくりは穏やかな反転（CSS の rotateY 0.35s）のみ。派手な演出なし。
+ * 表裏のメイン文字（英単語／日本語の意味）は同じ大きさにする。 */
+const FLASH_HOME_LIMIT = 30; // ホーム入口で出す「まだの単語」の数（設計書どおり30）
+function unlearnedWords() {
+  // 全パックの「まだ覚えていない」単語。同一単語が複数パックにある
+  // 場合は1回だけ出す（learned は単語文字列がキー）。
+  const seen = new Set();
+  const out = [];
+  for (const p of allPacks()) {
+    for (const w of p.words) {
+      if (!learned[w.word] && !seen.has(w.word)) { seen.add(w.word); out.push({ w, p }); }
+    }
+  }
+  return out;
+}
+function startFlash(words, origin) {
+  flash = { deck: shuffle(words), index: 0, flipped: false, learned: 0, again: [], origin, round: 1 };
+  go({ name: 'flash' });
+}
+function flashBackBtn() {
+  if (!flash) return backBtn('ホームへ戻る', 'home');
+  return flash.origin.type === 'pack'
+    ? backBtn('パックへ戻る', 'flash-exit')
+    : backBtn('ホームへ戻る', 'flash-exit');
+}
+function renderFlash() {
+  if (!flash) { go({ name: 'home' }); return; }
+  if (flash.deck.length === 0) {
+    // 「まだの単語だけ」で未習得語が0件、など。空の山では始められない。
+    screen.innerHTML = `
+    ${flashBackBtn()}
+    <div class="card">
+      <h2>フラッシュカード</h2>
+      <p>まだの単語はありません。全部「覚えた」になっています。</p>
+    </div>`;
+    return;
+  }
+  if (flash.index >= flash.deck.length) { renderFlashResult(); return; }
+  const entry = flash.deck[flash.index];
+  const w = entry.w;
+  const n = flash.index + 1;
+  // 裏面の分解：パーツのテキスト＋意味の並び（plain text。タグ化しない）。
+  // parts が空の単語（分解不能）は分解の行自体を出さない。
+  const parts = (w.parts || []).map(pt => `<b lang="en">${esc(pt.t)}</b> ${esc(pt.g)}`).join(' ＋ ');
+  // 例文はこの単語のものだけ、1つだけ（word.examples の先頭）。
+  const ex = (w.examples || [])[0];
+  screen.innerHTML = `
+    ${flashBackBtn()}
+    <div class="card">
+      <p class="progress-line">${flash.round > 1 ? `${flash.round}周目・` : ''}${n}枚目／${flash.deck.length}枚・覚えた ${flash.learned}</p>
+      <button type="button" class="flash-flip${flash.flipped ? ' is-flipped' : ''}" data-act="flash-flip" aria-label="カードをめくる">
+        <span class="flash-face flash-front">
+          ${pictoImg(w)}
+          <span class="flash-word" lang="en">${esc(w.word)}</span>
+        </span>
+        <span class="flash-face flash-back">
+          <span class="flash-meaning">${esc(w.meaning)}</span>
+          ${parts ? `<span class="flash-parts">${parts}</span>` : ''}
+          ${ex ? `<span class="flash-example"><span lang="en">${esc(ex.en)}</span><br><span class="flash-ex-ja">${esc(ex.ja)}</span></span>` : ''}
+        </span>
+      </button>
+      <p class="muted flash-hint">タップでめくる</p>
+      <div class="btn-row flash-actions${flash.flipped ? '' : ' flash-hidden'}">
+        <button type="button" class="btn" data-act="flash-learned">覚えた</button>
+        <button type="button" class="btn btn-secondary" data-act="flash-again">まだ</button>
+      </div>
+    </div>
+    <p class="muted">裏面を見てから「覚えた」「まだ」を選んでください。「まだ」の単語は、終わったあとにもう一度出てきます。</p>`;
+}
+function renderFlashResult() {
+  const learnedN = flash.learned;
+  const againN = flash.again.length;
+  const allLearned = againN === 0;
+  const originBtns = flash.origin.type === 'pack'
+    ? `<button type="button" class="btn btn-secondary" data-act="flash-exit">パックへ戻る</button>
+       <button type="button" class="btn btn-secondary" data-act="home">ホームへ戻る</button>`
+    : `<button type="button" class="btn btn-secondary" data-act="home">ホームへ戻る</button>`;
+  screen.innerHTML = `
+    <div class="card">
+      <h2>フラッシュカードの結果</h2>
+      <p class="score-big">覚えた ${learnedN} / まだ ${againN}</p>
+      <p>${allLearned ? '全部「覚えた」になりました！' : '「まだ」の単語をもう一度やってみましょう。'}</p>
+    </div>
+    ${againN > 0 ? `<button type="button" class="btn" data-act="flash-retry">「まだ」の単語だけもう一度</button>` : ''}
+    <div class="btn-row">
+      ${originBtns}
+    </div>`;
+}
+
 /* ---------- settings: export / import ---------- */
 function renderSettings() {
   screen.innerHTML = `
@@ -756,7 +863,7 @@ function renderSettings() {
     </div>
     <div class="card">
       <h3>このアプリについて</h3>
-      <p>Pictorary — ピクトグラムで覚える単語帳。接頭辞${DATA.prefixes.length}つ・語根${buildRootIndex().length}つ・接尾辞${(DATA.suffixes || []).length}つ／${totalWords()}語。バージョン v1.16.0。</p>
+      <p>Pictorary — ピクトグラムで覚える単語帳。接頭辞${DATA.prefixes.length}つ・語根${buildRootIndex().length}つ・接尾辞${(DATA.suffixes || []).length}つ／${totalWords()}語。バージョン v1.22.0。</p>
       <p class="muted">出典：公開ソースで検証済み。新しい単語・意味は作っていません。</p>
       <p class="muted">頻度・レベル：${esc(DATA.meta.corpusNote)}</p>
       <button type="button" class="btn btn-secondary" data-act="reset-progress">進捗をすべて消す</button>
@@ -811,6 +918,7 @@ function render() {
   else if (route.name === 'prefix') renderPrefix();
   else if (route.name === 'word') renderWord();
   else if (route.name === 'quiz') renderQuiz();
+  else if (route.name === 'flash') renderFlash();
   else if (route.name === 'settings') renderSettings();
   else renderHome();
 }
@@ -842,6 +950,60 @@ document.addEventListener('click', (ev) => {
     const [pid, word] = arg.split(':');
     go({ name: 'word', prefixId: pid, word });
   } else if (act === 'quiz') startQuiz(arg);
+  else if (act === 'flash-home') {
+    // 全パックの「まだ覚えていない」単語からシャッフルで30語まで。
+    startFlash(shuffle(unlearnedWords()).slice(0, FLASH_HOME_LIMIT), { type: 'home' });
+  }
+  else if (act === 'flash-pack') {
+    const p = packById(arg);
+    if (p) startFlash(p.words.map(w => ({ w, p })), { type: 'pack', packId: p.id });
+  }
+  else if (act === 'flash-pack-unlearned') {
+    const p = packById(arg);
+    if (p) startFlash(p.words.filter(w => !learned[w.word]).map(w => ({ w, p })), { type: 'pack', packId: p.id });
+  }
+  else if (act === 'flash-flip') {
+    // めくりは画面全体を描き直さない（描き直すと反転のアニメーションが
+    // 最初からになってしまう）。クラスとボタンの表示だけを切り替える。
+    if (!flash) return;
+    flash.flipped = !flash.flipped;
+    el.classList.toggle('is-flipped', flash.flipped);
+    const actions = document.querySelector('.flash-actions');
+    if (actions) actions.classList.toggle('flash-hidden', !flash.flipped);
+  }
+  else if (act === 'flash-learned') {
+    if (!flash) return;
+    const entry = flash.deck[flash.index];
+    if (entry && !learned[entry.w.word]) {
+      learned[entry.w.word] = true;
+      saveJSON(LS_LEARNED, learned);
+    }
+    flash.learned += 1;
+    flash.index += 1; flash.flipped = false;
+    render();
+  }
+  else if (act === 'flash-again') {
+    if (!flash) return;
+    const entry = flash.deck[flash.index];
+    if (entry) {
+      if (learned[entry.w.word]) { delete learned[entry.w.word]; saveJSON(LS_LEARNED, learned); }
+      flash.again.push(entry);
+    }
+    flash.index += 1; flash.flipped = false;
+    render();
+  }
+  else if (act === 'flash-retry') {
+    // 「まだ」の山だけをシャッフルして2周目へ。覚えた数はその周のもの。
+    if (!flash) return;
+    flash.deck = shuffle(flash.again);
+    flash.again = []; flash.index = 0; flash.flipped = false; flash.learned = 0; flash.round += 1;
+    render();
+  }
+  else if (act === 'flash-exit') {
+    if (!flash) { go({ name: 'home' }); return; }
+    if (flash.origin.type === 'pack') go({ name: 'prefix', prefixId: flash.origin.packId });
+    else go({ name: 'home' });
+  }
   else if (act === 'speak') speak(arg);
   else if (act === 'toggle-learned') {
     const [pid, word] = arg.split(':');
